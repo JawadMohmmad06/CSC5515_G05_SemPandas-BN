@@ -1,0 +1,151 @@
+match_id,match_date,home_team,away_team,home_goals,away_goals,venue,attendance,man_of_match,match_status
+BPL00001,2023-11-19,Sheger SC,Bashundhara Kings,1.0,2,Chattogram District Stadium,14706,Kimberly Jones,postponed
+BPL00002,2024-02-16,Shekh Russell KC,Muktijoddha SC,0.0,2,Sher-E-Bangla National Cricket Stadium,2928,Joseph Price,postponed
+BPL00003,2023-11-02,Brothers Union,Muktijoddha SC,2.0,5,Gazipur City Stadium,23198,Faith Smith,completed
+BPL00004,2023-09-28,Sheger SC,Dhaka Mohammedan,1.0,2,Chattogram District Stadium,10140,Martha Ruiz,completed
+BPL00005,2024-05-18,Shekh Russell KC,Muktijoddha SC,3.0,5,Sher-E-Bangla National Cricket Stadium,3470,Mr. Kyle Gibson,completed
+BPL00006,2023-09-07,Shekh Russell KC,Bashundhara Kings,2.0,0,Gazipur City Stadium,18209,Wayne Gibson,postponed
+BPL00007,2024-03-14,,Sheger SC,2.0,3,Sher-E-Bangla National Cricket Stadium,15923,Cheyenne Phillips,postponed
+BPL00008,2023-09-05,Sheger SC,Shekh Russell KC,1.0,3,Chattogram District Stadium,6377,Sandra Martinez,abandoned
+BPL00009,2023-10-08,Dhaka Mohammedan,Shekh Russell KC,0.0,4,Bangabandhu National Stadium,9040,Alexandra Stone,abandoned
+BPL00010,2023-11-19,Brothers Union,Muktijoddha SC,3.0,2,Bangabandhu National Stadium,20462,Isaac Green,abandoned
+BPL00011,2024-03-05,Brothers Union,Muktijoddha SC,0.0,5,Bangabandhu National Stadium,24172,Jenna Johnston,postponed
+BPL00012,2023-10-10,Sheger SC,Muktijoddha SC,5.0,4,Gazipur City Stadium,6462,John Lane,completed
+BPL00013,2023-11-30,Sheger SC,Muktijoddha SC,5.0,3,Chattogram District Stadium,6259,Robert Camacho,postponed
+BPL00014,2023-11-28,Dhaka Mohammedan,Abahani Limited,2.0,2,Gazipur City Stadium,19414,Tyler Taylor,abandoned
+BPL00015,2023-09-27,Bashundhara Kings,Muktijoddha SC,3.0,1,Gazipur City Stadium,4719,Julie Hatfield,abandoned
+BPL00016,2023-10-23,Sheger SC,Muktijoddha SC,1.0,5,Chattogram District Stadium,11047,Dakota Monroe,postponed
+BPL00017,2024-05-30,Bashundhara Kings,Dhaka Mohammedan,4.0,0,Bangabandhu National Stadium,16326,Michael Alvarado DDS,postponed
+BPL00018,2024-02-14,Sheger SC,Brothers Union,2.0,0,Chattogram District Stadium,18133,Adam Smith,completed
+BPL00019,2023-09-07,Abahani Limited,Sheger SC,5.0,0,Rajshahi District Stadium,4793,Joseph Scott,postponed
+BPL00020,2023-11-14,Dhaka Mohammedan,Muktijoddha SC,0.0,1,Bangabandhu National Stadium,8878,John Wyatt,abandoned
+BPL00021,2024-04-15,Brothers Union,Muktijoddha SC,4.0,4,Gazipur City Stadium,14758,Tony Lyons,postponed
+BPL00022,2023-08-16,Sheger SC,Muktijoddha SC,5.0,4,Rajshahi District Stadium,3390,Jennifer Schwartz,postponed
+BPL00023,2023-08-24,Dhaka Mohammedan,Muktijoddha SC,2.0,0,Chattogram District Stadium,15527,James Parker,completed
+BPL00024,2024-03-29,Sheger SC,Abahani Limited,0.0,1,Chattogram District Stadium,7906,Diana Nelson,postponed
+BPL00025,2023-09-25,Brothers Union,Muktijoddha SC,0.0,4,Bangabandhu National Stadium,20342,Leah French,abandoned
+BPL00026,2024-05-12,Sheger SC,Muktijoddha SC,2.0,5,Gazipur City Stadium,19513,Michael Adams,abandoned
+BPL00027,2024-05-18,Mohammedan SC,Muktijoddha SC,1.0,0,Gazipur City Stadium,24478,Brandon Page,postponed
+BPL00028,2023-12-26,Abahani Limited,Muktijoddha SC,1.0,1,Rajshahi District Stadium,1020,Johnathan Perry,abandoned
+BPL00029,2023-08-02,Sheger SC,Muktijoddha SC,1.0,0,Chattogram District Stadium,21044,Mrs. Jessica Brown,completed
+BPL00030,2024-02-18,Abahani Limited,Mohammedan SC,5.0,4,Gazipur City Stadium,7449,Kristen Wilson,postponed
+BPL00031,2024-05-06,Muktijoddha SC,Abahani Limited,2.0,5,Bangabandhu National Stadium,22505,Steven Martinez,abandoned
+BPL00032,2023-09-03,Bashundhara Kings,Muktijoddha SC,0.0,0,Gazipur City Stadium,6264,Natasha Stevens,postponed
+BPL00033,2023-10-30,Sheger SC,Shekh Russell KC,1.0,2,Gazipur City Stadium,11864,Melissa Miller,completed
+BPL00034,2023-10-20,Muktijoddha SC,Shekh Russell KC,5.0,4,Rajshahi District Stadium,4534,David Stewart,completed
+BPL00035,2023-10-21,Shekh Russell KC,Muktijoddha SC,3.0,2,Gazipur City Stadium,14324,William Johnson,abandoned
+BPL00036,2024-04-03,Sheger SC,Muktijoddha SC,0.0,1,Gazipur City Stadium,19451,Connie Salas,abandoned
+BPL00037,2023-08-06,Dhaka Mohammedan,Abahani Limited,5.0,1,Sher-E-Bangla National Cricket Stadium,9055,Latasha Mayo,abandoned
+BPL00038,2023-09-23,Brothers Union,Muktijoddha SC,5.0,1,Gazipur City Stadium,13757,Amanda Maddox,postponed
+BPL00039,2023-08-24,Brothers Union,Dhaka Mohammedan,3.0,4,Bangabandhu National Stadium,5622,Adam Stephens,postponed
+BPL00040,2024-01-24,Brothers Union,Muktijoddha SC,5.0,5,Gazipur City Stadium,19685,Ronald Brady,abandoned
+BPL00041,2024-05-04,Brothers Union,Sheger SC,3.0,4,Chattogram District Stadium,16272,Carrie King,postponed
+BPL00042,2023-09-25,Shekh Russell KC,Muktijoddha SC,1.0,4,Gazipur City Stadium,10132,William Gomez,completed
+BPL00043,2023-08-14,Shekh Russell KC,Shekh Russell KC,3.0,1,Gazipur City Stadium,14268,Mark Howard,completed
+BPL00044,2024-05-10,Dhaka Mohammedan,Abahani Limited,2.0,4,Sher-E-Bangla National Cricket Stadium,24334,Shannon Riley,completed
+BPL00045,2023-08-23,Dhaka Mohammedan,Muktijoddha SC,1.0,2,Chattogram District Stadium,10520,Stacey Lopez,abandoned
+BPL00046,2023-08-16,Bashundhara Kings,Muktijoddha SC,1.0,5,Sher-E-Bangla National Cricket Stadium,21597,Kyle Phillips,abandoned
+BPL00047,2023-11-26,Bashundhara Kings,Shekh Russell KC,2.0,5,Chattogram District Stadium,16446,Katie Moore,abandoned
+BPL00048,2024-03-11,Brothers Union,Muktijoddha SC,4.0,3,Rajshahi District Stadium,10100,Nancy Garcia,abandoned
+BPL00049,2023-09-12,Abahani Limited,Muktijoddha SC,4.0,3,Gazipur City Stadium,15769,Isaac Richardson Jr.,postponed
+BPL00050,2023-09-17,Bashundhara Kings,Muktijoddha SC,2.0,3,Sher-E-Bangla National Cricket Stadium,13295,Renee Singh,postponed
+BPL00051,2023-10-22,Abahani Limited,Dhaka Mohammedan,1.0,3,Bangabandhu National Stadium,9326,John Williams,postponed
+BPL00052,2023-11-16,Brothers Union,Muktijoddha SC,3.0,0,Bangabandhu National Stadium,16636,Sarah Holland,postponed
+BPL00053,2024-05-08,Bashundhara Kings,Muktijoddha SC,4.0,3,Bangabandhu National Stadium,13870,Monica Williams,postponed
+BPL00054,2023-10-08,,Shekh Russell KC,1.0,3,Gazipur City Stadium,5922,Louis Wagner,postponed
+BPL00055,2023-10-21,Sheger SC,Muktijoddha SC,0.0,4,Bangabandhu National Stadium,2339,Maria Diaz,abandoned
+BPL00056,2024-02-21,Abahani Limited,Mohammedan SC,4.0,1,Rajshahi District Stadium,16847,Matthew Burgess,abandoned
+BPL00057,2024-03-09,Brothers Union,Muktijoddha SC,5.0,1,Sher-E-Bangla National Cricket Stadium,2931,Kim Newman,completed
+BPL00058,2023-08-13,Sheger SC,Muktijoddha SC,4.0,1,Gazipur City Stadium,5164,Tiffany Perez,abandoned
+BPL00059,2024-03-09,Bashundhara Kings,Sheger SC,5.0,2,Gazipur City Stadium,6293,Hector Williams,abandoned
+BPL00060,2023-11-10,,Muktijoddha SC,3.0,5,Chattogram District Stadium,12204,Brandon Gillespie,postponed
+BPL00061,2023-12-01,Bashundhara Kings,Abahani Limited,2.0,2,Chattogram District Stadium,13105,Kristen Love,abandoned
+BPL00062,2024-02-20,Brothers Union,Muktijoddha SC,5.0,0,Sher-E-Bangla National Cricket Stadium,10709,Marilyn Barrett,abandoned
+BPL00063,2023-09-04,Dhaka Mohammedan,Muktijoddha SC,5.0,5,Bangabandhu National Stadium,10261,Mandy Ferrell,abandoned
+BPL00064,2023-09-06,Dhaka Mohammedan,Muktijoddha SC,0.0,2,Sher-E-Bangla National Cricket Stadium,19836,Amy Silva,completed
+BPL00065,2024-04-18,Bashundhara Kings,Bashundhara Kings,2.0,5,Chattogram District Stadium,9755,Alison Nguyen,abandoned
+BPL00066,2024-05-27,Sheger SC,Muktijoddha SC,0.0,1,Rajshahi District Stadium,13000,Elizabeth Stark,completed
+BPL00067,2024-03-06,Brothers Union,Dhaka Mohammedan,3.0,5,Chattogram District Stadium,14682,Duane Kelly,abandoned
+BPL00068,2023-09-07,Brothers Union,Sheger SC,5.0,3,Sher-E-Bangla National Cricket Stadium,17078,David White,abandoned
+BPL00069,2023-12-11,Sheger SC,Sheger SC,1.0,5,Sher-E-Bangla National Cricket Stadium,19978,Scott White,postponed
+BPL00070,2024-02-07,Brothers Union,Abahani Limited,1.0,4,Chattogram District Stadium,13933,Kathleen Cowan,postponed
+BPL00071,2024-01-18,Shekh Russell KC,Brothers Union,5.0,3,Gazipur City Stadium,17857,Tonya Curtis,abandoned
+BPL00072,2023-09-20,Brothers Union,Muktijoddha SC,2.0,1,Gazipur City Stadium,17891,Justin Ford,completed
+BPL00073,2024-04-27,Dhaka Mohammedan,Abahani Limited,,1,Gazipur City Stadium,4272,Kylie Kelley,abandoned
+BPL00074,2023-08-30,Mohammedan SC,Abahani Limited,3.0,0,Bangabandhu National Stadium,22512,Christina Cain,abandoned
+BPL00075,2024-01-21,Abahani Limited,Abahani Limited,3.0,3,Gazipur City Stadium,6151,Melissa Blake,abandoned
+BPL00076,2024-01-29,Bashundhara Kings,Muktijoddha SC,,2,Bangabandhu National Stadium,12780,Kathy Smith,abandoned
+BPL00077,2023-11-04,Brothers Union,Muktijoddha SC,2.0,2,Bangabandhu National Stadium,16339,Kayla Fernandez,postponed
+BPL00078,2023-10-30,Abahani Limited,Sheger SC,2.0,3,Bangabandhu National Stadium,23924,Michelle Anderson,abandoned
+BPL00079,2024-03-18,Abahani Limited,Sheger SC,0.0,5,Bangabandhu National Stadium,3653,Cole Bennett,abandoned
+BPL00080,2023-10-18,,Bashundhara Kings,1.0,1,Sher-E-Bangla National Cricket Stadium,8268,Crystal Silva,abandoned
+BPL00081,2023-09-13,Brothers Union,Sheger SC,4.0,5,Gazipur City Stadium,15470,Katrina Martin,abandoned
+BPL00082,2023-11-01,Dhaka Mohammedan,Shekh Russell KC,2.0,5,Chattogram District Stadium,16351,Eric Lopez,postponed
+BPL00083,2024-04-09,Bashundhara Kings,Abahani Limited,2.0,0,Chattogram District Stadium,1302,Robert Yates,abandoned
+BPL00084,2023-11-21,Sheger SC,Muktijoddha SC,4.0,2,Rajshahi District Stadium,20908,Jessica Holmes,abandoned
+BPL00085,2024-03-14,Sheger SC,Muktijoddha SC,2.0,2,Bangabandhu National Stadium,16188,Rachel Doyle,postponed
+BPL00086,2023-11-21,Abahani Limited,Shekh Russell KC,2.0,5,Bangabandhu National Stadium,6105,Andrea Dunn,abandoned
+BPL00087,2023-10-10,Dhaka Mohammedan,Muktijoddha SC,4.0,5,Bangabandhu National Stadium,24664,Jessica Hawkins,postponed
+BPL00088,2024-04-06,Sheger SC,Dhaka Mohammedan,2.0,0,Chattogram District Stadium,19756,Mary Williams,postponed
+BPL00089,2024-02-06,Sheger SC,Bashundhara Kings,0.0,5,Chattogram District Stadium,4202,Robert Turner DDS,completed
+BPL00090,2024-04-06,Brothers Union,Muktijoddha SC,4.0,1,Chattogram District Stadium,18906,Nicholas Smith,postponed
+BPL00091,2024-02-24,Abahani Limited,Abahani Limited,0.0,5,Chattogram District Stadium,6885,Destiny Wyatt,completed
+BPL00092,2023-11-22,Abahani Limited,Muktijoddha SC,1.0,3,Gazipur City Stadium,22117,Aaron Thompson,postponed
+BPL00093,2023-09-30,Dhaka Mohammedan,Muktijoddha SC,0.0,1,Sher-E-Bangla National Cricket Stadium,9090,Robert Ford,completed
+BPL00094,2023-11-13,,Muktijoddha SC,2.0,4,Gazipur City Stadium,21474,Emma Griffith,postponed
+BPL00095,2023-12-02,Brothers Union,Brothers Union,0.0,2,Gazipur City Stadium,14154,Brandy Li,postponed
+BPL00096,2023-12-28,Bashundhara Kings,Muktijoddha SC,4.0,2,Bangabandhu National Stadium,2660,Brent Simmons,abandoned
+BPL00097,2024-05-30,Brothers Union,Muktijoddha SC,0.0,5,Gazipur City Stadium,12247,Miranda Palmer,postponed
+BPL00098,2024-03-05,Dhaka Mohammedan,Sheger SC,1.0,1,Gazipur City Stadium,17946,Gary Robinson,abandoned
+BPL00099,2024-05-21,Brothers Union,Sheger SC,2.0,3,Bangabandhu National Stadium,14075,Christopher Thompson,abandoned
+BPL00100,2024-02-09,Dhaka Mohammedan,Muktijoddha SC,1.0,1,Rajshahi District Stadium,21349,Alexis Nichols,completed
+BPL00101,2024-04-06,Bashundhara Kings,Muktijoddha SC,2.0,2,Bangabandhu National Stadium,23306,Patrick Gonzalez,postponed
+BPL00102,2023-10-16,Sheger SC,Muktijoddha SC,5.0,0,Gazipur City Stadium,12794,Corey Small,abandoned
+BPL00103,2023-09-18,Bashundhara Kings,Muktijoddha SC,1.0,5,Sher-E-Bangla National Cricket Stadium,23790,Krystal Wang,postponed
+BPL00104,2024-03-13,Bashundhara Kings,Muktijoddha SC,4.0,0,Chattogram District Stadium,13766,Veronica Hansen,abandoned
+BPL00105,2023-12-11,Brothers Union,Muktijoddha SC,1.0,1,Gazipur City Stadium,20592,Nathan Long,abandoned
+BPL00106,2023-12-10,Shekh Russell KC,Brothers Union,2.0,4,Chattogram District Stadium,9004,Ashley Vasquez,completed
+BPL00107,2023-08-14,,Muktijoddha SC,4.0,0,Bangabandhu National Stadium,1022,Steven Rivera,abandoned
+BPL00108,2023-10-21,Sheger SC,Sheger SC,2.0,4,Sher-E-Bangla National Cricket Stadium,18009,Sherry Scott,postponed
+BPL00109,2023-10-03,Sheger SC,Abahani Limited,2.0,2,Bangabandhu National Stadium,21570,Joseph Turner,completed
+BPL00110,2024-04-29,Mohammedan SC,Muktijoddha SC,,4,Rajshahi District Stadium,15531,Mark Clark,abandoned
+BPL00111,2023-11-05,Abahani Limited,Sheger SC,4.0,4,Sher-E-Bangla National Cricket Stadium,9169,Chase Weeks,postponed
+BPL00112,2024-05-27,Sheger SC,Muktijoddha SC,2.0,1,Sher-E-Bangla National Cricket Stadium,1604,Roberta Norman,postponed
+BPL00113,2024-02-25,Sheger SC,Bashundhara Kings,5.0,0,Rajshahi District Stadium,5015,Derrick Pearson,postponed
+BPL00114,2023-08-12,Abahani Limited,Abahani Limited,0.0,2,Bangabandhu National Stadium,17468,Gilbert Santana,abandoned
+BPL00115,2023-10-20,Brothers Union,Muktijoddha SC,1.0,5,Gazipur City Stadium,22398,Scott Ritter,postponed
+BPL00116,2023-11-13,Bashundhara Kings,Bashundhara Kings,1.0,1,Gazipur City Stadium,23635,Alicia Hayes,postponed
+BPL00117,2023-12-21,Shekh Russell KC,Mohammedan SC,4.0,2,Sher-E-Bangla National Cricket Stadium,15183,Cameron Mckee,postponed
+BPL00118,2023-12-05,Brothers Union,Shekh Russell KC,3.0,0,Gazipur City Stadium,4995,Brian Smith,postponed
+BPL00119,2023-12-16,Dhaka Mohammedan,Muktijoddha SC,4.0,3,Sher-E-Bangla National Cricket Stadium,20575,Casey Harrison,abandoned
+BPL00120,2023-08-14,Abahani Limited,Sheger SC,0.0,4,Gazipur City Stadium,24671,Jeff Chandler,abandoned
+BPL00121,2024-02-08,Bashundhara Kings,Abahani Limited,4.0,4,Chattogram District Stadium,14713,Cindy Bean,postponed
+BPL00122,2024-03-01,Abahani Limited,Bashundhara Kings,4.0,1,Bangabandhu National Stadium,21971,Joseph Jennings,abandoned
+BPL00123,2024-04-03,Abahani Limited,Muktijoddha SC,2.0,1,Rajshahi District Stadium,3729,Shirley Vance,postponed
+BPL00124,2024-02-05,Brothers Union,Muktijoddha SC,5.0,3,Gazipur City Stadium,19302,Eileen Miller,completed
+BPL00125,2023-12-15,Sheger SC,Mohammedan SC,5.0,1,Gazipur City Stadium,8545,William Sanchez,postponed
+BPL00126,2023-12-06,Brothers Union,Muktijoddha SC,1.0,1,Bangabandhu National Stadium,11485,Isaac Guzman,abandoned
+BPL00127,2024-04-05,Abahani Limited,Sheger SC,3.0,4,Gazipur City Stadium,2132,Megan Lewis,abandoned
+BPL00128,2023-10-15,Abahani Limited,Muktijoddha SC,0.0,2,Chattogram District Stadium,15724,Benjamin Morris,completed
+BPL00129,2024-02-26,Abahani Limited,Brothers Union,0.0,3,Bangabandhu National Stadium,21246,Sean Quinn,postponed
+BPL00130,2023-10-16,Dhaka Mohammedan,Shekh Russell KC,4.0,3,Gazipur City Stadium,15587,Jacqueline Webb,postponed
+BPL00131,2024-02-11,Brothers Union,Muktijoddha SC,3.0,0,Bangabandhu National Stadium,17451,Sandra Freeman,postponed
+BPL00132,2023-11-11,Bashundhara Kings,Muktijoddha SC,1.0,4,Gazipur City Stadium,14449,Marilyn Johnson,abandoned
+BPL00133,2024-01-30,Sheger SC,Muktijoddha SC,5.0,2,Bangabandhu National Stadium,7485,Kathleen Davis,abandoned
+BPL00134,2024-05-08,Dhaka Mohammedan,Abahani Limited,0.0,3,Bangabandhu National Stadium,15199,Darlene Manning,postponed
+BPL00135,2023-10-05,Bashundhara Kings,Shekh Russell KC,1.0,2,Chattogram District Stadium,3484,Patrick Moore,postponed
+BPL00136,2024-05-22,Bashundhara Kings,Muktijoddha SC,5.0,2,Bangabandhu National Stadium,13714,Megan Le,completed
+BPL00137,2024-05-28,Brothers Union,Muktijoddha SC,0.0,0,Chattogram District Stadium,7237,Keith Jackson,postponed
+BPL00138,2023-12-08,Shekh Russell KC,Shekh Russell KC,0.0,3,Gazipur City Stadium,17435,Tyler Johnson,abandoned
+BPL00139,2024-05-20,Dhaka Mohammedan,Dhaka Mohammedan,1.0,3,Rajshahi District Stadium,19613,Grant Jones,completed
+BPL00140,2023-10-18,Sheger SC,Muktijoddha SC,0.0,3,Chattogram District Stadium,5901,Lance Petty,completed
+BPL00141,2023-08-16,Bashundhara Kings,Sheger SC,1.0,2,Bangabandhu National Stadium,24328,Sara Farley,abandoned
+BPL00142,2023-08-29,Sheger SC,Muktijoddha SC,5.0,1,Gazipur City Stadium,8547,Tracey Hernandez,postponed
+BPL00143,2023-10-13,Abahani Limited,Muktijoddha SC,1.0,1,Gazipur City Stadium,2288,Charles Wright,postponed
+BPL00144,2023-12-22,Bashundhara Kings,Muktijoddha SC,1.0,0,Bangabandhu National Stadium,20866,Tommy Barnes,postponed
+BPL00145,2023-11-09,Abahani Limited,Muktijoddha SC,3.0,5,Bangabandhu National Stadium,24974,Ann Miller,postponed
+BPL00146,2023-09-20,Bashundhara Kings,Muktijoddha SC,2.0,3,Bangabandhu National Stadium,6496,Mr. Chad Reid,postponed
+BPL00147,2023-11-26,Abahani Limited,Muktijoddha SC,1.0,1,Bangabandhu National Stadium,5155,Teresa Phillips,postponed
+BPL00148,2024-03-28,Brothers Union,Sheger SC,4.0,3,Rajshahi District Stadium,8835,Timothy Dillon,abandoned
+BPL00149,2023-09-18,Bashundhara Kings,Muktijoddha SC,0.0,5,Bangabandhu National Stadium,8208,Jason Sutton,abandoned
+BPL00150,2024-01-21,Bashundhara Kings,Bashundhara Kings,3.0,3,Chattogram District Stadium,23641,Lauren Hamilton,completed

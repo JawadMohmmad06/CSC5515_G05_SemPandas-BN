@@ -1,0 +1,151 @@
+route_id,source,destination,mot_taka,is_ac,operator,trip_date,passenger_count,status
+DB00001,Gulshan,Azimpur,244,False,"Snow, Yang and Lamb",2025-10-07,11.0,বিলম্বিত
+DB00002,Mirpur,Sylhet,168,False,Conrad-Charles,2024-07-01,6.0,চলমান
+DB00003,Mirpur,Chattogram,134,False,Wiggins PLC,2023-07-19,20.0,চলমান
+DB00004,Mohakhali,Azimpur,128,False,"Stewart, Davis and Doyle",2025-01-22,15.0,চলমান
+DB00005,Mirpur,Shyampur,56,False,"Reynolds, Gamble and Bass",2024-12-08,21.0,বিলম্বিত
+DB00006,Tejgaon,Azimpur,23,False,Miller-Lynch,2025-10-21,34.0,বিলম্বিত
+DB00007,Mohakhali,Sylhet,237,True,"Miller, Berger and Camacho",2023-09-22,4.0,চলমান
+DB00008,Tejgaon,Kamalapur,144,True,"Olson, Turner and Evans",2024-02-10,27.0,বিলম্বিত
+DB00009,Keraniganj,,99,False,Moses-Jenkins,2024-08-30,24.0,বিলম্বিত
+DB00010,Mohammadpur,Shyampur,152,False,Fernandez Ltd,2025-01-01,10.0,বিলম্বিত
+DB00011,Keraniganj,Shyampur,131,True,Robinson Ltd,2024-03-02,1.0,বিলম্বিত
+DB00012,Tejgaon,Kamalapur,152,True,Warner-Jimenez,2024-04-19,10.0,বাতিল
+DB00013,Keraniganj,Shyampur,167,False,"Johnson, Hansen and Thomas",2024-07-13,18.0,বিলম্বিত
+DB00014,Tejgaon,,91,True,"Hodges, Lopez and Williams",2025-10-28,30.0,চলমান
+DB00015,Badda,Chattogram,50,False,"Clarke, Weber and Byrd",2024-08-12,21.0,বিলম্বিত
+DB00016,Mohakhali,Azimpur,195,False,"Fletcher, Jones and Frank",2025-11-08,14.0,চলমান
+DB00017,Mirpur,Sylhet,233,False,Stanley and Sons,2023-11-17,1.0,চলমান
+DB00018,Tejgaon,Khulna,80,True,Morton and Sons,2025-02-22,10.0,চলমান
+DB00019,Tejgaon,Shyampur,53,False,Morgan PLC,2024-06-13,26.0,চলমান
+DB00020,Tejgaon,Kamalapur,136,True,"Brown, Hicks and Jackson",2023-10-26,36.0,বিলম্বিত
+DB00021,Badda,Chattogram,168,True,Houston Ltd,2025-12-11,7.0,অনুষ্ঠানিক
+DB00022,Gulshan,Kamalapur,60,False,"Glass, Watkins and Garcia",2024-05-30,5.0,চলমান
+DB00023,Keraniganj,Sylhet,55,False,Reyes Ltd,2023-12-04,5.0,বাতিল
+DB00024,Uttara,Chattogram,44,False,Hickman PLC,2024-05-26,31.0,বিলম্বিত
+DB00025,Tejgaon,Chattogram,245,False,Wagner LLC,2024-02-22,28.0,বিলম্বিত
+DB00026,Gulshan,Azimpur,92,True,Knox Inc,2025-11-02,4.0,চলমান
+DB00027,Tejgaon,Azimpur,14,False,Stephens-Russell,2025-04-19,3.0,অনুষ্ঠানিক
+DB00028,Badda,Sylhet,194,False,Casey PLC,2025-03-24,14.0,বিলম্বিত
+DB00029,Mohakhali,Chattogram,149,False,Fields and Sons,2024-01-14,34.0,চলমান
+DB00030,Uttara,,79,True,Diaz-Harris,2023-02-13,27.0,বিলম্বিত
+DB00031,Mohakhali,Sylhet,125,False,Mitchell PLC,2024-12-12,19.0,অনুষ্ঠানিক
+DB00032,Gulshan,Shyampur,183,False,Shannon-Payne,2023-02-13,37.0,চলমান
+DB00033,Mohammadpur,Kamalapur,178,False,Sanchez and Sons,2025-04-24,2.0,বিলম্বিত
+DB00034,Tejgaon,Cox's Bazar,101,True,Garner-Chandler,2025-05-05,35.0,অনুষ্ঠানিক
+DB00035,Mohakhali,Sylhet,39,False,"Garcia, Stone and Lyons",2023-04-19,30.0,চলমান
+DB00036,Tejgaon,Chattogram,231,True,Ramirez PLC,2024-10-12,,অনুষ্ঠানিক
+DB00037,Mohakhali,Rajshahi,98,False,Stone-Flynn,2024-06-08,40.0,চলমান
+DB00038,Gulshan,Shyampur,148,False,"Arnold, Obrien and Robinson",2023-07-10,16.0,বিলম্বিত
+DB00039,Keraniganj,Khulna,45,False,Freeman-Jenkins,2025-02-19,21.0,চলমান
+DB00040,Tejgaon,Khulna,115,False,"Hernandez, Wilson and Mcguire",2024-01-31,22.0,চলমান
+DB00041,Keraniganj,Azimpur,230,False,Cook-Robinson,2023-05-02,33.0,বাতিল
+DB00042,Mirpur,Sylhet,54,False,Williams and Sons,2025-01-22,10.0,চলমান
+DB00043,Keraniganj,Sylhet,155,False,Mays-Ellis,2023-12-31,30.0,চলমান
+DB00044,Badda,Khulna,212,True,Taylor Inc,2023-01-16,21.0,চলমান
+DB00045,Tejgaon,Shyampur,162,True,"Sanders, Miller and Watts",2023-12-01,34.0,চলমান
+DB00046,Tejgaon,Chattogram,154,True,Cowan-Moore,2023-11-18,4.0,বিলম্বিত
+DB00047,Uttara,Cox's Bazar,182,True,Welch-Arnold,2024-11-10,14.0,চলমান
+DB00048,Keraniganj,Azimpur,139,False,"Robles, Garcia and Silva",2024-04-15,12.0,অনুষ্ঠানিক
+DB00049,Uttara,Azimpur,243,False,Brewer LLC,2024-05-29,33.0,চলমান
+DB00050,Badda,Azimpur,106,True,Howell-Lawrence,2024-09-18,19.0,বিলম্বিত
+DB00051,Tejgaon,Azimpur,28,False,"Green, Ortiz and Scott",2025-12-07,12.0,বিলম্বিত
+DB00052,Mirpur,Azimpur,43,True,Hanna LLC,2023-06-02,31.0,অনুষ্ঠানিক
+DB00053,Tejgaon,Shyampur,99,True,Trevino Inc,2023-04-27,37.0,বাতিল
+DB00054,Gulshan,Rajshahi,20,True,"Preston, Gomez and Massey",2023-05-17,21.0,চলমান
+DB00055,Gulshan,Azimpur,133,True,Scott Ltd,2025-11-21,19.0,বাতিল
+DB00056,Mohammadpur,Shyampur,136,False,Bates PLC,2025-11-26,20.0,বিলম্বিত
+DB00057,Mohakhali,Shyampur,61,False,Hawkins PLC,2023-12-13,36.0,বিলম্বিত
+DB00058,Mohakhali,Azimpur,93,False,Walker PLC,2023-08-10,6.0,অনুষ্ঠানিক
+DB00059,Keraniganj,Azimpur,103,False,Ibarra-Fisher,2023-06-26,29.0,অনুষ্ঠানিক
+DB00060,Mohakhali,Chattogram,176,False,"Bauer, Mendoza and Meyer",2025-08-30,39.0,অনুষ্ঠানিক
+DB00061,Badda,Azimpur,157,False,Franklin-Guzman,2024-04-28,29.0,চলমান
+DB00062,Gulshan,Sylhet,148,True,Oneill and Sons,2024-09-13,18.0,চলমান
+DB00063,Badda,Khulna,138,True,"Perez, Vargas and Gill",2023-01-15,25.0,বিলম্বিত
+DB00064,Tejgaon,Chattogram,111,False,"Davis, Murphy and Perez",2023-01-21,6.0,বাতিল
+DB00065,Tejgaon,Shyampur,75,False,"Yang, Moran and Tucker",2025-11-12,19.0,চলমান
+DB00066,Gulshan,Chattogram,238,False,Miller-Cox,2024-04-01,,চলমান
+DB00067,Badda,Sylhet,39,False,"Ellis, Rodriguez and Villarreal",2024-06-17,28.0,চলমান
+DB00068,Gulshan,Shyampur,165,True,Morrow PLC,2023-05-24,39.0,বিলম্বিত
+DB00069,Gulshan,Sylhet,149,False,Willis-Hall,2025-04-30,37.0,বিলম্বিত
+DB00070,Tejgaon,Kamalapur,232,True,Riley-Graham,2025-02-16,38.0,অনুষ্ঠানিক
+DB00071,Tejgaon,Kamalapur,161,True,"Clark, Hall and Cobb",2024-11-06,29.0,চলমান
+DB00072,Tejgaon,Azimpur,189,False,Martinez-Berry,2024-08-26,24.0,চলমান
+DB00073,Tejgaon,Khulna,21,False,Guerra and Sons,2025-08-06,,চলমান
+DB00074,Mohakhali,Shyampur,99,False,"Evans, Williams and Jackson",2023-05-14,2.0,বাতিল
+DB00075,Mohakhali,Azimpur,148,True,George and Sons,2025-07-09,5.0,বিলম্বিত
+DB00076,Tejgaon,Sylhet,126,False,"Wright, Scott and Kidd",2023-04-16,30.0,বিলম্বিত
+DB00077,Gulshan,Shyampur,149,True,"Martin, Edwards and Collins",2023-02-10,13.0,বিলম্বিত
+DB00078,Mohakhali,Azimpur,229,False,"Smith, Campbell and Hernandez",2024-05-25,14.0,বিলম্বিত
+DB00079,Badda,Chattogram,11,False,"Robinson, White and Harris",2023-06-26,34.0,চলমান
+DB00080,Badda,Chattogram,247,False,Benson LLC,2025-08-31,3.0,বিলম্বিত
+DB00081,Mirpur,Chattogram,113,True,Greene Inc,2025-08-29,4.0,অনুষ্ঠানিক
+DB00082,Keraniganj,Sylhet,35,True,Roberts PLC,2023-03-10,23.0,বাতিল
+DB00083,Badda,Azimpur,144,True,"Mccarthy, Liu and Mullins",2024-11-19,25.0,বিলম্বিত
+DB00084,Gulshan,Shyampur,125,True,Owens PLC,2025-07-22,2.0,বিলম্বিত
+DB00085,Badda,Chattogram,246,False,"Carter, Stewart and French",2023-01-23,17.0,অনুষ্ঠানিক
+DB00086,Mohakhali,Rajshahi,197,False,Cain Ltd,2024-11-15,14.0,বিলম্বিত
+DB00087,Tejgaon,Sylhet,12,True,"Hardy, Floyd and Brown",2025-06-26,7.0,বিলম্বিত
+DB00088,Uttara,Khulna,108,False,"Gillespie, Hunt and Evans",2023-01-19,6.0,বিলম্বিত
+DB00089,Badda,Khulna,92,False,Morris-Santana,2023-02-19,26.0,অনুষ্ঠানিক
+DB00090,Badda,Kamalapur,190,False,Griffin-Strickland,2025-04-18,9.0,বিলম্বিত
+DB00091,Uttara,Azimpur,134,True,Graham LLC,2023-01-18,40.0,বিলম্বিত
+DB00092,Mohakhali,Shyampur,25,False,Wilson Ltd,2025-04-17,22.0,বিলম্বিত
+DB00093,Mohakhali,Chattogram,159,False,Marsh-Evans,2023-02-10,11.0,বিলম্বিত
+DB00094,Mohammadpur,,40,True,"Adams, Zavala and Hanson",2023-02-01,25.0,অনুষ্ঠানিক
+DB00095,Mohakhali,Shyampur,69,True,Pineda LLC,2023-06-30,15.0,চলমান
+DB00096,Tejgaon,Sylhet,199,True,Vega-Chang,2023-06-16,7.0,বাতিল
+DB00097,Badda,Sylhet,196,False,Rodriguez-Bennett,2025-10-29,11.0,বিলম্বিত
+DB00098,Mirpur,Azimpur,150,True,Henry PLC,2025-10-24,21.0,চলমান
+DB00099,Mirpur,Chattogram,50,True,Edwards-Fleming,2023-06-17,3.0,অনুষ্ঠানিক
+DB00100,Mirpur,Azimpur,115,False,White Inc,2025-05-06,36.0,চলমান
+DB00101,Keraniganj,Kamalapur,192,False,Acevedo and Sons,2024-09-01,19.0,বিলম্বিত
+DB00102,Gulshan,Khulna,164,False,"Booker, Harris and Thornton",2023-09-27,27.0,বিলম্বিত
+DB00103,Mirpur,Cox's Bazar,245,False,Medina-Barton,2025-03-20,18.0,বিলম্বিত
+DB00104,Tejgaon,Chattogram,150,True,Strong Ltd,2024-11-24,36.0,বাতিল
+DB00105,Tejgaon,Kamalapur,140,True,Taylor-Hunt,2023-04-03,18.0,বিলম্বিত
+DB00106,Mohakhali,Chattogram,196,False,"Webb, Anderson and Dennis",2025-11-01,7.0,চলমান
+DB00107,Tejgaon,Azimpur,59,True,"Dominguez, Boyd and Perez",2023-04-28,14.0,বাতিল
+DB00108,Mohammadpur,Rajshahi,108,True,Silva Ltd,2025-02-03,22.0,চলমান
+DB00109,Uttara,Cox's Bazar,149,True,Williams-Glenn,2025-05-07,14.0,বাতিল
+DB00110,Gulshan,Azimpur,136,False,Dickerson Inc,2024-05-04,36.0,বিলম্বিত
+DB00111,Uttara,Shyampur,190,False,"Buchanan, Anderson and King",2024-09-23,7.0,চলমান
+DB00112,Gulshan,Kamalapur,86,True,"English, Brown and Wagner",2024-12-07,8.0,চলমান
+DB00113,Tejgaon,Rajshahi,79,False,Myers Group,2023-05-07,32.0,অনুষ্ঠানিক
+DB00114,Tejgaon,Rajshahi,77,True,Gray-Hale,2025-04-10,35.0,বিলম্বিত
+DB00115,Tejgaon,Shyampur,94,False,Chandler and Sons,2023-03-21,37.0,চলমান
+DB00116,Tejgaon,Chattogram,31,False,Morris Inc,2025-05-01,29.0,বিলম্বিত
+DB00117,Mirpur,Shyampur,186,False,Kaufman Inc,2025-07-24,38.0,বাতিল
+DB00118,Mohakhali,Chattogram,21,False,"Edwards, Walter and Brown",2023-07-27,12.0,বিলম্বিত
+DB00119,Badda,Rajshahi,80,True,Jordan-Martin,2025-07-09,30.0,বাতিল
+DB00120,Mohakhali,Chattogram,121,False,Williams and Sons,2023-02-12,40.0,চলমান
+DB00121,Gulshan,Chattogram,200,True,Knapp-Jackson,2025-10-14,38.0,বিলম্বিত
+DB00122,Tejgaon,Shyampur,28,True,"Smith, Williams and Hurley",2025-09-17,6.0,বাতিল
+DB00123,Keraniganj,Azimpur,54,False,Stein Ltd,2024-11-15,21.0,বিলম্বিত
+DB00124,Gulshan,Azimpur,94,False,Wade-Allen,2025-05-26,40.0,বাতিল
+DB00125,Mohakhali,Shyampur,183,True,Watkins-Gibbs,2023-09-21,17.0,চলমান
+DB00126,Gulshan,Chattogram,38,True,Mcbride LLC,2023-06-19,3.0,বিলম্বিত
+DB00127,Tejgaon,Chattogram,101,False,"Snyder, Gross and Rodgers",2025-04-09,9.0,চলমান
+DB00128,Badda,Cox's Bazar,20,False,Meyers-Crawford,2025-01-10,4.0,বিলম্বিত
+DB00129,Badda,Shyampur,222,False,"Scott, Hebert and Mathis",2025-04-07,10.0,বিলম্বিত
+DB00130,Badda,Azimpur,233,True,Smith-Chambers,2023-01-26,1.0,বিলম্বিত
+DB00131,Tejgaon,Chattogram,47,False,"Larson, Morgan and Carlson",2025-12-05,6.0,বিলম্বিত
+DB00132,Mirpur,Chattogram,176,False,Burton Inc,2024-10-02,36.0,বিলম্বিত
+DB00133,Badda,Rajshahi,248,False,Salas-Simmons,2023-03-02,33.0,বিলম্বিত
+DB00134,Tejgaon,Chattogram,28,True,Cunningham-Lozano,2025-09-17,16.0,চলমান
+DB00135,Keraniganj,Chattogram,27,False,"Maxwell, Weeks and Tucker",2025-02-07,17.0,অনুষ্ঠানিক
+DB00136,Uttara,Azimpur,148,True,Williams-Martinez,2023-05-29,14.0,অনুষ্ঠানিক
+DB00137,Tejgaon,Shyampur,88,False,Cook Ltd,2023-05-01,35.0,বাতিল
+DB00138,Keraniganj,Chattogram,176,False,Douglas-Wallace,2025-03-27,24.0,বিলম্বিত
+DB00139,Tejgaon,Sylhet,218,False,Villarreal Ltd,2025-01-22,27.0,বিলম্বিত
+DB00140,Keraniganj,Sylhet,97,True,Walton-Saunders,2024-10-22,31.0,চলমান
+DB00141,Gulshan,Cox's Bazar,190,True,"Walsh, Herrera and Keller",2025-05-14,19.0,অনুষ্ঠানিক
+DB00142,Mohakhali,Khulna,250,True,Lee Group,2024-03-26,26.0,বিলম্বিত
+DB00143,Uttara,Azimpur,195,False,Zhang Group,2025-10-31,16.0,বিলম্বিত
+DB00144,Uttara,Khulna,108,False,Barr-Burgess,2024-08-04,3.0,অনুষ্ঠানিক
+DB00145,Tejgaon,Kamalapur,182,False,"Smith, Collins and Beltran",2024-12-02,25.0,বিলম্বিত
+DB00146,Badda,Azimpur,140,False,Delacruz Inc,2024-01-15,39.0,অনুষ্ঠানিক
+DB00147,Badda,Azimpur,60,True,Carney-Brown,2025-09-24,8.0,চলমান
+DB00148,Mohakhali,Demra,101,False,"Davis, Miller and Thomas",2025-10-19,7.0,অনুষ্ঠানিক
+DB00149,Mohakhali,Sylhet,101,False,Mcdonald-Roberts,2024-01-26,12.0,অনুষ্ঠানিক
+DB00150,Badda,Rajshahi,149,True,Richardson Group,2025-07-29,33.0,বিলম্বিত

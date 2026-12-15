@@ -1,0 +1,24 @@
+2026-12-15 09:27:52 [vote_qwen3_4b] INFO MEMBER qwen3_4b: Qwen/Qwen3-4B @ 1cfa9a7208912126459214e8b04321603b3df60c | Qwen3-4B, thinking off, 3-shot (Apache-2.0)
+2026-12-15 09:27:54 [vote_qwen3_4b] INFO few-shot: ['t000_q01', 't001_q00', 't003_q16']
+2026-12-15 09:28:40 [vote_qwen3_4b] INFO model loaded in 0.8 min
+2026-12-15 09:29:55 [vote_qwen3_4b] INFO   dev attempt 0: 1722 calls, 49 need repair
+2026-12-15 09:29:58 [vote_qwen3_4b] INFO   dev attempt 1: 49 calls, 18 need repair
+2026-12-15 09:29:59 [vote_qwen3_4b] INFO   dev attempt 2: 18 calls, 16 need repair
+2026-12-15 09:30:00 [vote_qwen3_4b] INFO   dev attempt 3: 16 calls, 0 need repair
+2026-12-15 09:30:00 [vote_qwen3_4b] INFO RESULT qwen3_4b dev: sample-0 acc 0.812 | mean acc over 6 samples 0.814 | executable 0.993
+2026-12-15 09:31:03 [vote_qwen3_4b] INFO   test_unseen attempt 0: 1488 calls, 60 need repair
+2026-12-15 09:31:07 [vote_qwen3_4b] INFO   test_unseen attempt 1: 60 calls, 41 need repair
+2026-12-15 09:31:09 [vote_qwen3_4b] INFO   test_unseen attempt 2: 41 calls, 33 need repair
+2026-12-15 09:31:12 [vote_qwen3_4b] INFO   test_unseen attempt 3: 33 calls, 0 need repair
+2026-12-15 09:31:12 [vote_qwen3_4b] INFO RESULT qwen3_4b test_unseen: sample-0 acc 0.774 | mean acc over 6 samples 0.786 | executable 0.980
+2026-12-15 09:31:31 [vote_qwen3_4b] INFO   test_seen attempt 0: 486 calls, 16 need repair
+2026-12-15 09:31:33 [vote_qwen3_4b] INFO   test_seen attempt 1: 16 calls, 8 need repair
+2026-12-15 09:31:34 [vote_qwen3_4b] INFO   test_seen attempt 2: 8 calls, 7 need repair
+2026-12-15 09:31:34 [vote_qwen3_4b] INFO   test_seen attempt 3: 7 calls, 0 need repair
+2026-12-15 09:31:34 [vote_qwen3_4b] INFO RESULT qwen3_4b test_seen: sample-0 acc 0.679 | mean acc over 6 samples 0.681 | executable 0.986
+2026-12-15 09:32:52 [vote_qwen3_4b] INFO   human attempt 0: 1842 calls, 161 need repair
+2026-12-15 09:33:01 [vote_qwen3_4b] INFO   human attempt 1: 161 calls, 113 need repair
+2026-12-15 09:33:08 [vote_qwen3_4b] INFO   human attempt 2: 113 calls, 101 need repair
+2026-12-15 09:33:14 [vote_qwen3_4b] INFO   human attempt 3: 101 calls, 0 need repair
+2026-12-15 09:33:14 [vote_qwen3_4b] INFO RESULT qwen3_4b human: sample-0 acc 0.446 | mean acc over 6 samples 0.463 | executable 0.947
+2026-12-15 09:33:14 [vote_qwen3_4b] INFO DONE qwen3_4b: 5538 rows in 5.4 min

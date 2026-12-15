@@ -1,0 +1,8 @@
+2026-12-15 07:22:37 [02_split_dedup] INFO loaded 92 verified items
+2026-12-15 07:22:37 [02_split_dedup] INFO removed 1 near-duplicates within tables -> 91 items
+2026-12-15 07:22:37 [02_split_dedup] INFO removed 0 train items near-duplicate to dev/test
+2026-12-15 07:22:37 [02_split_dedup] INFO train          33 items,   5 CSVs, forms={'banglish': 13, 'bangla': 14, 'mixed': 6}
+2026-12-15 07:22:37 [02_split_dedup] INFO dev            13 items,   2 CSVs, forms={'banglish': 6, 'bangla': 5, 'mixed': 2}
+2026-12-15 07:22:37 [02_split_dedup] INFO test_unseen    12 items,   2 CSVs, forms={'banglish': 6, 'bangla': 3, 'mixed': 3}
+2026-12-15 07:22:37 [02_split_dedup] INFO test_seen      33 items,   5 CSVs, forms={'bangla': 11, 'banglish': 14, 'mixed': 8}
+2026-12-15 07:22:37 [02_split_dedup] INFO DONE step 2: {"test_unseen_domains": ["hospital patient admissions", "remittance inflows by district"], "dev_domains": ["BPL cricket player statistics", "tea garden workers in Sylhet"], "test_seen_csvs": ["t002", "t003", "t008", "t009", "t012"], "within_table_duplicates_removed": 1, "train_items_removed_for_leakage": 0, "sizes": {"train": 33, "dev": 13, "test_unseen": 12, "test_seen": 33}, "csvs": {"train": 5, "dev": 2, "test_unseen": 2, "test_seen": 5}}

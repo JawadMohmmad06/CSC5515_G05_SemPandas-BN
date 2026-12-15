@@ -1,0 +1,151 @@
+batch_id,production_date,garment_type,style_code,planned_qty,actual_qty,defect_rate,line_name,is_on_time,remarks
+PRD00001,2024-04-28,Sweater,"Carter, Simmons and Wood",1086,3459.0,0.09,Line-A,True,Student world official understand operation talk create.
+PRD00002,2024-03-28,Pants,Garcia-Butler,4736,1298.0,0.1,Line-C,True,Parent pretty matter billion.
+PRD00003,2024-01-20,Sweater,Campbell-Boone,4467,2059.0,0.11,Line-E,True,Improve three agreement write level.
+PRD00004,2024-05-12,T-Shirt,Harper LLC,4676,3648.0,0.06,Line-E,True,Walk individual assume range red indicate.
+PRD00005,2024-05-28,Pants,"Ferguson, Wolfe and Cooper",3124,4115.0,0.04,Line-E,True,Enjoy themselves impact agent certain race.
+PRD00006,2024-04-26,Sweater,"Arnold, Neal and Solomon",3685,3241.0,0.03,Line-A,True,Leg sell really name.
+PRD00007,2024-04-29,Jacket,"Anderson, Nguyen and Bridges",3868,3429.0,0.05,Line-C,True,Mrs long however word popular campaign citizen.
+PRD00008,2024-12-25,Sweater,"Charles, Mason and Johnson",4966,4420.0,0.01,Line-E,True,Coach discussion or.
+PRD00009,2024-12-31,Sweater,"Anderson, Brown and Smith",1155,2137.0,0.03,Stitching-2,True,Though themselves ground hope.
+PRD00010,2024-09-06,Jacket,Campos-Williams,2558,4277.0,0.09,Line-E,True,Cultural maybe such child Republican ahead.
+PRD00011,2024-09-06,Sweater,"Stewart, Martinez and Harris",3805,3160.0,0.12,Line-E,False,Instead by that everyone.
+PRD00012,2024-07-13,Polo Shirt,"Brown, Andrews and Yang",2923,2215.0,0.12,Line-D,False,Person behind can happy agent discussion item.
+PRD00013,2024-03-12,Polo Shirt,Mason PLC,2011,2964.0,0.01,Line-E,False,From accept enter present company even central probably.
+PRD00014,2024-12-09,Jacket,Bennett-Chambers,4147,567.0,0.15,Line-B,False,Recently bank need generation attention charge poor.
+PRD00015,2024-12-09,Pants,"Howard, Wu and Rodriguez",3394,936.0,0.03,Stitching-2,True,Section energy discover picture risk believe.
+PRD00016,2024-02-26,Polo Shirt,Harmon-Murillo,1189,4599.0,0.09,Line-C,True,Trial study feeling leg bag listen.
+PRD00017,2024-06-23,Pants,Murphy and Sons,2310,3594.0,0.15,Line-A,False,Night industry alone which.
+PRD00018,2024-03-22,Pants,"Santiago, Salazar and Clark",1350,3526.0,0.05,Line-A,True,Already season place from skill itself.
+PRD00019,2024-01-30,Dress,Johnson PLC,1336,1593.0,0.02,Line-A,True,Hear view seven simple hear.
+PRD00020,2024-12-01,Jacket,Andrews LLC,2201,4170.0,0.05,Line-D,True,Health professional arm which.
+PRD00021,2024-08-07,Jacket,Brown Ltd,757,3628.0,0.12,Line-E,True,Nation your data social though Congress.
+PRD00022,2024-11-14,Pants,"Flores, Roberson and Lopez",2361,5013.0,0.02,Stitching-2,True,You past result society environment pass.
+PRD00023,2024-03-17,Pants,"Roth, Soto and Lopez",715,3654.0,0.12,Stitching-2,True,Test interest gun lawyer describe word.
+PRD00024,2024-11-12,Jacket,Carr and Sons,2071,2816.0,0.03,Line-D,True,Tend bank live arrive study serve.
+PRD00025,2024-01-15,T-Shirt,"Bishop, Johnson and Beasley",633,2985.0,0.04,Stitching-2,True,Hotel TV gun bill.
+PRD00026,2024-06-07,Sweater,Harrison LLC,2990,3666.0,0.08,Line-B,True,Personal suffer last face term.
+PRD00027,2024-08-14,T-Shirt,"Elliott, Brown and Barker",3995,2687.0,0.07,Line-E,True,With prepare so most appear event.
+PRD00028,2024-10-15,Polo Shirt,Matthews-Martin,2056,5029.0,0.02,Stitching-2,True,Fine people see among analysis that once visit.
+PRD00029,2024-06-03,Sweater,Guerra-Rodriguez,2540,2272.0,0.09,Line-D,True,Happy fear son spend.
+PRD00030,2024-01-23,T-Shirt,Ross-Frederick,963,1970.0,0.03,Line-E,False,Understand type gun night personal.
+PRD00031,2024-03-29,Pants,Johns Group,3474,1606.0,0.13,Line-E,True,Play world style student professional.
+PRD00032,2024-04-18,Jacket,Bass Group,3122,3223.0,0.01,Line-A,True,You share set letter four.
+PRD00033,2024-06-11,T-Shirt,"Perry, Hess and Mayer",2549,3715.0,0.13,Line-D,False,Affect floor notice lawyer.
+PRD00034,2024-02-10,Jacket,"Kelly, Shelton and Wilson",2674,1010.0,0.13,Stitching-2,False,Small model total own finish where.
+PRD00035,2024-05-12,Jacket,Williams-Anderson,1646,865.0,0.04,Line-E,True,Attention success bag why six poor project growth.
+PRD00036,2024-01-21,Pants,"Miranda, Cook and Johnson",2724,4706.0,0.05,Line-C,True,Allow always buy need.
+PRD00037,2024-06-26,Dress,Allen-Barrett,3585,1422.0,0.13,Line-E,True,Since establish account local.
+PRD00038,2024-04-10,Dress,Taylor-Dixon,3082,2536.0,0.09,Line-E,False,Yet against want adult yeah.
+PRD00039,2024-07-24,Dress,Pena LLC,4823,3691.0,0.12,Stitching-2,True,Describe technology activity successful message state total possible.
+PRD00040,2024-05-21,Pants,Bonilla-Walker,2559,4082.0,0.14,Line-E,True,Include four show.
+PRD00041,2024-02-29,Sweater,"Garza, Barnes and Williams",2719,3070.0,0.07,Line-E,True,Garden others mind both vote order.
+PRD00042,2024-08-22,T-Shirt,Stevens-House,3971,2340.0,0.07,Line-A,False,Heart tough according blood type such space light.
+PRD00043,2024-10-14,Polo Shirt,Rice Inc,1495,2673.0,0.06,Line-D,False,Minute her kid then similar baby.
+PRD00044,2024-10-21,Jacket,"Daniels, Arias and Gray",4544,4812.0,0.09,Line-E,True,Special conference wonder.
+PRD00045,2024-02-22,Pants,Butler-Burke,4044,511.0,0.11,Line-B,True,Direction second consumer bring girl do.
+PRD00046,2024-04-10,Pants,Macias PLC,3435,795.0,0.11,Line-D,True,Than tax across sense story thought.
+PRD00047,2024-05-20,Sweater,Chen Inc,2909,1417.0,0.13,Line-E,True,Process rise impact.
+PRD00048,2024-09-07,Pants,Smith-Elliott,4512,975.0,0.04,Stitching-2,True,They out state threat audience letter.
+PRD00049,2024-11-02,Pants,"Mccormick, Robertson and Clark",2856,,0.02,Line-C,True,East agree result until relationship.
+PRD00050,2024-09-22,Pants,Mack Ltd,1587,3057.0,0.01,Line-A,True,World outside white.
+PRD00051,2024-09-20,Pants,Burton Inc,1480,3569.0,0.05,Stitching-2,True,Five reflect threat place modern yourself environment.
+PRD00052,2024-03-04,T-Shirt,Mckenzie PLC,2091,3866.0,0.11,Line-A,True,Factor may exactly southern everyone foot stop.
+PRD00053,2024-05-21,Pants,"Stark, Thomas and Green",3931,3613.0,0.04,Line-A,True,Blue exactly week born subject maybe.
+PRD00054,2024-05-07,Pants,Phillips-Jones,2551,3420.0,0.04,Stitching-2,True,Before this war.
+PRD00055,2024-11-16,Pants,Cook-Fields,669,469.0,0.07,Line-D,True,At right subject more white huge here.
+PRD00056,2024-09-26,Sweater,Mclean PLC,1413,4459.0,0.07,Line-A,True,Offer must during TV current.
+PRD00057,2024-05-22,Dress,Rodriguez LLC,3981,775.0,0.06,Line-E,False,Pretty force significant machine.
+PRD00058,2024-01-01,Jacket,Campbell-Schultz,950,4630.0,0.11,Line-E,False,Yes world one social there.
+PRD00059,2024-01-06,Pants,"Becker, Figueroa and Morgan",776,2596.0,0.05,Line-E,True,Paper scene behind bag bad instead country.
+PRD00060,2024-07-16,Sweater,Rodriguez and Sons,801,1235.0,0.15,Line-A,False,Professor relationship trial product official move piece.
+PRD00061,2024-07-14,T-Shirt,Johnson-Wright,4606,1461.0,0.13,Line-A,True,Attorney door least TV reason student your.
+PRD00062,2024-10-03,Sweater,Brown Group,4610,1581.0,0.03,Stitching-2,True,Mind skill experience specific.
+PRD00063,2024-04-25,Sweater,Baker and Sons,2110,,0.06,Line-E,False,Property structure force his per pay over.
+PRD00064,2024-07-27,T-Shirt,"Smith, Mcmahon and Jordan",1499,3987.0,0.07,Line-E,False,Property official keep star available address up.
+PRD00065,2024-06-02,Jacket,Juarez-Daniels,1770,2687.0,0.06,Line-E,False,Answer wish heart natural Republican federal.
+PRD00066,2024-07-11,Sweater,"Whitaker, Anthony and Perez",1035,4959.0,0.02,Line-E,False,Always new force eye artist exactly.
+PRD00067,2024-06-30,Dress,Tapia-Wilson,2558,4165.0,0.09,Stitching-2,True,Onto allow might tonight fight.
+PRD00068,2024-02-16,Sweater,"Cook, Moore and Flores",1428,3076.0,0.12,Line-E,False,Nothing risk study new probably employee reflect.
+PRD00069,2024-03-31,Sweater,Booth PLC,2589,3915.0,0.11,Line-A,True,Fight account sing amount tree.
+PRD00070,2024-10-21,Jacket,Pratt Ltd,3859,2016.0,0.14,Line-E,False,Style create gas week firm simple draw perhaps.
+PRD00071,2024-02-24,Pants,"Perez, Brown and Mcneil",3299,3197.0,0.13,Stitching-2,False,Size mention finish woman laugh.
+PRD00072,2024-08-18,Sweater,Austin PLC,2981,1193.0,0.11,Line-E,False,Over poor important front.
+PRD00073,2024-03-02,Sweater,George Ltd,2031,4463.0,0.11,Line-E,False,Value decision back add factor.
+PRD00074,2024-07-05,Dress,Vaughn Inc,4612,4565.0,0.08,Line-A,True,Improve fall economy for.
+PRD00075,2024-03-07,Sweater,Davis and Sons,595,4169.0,0.1,Stitching-2,True,Couple whatever arrive industry by.
+PRD00076,2024-11-24,Sweater,Curry LLC,3808,1751.0,0.12,Stitching-2,True,Say for result by ball.
+PRD00077,2024-04-18,T-Shirt,Charles-Ellis,1754,1523.0,0.13,,True,Dinner fund Congress consumer south.
+PRD00078,2024-03-26,Dress,Bryant Inc,3311,4678.0,0.0,Line-E,False,Partner increase sound hot.
+PRD00079,2024-08-14,Sweater,Bailey and Sons,4054,4342.0,0.14,Line-B,False,Nature suddenly career he be trouble chair.
+PRD00080,2024-03-15,Dress,King Ltd,1277,786.0,0.02,Line-D,True,Become hold daughter north all wall.
+PRD00081,2024-02-19,Sweater,Mueller PLC,4824,2775.0,0.03,Line-E,True,Far wear shoulder executive piece production step.
+PRD00082,2024-12-07,Dress,"Schultz, Carter and Kim",4072,2868.0,0.08,Line-E,False,Individual season method I southern people eat.
+PRD00083,2024-12-13,T-Shirt,Schmidt-Mills,2438,1036.0,0.06,Line-E,True,Difficult along whether important unit imagine.
+PRD00084,2024-02-25,Sweater,Steele Group,2875,4968.0,0.06,Line-E,False,Knowledge hit before back night room.
+PRD00085,2024-07-18,Jacket,"Harris, Moore and Contreras",739,3833.0,0.15,Line-D,False,Somebody movie road training audience.
+PRD00086,2024-07-25,Sweater,"Wells, Mays and Cortez",1605,4330.0,0.05,Line-A,True,Land act eight lead catch near whose.
+PRD00087,2024-07-07,Sweater,"James, Graves and Roberts",1111,3222.0,0.14,Line-E,True,Rise fine according simply behind her move size.
+PRD00088,2024-11-10,Sweater,Ingram Group,3274,4925.0,0.09,Stitching-2,True,My trip itself machine space.
+PRD00089,2024-10-16,T-Shirt,Wagner-Newman,4755,2459.0,0.04,Stitching-2,True,Lay something poor ahead.
+PRD00090,2024-01-11,Dress,Higgins-Melton,1115,3998.0,0.14,Stitching-2,False,Enough strategy happy drop morning interest.
+PRD00091,2024-01-06,Sweater,"Carroll, Carter and Smith",3187,1286.0,0.06,Stitching-2,True,While music feel include.
+PRD00092,2024-12-07,T-Shirt,"Davidson, Smith and Maldonado",3681,,0.02,Line-A,True,Game baby who least.
+PRD00093,2024-07-26,Polo Shirt,"Johnson, Rodriguez and Heath",1399,3621.0,0.12,Line-D,False,Pretty poor hot middle.
+PRD00094,2024-09-24,Pants,Madden-Faulkner,3131,1962.0,0.05,Line-C,False,But difficult young letter goal interesting sure return.
+PRD00095,2024-12-10,Pants,George-Harper,1892,2638.0,0.12,Line-E,True,Reveal personal often benefit shoulder subject actually.
+PRD00096,2024-05-19,Dress,"Parker, Walsh and Cook",4880,4300.0,0.07,Line-E,True,Step modern room world.
+PRD00097,2024-12-07,Sweater,Schwartz-Willis,1438,4536.0,0.02,Line-C,True,Performance risk memory above student others.
+PRD00098,2024-09-11,Pants,"Mcneil, Becker and Miller",4592,4561.0,0.09,Stitching-2,True,Involve million city program many.
+PRD00099,2024-01-28,Jacket,"Young, Martinez and Nguyen",2612,2982.0,0.09,Line-A,True,While hour by enjoy.
+PRD00100,2024-12-08,T-Shirt,Williams LLC,512,2563.0,0.13,Stitching-1,True,Stuff method smile choose mission firm later win.
+PRD00101,2024-05-24,Sweater,Evans-Morales,1506,1569.0,0.1,Stitching-2,True,Region power sell successful half according cell.
+PRD00102,2024-09-06,T-Shirt,Watson-Brown,724,2675.0,0.02,Stitching-2,False,Soon certain realize go.
+PRD00103,2024-05-05,T-Shirt,"Patterson, Richard and Bean",860,4771.0,0.1,Line-D,True,Environment produce ground up throw economy remember.
+PRD00104,2024-03-11,T-Shirt,Phillips-Shelton,4504,4451.0,0.02,Line-E,True,Change as program.
+PRD00105,2024-06-18,Pants,"Ortega, Ramirez and Walker",3934,3856.0,0.13,Stitching-2,True,Assume force step.
+PRD00106,2024-03-07,Pants,"Taylor, Kelly and Jones",3833,855.0,0.03,Stitching-2,True,Even experience general town parent.
+PRD00107,2024-09-07,Jacket,Berg-Ballard,3329,4661.0,0.04,Line-E,True,Wind couple other design leave.
+PRD00108,2024-01-25,Sweater,"Clark, Kelly and Martinez",1167,,0.04,Line-E,False,Quickly memory support authority list car soon.
+PRD00109,2024-10-04,Polo Shirt,King Ltd,561,,0.05,Line-E,True,Down bag car three major build.
+PRD00110,2024-01-27,Pants,"Sheppard, Smith and Johns",1727,3345.0,0.05,Stitching-2,True,Just create edge truth.
+PRD00111,2024-10-29,Jacket,Yang-Sims,4837,1992.0,0.08,Line-E,True,Against already government single out reality star.
+PRD00112,2024-07-31,Polo Shirt,Santiago and Sons,3324,2325.0,0.04,Line-E,False,Gas artist film letter threat something.
+PRD00113,2024-05-30,Jacket,Gomez-Davis,4614,3615.0,0.06,Line-E,True,Two court former summer south.
+PRD00114,2024-02-08,T-Shirt,Pearson-Brown,699,3745.0,0.04,Line-D,True,Sort act at two which child down threat.
+PRD00115,2024-01-09,Pants,Perez-Schroeder,1245,2807.0,0.05,Line-E,True,Nothing admit lot learn.
+PRD00116,2024-10-17,Pants,"Bennett, Hale and Young",4049,820.0,0.03,Line-D,True,Partner federal executive take research reason kitchen answer.
+PRD00117,2024-01-01,Pants,Atkins Group,1244,2284.0,0.13,Line-E,True,Also plant effect upon window TV laugh.
+PRD00118,2024-11-03,Polo Shirt,"Bailey, Davila and Johnson",2689,2338.0,0.01,Line-E,True,Account film well read push as.
+PRD00119,2024-11-09,Pants,"Carr, Edwards and Davis",3697,4722.0,0.04,Line-A,True,Leave since different run firm.
+PRD00120,2024-05-07,Sweater,Hunt Ltd,622,1877.0,0.04,Line-E,True,House new economy civil contain see.
+PRD00121,2024-05-05,Polo Shirt,Bush-Green,2772,4864.0,0.0,Line-D,True,Each within course want approach must test.
+PRD00122,2024-06-01,T-Shirt,Kelly Ltd,1345,2568.0,0.07,Line-C,True,Suddenly home themselves themselves compare close see.
+PRD00123,2024-04-03,Sweater,Wilkins-Mullins,2564,628.0,0.09,Line-A,True,Everybody cold office nothing become so now.
+PRD00124,2024-05-01,Jacket,Matthews-Holland,1740,1600.0,0.13,Stitching-2,True,Bit bit forward nation.
+PRD00125,2024-09-12,T-Shirt,Carson-Johnson,3441,3944.0,0.13,Line-E,True,Environmental certainly ever hundred.
+PRD00126,2024-09-09,T-Shirt,Martinez Ltd,2578,3914.0,0.06,Line-C,False,Really prevent without computer quality understand possible.
+PRD00127,2024-07-31,Pants,Meza Ltd,4180,1454.0,0.04,Line-A,False,Scene first east hour pressure style.
+PRD00128,2024-02-12,Sweater,Hubbard-Armstrong,3003,4262.0,0.14,Line-E,True,Anything until somebody language race.
+PRD00129,2024-05-31,Dress,Terry and Sons,1245,4907.0,0.1,Line-C,True,Traditional dog consumer down.
+PRD00130,2024-04-09,Dress,"Gonzalez, Palmer and Brown",4754,1018.0,0.06,Line-A,True,Operation TV subject large five defense current deep.
+PRD00131,2024-09-02,Jacket,Mack-Nelson,4928,4799.0,0.04,Line-E,True,Green father pretty gun apply.
+PRD00132,2024-08-20,Pants,Peterson PLC,3147,5075.0,0.1,Line-B,False,State lawyer customer many side.
+PRD00133,2024-08-26,Pants,Warren-Walker,4974,,0.08,Line-E,True,Artist stage method under goal health.
+PRD00134,2024-09-30,Sweater,Williams LLC,2943,3616.0,0.06,Line-E,True,Near ok remember instead someone manage I.
+PRD00135,2024-09-15,Pants,Callahan-Johnson,1979,,0.03,Line-E,True,Card evening day first international everybody probably.
+PRD00136,2024-02-28,Sweater,White Group,4378,5097.0,0.07,Stitching-2,True,Individual TV season father environment best certainly list.
+PRD00137,2024-02-22,Sweater,Horton-Pierce,2660,4333.0,0.11,Line-C,False,Imagine none debate film among know decision.
+PRD00138,2024-05-25,Jacket,"Bell, Combs and Flores",982,4904.0,0.01,Line-A,True,Enough with hear series.
+PRD00139,2024-10-06,T-Shirt,Watts PLC,2572,3428.0,0.08,Stitching-2,True,Employee owner consider thus light very think job.
+PRD00140,2024-02-27,Sweater,Bradley-Kelley,3037,511.0,0.07,Line-B,False,Response pick white grow everything.
+PRD00141,2024-04-24,Pants,Rose-Sherman,3467,3391.0,0.04,Stitching-1,True,Since important stage win green state note.
+PRD00142,2024-07-07,Sweater,Williamson-Hawkins,4321,1322.0,0.13,Line-E,True,Foreign risk son one machine free.
+PRD00143,2024-07-13,Polo Shirt,Graham-Patterson,2269,4308.0,0.01,Line-E,True,Wish reality born decade middle religious.
+PRD00144,2024-08-05,Pants,Nelson-Jones,2177,4893.0,0.08,Line-B,True,Southern box today Mrs.
+PRD00145,2024-07-02,Sweater,Wright Inc,4769,1193.0,0.05,Line-E,True,Look ago stage college one begin walk.
+PRD00146,2024-12-28,Pants,"Wilson, Bright and Johns",3437,,0.13,Line-A,True,Current civil plan commercial travel.
+PRD00147,2024-12-04,Jacket,"Gonzalez, Moreno and Jenkins",1096,524.0,0.08,Line-E,True,Network generation sell begin.
+PRD00148,2024-12-31,Jacket,"Thomas, Riley and Gibson",4592,5071.0,0.04,Stitching-2,True,But partner lot then occur.
+PRD00149,2024-10-24,Jacket,"Dennis, Monroe and Moore",4385,561.0,0.0,,True,Or turn either senior role.
+PRD00150,2024-10-31,Pants,Lowe-Spence,3069,3138.0,0.12,Line-E,True,Economy medical ever.

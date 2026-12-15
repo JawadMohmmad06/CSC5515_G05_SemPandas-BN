@@ -1,0 +1,151 @@
+order_id,customer_name,jela,mot_taka,order_status,payment_method,order_date,is_express
+ORD00001,কাবেরি সরকার,Rangpur,10564.96,Returned,bKash,2023-10-10,False
+ORD00002,প্রিয়তি বেগম,Chattogram,12121.28,Shipped,Nagad,2025-08-13,False
+ORD00003,একরামুল প্রামানিক,Dhaka,17245.06,Pending,bKash,2023-06-22,False
+ORD00004,নয়ন আওয়াল,Dhaka,21330.38,Returned,Rocket,2025-06-05,False
+ORD00005,ইশতিয়াক সিনহা,Sylhet,21948.11,Cancelled,Rocket,2024-05-26,False
+ORD00006,নাইম খানম,Sylhet,13850.15,Pending,Rocket,2024-12-11,False
+ORD00007,একরামুল তালুকদার,Dhaka,8749.22,Returned,bKash,2025-06-23,False
+ORD00008,সুশান্ত মিত্র,Sylhet,21581.77,Cancelled,Cash on Delivery,2024-10-07,False
+ORD00009,আশা মুখার্জি,Rajshahi,2350.05,Shipped,bKash,2024-03-13,False
+ORD00010,প্রদীপ প্রামানিক,Sylhet,21933.34,Cancelled,bKash,2025-05-30,False
+ORD00011,আশালতা যাদব,Sylhet,1342.78,Returned,Credit Card,2023-11-11,False
+ORD00012,বাঁধন বিশ্বাস,Barishal,8871.25,Returned,Cash on Delivery,2024-11-16,False
+ORD00013,ইমতিয়াজ চৌধুরী,Chattogram,20216.71,Delivered,Rocket,2024-01-27,False
+ORD00014,রোহিত আবদুল্লাহ,Sylhet,1798.01,Returned,bKash,2025-05-14,False
+ORD00015,সাব্বির আলম,Chattogram,8239.12,Pending,Credit Card,2024-11-22,False
+ORD00016,আতাহার মৃধা,Rajshahi,22523.52,Pending,Credit Card,2023-07-23,False
+ORD00017,রাজ মিত্র,Dhaka,21997.59,Cancelled,Cash on Delivery,2023-12-29,False
+ORD00018,কাবেরি প্রামানিক,Barishal,2743.98,Cancelled,Rocket,2025-07-20,False
+ORD00019,রাসেল মোড়ল,Dhaka,2272.47,Shipped,bKash,2024-03-29,False
+ORD00020,মোস্তাফিজ মজুমদার,Sylhet,3711.84,Shipped,bKash,2025-07-14,False
+ORD00021,করিম মোড়ল,Rajshahi,22622.15,Shipped,bKash,2023-07-06,False
+ORD00022,আজাদ মোড়ল,Barishal,8829.7,Shipped,bKash,2025-03-12,True
+ORD00023,মনোজ সিং,,16327.57,Pending,Cash on Delivery,2023-09-05,False
+ORD00024,রহিম চৌধুরী,Chattogram,24412.54,Pending,bKash,2023-04-28,False
+ORD00025,সাবের মিঞা,Rangpur,24934.53,Returned,bKash,2024-08-06,False
+ORD00026,জয়দীপ চট্টোপাধ্যায়,Mymensingh,2786.17,Pending,Rocket,2023-10-05,False
+ORD00027,প্রদ্যুম্ন দাস,Rajshahi,425.36,Delivered,bKash,2023-05-16,False
+ORD00028,প্রদীপ যাদব,Dhaka,12879.29,Returned,Cash on Delivery,2024-01-13,False
+ORD00029,প্রীতি মুখার্জি,Barishal,17689.1,Cancelled,bKash,2024-05-07,True
+ORD00030,রাশেদুল কাদের,Sylhet,9381.22,Returned,Nagad,2025-07-29,False
+ORD00031,লিটন আলি,Dhaka,2655.66,Shipped,bKash,2023-09-05,False
+ORD00032,ইমন সিনহা,Sylhet,22967.48,Cancelled,Nagad,2024-11-28,False
+ORD00033,মিষ্টি দে,Sylhet,16688.05,,bKash,2023-04-30,False
+ORD00034,আয়ুশি গঙ্গোপাধ্যায়,Sylhet,23777.93,Returned,Rocket,2023-04-20,False
+ORD00035,অর্ঘ্য মোড়ল,Sylhet,17400.27,Delivered,bKash,2025-01-28,False
+ORD00036,আলিয়া আওয়াল,Khulna,7519.29,Cancelled,Nagad,2023-07-21,False
+ORD00037,আশা সিনহা,Chattogram,13339.44,,Cash on Delivery,2025-05-14,True
+ORD00038,চয়ন আক্তার,Chattogram,6661.53,Shipped,bKash,2023-09-29,True
+ORD00039,অনিন্দিতা সিনহা,Sylhet,19355.17,Pending,bKash,2024-03-21,False
+ORD00040,অনন্যা সরকার,Rangpur,969.71,Delivered,bKash,2023-05-10,True
+ORD00041,সাবের খান,,10595.77,Pending,Credit Card,2024-07-31,False
+ORD00042,মাধুরী তালুকদার,Chattogram,21442.83,Cancelled,bKash,2024-09-21,True
+ORD00043,সুশান্ত চট্টোপাধ্যায়,Chattogram,18834.71,Returned,bKash,2025-01-30,False
+ORD00044,ঋষিতা মৃধা,Sylhet,917.99,Delivered,Credit Card,2025-04-27,False
+ORD00045,তামিম সরকার,Rajshahi,6251.63,Returned,bKash,2024-02-11,False
+ORD00046,মিম আলম,Dhaka,7813.01,Cancelled,Cash on Delivery,2023-11-14,True
+ORD00047,ঈশানি মোড়ল,Rajshahi,13772.79,Delivered,bKash,2023-08-23,True
+ORD00048,তনয় বোস,Sylhet,5361.66,Pending,bKash,2025-12-22,True
+ORD00049,ইমতিয়াজ সুলতানা,,5265.82,Returned,Nagad,2023-12-28,False
+ORD00050,বিপাশা তালুকদার,Rangpur,3465.99,Shipped,Credit Card,2024-04-26,False
+ORD00051,অদৃতা প্রামানিক,Sylhet,17380.23,Returned,bKash,2024-10-14,False
+ORD00052,অভিষেক খান,Sylhet,1211.56,Delivered,Rocket,2024-11-28,True
+ORD00053,শ্রাবন্তী সিনহা,Rajshahi,24033.69,Shipped,Credit Card,2025-07-14,True
+ORD00054,কবিতা তাবাসসুম,Chattogram,1541.01,Pending,bKash,2023-12-22,False
+ORD00055,ঈশানি সরকার,Sylhet,3505.21,Cancelled,bKash,2023-06-29,False
+ORD00056,শুভ প্রামানিক,Dhaka,24103.98,Delivered,bKash,2023-01-19,False
+ORD00057,আরিয়া দাস,Barishal,17276.49,Shipped,Nagad,2024-05-10,True
+ORD00058,অজয় সরকার,Rajshahi,3909.56,Delivered,Nagad,2024-05-29,True
+ORD00059,বৃষ্টি ঘোষ,Rangpur,9321.97,Pending,Rocket,2025-06-23,True
+ORD00060,আশা সিং,Sylhet,17252.12,Cancelled,bKash,2023-07-16,False
+ORD00061,ইশতিয়াক মজুমদার,Barishal,7867.07,Pending,Cash on Delivery,2023-02-12,True
+ORD00062,অর্না হক,Sylhet,11322.32,Pending,bKash,2025-03-05,False
+ORD00063,অর্ক ব্যানার্জি,Rangpur,1145.36,Cancelled,bKash,2024-05-20,True
+ORD00064,ঋষিতা শুক্লা,Chattogram,20480.19,Pending,bKash,2024-02-28,False
+ORD00065,অর্ক রহমান,Rangpur,15606.42,Shipped,bKash,2024-08-15,False
+ORD00066,রাশেদ বিশ্বাস,Sylhet,16040.25,Cancelled,bKash,2024-09-21,False
+ORD00067,বাঁধন সরকার,Sylhet,8957.04,Shipped,Cash on Delivery,2024-08-05,True
+ORD00068,লতা মন্ডল,Rajshahi,24026.63,Pending,Rocket,2024-07-27,False
+ORD00069,আনন্দ শুক্লা,Rajshahi,21553.13,Shipped,bKash,2024-08-15,False
+ORD00070,শাহজাহান মোড়ল,Sylhet,19964.53,Returned,Cash on Delivery,2023-11-11,False
+ORD00071,সৌম্য দাস,Rajshahi,23658.2,Cancelled,Cash on Delivery,2023-03-27,True
+ORD00072,অন্তরা বেগম,Dhaka,17319.82,Shipped,Credit Card,2024-10-30,False
+ORD00073,আনন্দ চট্টোপাধ্যায়,Dhaka,11532.01,Returned,Credit Card,2025-08-06,True
+ORD00074,বাঁধন আওয়াল,Rajshahi,22702.84,Returned,bKash,2025-06-16,False
+ORD00075,রুদ্র প্রামানিক,Sylhet,19600.2,Shipped,Credit Card,2023-02-19,False
+ORD00076,রাহুল হুরাইরা,Sylhet,19598.92,Returned,bKash,2025-09-03,True
+ORD00077,আবির সিং,Rajshahi,497.59,Returned,bKash,2023-05-28,False
+ORD00078,মোস্তাফিজ প্রামানিক,Barishal,443.07,Shipped,bKash,2025-09-15,False
+ORD00079,মৃনাল সরকার,Sylhet,17348.12,Delivered,bKash,2023-05-31,False
+ORD00080,নাইম সিনহা,Rangpur,16888.6,Shipped,Cash on Delivery,2024-05-25,False
+ORD00081,মিম খানম,Rajshahi,13045.21,Returned,Nagad,2023-09-14,False
+ORD00082,আমায়া তালুকদার,Sylhet,20556.94,Cancelled,Cash on Delivery,2024-01-23,False
+ORD00083,ইশতিয়াক মিঞা,Sylhet,19963.27,Delivered,Rocket,2025-05-11,False
+ORD00084,প্রিয়ম মিঞা,Barishal,9985.46,Pending,bKash,2025-09-03,False
+ORD00085,মিলন কান্ত,Chattogram,12055.24,Shipped,bKash,2025-04-16,True
+ORD00086,কাবেরি প্রামানিক,Sylhet,18034.57,Cancelled,Nagad,2025-04-17,False
+ORD00087,অনন্যা মোড়ল,Rangpur,22615.92,Pending,Nagad,2024-03-29,False
+ORD00088,কবিতা চ্যাটার্জি,Rajshahi,14139.16,Returned,Cash on Delivery,2023-09-03,False
+ORD00089,চঞ্চল পোদ্দার,Dhaka,16707.21,Pending,bKash,2023-02-10,True
+ORD00090,চয়ন বিশ্বাস,Dhaka,3332.32,Shipped,Nagad,2025-02-18,False
+ORD00091,লতা বিশ্বাস,Chattogram,8633.31,Shipped,bKash,2023-12-29,True
+ORD00092,কাবেরি মন্ডল,Sylhet,19506.22,Pending,bKash,2023-11-14,False
+ORD00093,অভি হাকিম,Khulna,12740.46,Shipped,bKash,2023-11-19,False
+ORD00094,মিথিলা মন্ডল,Sylhet,4975.75,Cancelled,Cash on Delivery,2025-01-09,True
+ORD00095,সুশান্ত সিনহা,Sylhet,21897.13,Shipped,bKash,2024-11-07,False
+ORD00096,সাবের হুরাইরা,Sylhet,2224.68,Shipped,Cash on Delivery,2023-07-31,True
+ORD00097,বিপাশা মোড়ল,Sylhet,16630.64,Shipped,bKash,2023-04-08,True
+ORD00098,নিশিতা মন্ডল,Sylhet,8512.42,Pending,bKash,2024-07-01,False
+ORD00099,রাসেল বিশ্বাস,Sylhet,18285.78,Shipped,bKash,2023-08-21,False
+ORD00100,জগদীশ তালুকদার,Barishal,24067.53,Returned,Credit Card,2025-05-19,False
+ORD00101,ইমন হোসাইন,Sylhet,3244.68,Returned,Nagad,2025-05-13,False
+ORD00102,মুনতাসির আলি,Rangpur,14635.26,Cancelled,Cash on Delivery,2024-03-23,False
+ORD00103,আজাদ মজুমদার,Rangpur,24281.32,Processing,Credit Card,2023-06-07,False
+ORD00104,প্রান্ত প্রামানিক,Rangpur,24160.98,Shipped,Cash on Delivery,2024-06-03,False
+ORD00105,তন্ময় চৌধুরী,Sylhet,9505.37,Pending,Cash on Delivery,2024-04-14,False
+ORD00106,প্রিয়াঙ্কা তালুকদার,Dhaka,15859.68,Returned,bKash,2024-05-12,False
+ORD00107,শাওন হুরাইরা,Rajshahi,17453.49,Shipped,bKash,2025-06-22,True
+ORD00108,শহিদুল ইসলাম,Sylhet,12018.78,Shipped,Credit Card,2024-05-03,False
+ORD00109,প্রিয়তি বেগম,Sylhet,8030.56,Cancelled,bKash,2023-06-05,False
+ORD00110,অন্তরা চৌধুরী,Sylhet,19749.21,Delivered,Credit Card,2023-01-28,False
+ORD00111,অভিষেক সরকার,Dhaka,13395.09,Delivered,Cash on Delivery,2025-09-03,False
+ORD00112,মুশফিক মন্ডল,Chattogram,16647.06,Cancelled,bKash,2023-03-13,False
+ORD00113,চয়ন দাশগুপ্তা,Sylhet,12007.77,Delivered,bKash,2023-06-03,False
+ORD00114,লিটন ইসলাম,Rajshahi,17786.49,Cancelled,Nagad,2023-03-25,False
+ORD00115,অদিতি সাহা,Barishal,16931.67,Delivered,Rocket,2024-09-25,False
+ORD00116,মুনতাসির কাদের,Rajshahi,18326.29,Shipped,Credit Card,2024-04-09,False
+ORD00117,আশুতোষ কান্ত,Chattogram,21748.07,Processing,Rocket,2025-10-19,False
+ORD00118,অশোক রাও,Sylhet,8847.76,Delivered,bKash,2024-07-19,False
+ORD00119,শাওন চৌধুরী,Rangpur,15539.91,Returned,bKash,2024-02-11,True
+ORD00120,ইউসুফ আরা,Chattogram,13700.61,Shipped,bKash,2023-01-26,False
+ORD00121,অনিন্দিতা সরকার,Sylhet,8398.12,Pending,bKash,2023-07-01,False
+ORD00122,আব্বাস বিশ্বাস,Chattogram,14793.4,Shipped,Rocket,2023-09-07,False
+ORD00123,প্রান্ত দে,Rangpur,19782.49,Returned,Cash on Delivery,2025-03-19,False
+ORD00124,শহিদুল মন্ডল,Barishal,695.53,Cancelled,Cash on Delivery,2023-11-10,True
+ORD00125,বিনয় প্রামানিক,Mymensingh,15049.08,Cancelled,bKash,2023-07-10,False
+ORD00126,বিদ্যা পাল,Barishal,17356.83,Shipped,Rocket,2023-01-18,False
+ORD00127,ইশতিয়াক সরকার,Rajshahi,18484.19,Delivered,Rocket,2025-01-19,False
+ORD00128,আজম মন্ডল,Barishal,12629.96,,Credit Card,2025-11-14,True
+ORD00129,এনামুল সিনহা,Chattogram,5321.08,Shipped,Cash on Delivery,2024-10-22,True
+ORD00130,প্রিয়া চৌধুরী,Dhaka,22668.95,Shipped,Rocket,2025-08-24,False
+ORD00131,শাওন হোসাইন,Barishal,19911.23,Pending,Cash on Delivery,2023-02-05,True
+ORD00132,জগদীশ মন্ডল,Rangpur,20761.92,Shipped,Cash on Delivery,2024-05-19,False
+ORD00133,প্রিয়ম সরকার,Rangpur,13559.43,Returned,Cash on Delivery,2025-11-18,True
+ORD00134,রাহুল প্রধান,Sylhet,22897.84,Returned,Credit Card,2023-12-19,False
+ORD00135,আদি রায়,Sylhet,19316.7,Shipped,bKash,2024-10-28,False
+ORD00136,চঞ্চল প্রামানিক,Sylhet,21038.86,Shipped,Credit Card,2023-11-05,False
+ORD00137,মোস্তাফিজ হক,Sylhet,17783.49,Pending,Rocket,2024-05-20,False
+ORD00138,অভি হাকিম,Sylhet,20000.35,Shipped,Nagad,2023-07-03,False
+ORD00139,মুশফিক রহমান,Sylhet,24738.86,Delivered,Cash on Delivery,2025-04-27,False
+ORD00140,বিপাশা হক,Dhaka,10760.33,Shipped,Nagad,2025-10-06,False
+ORD00141,শুভ পোদ্দার,Chattogram,20677.06,Pending,Rocket,2024-02-26,False
+ORD00142,প্রিয়ম বর্মন,Sylhet,23677.86,Returned,Credit Card,2024-01-29,False
+ORD00143,কবিতা সিনহা,Mymensingh,20090.16,Shipped,bKash,2024-11-21,True
+ORD00144,বিনা সরকার,Sylhet,10441.2,Cancelled,Cash on Delivery,2025-06-04,True
+ORD00145,বিদ্যা ঘোষ,Sylhet,9142.23,Shipped,bKash,2025-05-09,False
+ORD00146,আনন্দ চ্যাটার্জি,Sylhet,10392.82,Returned,bKash,2025-02-03,False
+ORD00147,মুনতাসির চৌধুরী,Sylhet,1772.22,Shipped,Rocket,2025-12-31,False
+ORD00148,সুরভি চৌধুরী,Rangpur,5154.0,Shipped,Nagad,2024-09-13,True
+ORD00149,জয়দীপ মন্ডল,Sylhet,23309.74,Returned,Rocket,2024-01-16,True
+ORD00150,শুভ গঙ্গোপাধ্যায়,Dhaka,1758.99,Pending,Credit Card,2024-01-27,False

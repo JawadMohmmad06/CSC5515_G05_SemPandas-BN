@@ -1,0 +1,102 @@
+=== SemPandas-BN FULL run ===
+date_utc:      2026-12-15 07:19:54
+runpod_pod_id: 2vupkoou33z5v0
+runpod_gpu:    1 x NVIDIA A100-SXM4-80GB
+smoke:         1   N_CSV=14  Q_PER_CSV=8  epochs=0.3  seeds=1 2
+vote members:  ft3b base3b qwen3_4b
+hostname:      8921287172e6
+python:        Python 3.11.11
+--- nvidia-smi ---
+Tue Dec 15 07:19:54 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.112.07             Driver Version: 595.112.07     CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          On  |   00000000:4E:00.0 Off |                    0 |
+| N/A   35C    P0             61W /  400W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+--- cpu/mem ---
+128
+               total        used        free      shared  buff/cache   available
+Mem:            2003         100         492           6        1411        1884
+Swap:              0           0           0
+--- key packages ---
+accelerate                               1.16.0
+bitsandbytes                             0.51.0
+datasets                                 5.2.0
+datasketch                               2.0.0
+Faker                                    40.69.0
+numpy                                    2.1.2
+pandas                                   3.1.2
+peft                                     0.22.0
+scikit-learn                             1.9.1
+torch                                    2.14.0
+transformers                             5.25.1
+vllm                                     0.35.0
+--- code checksums ---
+6b7cd909408b2f6133632f0300f3326b7566ace8cffcd330656e0571eeb6fc90  /workspace/code/sempandas_bn/baseline_retrieval.py
+4a5f4c2960e7a8d92f52f2fa78eb5c5d3e2cff906c29375f44de8a6aa0a62bc2  /workspace/code/sempandas_bn/common.py
+7645194036ce3dd17d16a67fe5a7a56a52dd4d6dfd37ef99a6dafed2faf8defa  /workspace/code/sempandas_bn/ds1000_check.py
+291fe3a0a9fe3cac40e3a4a682877d5c19afb7685ca6ea3588139b99656cf839  /workspace/code/sempandas_bn/evaluate.py
+d90bb56a4d77a5db909e8d819c6be19c20c172c19a925de14cfcd5b29b124288  /workspace/code/sempandas_bn/pack_human.py
+9407b2087f6c424cf1a2449b0f3dbff7cd9890736607a31ecce732a49344484e  /workspace/code/sempandas_bn/prepare_human.py
+be142a3808f644450219fa4d20da6ee65ad9719e5ff52a6389bbdb724c407ec3  /workspace/code/sempandas_bn/prompts.py
+e9f8c600bc9863f85b931672c1cbb87d3cbeaf1122646e1b384abdc9b40e3cbe  /workspace/code/sempandas_bn/report.py
+88530f25b86e744d57773ec45717527c22a32a13ce475ce58c3d3ccdb698de1a  /workspace/code/sempandas_bn/sandbox.py
+fefec7e848d2b95e2b91a2b87e223e48d9f7d7e7d6639b9b875f0d868c4676ab  /workspace/code/sempandas_bn/split_dedup.py
+9766381501d53690bf760d551ee3dcb1436c7972499151bb0ef55c8b9c383f9f  /workspace/code/sempandas_bn/tables.py
+52deda5ce35db4af0042e27202be5871e3ff19222b36f7550348ee5477c2a0b1  /workspace/code/sempandas_bn/teacher_generate.py
+11df11225a0ac582bd50d961e64acc961f86a6a9ca692417aeef8eea55c0720b  /workspace/code/sempandas_bn/train_qlora.py
+e79d4c982909fb5a999dad8f1eb802bf681101f74609182ad613efa8051fa9af  /workspace/code/sempandas_bn/vote_analyze.py
+25b3a95bbf3f7bc532f644487c25d46bbed67d7f90be22c3d15f5e155247e63a  /workspace/code/sempandas_bn/vote_generate.py
+485590d1047cf182a185c1dcab8657151e9035d2abd5019bef6084530cf01b95  /workspace/code/sempandas_bn/run_full.sh
+99d2ea143871bde1e7228a76507a2732783c3210bbc196f683e8f6551579ba56  /workspace/code/sempandas_bn/run_pilot.sh
+45c8489253c0d6d63211b10411e3cd4798d91bb04319712a9abda34b4160c64f  /workspace/code/sempandas_bn/run_vote.sh
+--- human test set checksums (uploaded) ---
+207f5ca151496ba8831c161c89f8c8e0657dda31038768018de437d0ff28430e  /workspace/code/sempandas_bn/../human_upload/human.jsonl
+4895f8aec8bb312391934b6a5e122931975b4a563ae8cdf40f274a2a6064b1ba  /workspace/code/sempandas_bn/../human_upload/tables/owid_co2_per_person.csv
+b104b4c414b4ad5589de8675982eab48663e622a001c490052dd4c75f90fa2b4  /workspace/code/sempandas_bn/../human_upload/tables/owid_renewable_electricity_share.csv
+ba37fed53287bc46ecef5751c0112ac0ffb5eeb0994984e155e25414278745af  /workspace/code/sempandas_bn/../human_upload/tables/syn_blood_donation.csv
+e0a0956a503e260048102f0b3adc6323724284d946feb14a1e91de7449e91c2c  /workspace/code/sempandas_bn/../human_upload/tables/syn_brick_kiln.csv
+af070de1dd86a680d64cab70d25ae3f70ebfff5e9ceeebaa4cada662109eb786  /workspace/code/sempandas_bn/../human_upload/tables/syn_coaching_center.csv
+5dea73b00a72e81b3d860302cc771e5f98fe3a882a94b9b65dd0d4d390dee03f  /workspace/code/sempandas_bn/../human_upload/tables/syn_courier_parcels.csv
+9265b0b451dee645ed5ffc48c950a2f7cec50d7d1c8a1f450ddfc8c2e18195d4  /workspace/code/sempandas_bn/../human_upload/tables/syn_flat_rent.csv
+b42615471835b88877385b8cc01f5fda68c2e009dc2fc840d19414f1a3c304dc  /workspace/code/sempandas_bn/../human_upload/tables/syn_flood_relief.csv
+853f8d7cdbcb4133b795b57c704d2967dfc488c01c13b21370b238434541299e  /workspace/code/sempandas_bn/../human_upload/tables/syn_launch_tickets.csv
+f9b35bd995aefa8234083d4b592844d01cbb3d4fdbd3ec210f66b8da508db151  /workspace/code/sempandas_bn/../human_upload/tables/syn_mobile_repair.csv
+6ca1e4ae72de1ca34e983f40e2ca9702f446961da1df4b67212af44d0b718464  /workspace/code/sempandas_bn/../human_upload/tables/syn_mosque_donation.csv
+1fa5950c1d808d2e88859d34a5c6aa9eaa1514f9235bd2298adc63bf40ae29e7  /workspace/code/sempandas_bn/../human_upload/tables/syn_poultry_farm.csv
+aed0bc41b130bd1762b110085b9dfda3c30c159eed5007608dccea610206fa2d  /workspace/code/sempandas_bn/../human_upload/tables/syn_ramadan_bazar.csv
+acad1bee89702226d2d0c62925fdd9ab4ae38f6227f24802f411f703b8349448  /workspace/code/sempandas_bn/../human_upload/tables/syn_tangail_saree.csv
+a3264d92f8387e7139fd754b2e1af8a281dfe754b0edd938a2bf44dd7da3948d  /workspace/code/sempandas_bn/../human_upload/tables/syn_tcb_beneficiaries.csv
+39b2257b18032186e61903485943b42151129c38bb3ffcd751fa12484271deb1  /workspace/code/sempandas_bn/../human_upload/tables/wb_adult_obesity_rate.csv
+a9e4d9c8972a44789489726309e894803f6cebde696b815a4a63020fd4ee64eb  /workspace/code/sempandas_bn/../human_upload/tables/wb_digital_energy.csv
+ae1ae2a4d768e852b95582ccea3402be3787348a1898a8204e1f6a9854d85031  /workspace/code/sempandas_bn/../human_upload/tables/wb_economy.csv
+f802373ff3f7a29ada55ff8156c726f95bcb2083d1184f104d57e07eefed578b  /workspace/code/sempandas_bn/../human_upload/tables/wb_education.csv
+a2570650d326f8c1765d86c4c1244b1f72b734c0590ef8ab0790808a055e34a0  /workspace/code/sempandas_bn/../human_upload/tables/wb_environment.csv
+a1cbe150f64b4a8c1b776b5c73e09c4ec0073a861074a927dbe1fc3693d2f152  /workspace/code/sempandas_bn/../human_upload/tables/wb_forest_cover_share.csv
+43181cdbfa569567ba497cc291de2f92ca1cfbae226d7f91e89393b64eb2809b  /workspace/code/sempandas_bn/../human_upload/tables/wb_health.csv
+22f0c701cd8c428fc96d0883a299e9112f3004e450b93d19288ac031932e5334  /workspace/code/sempandas_bn/../human_upload/tables/wb_internet_users_share.csv
+e76b61451fa305efe47ee0e6b3a0cea7e079ddd88beaa47540d8fbaca267ecc7  /workspace/code/sempandas_bn/../human_upload/tables/wb_tourist_arrivals.csv
+db40cedb23cc4fd6f33b9f849cbe0eadf9062f42c16d3c2909bf2925ed635103  /workspace/code/sempandas_bn/../human_upload/tables/wb_urban_population_share.csv
+441ef744227c8790919532c7f29624d928d994a7a1df00ec7652dae81e315c71  /workspace/code/sempandas_bn/../human_upload/tables/wiki_cities.csv
+eb56f85c165122278a3fac023fc929745e904666fc03003a8906ed374c84d018  /workspace/code/sempandas_bn/../human_upload/tables/wiki_districts.csv
+f04b86f92edf1709d6c7cfe8380fa4a60b15ae17a8a4bc5c75301f5235216f56  /workspace/code/sempandas_bn/../human_upload/tables/wiki_divisions.csv
+a42105325dc39eb8a81d550787e6e7ced31c2b6ae58668c74fcb77b381bf81bc  /workspace/code/sempandas_bn/../human_upload/tables/wiki_films.csv
+35f59e22c59c4cee0fc4e2e0d547fe0b9130972026b23095a4121f55b472f367  /workspace/code/sempandas_bn/../human_upload/tables/wiki_national_parks.csv
+645f94dc254bd5f8a1c4b699b8b90dbeb85f7a75ef58d5b430394e0fefc8b3b0  /workspace/code/sempandas_bn/../human_upload/tables/wiki_power_stations.csv
+b0f0458cf3810609fcbd9adcf86e8d10f8d7d7455505d03d859ae0a0e421c3e5  /workspace/code/sempandas_bn/../human_upload/tables/wiki_rivers.csv
+71b64ee69c3c3302867e30f393bd8b83b2d2855d98b10adfcbf9728973881459  /workspace/code/sempandas_bn/../human_upload/tables/wiki_tall_buildings.csv
+b1ed755caa447f895a4f748115ce7da4d5462ad5dba9ea0212df2a84a2945e21  /workspace/code/sempandas_bn/../human_upload/tables/wiki_universities.csv

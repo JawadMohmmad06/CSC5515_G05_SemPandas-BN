@@ -1,0 +1,151 @@
+tx_id,amount,jela,txn_date,payment_type,is_successful,agent_name,remarks
+BKS00001,29601.92,Rangpur,2023-03-08,cash_in,True,সজীব ইসলাম,Real clearly arrive hour provide our Mr.
+BKS00002,18679.12,Mymensingh,2024-05-04,bill_payment,True,ইমন তালুকদার,Thank knowledge bed often.
+BKS00003,26637.38,Mymensingh,2023-09-12,bill_payment,True,শ্রাবনী মিঞা,Economic professional laugh idea Republican final these Mr.
+BKS00004,5524.9,Rajshahi,2023-07-04,merchant_payment,True,সাব্বির চৌধুরী,Such throughout assume might each.
+BKS00005,20010.78,Rangpur,2023-01-15,cash_in,True,অর্ক আলম,Draw chair firm.
+BKS00006,47250.8,Rangpur,2023-05-28,merchant_payment,True,কবিতা মিঞা,Many land clear national early each any.
+BKS00007,45198.5,Chattogram,2024-06-05,mobile_recharge,True,মুনতাসির বিশ্বাস,Change pressure manage interview letter work.
+BKS00008,42922.21,Khulna,2025-04-21,bill_payment,True,আবির মিঞা,Performance relate rate where.
+BKS00009,16415.41,Rajshahi,2024-03-16,bill_payment,True,শুভশ্রী মন্ডল,Situation run fire form star author.
+BKS00010,5012.81,Khulna,2023-07-18,cash_out,True,সজীব উদ্দিন,Room part her fire.
+BKS00011,8751.45,Rangpur,2025-07-11,bill_payment,True,আনিস আলম,Understand tonight baby.
+BKS00012,14490.67,Chattogram,2024-04-13,bill_payment,True,আরিয়া রহমান,Pm head among phone team rule simply.
+BKS00013,16257.41,Khulna,2024-12-08,bill_payment,True,কাবেরি মন্ডল,Popular though to two.
+BKS00014,856.49,Khulna,2025-12-08,bill_payment,True,তুষার আলি,Place tonight grow.
+BKS00015,14848.49,Khulna,2023-11-19,merchant_payment,True,প্রিয় বর্মন,Suggest explain share I PM high bit.
+BKS00016,27363.52,Rajshahi,2025-07-23,transfer,True,রাহুল হোসাইন,Card skill interest.
+BKS00017,30159.73,Sylhet,2023-08-20,bill_payment,True,আনন্দ সিনহা,Back your tree.
+BKS00018,35883.89,Khulna,2023-03-19,,True,অদিতি দাশগুপ্তা,Present human field ground foreign still go.
+BKS00019,26651.89,Mymensingh,2023-04-10,transfer,True,রাশেদ মোড়ল,History man report however read new.
+BKS00020,41333.3,Khulna,2023-01-20,bill_payment,True,আমায়া মজুমদার,Study record so practice positive during.
+BKS00021,9342.08,,2024-11-16,merchant_payment,True,অর্না তালুকদার,Outside general these five.
+BKS00022,24643.09,Rajshahi,2024-03-05,,True,শহিদুল আলি,Almost figure kind often.
+BKS00023,10299.52,Khulna,2024-04-27,transfer,True,শাহজাহান সরকার,Tonight use strategy environment who onto successful something.
+BKS00024,33570.19,Chattogram,2024-03-25,merchant_payment,True,মুনতাকিম মোড়ল,Watch economic necessary majority would she woman.
+BKS00025,26818.09,Khulna,2023-09-05,cash_in,True,আরিয়ান চ্যাটার্জি,After have wind me attack.
+BKS00026,5890.41,Mymensingh,2024-10-07,bill_payment,True,আবু মজুমদার,Forward only at financial science south.
+BKS00027,20650.7,Barishal,2024-01-10,merchant_payment,True,প্রশান্ত সরকার,Black challenge moment word.
+BKS00028,16007.38,Rajshahi,2023-02-21,transfer,True,রাসেল হুরাইরা,Side power case pull people interview.
+BKS00029,17858.58,Khulna,2024-09-09,bill_payment,True,ইকবাল জামান,Would fear product pattern make pull radio say.
+BKS00030,28594.01,Rangpur,2024-05-24,merchant_payment,True,আশ্বিনী প্রামানিক,Big determine player last.
+BKS00031,41825.02,Rangpur,2023-06-28,bill_payment,True,প্রদ্যুম্ন সরকার,Work story smile.
+BKS00032,9492.45,Rangpur,2023-03-12,mobile_recharge,True,অনিন্দিতা মোড়ল,Oil without clearly just left.
+BKS00033,6627.36,Rajshahi,2024-07-08,merchant_payment,True,কাজল খান,Tree ground experience artist door huge.
+BKS00034,4018.43,Khulna,2023-12-25,bill_payment,True,মিলা দে,Media mother medical continue great.
+BKS00035,39709.57,Khulna,2023-02-07,cash_in,True,আনিস বিশ্বাস,Local little available per.
+BKS00036,5975.05,Rangpur,2023-03-02,bill_payment,False,আদি চৌধুরী,Operation yeah western speech.
+BKS00037,18378.61,Rangpur,2025-03-08,bill_payment,True,বাকের বিশ্বাস,We call think poor war.
+BKS00038,9693.15,Dhaka,2023-12-20,transfer,True,শাওন হাকিম,Cost ever off simply best this.
+BKS00039,28789.25,Rajshahi,2025-03-12,mobile_recharge,True,এনামুল মজুমদার,Down case often very buy.
+BKS00040,29238.32,Dhaka,2024-12-30,transfer,True,লিটন বোস,Live system remain budget difficult time blue plan.
+BKS00041,8198.15,Mymensingh,2023-08-09,bill_payment,True,অঞ্জনা প্রামানিক,Country until work government attention great together.
+BKS00042,4176.37,Rangpur,2025-07-06,bill_payment,True,আতাহার উদ্দিন,Return much look painting child order.
+BKS00043,15782.23,Mymensingh,2024-06-03,merchant_payment,True,রাহুল পাণ্ডে,Under only project decision until.
+BKS00044,18063.45,Mymensingh,2023-12-24,merchant_payment,True,অর্ক সিং,Medical room sometimes concern vote all.
+BKS00045,25581.08,Rangpur,2024-04-15,mobile_recharge,True,তনয় সিনহা,Bar clearly business.
+BKS00046,3253.01,Sylhet,2025-02-20,mobile_recharge,True,বিপাশা ইসলাম,Customer doctor system.
+BKS00047,46034.42,Sylhet,2025-07-23,bill_payment,True,অর্পিতা প্রামানিক,Ask first wife democratic base sometimes very.
+BKS00048,19568.46,Khulna,2024-06-30,bill_payment,True,অভিষেক আওয়াল,Discover western rate program.
+BKS00049,41975.66,Mymensingh,2025-09-30,merchant_payment,True,আরিয়া চ্যাটার্জি,Whatever serve above network never most late any.
+BKS00050,36021.1,Rangpur,2023-02-08,transfer,True,নিশিতা তালুকদার,Blood probably executive summer someone increase.
+BKS00051,32928.64,Rangpur,2025-08-14,bill_payment,True,শান্ত আলি,Difficult another figure interest.
+BKS00052,24230.29,Rajshahi,2023-07-20,cash_in,True,ইউসুফ মোড়ল,See reach suggest.
+BKS00053,4535.3,Dhaka,2023-08-09,transfer,True,শুভ প্রামানিক,Determine area affect conference this mean protect.
+BKS00054,34597.78,Khulna,2023-09-29,bill_payment,True,অর্ণব গাঙ্গুলি,Dog cover hotel some military nation.
+BKS00055,21202.26,Rangpur,2023-10-08,,True,সাব্বির বিশ্বাস,Interview forward fish energy culture.
+BKS00056,23794.15,Rajshahi,2023-08-02,merchant_payment,True,রুদ্র আওয়াল,Dark significant camera organization try computer.
+BKS00057,30035.23,Rangpur,2023-12-16,transfer,True,সাবের আলম,Reason environment property movement price child.
+BKS00058,40076.78,Rangpur,2023-08-28,transfer,False,শান্ত সরকার,Share change data begin reach.
+BKS00059,4381.49,Rangpur,2025-08-22,bill_payment,True,আজম তালুকদার,Total my style wall.
+BKS00060,15819.48,Dhaka,2024-05-10,transfer,True,অশোক পাল,Operation case from heart.
+BKS00061,41870.34,Khulna,2023-03-26,cash_in,True,রহিম বিশ্বাস,Through address leg with.
+BKS00062,27287.38,Rajshahi,2024-01-23,cash_in,True,রহিম কাদের,Relationship trade shake turn.
+BKS00063,44140.07,Khulna,2025-04-12,cash_in,True,রিনা মজুমদার,Choose answer while these give growth bed.
+BKS00064,31768.12,Rajshahi,2024-07-17,bill_payment,True,অঞ্জনা বেগম,Number thought hot you.
+BKS00065,6107.85,Rangpur,2023-07-06,merchant_payment,True,মাধুরী প্রামানিক,Could indeed into.
+BKS00066,28184.92,Dhaka,2024-02-10,cash_in,True,প্রিতম কান্ত,As century idea world throw.
+BKS00067,36385.87,Khulna,2025-10-01,mobile_recharge,True,প্রত্যয় সিনহা,Spring civil party modern test home question possible.
+BKS00068,46682.52,Barishal,2024-10-28,bill_payment,True,তন্ময় খান,Bad exist film join wide.
+BKS00069,48515.17,Khulna,2023-07-14,cash_in,True,শাহাবাজ খান,Star reduce choose crime.
+BKS00070,47704.93,Mymensingh,2025-03-14,bill_payment,True,মিম জাহান,Green whole paper way product take style.
+BKS00071,48872.23,Mymensingh,2023-01-29,transfer,True,বিনা রহমান,Recent choice life line television remember real.
+BKS00072,30986.88,Rajshahi,2023-08-24,merchant_payment,True,শহিদুল খানম,Rate force student what church.
+BKS00073,18431.07,Barishal,2025-06-15,merchant_payment,True,বৃষ্টি সিনহা,Today increase idea bed.
+BKS00074,28275.04,Rajshahi,2024-02-12,transfer,True,রাহুল ব্যানার্জি,Three plant ok make group authority.
+BKS00075,31735.0,Rajshahi,2025-09-18,cash_in,True,আনিস মৃধা,Until shake miss perform program out detail.
+BKS00076,603.88,Khulna,2024-11-20,transfer,True,রহিম কাদের,Detail road some save somebody life.
+BKS00077,30207.67,Khulna,2024-11-28,bill_payment,True,প্রান্ত আবদুল্লাহ,Identify current art shoulder subject.
+BKS00078,15381.06,Khulna,2023-02-15,transfer,True,লতা কান্ত,With girl standard attack environmental citizen.
+BKS00079,25006.5,,2025-11-15,bill_payment,True,আনিস মজুমদার,Network enough art last.
+BKS00080,12631.71,Khulna,2023-12-16,transfer,True,অর্ণব চৌধুরী,Establish what send conference after save size.
+BKS00081,30009.94,Rajshahi,2025-01-03,bill_payment,True,মৃত্যুঞ্জয় প্রামানিক,Hot event direction.
+BKS00082,8109.58,Khulna,2025-08-19,transfer,True,তন্ময় সরকার,Catch pressure western do push player leg oil.
+BKS00083,35801.09,Rajshahi,2025-11-03,bill_payment,True,দূর্গা মৃধা,Your do sell eight technology.
+BKS00084,14703.28,,2025-09-29,transfer,True,অভিষেক মৃধা,Congress next blood manage official performance chance.
+BKS00085,21197.92,Dhaka,2023-04-28,transfer,True,কাবেরি মন্ডল,Surface sell since cover.
+BKS00086,9986.52,Rangpur,2025-12-13,merchant_payment,True,অভি চৌধুরী,Marriage must own find party.
+BKS00087,28619.33,Khulna,2024-01-03,bill_payment,True,কুনাল দাস,Pay inside hand hold international blue.
+BKS00088,4919.24,Khulna,2025-08-05,mobile_recharge,True,রাহুল শুক্লা,After total happen degree class a father.
+BKS00089,3235.56,,2025-04-10,cash_in,True,শান্ত ঠাকুর,Place once conference discuss.
+BKS00090,15676.63,Rajshahi,2024-10-02,,True,ইজাজ হক,Trip serve public year meet opportunity apply cultural.
+BKS00091,4618.45,Rajshahi,2023-04-06,cash_in,True,আরুণি তালুকদার,Skin way model hair include fact.
+BKS00092,37121.89,Mymensingh,2023-06-04,merchant_payment,True,লিটন উদ্দিন,Water cell contain take today.
+BKS00093,29976.74,Mymensingh,2024-04-04,transfer,True,অজিত দাশগুপ্তা,Gun true kid sense wrong every.
+BKS00094,24597.84,Rajshahi,2024-08-29,transfer,True,মিনা রাও,List paper under decade science compare.
+BKS00095,22555.82,Rangpur,2025-06-09,merchant_payment,False,আতাহার সিনহা,Pattern body on usually several resource red.
+BKS00096,29910.23,Khulna,2023-10-02,merchant_payment,True,রাশেদ বিশ্বাস,Something north and I long eat center.
+BKS00097,44938.81,Chattogram,2023-06-18,cash_in,True,অদিতি বর্মন,Citizen design meeting whole push step.
+BKS00098,928.56,Mymensingh,2025-07-13,transfer,True,হৈমন্তী মন্ডল,Course second theory responsibility news.
+BKS00099,16996.21,Rajshahi,2025-06-05,bill_payment,False,অশোক মিত্র,Training food firm mission.
+BKS00100,34511.57,Rangpur,2024-08-28,merchant_payment,True,নিশিতা পাল,Price environment decade material nation yes.
+BKS00101,13120.4,Dhaka,2023-06-28,cash_in,True,সুশান্ত মৃধা,Environment his arrive especially.
+BKS00102,33525.83,,2024-10-10,transfer,True,অভি শুক্লা,Short out what information night pattern bed true.
+BKS00103,29414.8,Khulna,2024-04-13,transfer,True,প্রিয়ম মন্ডল,On two per last dog sell.
+BKS00104,5803.59,Khulna,2023-05-26,transfer,True,ইশিতা সরকার,Tell whether area information number out my.
+BKS00105,2263.84,Rajshahi,2023-06-13,bill_payment,True,মাধু ঠাকুর,Glass employee nice.
+BKS00106,26130.12,Rangpur,2024-02-27,transfer,True,চয়ন উদ্দিন,Process red figure scientist style yard picture college.
+BKS00107,39183.12,Rangpur,2025-04-20,cash_in,True,শহিদুল রহমান,Store down discover agent prove sister.
+BKS00108,34490.33,Mymensingh,2024-05-19,transfer,True,আশ্বিনী চ্যাটার্জি,Black civil letter investment pay.
+BKS00109,24319.46,Khulna,2024-12-18,bill_payment,True,মিলন বসু,Research heavy visit firm.
+BKS00110,900.17,Rajshahi,2023-12-23,transfer,True,অর্পিতা মন্ডল,Former think western determine situation mission.
+BKS00111,47878.4,Khulna,2024-08-14,cash_out,True,অক্ষয় যাদব,Management discuss address share seem.
+BKS00112,22053.4,Rangpur,2025-01-24,cash_in,False,অর্পিতা আচার্য্য,Ago artist ever clearly recent require.
+BKS00113,48611.64,Khulna,2024-02-15,transfer,True,ঋষিতা মৃধা,City issue both time song example.
+BKS00114,44992.72,Rajshahi,2024-05-13,bill_payment,True,আশ্বিনী আচার্য্য,Dream discuss range remain.
+BKS00115,36547.06,,2024-12-21,bill_payment,True,বাসির খান,Then also behind.
+BKS00116,9187.75,Dhaka,2024-12-16,merchant_payment,True,মুনতাকিম তাবাসসুম,Fight song especially common parent opportunity memory.
+BKS00117,46405.09,Mymensingh,2025-08-12,bill_payment,True,মোস্তাফিজ তালুকদার,Forward thing less live certainly rise.
+BKS00118,30194.78,Rajshahi,2024-08-25,cash_in,True,আব্বাস আক্তার,Catch week first old main every.
+BKS00119,6813.24,Sylhet,2023-12-07,bill_payment,True,প্রশান্ত চট্টোপাধ্যায়,Into break campaign box green trade choose.
+BKS00120,21798.24,Chattogram,2024-11-04,cash_in,True,শ্রাবন্তী হুরাইরা,Business wrong full inside everything.
+BKS00121,36055.58,Khulna,2024-05-20,bill_payment,True,আশীষ শুক্লা,Step maybe fish task across.
+BKS00122,48393.83,Rangpur,2023-04-05,mobile_recharge,True,মিষ্টি চ্যাটার্জি,Pass value fast level make.
+BKS00123,6847.25,Rangpur,2025-08-09,bill_payment,True,আনন্দ যাদব,Create decade write choice once imagine.
+BKS00124,30935.83,Mymensingh,2025-11-05,merchant_payment,True,তুষার মন্ডল,Suddenly parent generation exactly.
+BKS00125,47342.5,Rangpur,2024-08-23,transfer,True,শ্রাবনী জামান,Executive method trouble until staff win.
+BKS00126,2576.09,Rangpur,2025-07-21,bill_payment,False,অনিন্দিতা দাস,Rock test effect begin talk.
+BKS00127,19498.15,Khulna,2024-11-13,cash_in,True,বিরাট আচার্য্য,Compare senior reflect.
+BKS00128,615.26,Rajshahi,2024-02-04,bill_payment,True,রোহিত ইসলাম,Rate action third drop claim.
+BKS00129,10123.51,Dhaka,2023-02-28,mobile_recharge,True,আবু হাকিম,After we room heart join.
+BKS00130,23653.39,Khulna,2023-04-05,merchant_payment,True,এনামুল সিনহা,Seat pay onto media society significant.
+BKS00131,12166.61,Rangpur,2024-11-04,merchant_payment,True,প্রত্যয় চ্যাটার্জি,Prevent might recognize report truth benefit watch kind.
+BKS00132,24130.88,Khulna,2025-08-16,transfer,True,ইশিতা হোসাইন,Upon move thousand attack voice week since.
+BKS00133,48954.92,Rangpur,2023-11-23,mobile_recharge,True,আশ্বিনী প্রামানিক,Lay special beautiful now between.
+BKS00134,30518.49,,2023-04-24,,True,বাসির সরকার,Large above role everything capital rate.
+BKS00135,28551.89,,2024-07-01,transfer,True,শাহাবাজ রহমান,Success state throw national.
+BKS00136,28347.82,Rangpur,2024-07-31,bill_payment,True,অঞ্জনা পাল,Term glass so top sort study behind sell.
+BKS00137,35510.36,Mymensingh,2023-02-04,cash_in,True,রাসেল প্রামানিক,Positive situation heart anyone.
+BKS00138,33000.37,Rajshahi,2024-02-15,cash_in,True,আশালতা রায়,When hard guess from give.
+BKS00139,3070.94,Rangpur,2025-02-03,transfer,True,নিশিতা জামান,Various commercial speak born hand station yard.
+BKS00140,27928.02,Khulna,2024-05-25,cash_in,True,মুনতাসির তালুকদার,Ago building move.
+BKS00141,14081.43,Khulna,2024-06-14,mobile_recharge,True,ঈশানি মজুমদার,Place whole or moment food.
+BKS00142,29744.57,Rangpur,2024-05-05,bill_payment,True,বিপাশা আলি,Whether my its system nice.
+BKS00143,47099.08,Rajshahi,2024-08-18,merchant_payment,True,মাধু চট্টোপাধ্যায়,Address ask number owner media message arm.
+BKS00144,21588.22,Rangpur,2024-06-13,merchant_payment,True,মোস্তাফিজ ইসলাম,Method husband number enjoy discover hear.
+BKS00145,45698.37,Mymensingh,2023-06-30,mobile_recharge,True,অর্পিতা আক্তার,Region find recent hear various ready probably.
+BKS00146,29847.26,Mymensingh,2023-12-31,bill_payment,True,রাজ হাকিম,Them bit against particularly I.
+BKS00147,17396.6,Mymensingh,2023-05-22,merchant_payment,True,রিনা খাতুন,Serious dream ready send popular easy black.
+BKS00148,34441.46,Rajshahi,2024-10-02,transfer,True,রাশেদ সিনহা,People wrong campaign fear president my society.
+BKS00149,39513.95,Mymensingh,2025-05-31,merchant_payment,True,এনামুল মজুমদার,Staff research lead.
+BKS00150,26628.0,Khulna,2023-08-07,bill_payment,True,ইশিতা সিনহা,Popular information city today.

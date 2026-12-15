@@ -1,0 +1,151 @@
+txn_id,driver_name,route_zone,date_traveled,hours_worked,total_fare_bdt,vehicle_condition,is_fuel_included
+RK00001,বাসির আরা,,2024-06-29,7.03,680,Good,False
+RK00002,বিপাশা চট্টোপাধ্যায়,Banani,2024-03-06,5.39,311,Needs Repair,True
+RK00003,অর্না আরা,Banani,2024-04-08,11.7,1072,Needs Repair,True
+RK00004,আমায়া সরকার,Dhanmondi,2024-10-27,5.51,1742,Good,True
+RK00005,মৃনাল যাদব,Dhanmondi,2024-08-12,7.28,992,Needs Repair,True
+RK00006,ইশিতা দত্ত,Banani,2024-04-28,4.0,496,Needs Repair,False
+RK00007,রিনা দত্ত,Banani,2024-12-08,7.46,605,Good,False
+RK00008,সুরভি মিত্র,Mohammadpur,2024-05-12,6.95,571,,False
+RK00009,শুভ মিঞা,Uttara,2024-06-14,6.1,2400,Needs Repair,True
+RK00010,অনন্যা দে,Banani,2024-03-08,9.88,1555,Good,False
+RK00011,করিম আলি,Banani,2024-02-08,5.87,1938,Needs Repair,False
+RK00012,রাসেল হুরাইরা,Banani,2024-03-15,10.15,2310,Needs Repair,False
+RK00013,আরিয়ান মন্ডল,Uttara,2024-01-11,4.87,1325,Needs Repair,False
+RK00014,অজয় ব্যানার্জি,Gulshan,2024-06-05,3.41,1148,Needs Repair,False
+RK00015,ঋষিতা মৃধা,Dhanmondi,2024-11-22,3.93,622,Good,True
+RK00016,বাসির হাকিম,Dhanmondi,2024-12-02,2.3,304,Needs Repair,False
+RK00017,করিম বেগম,Gulshan,2024-05-20,10.35,875,Needs Repair,False
+RK00018,আশুতোষ পাণ্ডে,Uttara,2024-04-29,2.72,921,Needs Repair,True
+RK00019,নাইম তালুকদার,Mohammadpur,2024-01-23,9.99,2352,Needs Repair,True
+RK00020,আনিস কাদের,,2024-04-26,5.98,1631,Needs Repair,False
+RK00021,অজয় দেব,Banani,2024-05-29,10.49,2034,Needs Repair,False
+RK00022,প্রিয়া রায়,Banani,2024-10-07,7.36,976,Needs Repair,True
+RK00023,শুভ মন্ডল,Uttara,2024-08-08,11.98,1269,Needs Repair,False
+RK00024,একরামুল হুরাইরা,Dhanmondi,2024-12-18,6.45,1827,Good,False
+RK00025,অনন্যা আলম,Mohammadpur,2024-12-26,2.06,694,Needs Repair,True
+RK00026,তামিম হুরাইরা,Uttara,2024-11-21,5.14,926,Needs Repair,True
+RK00027,আমায়া সিনহা,Mirpur,2024-05-16,10.99,2336,Needs Repair,True
+RK00028,মনোজ মজুমদার,Mirpur,2024-11-19,5.52,332,Needs Repair,False
+RK00029,আসাদ মজুমদার,Banani,2024-11-30,3.0,1181,Needs Repair,False
+RK00030,আজাদ সুলতানা,Uttara,2024-09-19,6.29,1633,Needs Repair,False
+RK00031,সাব্বির মোড়ল,Uttara,2024-12-21,9.23,1917,Needs Repair,True
+RK00032,লতা সরকার,Mohammadpur,2024-09-20,6.94,893,Needs Repair,False
+RK00033,অভি মৃধা,Banani,2024-07-26,4.98,1632,Needs Repair,True
+RK00034,নিশিতা বিশ্বাস,Banani,2024-07-27,3.96,2168,Needs Repair,True
+RK00035,প্রিয়ম তালুকদার,Dhanmondi,2024-11-05,5.79,1742,Good,True
+RK00036,মৃনাল চৌধুরী,Banani,2024-05-21,4.17,2435,Needs Repair,False
+RK00037,শ্রাবনী আওয়াল,Uttara,2024-07-03,11.92,1540,Needs Repair,True
+RK00038,জয়দীপ মৃধা,Dhanmondi,2024-04-10,10.94,723,Needs Repair,False
+RK00039,রোহিত মজুমদার,Banani,2024-01-05,9.42,2382,Needs Repair,True
+RK00040,সাব্বির বিশ্বাস,Banani,2024-02-11,5.0,588,Good,False
+RK00041,প্রিতম প্রামানিক,,2024-04-30,8.73,1746,Good,False
+RK00042,মিলন কাদের,Banani,2024-06-30,6.35,1841,Needs Repair,False
+RK00043,নিশিতা আবদুল্লাহ,Banani,2024-05-18,5.81,1634,Needs Repair,True
+RK00044,বাকের সিনহা,Dhanmondi,2024-07-19,10.87,403,Needs Repair,True
+RK00045,সৌম্য প্রামানিক,Banani,2024-04-05,9.76,1329,Needs Repair,False
+RK00046,অদৃতা রায়,Banani,2024-11-19,9.03,2354,Needs Repair,False
+RK00047,আরাধ্যা সরকার,Banani,2024-03-14,11.3,924,Good,True
+RK00048,প্রদ্যুম্ন তালুকদার,Dhanmondi,2024-01-08,8.0,1942,Needs Repair,True
+RK00049,মিলা প্রামানিক,Banani,2024-06-16,2.59,677,Needs Repair,True
+RK00050,মিম দে,Dhanmondi,2024-04-25,5.24,1801,Needs Repair,False
+RK00051,সুরভি যাদব,Mirpur,2024-01-24,6.15,474,Needs Repair,False
+RK00052,লিটন মোড়ল,Uttara,2024-08-15,3.74,780,Needs Repair,True
+RK00053,মুনতাকিম মন্ডল,Gulshan,2024-05-05,6.18,969,Needs Repair,False
+RK00054,রুদ্র মিশ্র,Uttara,2024-08-06,4.22,1365,Needs Repair,False
+RK00055,অর্পিতা দত্ত,Dhanmondi,2024-09-24,6.39,947,Needs Repair,False
+RK00056,আশ্বিনী সেন,Banani,2024-08-17,2.64,580,Needs Repair,False
+RK00057,শাহাবাজ বিশ্বাস,Uttara,2024-09-25,8.26,1103,Needs Repair,False
+RK00058,মিনা মজুমদার,Uttara,2024-06-11,9.27,2032,Needs Repair,True
+RK00059,চয়ন মজুমদার,Dhanmondi,2024-11-30,3.91,1135,Good,False
+RK00060,সাবের আক্তার,Uttara,2024-12-05,9.07,1477,Needs Repair,False
+RK00061,আলিয়া ঘোষ,Banani,2024-02-18,5.12,2227,Needs Repair,False
+RK00062,শুভ ইসলাম,Uttara,2024-04-10,9.93,1775,Needs Repair,False
+RK00063,আমায়া মৃধা,Banani,2024-09-14,8.64,1533,Good,False
+RK00064,আনন্দ মজুমদার,Dhanmondi,2024-09-22,9.03,1766,Needs Repair,True
+RK00065,ইউসুফ উদ্দিন,Banani,2024-07-26,11.0,1145,Needs Repair,False
+RK00066,করিম মন্ডল,Banani,2024-01-09,9.75,1234,Needs Repair,True
+RK00067,প্রিয়া সুলতানা,Banani,2024-09-22,9.79,623,Good,False
+RK00068,বৃষ্টি চ্যাটার্জি,Uttara,2024-07-19,10.58,2261,Needs Repair,False
+RK00069,মিলন পাণ্ডে,Mohammadpur,2024-12-11,5.53,812,Needs Repair,False
+RK00070,অলোকা ব্যানার্জি,Banani,2024-07-28,11.14,477,Needs Repair,True
+RK00071,অর্না সুলতানা,Mirpur,2024-07-13,6.82,1507,Needs Repair,False
+RK00072,দূর্গা দাশগুপ্তা,Uttara,2024-12-27,10.08,940,Good,True
+RK00073,অশোক সিনহা,Banani,2024-07-06,11.99,564,Needs Repair,True
+RK00074,একরামুল সুলতানা,Uttara,2024-08-25,8.61,347,Good,True
+RK00075,তনয় দাশগুপ্তা,Banani,2024-06-22,8.51,762,Needs Repair,True
+RK00076,আলিয়া তালুকদার,Mirpur,2024-03-18,4.54,2465,Needs Repair,False
+RK00077,মনোজ মোড়ল,Banani,2024-01-16,7.55,1041,Needs Repair,True
+RK00078,অর্ক মিঞা,Uttara,2024-12-22,5.39,2274,Needs Repair,False
+RK00079,সৌম্য মোড়ল,Banani,2024-04-27,3.74,1976,Needs Repair,False
+RK00080,আলিয়া উদ্দিন,Mirpur,2024-11-10,9.17,1447,Needs Repair,False
+RK00081,শাহজাহান হাকিম,Uttara,2024-03-01,10.62,2500,Needs Repair,True
+RK00082,আজাদ হাকিম,Uttara,2024-02-07,2.12,2015,Needs Repair,False
+RK00083,রিনা সুলতানা,Banani,2024-07-28,6.42,582,Good,True
+RK00084,সাবের হোসাইন,Banani,2024-03-30,10.13,788,Needs Repair,False
+RK00085,আদি আবদুল্লাহ,Uttara,2024-08-24,3.34,2324,Needs Repair,False
+RK00086,সাব্বির সিনহা,Mirpur,2024-11-19,11.58,735,Needs Repair,False
+RK00087,চঞ্চল মুখার্জি,Banani,2024-01-01,11.59,1041,Good,False
+RK00088,রিনা দেব,Mohammadpur,2024-09-08,7.09,1295,Good,True
+RK00089,আবু হুরাইরা,Uttara,2024-07-28,11.69,302,Needs Repair,False
+RK00090,প্রশান্ত মৃধা,Banani,2024-04-28,10.55,844,Needs Repair,False
+RK00091,তুষার সরকার,Uttara,2024-11-05,5.21,1832,Needs Repair,False
+RK00092,আশীষ সিনহা,Banani,2024-08-25,5.94,1809,Good,True
+RK00093,রোহিত মুখার্জি,Mohammadpur,2024-05-25,5.71,1257,Needs Repair,False
+RK00094,বাসির আলি,Banani,2024-07-08,11.69,782,Needs Repair,False
+RK00095,আশা আওয়াল,Uttara,2024-01-02,5.52,1365,Needs Repair,False
+RK00096,কবিতা সিনহা,Uttara,2024-01-05,5.35,1518,Good,False
+RK00097,সৌমিক সরকার,Banani,2024-03-28,8.37,1100,Needs Repair,True
+RK00098,রায়হান মজুমদার,Dhanmondi,2024-07-28,9.44,1797,Good,False
+RK00099,ঈশানি মোড়ল,Banani,2024-02-24,8.72,1443,Needs Repair,False
+RK00100,অহনা ব্যানার্জি,Banani,2024-11-15,11.87,706,Needs Repair,True
+RK00101,অর্ঘ্য চ্যাটার্জি,Mohammadpur,2024-12-09,2.15,717,Needs Repair,False
+RK00102,সাব্বির চৌধুরী,Dhanmondi,2024-10-28,11.44,2354,Needs Repair,False
+RK00103,নন্দিতা আক্তার,Banani,2024-02-15,9.27,968,Needs Repair,False
+RK00104,নন্দিতা বিশ্বাস,Banani,2024-08-21,4.3,1292,Good,True
+RK00105,কেয়া বেগম,Mohammadpur,2024-08-13,7.73,1092,Needs Repair,True
+RK00106,প্রীতি মৃধা,Uttara,2024-12-18,7.92,1868,Needs Repair,False
+RK00107,আনিস হোসাইন,Dhanmondi,2024-10-15,7.06,2098,Needs Repair,False
+RK00108,রায়হান আলি,Banani,2024-09-09,7.09,2179,Needs Repair,False
+RK00109,চঞ্চল মজুমদার,Uttara,2024-05-18,11.2,1093,Good,False
+RK00110,নাইম কাদের,Banani,2024-07-31,6.15,1504,Good,True
+RK00111,জয়দীপ প্রামানিক,Dhanmondi,2024-09-18,6.75,953,Needs Repair,False
+RK00112,কাবেরি মজুমদার,Mohammadpur,2024-06-12,11.49,1176,Needs Repair,False
+RK00113,ঋষিতা মৃধা,Uttara,2024-08-05,11.25,1021,Needs Repair,False
+RK00114,ইমতিয়াজ আক্তার,Mirpur,2024-10-06,2.64,2216,Good,False
+RK00115,আশুতোষ সিনহা,Banani,2024-10-09,10.82,523,Needs Repair,False
+RK00116,আলিয়া তাবাসসুম,Mirpur,2024-12-04,2.22,717,Needs Repair,False
+RK00117,প্রশান্ত মোড়ল,Banani,2024-10-06,5.97,1097,Needs Repair,False
+RK00118,মিষ্টি দাশগুপ্তা,Banani,2024-01-14,7.03,570,Good,False
+RK00119,শুভ চট্টোপাধ্যায়,Mirpur,2024-12-07,3.0,889,Average,True
+RK00120,রাসেল উদ্দিন,Banani,2024-05-28,2.28,1090,,False
+RK00121,আব্বাস হোসাইন,Banani,2024-05-08,2.91,1600,Needs Repair,False
+RK00122,আজম সিনহা,Banani,2024-04-02,7.89,2489,Good,False
+RK00123,ডলি তালুকদার,Banani,2024-07-09,3.0,689,,True
+RK00124,রাজু আওয়াল,Banani,2024-01-25,2.31,592,Good,True
+RK00125,আনন্দ বিশ্বাস,,2024-08-26,8.38,471,Needs Repair,True
+RK00126,অভিষেক সিনহা,Uttara,2024-02-08,5.94,749,Needs Repair,False
+RK00127,নাইম বিশ্বাস,Banani,2024-07-29,8.67,1283,Needs Repair,True
+RK00128,অভিষেক সিং,Gulshan,2024-09-19,3.86,943,Needs Repair,True
+RK00129,কেয়া দাশগুপ্তা,Mohammadpur,2024-03-05,5.97,554,Good,True
+RK00130,বিনা চৌধুরী,Banani,2024-07-07,10.22,839,Needs Repair,True
+RK00131,প্রত্যয় মৃধা,Uttara,2024-10-09,10.74,1043,Needs Repair,True
+RK00132,আব্বাস মজুমদার,Uttara,2024-01-05,2.16,1663,Needs Repair,True
+RK00133,মুশফিক প্রামানিক,Banani,2024-02-04,5.16,998,Needs Repair,True
+RK00134,বিদ্যা মন্ডল,Banani,2024-02-18,7.72,2242,Good,True
+RK00135,মুনতাসির আক্তার,Dhanmondi,2024-01-01,7.75,1342,Needs Repair,True
+RK00136,কাফি আলি,Gulshan,2024-11-16,10.43,912,Good,False
+RK00137,কেয়া হাকিম,Dhanmondi,2024-07-24,3.16,1958,Needs Repair,True
+RK00138,কাবেরি মোড়ল,Uttara,2024-03-23,11.3,1614,Needs Repair,False
+RK00139,মৃত্যুঞ্জয় দাস,Banani,2024-03-28,2.23,1885,Good,False
+RK00140,প্রত্যয় উদ্দিন,Banani,2024-10-17,8.93,2382,Good,False
+RK00141,সুশান্ত সিনহা,Uttara,2024-02-27,7.99,1472,Needs Repair,False
+RK00142,ইকবাল কাদের,Banani,2024-06-30,6.25,2277,Needs Repair,False
+RK00143,অজয় বন্দোপাধ্যায়,Dhanmondi,2024-06-09,7.35,520,Needs Repair,False
+RK00144,অজয় চ্যাটার্জি,Banani,2024-02-25,3.58,1977,,True
+RK00145,সৌম্য সরকার,Dhanmondi,2024-08-24,4.32,708,Needs Repair,True
+RK00146,নাদিম আলম,Banani,2024-02-10,9.66,1412,Good,True
+RK00147,শাহাবাজ আবদুল্লাহ,,2024-06-03,7.96,2223,Needs Repair,True
+RK00148,ইমতিয়াজ তালুকদার,Banani,2024-07-30,3.2,716,Good,False
+RK00149,আতাহার উদ্দিন,Gulshan,2024-04-18,9.55,2300,Needs Repair,False
+RK00150,দূর্গা মোড়ল,Banani,2024-04-08,9.23,715,Needs Repair,False

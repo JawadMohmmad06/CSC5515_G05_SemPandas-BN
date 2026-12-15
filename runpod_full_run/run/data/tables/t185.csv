@@ -1,0 +1,121 @@
+route_id,origin,destination,base_fare_taka,distance_km,operator,is_ac,last_updated,jela_code
+DBR00001,Uttara,Gazipur,793,534.9,Modern Coach,True,2024-03-30,GP
+DBR00002,Wari,Rangpur,211,139.5,,True,2024-02-10,RG
+DBR00003,Gulshan,Rajshahi,376,76.84,Green Line,False,2024-10-24,CTG
+DBR00004,Mohakhali,Gazipur,576,295.37,Shahin Express,True,2024-01-11,RSH
+DBR00005,Mirpur,Rajshahi,330,512.46,Shahin Express,True,2024-02-26,RG
+DBR00006,Mohakhali,Cox's Bazar,547,393.45,Golden Crown,True,2024-02-26,RSH
+DBR00007,Mirpur,Rangpur,222,253.14,Modern Coach,True,2024-05-13,SYL
+DBR00008,Wari,Gazipur,263,418.36,Modern Coach,False,2024-04-08,SYL
+DBR00009,Mohakhali,Rangpur,392,10.14,Modern Coach,True,2024-01-29,SYL
+DBR00010,Dhanmondi,Rajshahi,464,105.05,Kamal Express,True,2024-08-15,SYL
+DBR00011,Wari,Gazipur,43,389.43,Modern Coach,False,2024-10-30,GP
+DBR00012,Uttara,Cox's Bazar,702,285.71,Golden Crown,True,2024-04-07,RSH
+DBR00013,Shahbagh,Cox's Bazar,469,285.0,Shahin Express,True,2024-01-17,GP
+DBR00014,Uttara,Rangpur,436,41.8,Golden Crown,True,2024-12-21,SYL
+DBR00015,Shahbagh,Rajshahi,437,524.13,Golden Crown,True,2024-12-08,SYL
+DBR00016,Mohakhali,Rangpur,381,181.49,Shahin Express,True,2024-04-01,RG
+DBR00017,Uttara,Cox's Bazar,674,142.34,Green Line,False,2024-08-06,SYL
+DBR00018,Mohakhali,Rangpur,119,64.32,Golden Crown,False,2024-03-19,RG
+DBR00019,Bashundhara,Cox's Bazar,129,357.28,Golden Crown,True,2024-09-09,RSH
+DBR00020,Mohakhali,Rangpur,395,53.44,Modern Coach,False,2024-10-27,GP
+DBR00021,Bashundhara,Sylhet,74,435.57,,True,2024-06-08,RG
+DBR00022,Mohakhali,Gazipur,433,439.94,Paribahan,True,2024-08-16,GP
+DBR00023,Mohakhali,Rangpur,33,269.94,Golden Crown,True,2024-12-14,SYL
+DBR00024,Mohakhali,Rajshahi,250,459.95,Paribahan,True,2024-11-09,DHK
+DBR00025,Mohakhali,Rangpur,385,222.7,Golden Crown,True,2024-03-24,GP
+DBR00026,Mohakhali,Rangpur,167,122.62,Golden Crown,True,2024-01-17,CTG
+DBR00027,Uttara,Rangpur,50,376.22,Paribahan,False,2024-05-12,RG
+DBR00028,Gulshan,Cox's Bazar,736,33.7,Golden Crown,True,2024-01-19,GP
+DBR00029,Mirpur,Rajshahi,816,480.47,Golden Crown,False,2024-01-01,SYL
+DBR00030,Shahbagh,Gazipur,567,381.47,Green Line,True,2024-12-23,SYL
+DBR00031,Uttara,Rangpur,348,370.65,Green Bus,True,2024-12-03,SYL
+DBR00032,Bashundhara,Cox's Bazar,485,439.21,Green Bus,False,2024-04-26,KHL
+DBR00033,Mohakhali,Rangpur,76,444.47,Green Line,False,2024-11-26,GP
+DBR00034,Dhanmondi,Sylhet,808,250.13,Modern Coach,False,2024-10-16,DHK
+DBR00035,Mirpur,Rangpur,421,109.07,Paribahan,True,2024-11-26,DHK
+DBR00036,Dhanmondi,Sylhet,358,365.78,Green Line,True,2024-08-29,DHK
+DBR00037,Mohakhali,Rangpur,202,82.19,Golden Crown,False,2024-01-25,GP
+DBR00038,Wari,Rajshahi,195,208.33,Modern Coach,True,2024-06-26,KHL
+DBR00039,Wari,Khulna,684,116.59,Golden Crown,True,2024-10-01,RG
+DBR00040,Wari,Gazipur,53,133.1,Modern Coach,True,2024-06-06,DHK
+DBR00041,Bashundhara,Cox's Bazar,295,12.09,Modern Coach,False,2024-06-29,SYL
+DBR00042,Mohakhali,Cox's Bazar,652,81.29,Golden Crown,True,2024-04-09,CTG
+DBR00043,Mohakhali,Sylhet,578,6.06,Paribahan,False,2024-12-12,RSH
+DBR00044,Mohakhali,Chattogram,730,523.4,Green Line,True,2024-04-11,CTG
+DBR00045,Uttara,Rangpur,69,46.85,Paribahan,True,2024-06-29,GP
+DBR00046,Mohakhali,Cox's Bazar,565,165.78,Green Line,False,2024-09-12,CTG
+DBR00047,Mohakhali,Gazipur,174,311.83,Shahin Express,True,2024-01-01,RG
+DBR00048,Mohakhali,Cox's Bazar,335,146.83,Green Line,True,2024-12-20,GP
+DBR00049,Mohakhali,Rajshahi,802,463.31,Modern Coach,True,2024-11-15,RG
+DBR00050,Mohakhali,Rangpur,138,84.86,Kamal Express,True,2024-11-27,SYL
+DBR00051,Dhanmondi,Rangpur,774,38.61,Golden Crown,True,2024-08-02,RSH
+DBR00052,Uttara,Rajshahi,656,303.91,Golden Crown,True,2024-12-05,GP
+DBR00053,Shahbagh,Rangpur,244,387.79,Green Line,False,2024-01-18,RG
+DBR00054,Mohakhali,Cox's Bazar,828,352.0,Golden Crown,False,2024-03-30,GP
+DBR00055,Mohakhali,Rajshahi,261,319.96,Modern Coach,False,2024-08-03,CTG
+DBR00056,Dhanmondi,Cox's Bazar,87,484.27,Modern Coach,True,2024-01-18,GP
+DBR00057,Wari,Rajshahi,273,51.5,Paribahan,True,2024-02-16,DHK
+DBR00058,Mohakhali,Sylhet,193,499.8,Shahin Express,False,2024-08-18,SYL
+DBR00059,Bashundhara,Chattogram,319,45.34,Golden Crown,False,2024-01-13,CTG
+DBR00060,Mohakhali,Chattogram,124,73.28,Modern Coach,False,2024-07-20,CTG
+DBR00061,Mohakhali,Cox's Bazar,439,393.86,Modern Coach,False,2024-01-25,GP
+DBR00062,Mohakhali,Cox's Bazar,464,135.77,Green Line,True,2024-05-18,SYL
+DBR00063,Mohakhali,Rajshahi,336,66.02,Green Line,True,2024-04-06,GP
+DBR00064,Mohakhali,Sylhet,581,271.45,Green Line,False,2024-11-27,DHK
+DBR00065,Bashundhara,Rangpur,340,247.99,Green Line,True,2024-10-22,GP
+DBR00066,Mohakhali,Rajshahi,251,338.53,Shahin Express,False,2024-11-16,RG
+DBR00067,Mohakhali,Chattogram,559,443.83,Shahin Express,False,2024-10-27,SYL
+DBR00068,Mohakhali,Gazipur,546,424.14,Green Line,True,2024-09-24,GP
+DBR00069,Uttara,Khulna,825,514.05,Modern Coach,True,2024-02-15,RG
+DBR00070,Mohakhali,Gazipur,75,319.5,Green Line,False,2024-07-09,GP
+DBR00071,Wari,Rangpur,496,525.69,Shahin Express,False,2024-02-01,RG
+DBR00072,Uttara,Rangpur,369,458.57,Green Line,True,2024-01-20,RG
+DBR00073,Bashundhara,Sylhet,304,485.4,Green Bus,True,2024-12-22,CTG
+DBR00074,Uttara,Rajshahi,472,198.52,Kamal Express,True,2024-09-09,RSH
+DBR00075,Mohakhali,Cox's Bazar,400,50.52,Shahin Express,True,2024-03-28,SYL
+DBR00076,Bashundhara,Rangpur,546,235.3,Green Line,True,2024-05-13,GP
+DBR00077,Mohakhali,Khulna,488,271.64,Golden Crown,False,2024-02-01,RSH
+DBR00078,Uttara,Chattogram,815,293.3,Modern Coach,True,2024-02-24,SYL
+DBR00079,Dhanmondi,Rangpur,676,378.81,Green Line,True,2024-07-02,SYL
+DBR00080,Mohakhali,Rangpur,174,322.93,Modern Coach,True,2024-06-27,RG
+DBR00081,Gulshan,Rajshahi,839,363.01,Golden Crown,False,2024-06-18,RSH
+DBR00082,Mohakhali,Rajshahi,751,299.92,Modern Coach,False,2024-07-18,RSH
+DBR00083,Mohakhali,Cox's Bazar,337,145.16,Golden Crown,False,2024-07-11,CTG
+DBR00084,Uttara,Rangpur,62,371.16,Green Line,False,2024-08-11,RG
+DBR00085,Gulshan,Gazipur,770,269.3,Modern Coach,False,2024-12-16,RG
+DBR00086,Gulshan,Sylhet,432,80.46,Green Line,False,2024-03-09,CTG
+DBR00087,Bashundhara,Rangpur,389,104.99,Shahin Express,True,2024-04-10,RSH
+DBR00088,Gulshan,Cox's Bazar,88,426.62,Paribahan,True,2024-03-28,RG
+DBR00089,Shahbagh,Chattogram,325,445.99,Golden Crown,True,2024-06-05,KHL
+DBR00090,Mohakhali,Khulna,724,230.27,Shahin Express,True,2024-04-20,RG
+DBR00091,Bashundhara,Sylhet,485,391.92,Kamal Express,False,2024-09-10,GP
+DBR00092,Gulshan,Rajshahi,819,259.41,Green Line,True,2024-08-02,GP
+DBR00093,Mohakhali,Rajshahi,648,197.97,Paribahan,True,2024-01-20,CTG
+DBR00094,Mohakhali,Khulna,577,509.97,Green Line,True,2024-08-03,RSH
+DBR00095,Wari,Rajshahi,734,68.3,Modern Coach,True,2024-09-18,RG
+DBR00096,Mohakhali,Chattogram,785,451.41,Golden Crown,True,2024-01-20,RG
+DBR00097,Gulshan,Gazipur,488,29.85,Green Line,False,2024-12-11,SYL
+DBR00098,Mohakhali,Rajshahi,499,236.76,Modern Coach,False,2024-05-24,RSH
+DBR00099,Bashundhara,Cox's Bazar,588,61.12,Green Line,True,2024-04-13,KHL
+DBR00100,Mohakhali,Airport,124,335.45,,True,2024-12-29,RSH
+DBR00101,Uttara,Rajshahi,418,413.94,Modern Coach,True,2024-09-14,DHK
+DBR00102,Bashundhara,Rangpur,350,538.43,Modern Coach,True,2024-12-19,SYL
+DBR00103,Mohakhali,Rajshahi,816,185.43,Green Line,False,2024-08-24,GP
+DBR00104,Gulshan,Rajshahi,351,311.18,Golden Crown,False,2024-03-11,SYL
+DBR00105,Uttara,Chattogram,188,55.08,Modern Coach,True,2024-10-29,RSH
+DBR00106,Mohakhali,Sylhet,579,16.18,Green Line,True,2024-06-18,RSH
+DBR00107,Bashundhara,Rangpur,657,424.05,Kamal Express,False,2024-08-02,SYL
+DBR00108,Gulshan,Khulna,672,525.91,Modern Coach,True,2024-10-31,GP
+DBR00109,Mohakhali,Cox's Bazar,682,218.49,Golden Crown,True,2024-07-02,GP
+DBR00110,Bashundhara,Gazipur,725,417.78,Modern Coach,False,2024-10-01,DHK
+DBR00111,Dhanmondi,Cox's Bazar,187,141.55,Green Line,True,2024-04-10,SYL
+DBR00112,Mohakhali,Rajshahi,487,48.46,Modern Coach,True,2024-11-17,RG
+DBR00113,Wari,Cox's Bazar,740,38.89,Paribahan,False,2024-09-23,GP
+DBR00114,Mohakhali,Rangpur,567,28.13,Modern Coach,True,2024-11-22,KHL
+DBR00115,Bashundhara,Rajshahi,634,356.24,Golden Crown,True,2024-07-11,GP
+DBR00116,Mohakhali,Cox's Bazar,129,470.33,Modern Coach,True,2024-11-21,RG
+DBR00117,Wari,Rangpur,93,390.19,Golden Crown,False,2024-08-09,GP
+DBR00118,Mohakhali,Rangpur,825,117.88,Shahin Express,True,2024-12-17,RSH
+DBR00119,Mohakhali,Rajshahi,20,335.81,Green Line,False,2024-02-01,GP
+DBR00120,Bashundhara,Chattogram,656,357.9,Paribahan,True,2024-03-08,SYL

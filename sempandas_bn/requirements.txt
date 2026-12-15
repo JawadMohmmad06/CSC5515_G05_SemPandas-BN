@@ -1,0 +1,13 @@
+vllm
+transformers
+peft
+bitsandbytes
+accelerate
+pandas
+numpy
+scikit-learn
+datasketch
+faker
+matplotlib
+hf_transfer
+datasets

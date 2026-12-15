@@ -1,0 +1,151 @@
+hh_id,head_name,jela,upazila,monthly_income,food_expense_bdt,has_electricity,survey_date,education_level
+BD00001,আনিস মজুমদার,Mymensingh,East,43307.0,21029.0,True,2024-03-17,Primary
+BD00002,খুশি মোড়ল,Rajshahi,East,37829.0,20194.0,True,2024-10-16,No Education
+BD00003,ইমন মৃধা,Barishal,East,45909.0,16696.0,True,2024-02-25,No Education
+BD00004,লিটন মোড়ল,Mymensingh,West,33090.0,16467.0,False,2024-04-13,Primary
+BD00005,আদি দে,Chattogram,West,,3335.0,True,2024-05-18,Primary
+BD00006,মাধু সরকার,Rajshahi,East,10057.0,9089.0,True,2024-10-12,Graduate
+BD00007,জয়ন্ত সরকার,Dhaka,West,26454.0,8299.0,True,2024-02-27,Higher Secondary
+BD00008,অমল বসু,Rajshahi,Central,15102.0,22466.0,True,2024-04-23,No Education
+BD00009,একরামুল তালুকদার,Dhaka,West,45254.0,13807.0,True,2024-03-03,Primary
+BD00010,আনিস সরকার,Chattogram,East,19888.0,15750.0,True,2024-03-16,No Education
+BD00011,আরাধ্যা মুখার্জি,Dhaka,West,42664.0,21919.0,True,2024-04-04,Graduate
+BD00012,মিম দত্ত,Chattogram,North,35587.0,3240.0,True,2024-07-14,Secondary
+BD00013,প্রত্যয় মৃধা,Sylhet,West,48874.0,14803.0,True,2024-04-13,Primary
+BD00014,ইকবাল মোড়ল,Sylhet,West,23363.0,5550.0,True,2024-12-11,Post Graduate
+BD00015,চঞ্চল রাও,Chattogram,East,5208.0,24248.0,True,2024-10-29,Graduate
+BD00016,ইমন আক্তার,Mymensingh,West,29189.0,3914.0,True,2024-07-26,No Education
+BD00017,নাদিম মোড়ল,Mymensingh,South,38531.0,12428.0,False,2024-04-22,Graduate
+BD00018,আয়ুষ চৌধুরী,Khulna,East,10422.0,10085.0,True,2024-12-28,No Education
+BD00019,আবির মন্ডল,Dhaka,South,36120.0,23115.0,False,2024-03-06,No Education
+BD00020,রাজ হাকিম,Dhaka,East,21694.0,16031.0,False,2024-06-20,No Education
+BD00021,প্রান্ত প্রামানিক,Dhaka,South,27343.0,9350.0,True,2024-10-29,Post Graduate
+BD00022,আলিয়া তালুকদার,Dhaka,Central,20671.0,22876.0,True,2024-04-08,Post Graduate
+BD00023,সৌম্য চৌধুরী,Barishal,West,18520.0,22840.0,True,2024-01-12,Graduate
+BD00024,বিনয় মন্ডল,Chattogram,West,40676.0,23239.0,True,2024-06-04,Graduate
+BD00025,শ্রাবনী খানম,Dhaka,West,44425.0,2746.0,True,2024-06-18,Primary
+BD00026,ইকবাল মজুমদার,Dhaka,Sadar,32369.0,16606.0,False,2024-04-28,Post Graduate
+BD00027,তামিম খান,Rajshahi,Central,16729.0,21099.0,True,2024-11-19,Secondary
+BD00028,অক্ষয় মজুমদার,Chattogram,South,19725.0,20120.0,True,2024-01-28,No Education
+BD00029,প্রিয়া হোসাইন,Dhaka,East,49876.0,18878.0,True,2024-04-21,No Education
+BD00030,আরুণি প্রামানিক,Sylhet,South,44288.0,,True,2024-10-23,No Education
+BD00031,দূর্গা বিশ্বাস,Dhaka,West,12807.0,15739.0,True,2024-05-20,No Education
+BD00032,আবু আওয়াল,Sylhet,West,6592.0,9887.0,False,2024-01-26,Graduate
+BD00033,প্রিয়তি সুলতানা,Barishal,East,31396.0,23559.0,True,2024-08-14,Post Graduate
+BD00034,বিনা আক্তার,Rajshahi,East,26584.0,,True,2024-02-03,No Education
+BD00035,কবিতা চ্যাটার্জি,Chattogram,South,10128.0,21566.0,False,2024-05-18,No Education
+BD00036,আনিস হাকিম,Dhaka,South,,6499.0,False,2024-09-05,Primary
+BD00037,লতা শুক্লা,Rangpur,East,39303.0,14217.0,True,2024-05-10,No Education
+BD00038,হৈমন্তী পাল,Dhaka,South,5630.0,2531.0,False,2024-07-01,No Education
+BD00039,রুদ্র প্রামানিক,Mymensingh,West,49178.0,18241.0,True,2024-03-25,No Education
+BD00040,লতা গাঙ্গুলি,Rajshahi,East,,10668.0,True,2024-11-21,Post Graduate
+BD00041,কাবেরি বসু,Mymensingh,East,42057.0,10844.0,True,2024-08-05,No Education
+BD00042,রাশেদ মোড়ল,Chattogram,Sadar,37874.0,19980.0,True,2024-05-25,No Education
+BD00043,অর্পিতা উদ্দিন,Chattogram,West,32911.0,17631.0,True,2024-12-22,Post Graduate
+BD00044,ডলি বিশ্বাস,Chattogram,South,,7971.0,True,2024-03-06,No Education
+BD00045,আরিয়া সেন,Chattogram,Sadar,,16276.0,True,2024-02-26,Higher Secondary
+BD00046,আশীষ সরকার,Barishal,West,17446.0,18265.0,True,2024-10-26,No Education
+BD00047,আরুণি চৌধুরী,Barishal,South,6070.0,23994.0,True,2024-06-29,Higher Secondary
+BD00048,আরাধ্যা বিশ্বাস,Barishal,West,8453.0,8998.0,True,2024-08-07,Post Graduate
+BD00049,কেয়া মৃধা,Khulna,West,49963.0,4391.0,True,2024-11-23,Secondary
+BD00050,আজাদ রহমান,Mymensingh,West,5913.0,16072.0,True,2024-02-17,Primary
+BD00051,আবু হুরাইরা,Sylhet,South,29615.0,22595.0,True,2024-12-16,No Education
+BD00052,রহিম হোসাইন,Chattogram,West,18024.0,21984.0,True,2024-06-02,No Education
+BD00053,অর্না জাহান,Mymensingh,West,10610.0,5019.0,True,2024-05-09,Primary
+BD00054,অনিন্দিতা প্রামানিক,Dhaka,West,23354.0,3612.0,True,2024-02-26,Post Graduate
+BD00055,রাশেদুল তালুকদার,Sylhet,West,,10787.0,True,2024-07-23,Primary
+BD00056,মিথিলা জামান,Rajshahi,South,35298.0,17625.0,True,2024-03-15,No Education
+BD00057,অভি বন্দোপাধ্যায়,Dhaka,East,36725.0,20697.0,True,2024-06-16,Post Graduate
+BD00058,বাদল মন্ডল,Rajshahi,East,32130.0,7217.0,True,2024-07-15,Graduate
+BD00059,অজিত সরকার,Chattogram,Sadar,25104.0,5621.0,True,2024-06-23,Higher Secondary
+BD00060,বাদল সাহা,Sylhet,East,36343.0,21256.0,True,2024-10-16,No Education
+BD00061,অলোকা চৌধুরী,Rajshahi,East,17603.0,21219.0,True,2024-06-13,Primary
+BD00062,চঞ্চল বাগচী,Chattogram,Central,19334.0,2878.0,True,2024-09-23,Post Graduate
+BD00063,অভিষেক মন্ডল,Barishal,South,29282.0,13243.0,True,2024-09-08,No Education
+BD00064,সাবের বিশ্বাস,Chattogram,East,9046.0,15331.0,True,2024-05-12,Secondary
+BD00065,ইজাজ খাতুন,Dhaka,North,25761.0,3904.0,True,2024-09-14,No Education
+BD00066,মিনা মজুমদার,Mymensingh,West,17030.0,2093.0,True,2024-04-06,Secondary
+BD00067,আশ্বিনী মন্ডল,Rajshahi,West,35752.0,11080.0,True,2024-01-31,Graduate
+BD00068,রাহুল গঙ্গোপাধ্যায়,Dhaka,East,23588.0,16356.0,True,2024-08-26,Primary
+BD00069,আশুতোষ দাশগুপ্তা,Dhaka,East,37450.0,2126.0,True,2024-06-06,Higher Secondary
+BD00070,মিম রাও,Dhaka,West,36364.0,2700.0,True,2024-01-16,Primary
+BD00071,সুশান্ত মুখার্জি,Dhaka,North,,9266.0,True,2024-11-05,Primary
+BD00072,শহিদুল তালুকদার,Rangpur,East,10054.0,14598.0,True,2024-12-04,No Education
+BD00073,কাফি হক,Chattogram,West,5809.0,5523.0,True,2024-11-08,No Education
+BD00074,দূর্গা ঘোষ,Mymensingh,West,47025.0,,False,2024-07-25,Primary
+BD00075,রায়হান তালুকদার,Chattogram,South,32531.0,5562.0,True,2024-02-06,Primary
+BD00076,সজীব মজুমদার,Mymensingh,East,36863.0,6681.0,True,2024-09-19,No Education
+BD00077,অমল চন্দ্র,Barishal,East,48880.0,17785.0,True,2024-03-29,Post Graduate
+BD00078,ইশতিয়াক মোড়ল,Rajshahi,South,18509.0,20723.0,True,2024-10-25,Primary
+BD00079,আশীষ সেন,Rangpur,Sadar,23232.0,12052.0,True,2024-09-09,Secondary
+BD00080,আব্বাস মজুমদার,Rangpur,East,7028.0,21625.0,True,2024-12-01,Post Graduate
+BD00081,প্রিয়া মৃধা,Dhaka,East,22897.0,16538.0,True,2024-04-18,Higher Secondary
+BD00082,নাইম মজুমদার,Chattogram,South,13762.0,16510.0,True,2024-01-25,Post Graduate
+BD00083,ইশিতা খাতুন,Chattogram,West,33091.0,6108.0,False,2024-10-13,No Education
+BD00084,আয়ুশি তালুকদার,Dhaka,East,20582.0,9693.0,True,2024-01-10,Secondary
+BD00085,হৈমন্তী পোদ্দার,Chattogram,West,43738.0,16354.0,True,2024-02-24,Primary
+BD00086,অলোকা মজুমদার,Chattogram,North,25478.0,22002.0,True,2024-07-06,Post Graduate
+BD00087,বিরাট মজুমদার,Sylhet,West,23045.0,21824.0,True,2024-02-02,Higher Secondary
+BD00088,মিনা প্রামানিক,Rangpur,West,38782.0,11140.0,True,2024-03-22,Secondary
+BD00089,লিটন রাও,Dhaka,North,24751.0,8476.0,True,2024-03-22,Secondary
+BD00090,তামিম সিনহা,Sylhet,South,22881.0,7419.0,False,2024-11-18,No Education
+BD00091,প্রিয়ম হোসাইন,Chattogram,Central,26293.0,12238.0,True,2024-07-20,No Education
+BD00092,চয়ন দত্ত,Chattogram,West,22339.0,17025.0,True,2024-04-23,No Education
+BD00093,অদিতি ব্যানার্জি,Chattogram,West,21329.0,8923.0,True,2024-07-04,Secondary
+BD00094,রহিম ইসলাম,Chattogram,West,23296.0,16353.0,True,2024-08-12,No Education
+BD00095,আশালতা তালুকদার,Mymensingh,South,34003.0,17400.0,True,2024-05-01,Secondary
+BD00096,অন্তরা রাও,Barishal,East,10852.0,5943.0,True,2024-06-28,Post Graduate
+BD00097,কেয়া মিত্র,Dhaka,Central,7377.0,14731.0,True,2024-03-12,Post Graduate
+BD00098,আসাদ রহমান,Mymensingh,West,48899.0,11810.0,True,2024-06-28,Post Graduate
+BD00099,মাধু বাগচী,Mymensingh,West,46993.0,24344.0,True,2024-04-07,No Education
+BD00100,ঈশানি চৌধুরী,Chattogram,West,15533.0,5303.0,True,2024-10-09,Primary
+BD00101,শাহাবাজ মিঞা,Chattogram,West,49667.0,22599.0,True,2024-01-12,Primary
+BD00102,কাবেরি বোস,Mymensingh,Sadar,5571.0,,True,2024-02-08,Primary
+BD00103,রহিম বিশ্বাস,Mymensingh,West,34663.0,22687.0,True,2024-05-05,No Education
+BD00104,মিলন মন্ডল,Sylhet,South,38434.0,15574.0,False,2024-05-12,No Education
+BD00105,লতা শুক্লা,Dhaka,Sadar,26965.0,9055.0,True,2024-09-08,Primary
+BD00106,ইজাজ সরকার,Dhaka,Central,7788.0,17342.0,True,2024-05-19,Higher Secondary
+BD00107,নাইম তালুকদার,Khulna,South,34593.0,12058.0,True,2024-12-25,No Education
+BD00108,শান্ত আলি,Chattogram,Sadar,12493.0,23094.0,True,2024-09-08,No Education
+BD00109,নাদিম মৃধা,Mymensingh,West,29715.0,18372.0,True,2024-06-28,Secondary
+BD00110,আনন্দ গাঙ্গুলি,Mymensingh,West,43104.0,20245.0,True,2024-07-28,No Education
+BD00111,মিলন মজুমদার,Chattogram,Central,22928.0,10591.0,True,2024-05-02,No Education
+BD00112,এনামুল কাদের,Barishal,West,20418.0,15467.0,True,2024-05-08,Primary
+BD00113,ইউসুফ আওয়াল,Dhaka,West,37516.0,13220.0,True,2024-07-13,Higher Secondary
+BD00114,রাশেদ আলম,Sylhet,East,44748.0,14244.0,True,2024-07-22,Primary
+BD00115,হৈমন্তী কুমার,Mymensingh,North,37173.0,10490.0,True,2024-07-19,Higher Secondary
+BD00116,তামিম মৃধা,Dhaka,West,48393.0,13259.0,True,2024-04-26,No Education
+BD00117,প্রিয়া খাতুন,Dhaka,East,25917.0,15574.0,True,2024-12-18,No Education
+BD00118,তনয় ইসলাম,Dhaka,Central,19858.0,15179.0,True,2024-01-20,Post Graduate
+BD00119,ইশিতা সিং,Barishal,West,,10012.0,True,2024-07-24,Secondary
+BD00120,শাহজাহান আলম,Dhaka,South,46186.0,3838.0,False,2024-12-11,Higher Secondary
+BD00121,আনিস মজুমদার,Barishal,North,49902.0,21715.0,True,2024-07-23,Post Graduate
+BD00122,মৃত্যুঞ্জয় সিং,Dhaka,West,6879.0,19757.0,True,2024-08-25,Primary
+BD00123,আয়ুশি মজুমদার,Rangpur,South,25844.0,7667.0,True,2024-06-02,Graduate
+BD00124,শুভ কুমার,Chattogram,East,17429.0,12175.0,True,2024-09-20,Post Graduate
+BD00125,ইজাজ মোড়ল,Barishal,West,18951.0,3056.0,True,2024-04-05,Post Graduate
+BD00126,প্রিয়তি মৃধা,Sylhet,North,31594.0,24954.0,True,2024-02-06,No Education
+BD00127,সাবের খান,Dhaka,Central,,21044.0,True,2024-06-17,Higher Secondary
+BD00128,ডলি দেব,Mymensingh,Central,45090.0,15479.0,True,2024-06-15,Primary
+BD00129,মিলন দাশগুপ্তা,Barishal,North,37512.0,15225.0,True,2024-08-05,Primary
+BD00130,শাওন সিনহা,Barishal,East,27125.0,10643.0,True,2024-08-29,Primary
+BD00131,মৃনাল তালুকদার,Chattogram,East,6429.0,8534.0,True,2024-06-18,No Education
+BD00132,আতাহার তালুকদার,Rajshahi,South,32978.0,,False,2024-02-25,Primary
+BD00133,বাকের বিশ্বাস,Dhaka,West,7193.0,7707.0,True,2024-12-20,Graduate
+BD00134,নাদিম বেগম,Rajshahi,East,14720.0,3785.0,True,2024-06-21,Secondary
+BD00135,তামিম মন্ডল,Rangpur,Sadar,42058.0,11424.0,True,2024-08-09,Secondary
+BD00136,প্রান্ত তালুকদার,Rajshahi,East,30325.0,6832.0,True,2024-01-12,No Education
+BD00137,বিনা মজুমদার,Dhaka,East,12457.0,15361.0,True,2024-07-10,No Education
+BD00138,ইজাজ মজুমদার,Dhaka,East,17025.0,5182.0,True,2024-06-01,Primary
+BD00139,আলিয়া রহমান,Dhaka,East,12904.0,20774.0,False,2024-07-24,Post Graduate
+BD00140,মুনতাকিম প্রামানিক,Mymensingh,East,29809.0,10248.0,True,2024-06-27,No Education
+BD00141,অজিত ঘোষ,Chattogram,West,31060.0,13378.0,True,2024-10-08,Primary
+BD00142,মৃনাল ঘোষ,Mymensingh,East,37584.0,9073.0,True,2024-06-18,Primary
+BD00143,খুশি আলম,Dhaka,South,33042.0,21968.0,True,2024-05-25,No Education
+BD00144,ঈশানি বিশ্বাস,Dhaka,West,46061.0,23622.0,True,2024-08-25,Primary
+BD00145,আশ্বিনী শুক্লা,Chattogram,East,9155.0,10445.0,True,2024-11-10,No Education
+BD00146,কাফি সিনহা,Dhaka,West,31695.0,21127.0,True,2024-12-10,No Education
+BD00147,অশোক রায়,Dhaka,West,27989.0,9097.0,False,2024-06-14,No Education
+BD00148,আরিয়া মন্ডল,Mymensingh,East,15032.0,14773.0,True,2024-04-19,Graduate
+BD00149,অঞ্জনা প্রামানিক,Mymensingh,West,20137.0,22433.0,True,2024-11-30,Higher Secondary
+BD00150,অর্পিতা মিঞা,Dhaka,East,39380.0,21090.0,False,2024-03-14,Higher Secondary

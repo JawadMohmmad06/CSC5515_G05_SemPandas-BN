@@ -1,0 +1,17 @@
+{
+ "member": "phi4mini",
+ "model": "microsoft/Phi-4-mini-instruct",
+ "rev": "cfbefacb99257ffa30c83adab238a50856ac3083",
+ "lora": false,
+ "fewshot": true,
+ "about": "Phi-4-mini-instruct 3.8B, 3-shot (MIT)",
+ "samples": 6,
+ "splits": {
+  "dev": 287,
+  "test_unseen": 248,
+  "test_seen": 81,
+  "human": 307
+ },
+ "minutes": 8.2,
+ "finished_utc": "2026-12-15T09:41:33+00:00"
+}

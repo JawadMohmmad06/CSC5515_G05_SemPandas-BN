@@ -1,0 +1,146 @@
+loan_id,borrower_name,jela,loan_amount_bdt,disbursement_date,loan_purpose,interest_rate,is_active
+MF00001,আবির ঘোষ,Chittagong,42764.82,2023-10-06,Weaving,0.11,False
+MF00002,অজিত চৌধুরী,Chittagong,27148.92,2024-01-24,Fishing,0.11,True
+MF00003,রাজু সিনহা,Khulna,6373.81,2023-11-30,Fishing,0.1,True
+MF00004,কবিতা বিশ্বাস,Mymensingh,47722.19,2024-03-17,Transport,0.12,False
+MF00005,অভি দেব,Dhaka,42600.49,2024-11-16,Livestock,0.07,True
+MF00006,অঞ্জনা প্রামানিক,Dhaka,17544.87,2024-04-24,Transport,0.12,True
+MF00007,বাসির আলম,Rajshahi,30663.53,2024-01-03,Transport,0.09,True
+MF00008,রাজু মিঞা,,23815.54,2024-05-17,Fishing,0.06,False
+MF00009,আব্বাস প্রামানিক,Dhaka,8614.11,2024-04-22,Livestock,0.08,True
+MF00010,কাজল ঠাকুর,Dhaka,17482.65,2024-10-24,Transport,0.14,True
+MF00011,ইকবাল জাহান,Rajshahi,26566.7,2023-11-22,Agriculture,0.09,False
+MF00012,আয়ুশি প্রামানিক,Barisal,7571.97,2023-11-30,Weaving,0.14,True
+MF00013,মুনতাসির আলম,Dhaka,12530.96,2024-05-09,Retail Trade,0.15,True
+MF00014,চঞ্চল তালুকদার,Dhaka,11554.29,2024-05-25,Weaving,0.11,True
+MF00015,অর্ণব মন্ডল,Dhaka,30377.8,2024-01-27,,0.11,True
+MF00016,রাশেদ হুরাইরা,Rajshahi,17428.87,2024-05-10,Weaving,0.1,False
+MF00017,অভি আলম,Rajshahi,30049.97,2024-07-01,Livestock,0.13,True
+MF00018,প্রত্যয় দেব,Rajshahi,43762.21,2024-05-20,Transport,0.08,False
+MF00019,রাজু আলি,Chittagong,40045.84,2024-07-05,Livestock,0.06,True
+MF00020,বিনয় রায়,Khulna,13750.07,2023-05-04,Agriculture,0.07,False
+MF00021,শান্ত উদ্দিন,Rajshahi,11184.31,2023-05-30,Transport,0.11,True
+MF00022,শাওন চৌধুরী,Rangpur,47877.88,2024-08-23,Livestock,0.1,True
+MF00023,দূর্গা রায়,Mymensingh,17220.44,2024-01-05,Livestock,0.13,True
+MF00024,মুনতাকিম ইসলাম,Chittagong,13708.87,2024-05-03,Livestock,0.08,True
+MF00025,কেয়া আবদুল্লাহ,Chittagong,30826.5,2024-07-21,Transport,0.14,False
+MF00026,শ্রাবন্তী প্রামানিক,Barisal,8854.62,2024-06-08,Agriculture,0.12,True
+MF00027,ইশতিয়াক মজুমদার,Barisal,49543.83,2023-11-17,Agriculture,0.05,True
+MF00028,লিটন মোড়ল,Chittagong,35371.69,2023-02-20,Retail Trade,0.12,True
+MF00029,আরিয়া গঙ্গোপাধ্যায়,Chittagong,8740.93,2023-06-30,Retail Trade,0.13,True
+MF00030,কেয়া খান,Khulna,17624.21,2023-09-14,Agriculture,0.08,True
+MF00031,মৃনাল মোড়ল,Chittagong,40601.22,2024-06-12,Livestock,0.11,True
+MF00032,অন্তরা দাস,Mymensingh,5992.22,2024-09-19,Transport,0.05,False
+MF00033,বাকের হক,Chittagong,32588.52,2023-01-09,Agriculture,0.08,True
+MF00034,সুরভি আরা,Chittagong,27722.77,2023-08-21,Agriculture,0.14,False
+MF00035,আনন্দ ইসলাম,Barisal,29580.97,2024-07-24,Agriculture,0.08,False
+MF00036,একরামুল প্রামানিক,Barisal,24846.69,2023-08-19,Retail Trade,0.1,True
+MF00037,আলিয়া বেগম,Khulna,47885.15,2024-04-25,Livestock,0.13,True
+MF00038,এনামুল বিশ্বাস,Chittagong,48612.99,2024-11-28,Transport,0.06,True
+MF00039,অভিষেক জামান,Rajshahi,46704.63,2023-09-25,Agriculture,0.11,True
+MF00040,আবু উদ্দিন,Khulna,16533.79,2024-02-07,Tailoring,0.06,False
+MF00041,অঞ্জনা রায়,Dhaka,10669.5,2024-02-13,Agriculture,0.14,False
+MF00042,মুনতাকিম হাকিম,Rangpur,48667.26,2024-06-26,Weaving,0.12,False
+MF00043,আব্বাস বিশ্বাস,Chittagong,39482.83,2023-11-23,Weaving,0.11,True
+MF00044,তুষার কান্ত,Chittagong,47462.72,2023-08-22,Transport,0.1,True
+MF00045,আসাদ আক্তার,Rajshahi,21068.37,2024-05-22,Weaving,0.12,True
+MF00046,প্রদ্যুম্ন মৃধা,Rajshahi,9395.3,2023-10-28,Livestock,0.11,False
+MF00047,আদি সেন,Mymensingh,16186.93,2023-05-03,Transport,0.1,False
+MF00048,অমল মুখার্জি,Dhaka,30276.86,2023-11-20,Livestock,0.11,False
+MF00049,রাসেল আলি,Chittagong,22819.78,2024-05-20,Agriculture,0.09,True
+MF00050,প্রিয়তি মজুমদার,Rajshahi,29031.77,2023-05-19,Livestock,0.07,True
+MF00051,অহনা সুলতানা,Barisal,10661.46,2023-01-13,Transport,0.1,True
+MF00052,আব্বাস বিশ্বাস,Chittagong,40474.85,2024-09-09,Agriculture,0.13,True
+MF00053,মুনতাসির মোড়ল,Chittagong,41414.87,2024-02-18,Livestock,0.12,True
+MF00054,রহিম প্রামানিক,Khulna,33819.12,2023-02-11,Retail Trade,0.08,False
+MF00055,নন্দিতা মজুমদার,Khulna,46887.98,2023-01-18,Livestock,0.08,True
+MF00056,একরামুল হুরাইরা,Chittagong,41655.27,2023-08-24,Agriculture,0.09,False
+MF00057,আসাদ বিশ্বাস,Barisal,24996.11,2024-12-01,Transport,0.08,True
+MF00058,মিলা গঙ্গোপাধ্যায়,Rajshahi,43384.87,2024-12-04,Transport,0.06,False
+MF00059,ইকবাল সরকার,Mymensingh,15083.16,2023-12-30,Retail Trade,0.11,False
+MF00060,বাকের খান,Khulna,19967.56,2023-03-27,Retail Trade,0.06,True
+MF00061,বিপাশা মজুমদার,Chittagong,19298.01,2023-08-11,Livestock,0.08,True
+MF00062,অর্পিতা মিঞা,Sylhet,44011.37,2023-03-23,Livestock,0.08,True
+MF00063,কাজল আলি,Chittagong,23086.67,2023-07-30,Transport,0.15,True
+MF00064,অজিত প্রামানিক,Chittagong,36440.27,2023-04-18,Agriculture,0.06,True
+MF00065,বাকের মোড়ল,,43218.38,2024-06-20,Transport,0.09,True
+MF00066,কবিতা প্রধান,Dhaka,21638.26,2024-03-29,,0.07,False
+MF00067,জগদীশ সরকার,Barisal,25149.25,2024-10-23,Agriculture,0.09,True
+MF00068,জয়দীপ মজুমদার,Dhaka,48094.94,2024-11-14,Transport,0.09,False
+MF00069,অভি চন্দ্র,Khulna,38923.09,2023-09-02,,0.09,True
+MF00070,শাহাবাজ তালুকদার,Dhaka,28787.99,2024-04-22,Livestock,0.08,True
+MF00071,রুদ্র হাকিম,Mymensingh,40786.29,2024-07-07,Transport,0.05,True
+MF00072,অর্ক গাঙ্গুলি,Khulna,7493.26,2023-08-23,Livestock,0.09,True
+MF00073,শাহাবাজ আলি,Mymensingh,26441.58,2024-06-10,Retail Trade,0.07,False
+MF00074,আরিয়ান মুখার্জি,Chittagong,9933.82,2023-10-25,Livestock,0.06,True
+MF00075,আরিয়া রায়,Khulna,38426.85,2023-01-12,Transport,0.12,True
+MF00076,আমায়া চ্যাটার্জি,Rajshahi,18553.73,2023-12-03,Agriculture,0.13,True
+MF00077,এনামুল চৌধুরী,Mymensingh,29811.65,2024-03-19,Weaving,0.06,True
+MF00078,মিলন আচার্য্য,Dhaka,31558.75,2023-09-20,Livestock,0.11,False
+MF00079,শাওন আক্তার,Chittagong,15878.99,2023-04-29,Weaving,0.11,True
+MF00080,শুভশ্রী দে,Barisal,45129.63,2024-01-09,Transport,0.07,True
+MF00081,জয়ন্ত প্রধান,,43566.59,2023-05-16,Agriculture,0.14,False
+MF00082,প্রদ্যুম্ন বিশ্বাস,Dhaka,8518.82,2024-06-29,Weaving,0.12,True
+MF00083,শুভ উদ্দিন,Chittagong,11285.98,2023-06-03,Weaving,0.12,True
+MF00084,আরাধ্যা বর্মন,Chittagong,20312.37,2023-04-21,Livestock,0.1,False
+MF00085,বিনয় সরকার,Dhaka,36636.44,2023-06-27,Fishing,0.11,True
+MF00086,তনয় জামান,Chittagong,21714.15,2024-03-21,Retail Trade,0.07,False
+MF00087,কেয়া জাহান,Chittagong,29402.96,2023-06-28,Fishing,0.09,True
+MF00088,রাজ আওয়াল,Chittagong,40754.97,2024-11-20,Livestock,0.11,True
+MF00089,বিপাশা শুক্লা,Chittagong,47491.06,2024-01-19,Transport,0.13,True
+MF00090,মিলা গঙ্গোপাধ্যায়,Chittagong,22843.88,2024-05-29,Livestock,0.09,True
+MF00091,শাহাবাজ জামান,Mymensingh,44704.31,2024-06-17,Livestock,0.15,False
+MF00092,আশা মোড়ল,Khulna,23551.72,2024-03-19,Livestock,0.11,False
+MF00093,শাহাবাজ রহমান,Mymensingh,29660.58,2023-02-28,Livestock,0.13,False
+MF00094,ঈশানি দাশগুপ্তা,Mymensingh,11818.1,2024-10-21,Livestock,0.06,False
+MF00095,আলিয়া আবদুল্লাহ,Rajshahi,35119.94,2024-05-13,Transport,0.05,False
+MF00096,রুদ্র মোড়ল,Khulna,30680.16,2024-06-04,,0.13,True
+MF00097,প্রান্ত রহমান,Chittagong,38259.68,2023-07-06,Retail Trade,0.05,True
+MF00098,সৌমিক বিশ্বাস,Chittagong,38481.16,2024-01-09,Transport,0.08,False
+MF00099,ইশতিয়াক তালুকদার,Rajshahi,23218.82,2023-07-02,Livestock,0.07,False
+MF00100,আকাশ শুক্লা,Chittagong,40997.07,2024-03-15,Retail Trade,0.14,True
+MF00101,প্রশান্ত মন্ডল,Chittagong,38832.83,2023-03-10,Livestock,0.12,True
+MF00102,মিলন বাগচী,Mymensingh,35974.74,2024-01-02,Livestock,0.11,True
+MF00103,রাশেদুল মোড়ল,Chittagong,36064.34,2023-10-04,Livestock,0.11,True
+MF00104,অভিষেক চৌধুরী,Rajshahi,13170.54,2023-06-25,Livestock,0.06,True
+MF00105,শেখর মৃধা,Khulna,15210.61,2024-12-19,Livestock,0.11,True
+MF00106,ইজাজ প্রামানিক,Chittagong,47500.94,2024-01-07,Agriculture,0.15,False
+MF00107,তামিম আবদুল্লাহ,Chittagong,38226.41,2024-11-16,Fishing,0.06,True
+MF00108,আমায়া বর্মন,Rajshahi,46329.72,2023-11-02,Fishing,0.09,False
+MF00109,করিম হোসাইন,Chittagong,19319.18,2024-03-27,Agriculture,0.05,False
+MF00110,বাকের আক্তার,Chittagong,5064.27,2024-09-16,Retail Trade,0.06,True
+MF00111,একরামুল কাদের,Rajshahi,20974.01,2024-06-22,Transport,0.14,True
+MF00112,জয়ন্ত দে,Mymensingh,48191.8,2023-12-20,Transport,0.11,True
+MF00113,আবু সিনহা,Khulna,39569.57,2023-12-26,Agriculture,0.13,True
+MF00114,জয়ন্ত মিশ্র,Rajshahi,48904.59,2024-09-30,,0.06,True
+MF00115,বিদ্যা রায়,,26201.79,2023-08-02,Retail Trade,0.07,True
+MF00116,আনন্দ রহমান,Chittagong,41197.67,2024-08-16,Weaving,0.14,False
+MF00117,আনিস চৌধুরী,Dhaka,48578.45,2024-03-29,Livestock,0.09,True
+MF00118,মাধু তালুকদার,Sylhet,14346.55,2024-11-02,Weaving,0.07,False
+MF00119,রায়হান মিঞা,Rajshahi,14969.66,2024-06-13,Retail Trade,0.13,False
+MF00120,মোস্তাফিজ মোড়ল,Chittagong,25230.94,2023-12-23,Retail Trade,0.07,False
+MF00121,মুশফিক আলি,Barisal,35001.27,2023-01-22,Livestock,0.13,False
+MF00122,জয়ন্ত সরকার,Rajshahi,40245.51,2023-01-19,Retail Trade,0.05,True
+MF00123,প্রিয়ম তালুকদার,Chittagong,7104.92,2024-12-03,Weaving,0.07,True
+MF00124,সাব্বির জামান,Khulna,21956.81,2023-01-12,Livestock,0.09,False
+MF00125,ঈশানি বোস,,17667.34,2024-10-11,Livestock,0.07,True
+MF00126,প্রত্যয় হক,Khulna,32545.51,2024-12-21,Livestock,0.11,True
+MF00127,সজীব হাকিম,Mymensingh,47826.87,2024-08-07,Weaving,0.15,True
+MF00128,প্রান্ত সাহা,Chittagong,47440.0,2024-02-27,Agriculture,0.07,True
+MF00129,বিরাট কান্ত,Chittagong,47671.32,2024-04-28,Agriculture,0.13,True
+MF00130,প্রিয়ম মিঞা,Rajshahi,43832.35,2024-04-25,Weaving,0.06,True
+MF00131,জগদীশ রায়,Rangpur,32548.89,2024-10-12,Transport,0.07,True
+MF00132,আতাহার হক,Chittagong,36634.51,2023-03-22,Agriculture,0.06,False
+MF00133,আদি প্রামানিক,Chittagong,5257.44,2023-03-18,Weaving,0.09,False
+MF00134,অমল মজুমদার,Mymensingh,34913.39,2023-09-10,Transport,0.06,True
+MF00135,আসাদ আলি,Barisal,47117.94,2024-03-19,,0.15,True
+MF00136,প্রদীপ প্রামানিক,Khulna,47492.19,2024-04-08,Livestock,0.09,False
+MF00137,জয়দীপ সরকার,Rajshahi,38654.84,2024-12-19,Weaving,0.06,True
+MF00138,জয়ন্ত বন্দোপাধ্যায়,Chittagong,32461.99,2024-06-27,Fishing,0.07,True
+MF00139,শাওন বর্মন,Rajshahi,25541.31,2024-05-19,Agriculture,0.08,True
+MF00140,কুনাল গাঙ্গুলি,Rajshahi,22077.48,2024-02-07,Transport,0.1,True
+MF00141,মাধুরী সরকার,Rajshahi,11422.92,2024-07-14,Agriculture,0.11,True
+MF00142,ঈশানি কান্ত,Dhaka,7463.63,2023-10-03,Transport,0.1,False
+MF00143,অশোক মজুমদার,Sylhet,20371.99,2024-11-20,Agriculture,0.11,True
+MF00144,অনিন্দিতা বোস,Mymensingh,25941.9,2024-12-06,Agriculture,0.11,False
+MF00145,বাসির তাবাসসুম,Dhaka,15667.46,2024-04-03,Retail Trade,0.11,True

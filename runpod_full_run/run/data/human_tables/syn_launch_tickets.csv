@@ -1,0 +1,231 @@
+journey_date,launch,route,class,ticket_sonkhya,dam_per_ticket,online_booking
+2025-03-16,MV Adventure-9,Dhaka-Chandpur,VIP,28,4216,False
+2025-04-05,MV Adventure-9,Dhaka-Chandpur,Double cabin,91,5876,True
+2025-04-03,MV Sundarban-10,,Deck,103,1193,False
+2025-03-24,MV Adventure-9,Dhaka-Chandpur,VIP,60,6030,False
+2025-03-15,MV Kirtonkhola-2,Dhaka-Patuakhali,Deck,104,1064,False
+2025-03-28,MV Sundarban-10,Dhaka-Chandpur,Double cabin,113,7062,False
+2025-04-09,MV Sundarban-10,Dhaka-Barishal,Deck,115,4394,False
+2025-04-03,MV Adventure-9,Dhaka-Bhola,VIP,37,721,False
+2025-04-12,MV Adventure-9,Dhaka-Patuakhali,VIP,88,1371,False
+2025-03-21,MV Adventure-9,Dhaka-Chandpur,Deck,119,2119,False
+2025-03-18,MV Adventure-9,Dhaka-Bhola,VIP,41,5584,True
+2025-04-12,MV Kirtonkhola-2,Dhaka-Chandpur,Double cabin,57,4288,True
+2025-03-23,MV Sundarban-10,Dhaka-Barishal,Deck,6,2338,True
+2025-03-24,MV Adventure-9,Dhaka-Patuakhali,Deck,102,493,False
+2025-04-09,MV Kirtonkhola-2,Dhaka-Bhola,Double cabin,61,6700,False
+2025-03-26,MV Adventure-9,Dhaka-Bhola,VIP,1,1475,False
+2025-04-15,MV Kirtonkhola-2,Dhaka-Bhola,Deck,113,6101,False
+2025-04-05,MV Parabat-12,Dhaka-Patuakhali,Single cabin,69,5838,True
+2025-03-21,MV Sundarban-10,Dhaka-Barishal,Double cabin,35,3777,False
+2025-03-20,MV Adventure-9,Dhaka-Chandpur,Deck,97,2176,True
+2025-04-13,MV Adventure-9,Dhaka-Patuakhali,Deck,70,5541,False
+2025-04-13,MV Sundarban-10,Dhaka-Patuakhali,VIP,80,6335,False
+2025-03-29,MV Parabat-12,Dhaka-Patuakhali,Single cabin,84,4503,False
+2025-04-12,MV Kirtonkhola-2,Dhaka-Chandpur,Double cabin,118,6698,False
+2025-03-23,MV Sundarban-10,Dhaka-Chandpur,VIP,34,1943,False
+2025-03-16,MV Parabat-12,Dhaka-Chandpur,VIP,92,4076,True
+2025-03-29,MV Adventure-9,Dhaka-Patuakhali,Deck,10,7748,False
+2025-03-20,MV Sundarban-10,Dhaka-Chandpur,Double cabin,52,5098,False
+2025-04-05,MV Sundarban-10,Dhaka-Bhola,VIP,58,3523,False
+2025-03-18,MV Adventure-9,Dhaka-Patuakhali,Deck,101,4486,False
+2025-04-15,MV Adventure-9,Dhaka-Barishal,Double cabin,72,2155,True
+2025-03-29,MV Sundarban-10,Dhaka-Bhola,Double cabin,109,5668,True
+2025-03-25,MV Adventure-9,Dhaka-Patuakhali,VIP,60,4468,False
+2025-04-04,MV Adventure-9,Dhaka-Patuakhali,Deck,8,4815,False
+2025-03-23,MV Adventure-9,Dhaka-Barishal,Double cabin,60,4658,True
+2025-04-14,MV Parabat-12,Dhaka-Chandpur,Double cabin,41,5789,False
+2025-04-10,MV Kirtonkhola-2,Dhaka-Bhola,Deck,93,1911,True
+2025-04-11,MV Adventure-9,Dhaka-Bhola,VIP,48,323,False
+2025-03-28,MV Sundarban-10,Dhaka-Bhola,Double cabin,108,6157,False
+2025-03-27,MV Adventure-9,Dhaka-Barishal,VIP,4,2605,True
+2025-03-31,MV Parabat-12,Dhaka-Bhola,VIP,56,4848,False
+2025-03-31,MV Parabat-12,Dhaka-Patuakhali,VIP,62,873,False
+2025-03-21,MV Sundarban-10,Dhaka-Patuakhali,Single cabin,51,6341,True
+2025-03-23,MV Adventure-9,Dhaka-Chandpur,Deck,1,1455,False
+2025-03-19,MV Sundarban-10,Dhaka-Chandpur,Deck,119,5224,False
+2025-04-02,,Dhaka-Bhola,Deck,76,4160,False
+2025-03-19,MV Sundarban-10,Dhaka-Bhola,Double cabin,108,4373,True
+2025-03-24,MV Adventure-9,Dhaka-Bhola,VIP,78,5580,False
+2025-04-08,MV Adventure-9,,Deck,55,4396,True
+2025-04-10,MV Kirtonkhola-2,Dhaka-Chandpur,Deck,109,3564,False
+2025-04-12,MV Kirtonkhola-2,,Deck,112,4820,True
+2025-04-10,MV Parabat-12,Dhaka-Bhola,Double cabin,20,5115,True
+2025-03-18,MV Adventure-9,Dhaka-Bhola,Double cabin,74,5290,False
+2025-04-08,MV Sundarban-10,Dhaka-Bhola,VIP,68,3277,False
+2025-03-31,MV Kirtonkhola-2,Dhaka-Chandpur,Deck,60,6726,True
+2025-03-18,MV Adventure-9,Dhaka-Chandpur,VIP,110,1748,False
+2025-03-22,MV Adventure-9,Dhaka-Chandpur,VIP,14,3455,True
+2025-03-25,MV Adventure-9,Dhaka-Bhola,VIP,117,3880,True
+2025-03-20,MV Parabat-12,Dhaka-Barishal,VIP,50,5272,False
+2025-04-10,MV Adventure-9,Dhaka-Bhola,Double cabin,120,317,False
+2025-04-11,MV Kirtonkhola-2,Dhaka-Barishal,VIP,50,3662,True
+2025-04-01,MV Sundarban-10,Dhaka-Chandpur,Single cabin,109,3617,True
+2025-04-12,MV Adventure-9,Dhaka-Patuakhali,Single cabin,108,7165,False
+2025-04-11,MV Adventure-9,Dhaka-Bhola,Double cabin,67,5421,True
+2025-04-08,MV Parabat-12,Dhaka-Barishal,VIP,34,571,False
+2025-03-16,MV Adventure-9,Dhaka-Barishal,Double cabin,103,7006,True
+2025-03-21,MV Sundarban-10,Dhaka-Patuakhali,VIP,26,4266,False
+2025-03-25,MV Sundarban-10,Dhaka-Barishal,VIP,110,2586,True
+2025-03-29,MV Sundarban-10,Dhaka-Barishal,VIP,1,5855,True
+2025-04-03,MV Sundarban-10,,Single cabin,34,2759,True
+2025-03-31,MV Kirtonkhola-2,Dhaka-Bhola,Single cabin,26,3814,False
+2025-04-10,MV Adventure-9,Dhaka-Patuakhali,Deck,14,1807,True
+2025-04-05,,Dhaka-Chandpur,Deck,46,5586,True
+2025-03-15,MV Sundarban-10,Dhaka-Chandpur,Double cabin,9,1519,True
+2025-03-23,MV Kirtonkhola-2,Dhaka-Chandpur,Deck,7,3409,False
+2025-03-25,MV Kirtonkhola-2,Dhaka-Bhola,VIP,96,6901,True
+2025-03-21,MV Sundarban-10,Dhaka-Chandpur,VIP,11,3401,True
+2025-03-18,MV Adventure-9,Dhaka-Chandpur,VIP,3,4098,False
+2025-03-28,MV Sundarban-10,Dhaka-Chandpur,VIP,97,6246,True
+2025-04-12,MV Adventure-9,Dhaka-Patuakhali,Single cabin,72,3982,False
+2025-04-12,MV Sundarban-10,Dhaka-Chandpur,VIP,36,6924,False
+2025-03-16,MV Adventure-9,Dhaka-Chandpur,Double cabin,65,4326,False
+2025-04-15,MV Parabat-12,Dhaka-Chandpur,VIP,53,2258,False
+2025-04-02,MV Adventure-9,Dhaka-Chandpur,VIP,60,857,True
+2025-03-16,MV Sundarban-10,Dhaka-Bhola,VIP,112,661,False
+2025-03-22,MV Kirtonkhola-2,Dhaka-Chandpur,Double cabin,49,1920,False
+2025-03-25,MV Parabat-12,Dhaka-Barishal,Single cabin,104,7051,True
+2025-03-27,MV Parabat-12,Dhaka-Chandpur,Double cabin,50,4725,True
+2025-03-30,MV Parabat-12,Dhaka-Patuakhali,Deck,3,1100,False
+2025-03-15,MV Sundarban-10,Dhaka-Patuakhali,VIP,60,3660,False
+2025-04-06,MV Kirtonkhola-2,Dhaka-Chandpur,Deck,87,1556,False
+2025-03-19,MV Kirtonkhola-2,Dhaka-Patuakhali,Single cabin,61,4792,False
+2025-04-15,MV Parabat-12,Dhaka-Chandpur,VIP,90,4007,False
+2025-04-01,MV Kirtonkhola-2,Dhaka-Chandpur,Deck,59,6645,False
+2025-03-18,MV Adventure-9,Dhaka-Chandpur,Single cabin,49,7146,False
+2025-04-01,MV Sundarban-10,Dhaka-Barishal,Deck,26,2972,True
+2025-04-04,MV Parabat-12,Dhaka-Barishal,Double cabin,113,721,True
+2025-03-18,MV Parabat-12,Dhaka-Bhola,Double cabin,94,7963,False
+2025-04-15,MV Adventure-9,Dhaka-Barishal,VIP,13,2173,True
+2025-03-31,MV Adventure-9,Dhaka-Patuakhali,Deck,113,1281,False
+2025-03-28,MV Adventure-9,Dhaka-Bhola,VIP,45,3852,False
+2025-04-02,MV Kirtonkhola-2,Dhaka-Barishal,VIP,70,741,False
+2025-03-15,MV Sundarban-10,Dhaka-Chandpur,Deck,71,3659,False
+2025-03-29,,Dhaka-Chandpur,Deck,2,6733,False
+2025-03-22,MV Kirtonkhola-2,Dhaka-Patuakhali,VIP,84,6258,False
+2025-04-12,MV Adventure-9,Dhaka-Chandpur,Double cabin,109,2794,False
+2025-03-24,MV Adventure-9,Dhaka-Barishal,Deck,93,659,False
+2025-03-27,MV Parabat-12,Dhaka-Chandpur,Double cabin,88,6711,False
+2025-04-11,MV Kirtonkhola-2,Dhaka-Barishal,Deck,36,6331,False
+2025-03-16,MV Adventure-9,Dhaka-Barishal,VIP,44,3250,True
+2025-03-24,MV Parabat-12,Dhaka-Patuakhali,Double cabin,98,2119,True
+2025-03-31,MV Adventure-9,Dhaka-Bhola,Deck,19,966,False
+2025-04-06,MV Parabat-12,Dhaka-Chandpur,VIP,96,6360,True
+2025-03-19,MV Adventure-9,Dhaka-Chandpur,VIP,30,3358,False
+2025-04-06,MV Kirtonkhola-2,Dhaka-Chandpur,Single cabin,98,7882,False
+2025-04-01,MV Sundarban-10,Dhaka-Patuakhali,VIP,57,3361,False
+2025-03-20,MV Adventure-9,Dhaka-Patuakhali,Double cabin,93,735,True
+2025-03-30,MV Adventure-9,Dhaka-Bhola,Deck,5,2963,False
+2025-04-13,MV Kirtonkhola-2,Dhaka-Chandpur,Deck,8,7626,False
+2025-03-21,MV Kirtonkhola-2,Dhaka-Bhola,Deck,111,3919,True
+2025-04-11,MV Sundarban-10,Dhaka-Barishal,Deck,61,3172,False
+2025-04-14,MV Adventure-9,Dhaka-Bhola,VIP,29,2770,True
+2025-04-07,MV Adventure-9,Dhaka-Patuakhali,Double cabin,110,4459,False
+2025-03-15,MV Adventure-9,Dhaka-Bhola,VIP,61,7282,True
+2025-04-01,MV Adventure-9,Dhaka-Chandpur,Double cabin,120,7246,False
+2025-03-20,MV Adventure-9,Dhaka-Patuakhali,Single cabin,84,6195,False
+2025-04-02,MV Adventure-9,Dhaka-Barishal,VIP,65,4967,True
+2025-03-26,MV Sundarban-10,Dhaka-Barishal,VIP,61,5752,False
+2025-04-10,MV Sundarban-10,Dhaka-Patuakhali,VIP,91,7556,False
+2025-04-09,MV Sundarban-10,Dhaka-Chandpur,Deck,13,5539,False
+2025-04-14,MV Adventure-9,Dhaka-Chandpur,VIP,42,976,True
+2025-04-12,MV Parabat-12,Dhaka-Patuakhali,Deck,44,3395,False
+2025-03-18,MV Kirtonkhola-2,Dhaka-Bhola,Double cabin,79,4374,False
+2025-04-07,MV Adventure-9,Dhaka-Patuakhali,VIP,109,6182,True
+2025-04-12,MV Adventure-9,Dhaka-Patuakhali,Single cabin,55,2999,False
+2025-03-21,MV Parabat-12,Dhaka-Chandpur,VIP,78,1203,False
+2025-03-25,MV Adventure-9,Dhaka-Bhola,VIP,38,2186,False
+2025-03-16,MV Adventure-9,Dhaka-Chandpur,Double cabin,50,6985,False
+2025-04-11,MV Adventure-9,Dhaka-Chandpur,VIP,21,593,False
+2025-04-14,MV Adventure-9,Dhaka-Bhola,VIP,100,2706,False
+2025-03-30,MV Adventure-9,Dhaka-Patuakhali,VIP,106,3410,False
+2025-04-10,MV Kirtonkhola-2,Dhaka-Chandpur,VIP,39,3015,False
+2025-04-14,MV Adventure-9,Dhaka-Barishal,VIP,100,3833,False
+2025-03-30,MV Parabat-12,Dhaka-Bhola,Deck,43,6782,True
+2025-04-07,MV Parabat-12,Dhaka-Chandpur,VIP,119,7641,True
+2025-04-09,MV Sundarban-10,Dhaka-Bhola,Deck,11,894,False
+2025-03-17,MV Adventure-9,Dhaka-Patuakhali,VIP,119,5272,False
+2025-03-21,MV Adventure-9,Dhaka-Bhola,VIP,79,7846,True
+2025-04-03,MV Kirtonkhola-2,Dhaka-Chandpur,Deck,112,4564,True
+2025-03-31,MV Sundarban-10,Dhaka-Chandpur,Double cabin,54,2619,False
+2025-03-27,MV Kirtonkhola-2,Dhaka-Chandpur,VIP,23,2304,False
+2025-04-06,MV Kirtonkhola-2,Dhaka-Barishal,VIP,56,6168,False
+2025-04-11,MV Adventure-9,Dhaka-Bhola,Deck,115,5370,True
+2025-04-05,MV Parabat-12,Dhaka-Chandpur,Single cabin,104,3249,False
+2025-03-29,MV Sundarban-10,Dhaka-Bhola,Double cabin,56,1889,True
+2025-04-05,MV Parabat-12,Dhaka-Patuakhali,VIP,65,5296,False
+2025-03-20,MV Adventure-9,Dhaka-Barishal,Double cabin,52,3243,False
+2025-03-21,MV Adventure-9,Dhaka-Chandpur,VIP,93,404,False
+2025-04-15,MV Kirtonkhola-2,,Deck,83,6727,False
+2025-03-22,MV Sundarban-10,Dhaka-Patuakhali,Deck,97,1076,True
+2025-03-19,MV Adventure-9,Dhaka-Patuakhali,VIP,74,3954,False
+2025-03-20,MV Kirtonkhola-2,Dhaka-Chandpur,VIP,64,5404,True
+2025-04-07,MV Adventure-9,Dhaka-Patuakhali,VIP,50,6100,True
+2025-03-20,MV Parabat-12,Dhaka-Patuakhali,VIP,118,1733,False
+2025-03-22,MV Sundarban-10,Dhaka-Chandpur,Double cabin,15,6724,False
+2025-04-01,MV Adventure-9,Dhaka-Chandpur,Double cabin,53,6627,False
+2025-04-04,MV Kirtonkhola-2,Dhaka-Bhola,Double cabin,79,791,False
+2025-03-26,MV Adventure-9,Dhaka-Barishal,Deck,76,5425,True
+2025-04-11,MV Adventure-9,Dhaka-Chandpur,Double cabin,120,4870,True
+2025-04-13,MV Kirtonkhola-2,Dhaka-Chandpur,Double cabin,29,6581,False
+2025-03-17,MV Sundarban-10,Dhaka-Chandpur,VIP,5,2463,False
+2025-03-16,MV Kirtonkhola-2,Dhaka-Bhola,VIP,117,7217,True
+2025-04-01,MV Parabat-12,Dhaka-Bhola,Double cabin,37,6116,False
+2025-03-30,MV Adventure-9,Dhaka-Bhola,Deck,71,7476,False
+2025-04-04,MV Kirtonkhola-2,Dhaka-Chandpur,Deck,22,4847,False
+2025-04-05,MV Kirtonkhola-2,Dhaka-Barishal,VIP,37,5422,False
+2025-03-21,MV Sundarban-10,Dhaka-Chandpur,Double cabin,23,7176,True
+2025-03-24,MV Sundarban-10,Dhaka-Chandpur,Deck,21,3236,False
+2025-03-27,MV Sundarban-10,Dhaka-Bhola,Deck,37,3323,False
+2025-04-11,MV Sundarban-10,Dhaka-Patuakhali,Double cabin,54,1191,False
+2025-03-16,MV Adventure-9,Dhaka-Patuakhali,VIP,53,3238,False
+2025-04-03,MV Kirtonkhola-2,,Deck,112,3512,False
+2025-03-26,MV Sundarban-10,Dhaka-Barishal,Deck,56,3083,True
+2025-03-26,MV Adventure-9,Dhaka-Chandpur,VIP,40,6598,False
+2025-04-14,MV Sundarban-10,Dhaka-Bhola,VIP,99,7291,True
+2025-03-19,MV Adventure-9,Dhaka-Bhola,VIP,78,7176,True
+2025-04-04,MV Adventure-9,Dhaka-Chandpur,Double cabin,36,1870,True
+2025-04-09,MV Adventure-9,Dhaka-Chandpur,VIP,105,6696,False
+2025-03-21,MV Kirtonkhola-2,Dhaka-Chandpur,VIP,97,750,True
+2025-03-24,MV Parabat-12,Dhaka-Patuakhali,Single cabin,19,889,False
+2025-03-16,MV Parabat-12,Dhaka-Chandpur,VIP,7,6897,True
+2025-03-21,MV Parabat-12,Dhaka-Patuakhali,Double cabin,109,3714,False
+2025-04-06,MV Kirtonkhola-2,Dhaka-Patuakhali,Deck,103,1664,True
+2025-04-10,MV Parabat-12,Dhaka-Patuakhali,Double cabin,66,5265,False
+2025-04-04,MV Sundarban-10,Dhaka-Barishal,VIP,40,7326,False
+2025-04-05,MV Sundarban-10,Dhaka-Patuakhali,VIP,75,5641,False
+2025-03-23,MV Kirtonkhola-2,Dhaka-Chandpur,VIP,119,4212,False
+2025-03-28,MV Parabat-12,,Single cabin,30,6055,True
+2025-03-17,MV Adventure-9,Dhaka-Barishal,Single cabin,13,2987,False
+2025-03-23,MV Kirtonkhola-2,Dhaka-Barishal,Deck,24,4671,False
+2025-03-16,MV Adventure-9,Dhaka-Bhola,VIP,73,4540,False
+2025-03-31,MV Sundarban-10,,Deck,47,3296,True
+2025-04-06,MV Adventure-9,Dhaka-Chandpur,VIP,16,4307,False
+2025-04-14,MV Adventure-9,Dhaka-Chandpur,VIP,19,2335,True
+2025-04-03,MV Adventure-9,Dhaka-Patuakhali,VIP,100,4882,False
+2025-03-26,MV Kirtonkhola-2,Dhaka-Barishal,VIP,50,6308,True
+2025-04-09,MV Sundarban-10,Dhaka-Chandpur,VIP,59,4219,True
+2025-03-31,MV Adventure-9,,Deck,108,5978,True
+2025-03-30,MV Sundarban-10,Dhaka-Chandpur,Deck,16,2562,True
+2025-03-24,MV Adventure-9,Dhaka-Bhola,Deck,6,7066,True
+2025-04-05,MV Adventure-9,Dhaka-Patuakhali,Double cabin,120,6945,False
+2025-04-05,MV Adventure-9,Dhaka-Patuakhali,VIP,71,4473,False
+2025-03-26,MV Adventure-9,Dhaka-Bhola,VIP,28,3872,True
+2025-03-23,MV Adventure-9,Dhaka-Bhola,Deck,71,6245,False
+2025-04-10,MV Adventure-9,Dhaka-Chandpur,VIP,84,3720,False
+2025-04-02,MV Parabat-12,Dhaka-Bhola,Double cabin,51,3558,False
+2025-04-01,MV Sundarban-10,Dhaka-Chandpur,Deck,116,2789,False
+2025-03-30,MV Sundarban-10,Dhaka-Patuakhali,Double cabin,78,7189,True
+2025-04-03,MV Kirtonkhola-2,Dhaka-Bhola,Deck,25,4214,True
+2025-03-20,MV Kirtonkhola-2,Dhaka-Bhola,Deck,45,7597,True
+2025-04-07,MV Sundarban-10,Dhaka-Barishal,VIP,71,4500,False
+2025-04-07,MV Sundarban-10,Dhaka-Patuakhali,VIP,55,6283,True
+2025-04-09,MV Adventure-9,Dhaka-Chandpur,Deck,1,5291,False
+2025-03-20,MV Kirtonkhola-2,Dhaka-Bhola,VIP,86,2207,True
+2025-04-04,MV Kirtonkhola-2,,VIP,43,3929,False
+2025-03-30,MV Kirtonkhola-2,Dhaka-Chandpur,Deck,96,2392,True
+2025-03-29,MV Adventure-9,Dhaka-Chandpur,Double cabin,18,6589,False
+2025-04-02,MV Adventure-9,Dhaka-Patuakhali,VIP,96,2478,False
+2025-03-19,MV Parabat-12,Dhaka-Chandpur,Double cabin,45,5609,False
+2025-04-05,MV Kirtonkhola-2,Dhaka-Chandpur,Double cabin,57,967,False

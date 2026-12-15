@@ -1,0 +1,121 @@
+order_id,customer_name,phone_number,delivery_district,order_amount,shipping_fee,order_date,is_delivered,payment_method,seller_name
+ORD00001,শ্রাবন্তী মুখার্জি,01381671875,Rangpur,2245.92,112.36,2023-02-12,True,Card,Nelson Ltd
+ORD00002,তামিম জাহান,01056944458,Barishal,1469.5,104.36,2025-03-24,True,Card,Alvarez-Bell
+ORD00003,নাইম বিশ্বাস,01844548278,Rajshahi,3311.01,111.85,2024-01-14,True,Rocket,Mckee-Herrera
+ORD00004,অজিত ঠাকুর,01011612406,Rajshahi,11160.08,89.17,2024-06-27,True,Rocket,Williams Group
+ORD00005,অনিন্দিতা প্রামানিক,01400002982,Khulna,,64.8,2024-02-06,True,bKash,Vazquez-Moore
+ORD00006,রিনা আলি,01635805765,Chattogram,,56.12,2023-11-20,True,Card,Vance-Morris
+ORD00007,ইকবাল আলম,01727707792,Sylhet,8280.88,71.38,2023-12-26,True,Nagad,Ross-Lewis
+ORD00008,শ্রাবন্তী মিঞা,01431636328,Chattogram,9622.97,74.59,2025-12-02,False,Card,"Bennett, Nichols and Anderson"
+ORD00009,অনন্যা ঠাকুর,01288609547,Rajshahi,1038.87,118.22,2025-05-17,True,Card,Montes-Rios
+ORD00010,শান্ত মজুমদার,01173040701,Sylhet,12263.3,109.07,2023-05-03,True,Nagad,Wagner Group
+ORD00011,আসাদ আলম,01707924939,Rajshahi,3034.17,75.01,2024-07-25,True,Rocket,"Grant, Jenkins and Berger"
+ORD00012,লতা হুরাইরা,01484612238,Mymensingh,12221.04,58.75,2023-08-24,False,Card,Mcmillan PLC
+ORD00013,সাবের আবদুল্লাহ,01724030943,Sylhet,6904.09,91.68,2024-10-08,True,bKash,Nguyen-Houston
+ORD00014,আশালতা বোস,01592588947,Rangpur,4779.76,100.84,2024-09-21,True,Card,"Warren, Swanson and Cole"
+ORD00015,নাদিম তাবাসসুম,01538164957,Barishal,13226.07,98.43,2023-02-02,True,bKash,Butler and Sons
+ORD00016,ডলি আরা,01241770071,Barishal,12353.83,91.93,2025-01-15,True,Nagad,"Montgomery, Warren and Allison"
+ORD00017,তন্ময় চৌধুরী,01937142907,Rangpur,418.57,95.57,2024-10-01,True,Card,Lane and Sons
+ORD00018,বিদ্যা সরকার,01959908795,Khulna,10895.7,80.58,2024-09-07,False,bKash,Dean Ltd
+ORD00019,ইজাজ হাকিম,01159642423,Khulna,9868.09,81.99,2025-12-30,True,Card,"Flores, Davis and Taylor"
+ORD00020,আরাধ্যা শুক্লা,01970144010,Mymensingh,,108.63,2023-04-14,True,Nagad,Bryant Group
+ORD00021,রাশেদ বিশ্বাস,01420724302,Rajshahi,3096.15,48.32,2023-05-02,True,Card,Conley Inc
+ORD00022,মুশফিক মোড়ল,01009815360,Rangpur,13600.04,52.55,2023-04-07,True,Rocket,Franco Inc
+ORD00023,আব্বাস জাহান,01230966695,Dhaka,12237.99,45.08,2025-04-22,True,Card,"Jones, Mason and Klein"
+ORD00024,নাদিম মজুমদার,01194508083,Barishal,13118.38,84.66,2024-09-14,True,bKash,Weber-Murray
+ORD00025,বৃষ্টি হোসাইন,01477893200,Barishal,7029.65,118.99,2023-05-16,True,Nagad,Burnett and Sons
+ORD00026,দূর্গা দে,01493388462,Sylhet,10145.22,51.48,2025-07-04,True,Card,Sharp-Howard
+ORD00027,আসাদ মজুমদার,01881280131,Rajshahi,3130.03,60.44,2023-02-08,True,Card,Lang-Weber
+ORD00028,শ্রাবনী হুরাইরা,01855671271,Mymensingh,6807.57,113.04,2023-07-27,True,Card,"Brock, Peters and Henry"
+ORD00029,অদৃতা দাস,01025079564,Chattogram,5945.44,76.05,2023-11-07,True,Nagad,Holmes-Hale
+ORD00030,মাধুরী প্রামানিক,01120425870,Rajshahi,5945.6,79.67,2024-10-15,True,Cash on Delivery,Lynch-Hampton
+ORD00031,ঈশানি মিশ্র,01671201083,Chattogram,12050.22,49.51,2023-08-25,True,Card,Roth-Carpenter
+ORD00032,নাইম আলম,01472291558,Barishal,12754.77,103.82,2025-05-22,True,Card,Stone Ltd
+ORD00033,রহিম বিশ্বাস,01678507579,Chattogram,6081.63,117.92,2024-03-26,True,Card,Baker and Sons
+ORD00034,অমল চৌধুরী,01080316244,Mymensingh,2813.81,47.78,2025-12-31,False,bKash,Griffin-Joyce
+ORD00035,প্রান্ত বর্মন,01589422873,Barishal,9018.54,105.47,2024-05-18,True,Nagad,Clark PLC
+ORD00036,খুশি কুমার,01302731861,Sylhet,10119.2,116.15,2023-06-19,True,bKash,"Diaz, Jones and Cruz"
+ORD00037,অজয় সাহা,01444533879,Rajshahi,5302.56,65.74,2023-07-29,False,Nagad,Holmes LLC
+ORD00038,আমায়া সিনহা,01239376684,Sylhet,10381.35,87.46,2024-06-03,True,Card,Osborne Inc
+ORD00039,আতাহার আলম,01992806041,Rajshahi,5554.64,54.63,2025-07-31,True,bKash,Gonzalez Group
+ORD00040,রহিম সরকার,01474780105,Mymensingh,7938.55,103.21,2023-08-29,True,Card,Kirby-Miller
+ORD00041,মনোজ চন্দ্র,01150599332,Mymensingh,1278.67,74.48,2024-02-23,True,Nagad,"Thomas, Mendez and Powell"
+ORD00042,শাওন প্রামানিক,01025895029,Chattogram,8212.3,83.7,2023-08-11,True,bKash,Daugherty Group
+ORD00043,রাশেদ হুরাইরা,01492487719,Rajshahi,12037.13,56.54,2024-09-16,True,Card,"Rocha, Ware and Rogers"
+ORD00044,ইমন পাল,01984141638,Sylhet,7388.76,59.32,2024-09-06,True,bKash,Smith LLC
+ORD00045,প্রিয়তি মন্ডল,01193200956,Rangpur,10108.0,97.35,2025-07-05,True,Card,Solomon Inc
+ORD00046,বাকের আলি,01154439046,Sylhet,3175.18,94.51,2023-10-23,True,bKash,Sims Group
+ORD00047,অজিত সরকার,01629298647,,5764.3,102.34,2023-06-26,True,Nagad,Cole-Moore
+ORD00048,বাদল আলি,01019464228,Sylhet,11221.16,61.63,2023-10-04,True,Card,"Day, Richards and Murphy"
+ORD00049,অন্তরা দে,01944141203,Barishal,,75.88,2024-09-29,True,Card,Hall-Hicks
+ORD00050,অক্ষয় সরকার,01706154372,Chattogram,11831.12,61.45,2023-06-09,True,Nagad,Freeman-Lee
+ORD00051,মিম মুখার্জি,01193261627,Mymensingh,8038.18,51.5,2023-12-03,True,bKash,Henderson and Sons
+ORD00052,বাদল তালুকদার,01025904303,Chattogram,13122.32,96.12,2025-04-23,True,Nagad,Sanchez-Odonnell
+ORD00053,ইকবাল মৃধা,01747870337,Chattogram,5259.29,92.34,2023-10-30,True,bKash,Kemp PLC
+ORD00054,তুষার ঠাকুর,01312082340,Mymensingh,599.44,55.43,2023-09-21,True,bKash,Ortiz Inc
+ORD00055,অঞ্জনা যাদব,01041172424,Sylhet,6207.45,59.86,2025-02-24,False,Nagad,"Collins, Parks and Carroll"
+ORD00056,সুশান্ত গঙ্গোপাধ্যায়,01433143780,Sylhet,723.87,50.66,2024-08-18,True,Card,Faulkner-Ramsey
+ORD00057,রাশেদ মজুমদার,01082787757,Chattogram,9264.87,83.98,2023-07-08,True,Cash on Delivery,Davis and Sons
+ORD00058,মোস্তাফিজ জামান,01170359943,Dhaka,9062.98,82.75,2024-09-25,True,bKash,Hunt and Sons
+ORD00059,মুনতাকিম উদ্দিন,01588721104,Sylhet,12738.62,77.05,2023-12-29,False,bKash,"Dixon, Li and Riley"
+ORD00060,মনোজ যাদব,01334274239,Mymensingh,1283.85,81.18,2023-07-01,True,Card,Wright Ltd
+ORD00061,ইউসুফ সরকার,01839160396,Rajshahi,13595.31,119.11,2025-11-14,True,bKash,Walker Group
+ORD00062,আদি সিনহা,01752362420,Mymensingh,9085.31,88.44,2023-06-13,True,Card,Lowery LLC
+ORD00063,শাহজাহান তালুকদার,01949423964,Rajshahi,14614.71,62.03,2024-07-27,True,Nagad,"Nelson, Martin and Sloan"
+ORD00064,বিরাট আচার্য্য,01525604827,Rajshahi,9444.23,52.02,2023-02-19,True,bKash,"Green, Burns and Scott"
+ORD00065,ইউসুফ হোসাইন,01995905509,Rajshahi,11025.76,64.2,2025-04-15,True,Card,"Merritt, Hughes and Dennis"
+ORD00066,রাশেদ মৃধা,01403614458,Chattogram,7227.41,66.19,2023-06-17,False,bKash,Cross and Sons
+ORD00067,শাহাবাজ সরকার,01587178490,Dhaka,9248.78,63.26,2023-07-30,True,Cash on Delivery,"Vargas, Wilcox and Meyer"
+ORD00068,আয়ুশি মজুমদার,01621130964,Mymensingh,12730.87,115.02,2024-06-30,True,Card,Simpson LLC
+ORD00069,মাধুরী চন্দ্র,01498054022,Barishal,7416.33,63.61,2025-10-10,True,bKash,"Everett, Mcintosh and Burgess"
+ORD00070,সৌমিক মন্ডল,01475484809,Chattogram,6837.76,100.3,2025-11-20,True,bKash,Johnson and Sons
+ORD00071,শাহাবাজ মোড়ল,01738662103,Rajshahi,12968.46,74.75,2023-12-27,True,bKash,Pearson Ltd
+ORD00072,বিরাট চ্যাটার্জি,01493428485,,436.56,104.03,2024-02-25,True,Card,Brown LLC
+ORD00073,চঞ্চল মিশ্র,01955842039,Rajshahi,5319.76,119.09,2024-01-25,True,bKash,Graham-Ochoa
+ORD00074,রহিম ইসলাম,01007892038,Rajshahi,821.82,68.53,2025-04-02,True,Card,Wright Group
+ORD00075,প্রিয়ম চ্যাটার্জি,01799687273,Sylhet,4591.16,63.3,2024-05-01,True,bKash,Yates Inc
+ORD00076,লিটন ঘোষ,01939040239,Barishal,8657.88,70.22,2025-06-06,True,Card,"Hoffman, Lambert and Ford"
+ORD00077,লতা হক,01214969821,Sylhet,11158.64,102.6,2023-07-01,True,bKash,Kelly-Johnson
+ORD00078,একরামুল আওয়াল,01010861115,Khulna,4146.25,92.16,2023-04-22,True,Nagad,"Jones, Johnson and Frederick"
+ORD00079,সাবের খান,01300922024,Chattogram,2404.58,81.57,2023-03-24,True,bKash,"Williams, Sullivan and Ellis"
+ORD00080,বিপাশা ইসলাম,01831772497,Sylhet,10298.52,49.81,2024-02-21,True,bKash,Robinson-Robinson
+ORD00081,সাব্বির আবদুল্লাহ,01569091779,Sylhet,8390.56,101.23,2023-07-15,True,Card,Cole PLC
+ORD00082,সৌমিক চৌধুরী,01202794589,Rajshahi,8599.93,59.05,2025-02-24,True,Nagad,"Hayes, Hunter and Harris"
+ORD00083,প্রিয়া সিং,01541257625,Khulna,13452.41,78.77,2024-06-06,True,Cash on Delivery,Butler LLC
+ORD00084,আরিয়ান মিঞা,01123111130,Chattogram,14388.31,116.86,2023-07-28,True,Card,Faulkner LLC
+ORD00085,চঞ্চল চৌধুরী,01818454844,Rangpur,6612.77,113.39,2025-09-28,False,Nagad,Shields-Holmes
+ORD00086,ইকবাল বিশ্বাস,01041940939,Rajshahi,265.26,83.7,2024-05-16,True,Cash on Delivery,Kennedy-Bond
+ORD00087,আশীষ মোড়ল,01425965343,Khulna,1940.89,53.45,2023-09-17,True,Cash on Delivery,Miller Ltd
+ORD00088,অভি সিনহা,01445505009,Chattogram,3943.38,95.4,2025-01-04,True,Nagad,Chase Group
+ORD00089,আব্বাস খান,01968985074,Sylhet,4444.69,62.03,2024-04-25,True,bKash,Hughes-Scott
+ORD00090,কাফি ইসলাম,01843858580,Dhaka,10880.13,101.79,2023-01-29,True,bKash,"Barry, Reed and Smith"
+ORD00091,আশালতা বসু,01895198971,Sylhet,11950.48,90.39,2025-10-06,False,bKash,"Owens, Reyes and Gamble"
+ORD00092,জয়ন্ত মন্ডল,01308735237,Rajshahi,4399.27,118.06,2024-08-13,True,Nagad,Martinez Group
+ORD00093,আশুতোষ মন্ডল,01055508096,Chattogram,3961.05,45.11,2025-07-02,True,Card,Gilbert Ltd
+ORD00094,আশা উদ্দিন,01492883394,Khulna,9684.82,95.88,2025-04-26,True,Nagad,"Stewart, Ryan and Wood"
+ORD00095,অনিন্দিতা চৌধুরী,01428349641,Sylhet,1394.91,96.54,2023-04-06,True,Cash on Delivery,Thomas-Cannon
+ORD00096,শুভশ্রী বিশ্বাস,01094247711,Mymensingh,12774.99,51.49,2025-02-22,True,bKash,Williams and Sons
+ORD00097,প্রান্ত দত্ত,01861694621,Chattogram,3324.06,76.38,2023-09-11,True,bKash,"Stewart, Morgan and Perez"
+ORD00098,ঈশানি ব্যানার্জি,01671713673,Mymensingh,12769.62,89.63,2024-08-05,False,Nagad,Barnett and Sons
+ORD00099,আব্বাস আক্তার,01051551842,Rajshahi,10184.42,52.97,2025-02-28,True,Card,"Gonzalez, Clark and Smith"
+ORD00100,মোস্তাফিজ জামান,01469835613,Sylhet,13358.18,110.25,2023-10-09,True,bKash,"Watts, Collins and Rodriguez"
+ORD00101,শ্রাবন্তী উদ্দিন,01662737745,Mymensingh,5494.6,45.28,2024-01-08,True,bKash,Graves Group
+ORD00102,মিনা চৌধুরী,01956384033,Sylhet,3844.93,60.68,2023-10-03,False,Card,Wyatt PLC
+ORD00103,বাসির সরকার,01071985776,Rajshahi,14352.38,47.87,2025-11-09,True,bKash,"Rhodes, Jackson and Prince"
+ORD00104,অর্ক মিত্র,01035161525,Sylhet,12051.47,105.89,2024-06-14,False,bKash,"Miller, Strong and Douglas"
+ORD00105,আসাদ মন্ডল,01762654501,Dhaka,14277.12,80.62,2024-02-02,True,bKash,"Molina, Gonzalez and Coleman"
+ORD00106,কাফি মজুমদার,01138712096,Rajshahi,6663.52,49.48,2024-09-19,True,bKash,Miller Ltd
+ORD00107,সাবের আবদুল্লাহ,01552947408,Rajshahi,9657.63,61.7,2024-05-01,True,bKash,"Weber, Maldonado and Roberts"
+ORD00108,কবিতা মজুমদার,01588013931,Khulna,1675.36,105.23,2023-12-02,True,Rocket,Carter and Sons
+ORD00109,বাকের তালুকদার,01929621985,Chattogram,5306.68,108.56,2024-10-12,True,bKash,Cole-Hunter
+ORD00110,শাহজাহান সিনহা,01610626886,Khulna,2879.38,65.56,2023-11-22,True,Rocket,Bryant and Sons
+ORD00111,আয়ুষ বাগচী,01568586094,Rangpur,924.16,79.14,2025-08-24,True,Card,Martin LLC
+ORD00112,অর্না পোদ্দার,01638194843,Dhaka,9510.97,82.93,2024-08-14,True,Card,"King, Adams and Christensen"
+ORD00113,শহিদুল জামান,01992001812,Barishal,11740.89,53.74,2025-05-11,True,Rocket,Alvarado Inc
+ORD00114,অমল মন্ডল,01426605784,Rajshahi,8691.65,63.27,2025-10-15,True,bKash,"Wall, Nelson and Morgan"
+ORD00115,আনন্দ দে,01858581451,Mymensingh,4066.46,119.8,2025-11-09,True,Card,Zhang PLC
+ORD00116,আশীষ মিত্র,01511915097,Chattogram,7839.37,98.0,2024-09-02,True,bKash,Smith Inc
+ORD00117,জয়দীপ বন্দোপাধ্যায়,01052621517,Chattogram,2254.44,65.78,2025-02-02,True,bKash,"Martinez, Jackson and Morgan"
+ORD00118,বিরাট মজুমদার,01096297236,Barishal,,50.48,2023-04-26,True,bKash,Hawkins and Sons
+ORD00119,অর্ক মজুমদার,01302395503,Dhaka,1298.67,100.36,2025-01-24,True,Rocket,"Diaz, Stephens and Lane"
+ORD00120,কাজল আচার্য্য,01688922470,Rajshahi,7619.71,89.9,2025-09-21,True,Rocket,"Watkins, Wright and Mendez"

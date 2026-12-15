@@ -1,0 +1,151 @@
+tx_id,জেলা,mot_taka_amount,report_date,send_country,is_verified,provider_name
+RM00001,Dhaka,152471.25,2025-09-26,United Kingdom,True,Stewart Group
+RM00002,Barisal,115883.17,2023-06-14,Qatar,True,"Bolton, Blair and Walters"
+RM00003,Rangpur,150778.55,2023-05-07,Malaysia,False,"White, Scott and Maldonado"
+RM00004,Barisal,306999.78,2024-09-01,United Kingdom,True,Moss-Macdonald
+RM00005,Sylhet,308408.77,2025-04-18,Malaysia,True,Miller-Clark
+RM00006,Dhaka,296966.33,2023-08-21,United Kingdom,False,"Bruce, Parker and Brown"
+RM00007,Rajshahi,285130.69,2024-05-13,Saudi Arabia,False,"Burke, Sanchez and Douglas"
+RM00008,Barisal,441922.41,2024-11-26,Saudi Arabia,True,Johnson-Diaz
+RM00009,Dhaka,387975.35,2025-01-04,Malaysia,True,"Elliott, Adams and Kerr"
+RM00010,Chattogram,263475.0,2025-03-17,United Kingdom,True,Payne and Sons
+RM00011,Barisal,447122.33,2025-06-23,Malaysia,True,Thornton Group
+RM00012,Rangpur,77056.77,2025-12-29,United Kingdom,True,"Smith, Ryan and Snyder"
+RM00013,Barisal,348160.82,2025-01-25,Saudi Arabia,True,Arnold PLC
+RM00014,Mymensingh,480360.34,2025-12-06,United Kingdom,True,"Hansen, Joseph and Knapp"
+RM00015,Chattogram,72065.61,2024-08-11,Qatar,True,Moore-Gardner
+RM00016,Rangpur,192104.46,2024-01-26,Saudi Arabia,True,Stephens-Allen
+RM00017,Barisal,363473.21,2023-03-29,Saudi Arabia,True,"Gomez, Hawkins and Irwin"
+RM00018,Chattogram,470052.71,2023-04-13,United Kingdom,True,Oconnor-Young
+RM00019,Dhaka,207249.14,2025-01-17,Malaysia,True,Hebert Inc
+RM00020,Sylhet,57723.63,2023-08-21,United Kingdom,True,Patterson-Wilkinson
+RM00021,Barisal,271207.45,2025-06-20,Malaysia,True,Thompson-Collins
+RM00022,Mymensingh,354035.58,2024-12-16,United Kingdom,True,Rich-Kelly
+RM00023,Chattogram,249976.96,2024-10-12,Malaysia,True,Stuart and Sons
+RM00024,Chattogram,492173.31,2024-04-16,United Kingdom,True,"Carr, Jones and Wilson"
+RM00025,Dhaka,88404.0,2025-09-01,United Kingdom,True,Lewis-Schultz
+RM00026,Barisal,486758.79,2024-12-18,Qatar,True,"Knapp, Osborne and Lindsey"
+RM00027,Khulna,242652.77,2024-12-25,United States,True,Ramos Ltd
+RM00028,Barisal,357382.14,2025-11-18,Saudi Arabia,True,Campos and Sons
+RM00029,Chattogram,243317.19,2023-01-20,Qatar,True,Hobbs-Murray
+RM00030,Barisal,384325.77,2023-08-26,Malaysia,True,Costa Ltd
+RM00031,Mymensingh,437320.86,2025-12-13,Qatar,True,"Diaz, Lopez and Bell"
+RM00032,Barisal,165808.21,2023-03-14,United States,True,"Giles, Dominguez and Brewer"
+RM00033,Sylhet,442440.79,2024-04-04,Malaysia,True,Mcfarland-Phillips
+RM00034,Barisal,245120.92,2024-09-11,United Kingdom,True,Mayo-Frazier
+RM00035,Rangpur,471348.52,2024-10-20,Qatar,True,"Rivera, Davis and Duncan"
+RM00036,Barisal,172465.54,2023-04-08,Saudi Arabia,False,Jones-Rose
+RM00037,Barisal,48191.03,2023-04-10,Malaysia,True,Galvan PLC
+RM00038,Barisal,437020.8,2024-04-22,Malaysia,True,"Underwood, Johnson and Murphy"
+RM00039,Sylhet,426216.7,2023-08-01,United Kingdom,True,Hendricks-Campbell
+RM00040,Khulna,464548.75,2024-11-21,United Kingdom,True,"Huynh, Jackson and Moore"
+RM00041,Mymensingh,446584.43,2025-05-23,Qatar,True,"Stout, Chavez and Harrison"
+RM00042,Dhaka,359131.41,2023-03-03,Malaysia,True,Hansen Inc
+RM00043,Mymensingh,157675.48,2024-01-18,Qatar,True,"Hall, Martinez and Nguyen"
+RM00044,Khulna,181503.84,2023-11-18,Malaysia,False,Vasquez-Montgomery
+RM00045,Rangpur,62119.19,2025-11-25,Qatar,True,Taylor-Steele
+RM00046,Barisal,96349.67,2025-03-10,Qatar,True,Nelson Inc
+RM00047,Barisal,52532.4,2023-12-17,United Kingdom,True,Randall-Nixon
+RM00048,Khulna,246376.77,2025-10-28,United Kingdom,True,"Smith, Jones and Leon"
+RM00049,Barisal,492977.62,2025-09-15,Malaysia,True,"Mcclure, Jones and Barker"
+RM00050,Khulna,453394.02,2025-11-02,United States,True,Martinez Inc
+RM00051,Dhaka,257970.36,2025-07-14,United Kingdom,False,Gilbert-Burton
+RM00052,Barisal,357068.09,2023-12-28,United Arab Emirates,True,"Edwards, Mcbride and Phillips"
+RM00053,Dhaka,67139.03,2025-05-08,Malaysia,True,Jimenez Inc
+RM00054,Sylhet,392705.75,2023-04-06,United States,True,"Vargas, Alexander and Pierce"
+RM00055,Rajshahi,371508.27,2025-11-01,Qatar,True,Brown-Moore
+RM00056,Sylhet,422521.61,2023-02-03,United Kingdom,True,Marshall PLC
+RM00057,Dhaka,94985.52,2023-03-09,United Kingdom,True,Le-Villarreal
+RM00058,Dhaka,143926.78,2025-02-06,Qatar,False,Whitaker-Dodson
+RM00059,Rangpur,93370.56,2025-04-18,Saudi Arabia,True,Cabrera LLC
+RM00060,Mymensingh,141948.39,2024-08-26,United Kingdom,False,Johnson-Green
+RM00061,Rangpur,224415.39,2024-05-21,Malaysia,True,Park-Martin
+RM00062,Chattogram,450293.24,2023-09-21,United Kingdom,True,"Odom, Yoder and Montgomery"
+RM00063,Barisal,367937.08,2025-04-21,Malaysia,True,Jones LLC
+RM00064,Chattogram,280350.36,2025-11-13,Qatar,True,Martinez-Marshall
+RM00065,,28686.11,2024-02-02,United Kingdom,True,"Howell, Nelson and Collins"
+RM00066,Rangpur,83584.88,2024-05-25,United Kingdom,True,Mooney-Solis
+RM00067,Mymensingh,205619.52,2025-07-27,United Kingdom,True,Smith PLC
+RM00068,Sylhet,290524.09,2024-09-10,United Kingdom,True,Mckenzie-Jones
+RM00069,Barisal,272049.94,2025-08-30,,True,"Williams, Glenn and Nguyen"
+RM00070,Sylhet,195778.94,2025-06-12,United Kingdom,True,"Becker, Wolf and Jenkins"
+RM00071,Barisal,142276.84,2024-03-27,Qatar,True,Mendez Group
+RM00072,Dhaka,219815.0,2023-12-17,Malaysia,True,Neal-Mayer
+RM00073,Chattogram,288334.43,2023-05-28,United Kingdom,True,"Alexander, Hester and Young"
+RM00074,Dhaka,147530.64,2023-09-25,United Kingdom,True,Mercado LLC
+RM00075,Rangpur,132038.43,2025-07-25,United Kingdom,True,"Mcgee, Liu and Vargas"
+RM00076,Rangpur,162568.37,2025-05-19,Saudi Arabia,True,Vance-Joyce
+RM00077,Dhaka,167559.13,2023-01-09,United Kingdom,False,Hernandez-Luna
+RM00078,Rangpur,355102.47,2024-06-15,Saudi Arabia,True,Blevins-Young
+RM00079,Barisal,360387.86,2023-09-13,United States,True,Powell-Baker
+RM00080,Sylhet,259622.87,2024-10-18,United Kingdom,True,Carter-Dawson
+RM00081,Barisal,62543.81,2023-05-04,United Arab Emirates,True,Sanders-Richard
+RM00082,Dhaka,32442.37,2025-01-16,Saudi Arabia,False,Johns LLC
+RM00083,Barisal,280932.08,2024-11-04,United Kingdom,False,Schmidt-Williams
+RM00084,Rangpur,63992.98,2023-02-28,United Kingdom,True,Johnson-Griffith
+RM00085,Barisal,175484.46,2025-02-28,United Arab Emirates,True,Mann-Reynolds
+RM00086,Sylhet,448489.52,2025-12-16,United Kingdom,False,Larsen PLC
+RM00087,Barisal,344265.08,2025-04-23,Saudi Arabia,True,"Robertson, Howard and Garcia"
+RM00088,Dhaka,408085.82,2023-07-17,Saudi Arabia,True,"Hale, Jacobs and Garcia"
+RM00089,Barisal,386855.15,2024-04-23,United Arab Emirates,True,Nelson-Ferguson
+RM00090,Dhaka,207714.02,2025-08-11,United Kingdom,False,"Griffin, Walls and Dunn"
+RM00091,Barisal,156626.97,2025-09-12,United Kingdom,False,Li-Ward
+RM00092,Barisal,324138.7,2024-06-06,Malaysia,False,"Thompson, Forbes and Smith"
+RM00093,Rangpur,313035.41,2023-04-20,Qatar,True,Green Group
+RM00094,Rangpur,464369.68,2023-06-07,United Kingdom,True,Anderson LLC
+RM00095,Dhaka,117599.91,2025-04-15,Malaysia,False,"Murphy, Norris and Griffin"
+RM00096,Rangpur,147440.59,2023-06-11,Saudi Arabia,True,Phillips and Sons
+RM00097,Dhaka,415850.18,2024-10-21,Saudi Arabia,True,Hoffman-Shaw
+RM00098,Dhaka,394141.86,2023-02-07,Malaysia,True,Hall Ltd
+RM00099,Rajshahi,127735.33,2023-12-09,Malaysia,True,Lewis-Williams
+RM00100,Rangpur,266568.19,2025-02-23,Malaysia,True,Harmon PLC
+RM00101,Barisal,104729.86,2025-08-17,Qatar,True,"Edwards, Shaw and Bailey"
+RM00102,Sylhet,283946.39,2025-05-08,United Kingdom,False,"Velez, Nichols and Brown"
+RM00103,Sylhet,120905.31,2024-06-24,Qatar,True,Williams-Bishop
+RM00104,Sylhet,235855.03,2024-01-24,Saudi Arabia,True,Warren Inc
+RM00105,Chattogram,273137.22,2024-08-02,United States,True,"Kent, Moreno and Ramirez"
+RM00106,Chattogram,441417.72,2025-10-16,,False,"Wells, Richardson and Kennedy"
+RM00107,Rangpur,108263.75,2025-01-02,United Kingdom,True,Clark-Smith
+RM00108,Dhaka,149374.23,2023-11-07,Saudi Arabia,True,"Coleman, Patton and Wilson"
+RM00109,Dhaka,267020.87,2025-06-25,Qatar,True,"Daniels, Moon and Rodriguez"
+RM00110,Rangpur,59847.4,2023-05-09,Malaysia,True,"Downs, Gonzales and Summers"
+RM00111,Barisal,44500.77,2025-06-21,Malaysia,True,"Miller, Perry and Newton"
+RM00112,Mymensingh,399426.16,2025-08-20,Saudi Arabia,True,"Evans, Ware and White"
+RM00113,Barisal,58751.95,2025-11-16,United Arab Emirates,True,"Brooks, Castillo and Lucas"
+RM00114,Chattogram,202037.14,2023-09-03,United Kingdom,True,Randall-Liu
+RM00115,Sylhet,338145.53,2024-05-09,Qatar,False,Keller and Sons
+RM00116,Sylhet,141471.75,2024-10-21,Saudi Arabia,True,"Rhodes, Mccall and Peterson"
+RM00117,Rangpur,289224.73,2025-01-18,United Kingdom,True,"Fitzpatrick, Hooper and Bridges"
+RM00118,Sylhet,107594.21,2025-10-10,Saudi Arabia,True,"Branch, Miller and Lee"
+RM00119,Barisal,176587.06,2023-04-25,United Kingdom,True,Brewer-Watson
+RM00120,Chattogram,432944.48,2024-04-28,United Kingdom,False,"Franklin, Miller and Martinez"
+RM00121,Rangpur,304565.25,2025-08-14,Malaysia,True,Miller-Yoder
+RM00122,Barisal,139986.91,2024-02-01,Saudi Arabia,False,"Ramirez, Gill and Bennett"
+RM00123,Mymensingh,327429.17,2024-05-05,Qatar,False,"Garcia, Johnson and Harris"
+RM00124,Rangpur,269356.09,2023-05-20,Saudi Arabia,True,Gonzalez-Sandoval
+RM00125,Rangpur,21386.05,2024-06-10,United Kingdom,True,"Daniels, Park and Davis"
+RM00126,Barisal,436954.67,2023-11-10,United Kingdom,True,Maynard LLC
+RM00127,Chattogram,112960.37,2023-12-13,United Arab Emirates,True,Bryant-Thomas
+RM00128,Chattogram,80797.87,2025-05-25,United Kingdom,True,Adams Ltd
+RM00129,Dhaka,111490.68,2023-04-01,Malaysia,True,Smith-Miller
+RM00130,Rangpur,490509.65,2024-10-08,Qatar,True,"Rodriguez, Kerr and Huynh"
+RM00131,Barisal,272917.01,2025-07-15,Saudi Arabia,True,Carter Ltd
+RM00132,Dhaka,178532.04,2023-04-20,United Kingdom,True,Mitchell Group
+RM00133,Barisal,367925.43,2024-07-16,United Kingdom,True,Morales-Hester
+RM00134,Dhaka,289330.27,2025-04-24,,True,Gutierrez Ltd
+RM00135,Mymensingh,381640.77,2023-01-21,United Arab Emirates,False,"Williams, Murphy and Ramos"
+RM00136,Barisal,82347.73,2024-08-09,Qatar,True,Ramsey LLC
+RM00137,Rajshahi,83607.61,2024-06-04,United Kingdom,True,"Good, Reeves and Gonzalez"
+RM00138,Rangpur,438521.25,2024-03-13,United States,True,"Hart, Gutierrez and Owens"
+RM00139,Rangpur,322854.11,2024-10-24,United Kingdom,True,Wilkerson-Gray
+RM00140,Barisal,457083.96,2024-11-16,United Kingdom,False,Mcdowell Ltd
+RM00141,Sylhet,238723.51,2023-02-10,,True,Miller-Hernandez
+RM00142,Mymensingh,86736.71,2023-11-09,United Kingdom,True,White Inc
+RM00143,Barisal,19308.42,2023-04-21,,True,"Bowen, Williams and Riddle"
+RM00144,Dhaka,458520.73,2023-04-24,Saudi Arabia,False,Harding Ltd
+RM00145,Mymensingh,325523.47,2023-04-26,Qatar,True,Simpson-Miles
+RM00146,Rajshahi,377364.62,2023-02-06,United Kingdom,True,Smith Group
+RM00147,Sylhet,127089.36,2023-09-19,United Kingdom,True,"Barnes, Davenport and Mercer"
+RM00148,Barisal,278151.22,2025-06-02,Malaysia,False,Stevens-Townsend
+RM00149,Rangpur,453384.06,2024-07-14,Qatar,True,Cook and Sons
+RM00150,Sylhet,132173.44,2024-09-19,Qatar,True,Martin-Walsh

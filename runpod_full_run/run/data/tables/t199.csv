@@ -1,0 +1,121 @@
+order_id,restaurant_name,jela,billa_kichu,total_amount,discount_pct,is_delivery,payment_date,customer_phone
+ORD00001,Young-Hubbard,Khulna,Kacchi,606.51,3.05,False,2024-07-03,01633624437
+ORD00002,Rogers PLC,Sylhet,Veg Thali,645.89,11.93,False,2024-12-02,01419809383
+ORD00003,Williams-Campbell,Sylhet,Veg Thali,3327.5,18.86,True,2024-07-28,01709059418
+ORD00004,"Thomas, Harrell and Bailey",Chattogram,Fish Curry,994.28,0.65,False,2024-05-07,01883674820
+ORD00005,"Mclean, Brown and Rodriguez",Chattogram,Fish Curry,1163.28,13.25,False,2024-02-28,01776648196
+ORD00006,Adkins-Hernandez,Sylhet,Biryani,878.66,9.1,True,2024-10-07,01656419833
+ORD00007,"Holmes, Wagner and Lowe",Sylhet,Veg Thali,4957.73,5.5,True,2024-09-28,01694557347
+ORD00008,Reyes Ltd,Khulna,Kacchi,3809.69,9.39,False,2025-07-19,01419386546
+ORD00009,Allison Inc,Rajshahi,Fish Curry,4511.75,1.24,False,2025-08-23,01114563590
+ORD00010,Leon-Black,Sylhet,Biryani,2334.5,2.69,True,2024-02-19,01418804680
+ORD00011,Smith Inc,Chattogram,Veg Thali,4858.22,0.5,True,2025-07-15,01969921414
+ORD00012,Lewis Inc,Chattogram,Fish Curry,617.42,7.4,False,2024-06-20,01582927883
+ORD00013,Jackson and Sons,Khulna,Fish Curry,2397.3,3.24,False,2025-11-12,01368213333
+ORD00014,Martin PLC,Khulna,Fish Curry,2128.23,15.1,False,2025-12-26,01266576217
+ORD00015,Reynolds-Allen,Rajshahi,Kacchi,2060.53,18.92,True,2024-04-08,01498605714
+ORD00016,Villa PLC,Sylhet,Kacchi,1255.08,4.39,False,2025-03-17,01372454875
+ORD00017,Moore LLC,Khulna,Biryani,2413.61,18.61,False,2025-12-13,01932001679
+ORD00018,Williams LLC,Sylhet,Veg Thali,1631.6,19.42,True,2024-02-24,01882727132
+ORD00019,"Choi, Taylor and Johnson",Chattogram,Khejur,478.22,11.75,False,2025-03-23,01157266291
+ORD00020,Ward-Barnett,Sylhet,Biryani,3530.59,2.1,True,2024-09-22,01506963863
+ORD00021,Johnson-Perkins,Sylhet,Veg Thali,3670.06,5.12,True,2025-01-26,01975789286
+ORD00022,Adams-Munoz,Chattogram,Khejur,4913.0,16.28,True,2025-09-01,01692584242
+ORD00023,White-Taylor,Dhaka,Veg Thali,2193.71,19.24,False,2024-01-21,01455024697
+ORD00024,Archer-Stout,Sylhet,Kacchi,2428.65,6.04,False,2024-07-04,01753887075
+ORD00025,"Simon, Tanner and Watson",Sylhet,Veg Thali,1323.17,12.72,False,2025-11-30,01941826580
+ORD00026,"Oconnor, Williams and Jones",Chattogram,Khejur,242.62,10.96,False,2024-03-20,01509806969
+ORD00027,Oconnor Group,Chattogram,Veg Thali,256.72,7.18,False,2025-05-09,01017988862
+ORD00028,Callahan and Sons,Khulna,Khejur,1245.46,9.11,False,2024-08-19,01399607398
+ORD00029,Sanchez-Reed,Chattogram,Biryani,1365.55,15.22,False,2024-02-11,01127337788
+ORD00030,"Mccall, Evans and Rodgers",Rajshahi,Khejur,3429.76,19.14,False,2024-02-13,01549600743
+ORD00031,Stevens PLC,Sylhet,Biryani,720.37,15.85,False,2024-03-12,01496655758
+ORD00032,"Dickerson, Baird and Smith",Khulna,,2699.25,3.97,False,2024-08-06,01038028748
+ORD00033,"Clarke, Spencer and Ross",Dhaka,Fish Curry,3367.68,10.13,True,2025-06-28,01323939979
+ORD00034,Browning-Hughes,Chattogram,Veg Thali,1510.0,15.58,False,2024-10-09,01224628380
+ORD00035,"Diaz, Thomas and Moore",Khulna,Biryani,620.49,4.7,True,2024-07-11,01251638810
+ORD00036,Weaver PLC,Chattogram,Veg Thali,4190.84,8.41,False,2024-06-09,01039797426
+ORD00037,Rogers PLC,Chattogram,Veg Thali,928.89,11.27,False,2024-12-02,01175444057
+ORD00038,Conway and Sons,Chattogram,Khejur,2587.54,11.72,False,2025-04-11,01373680241
+ORD00039,Mcpherson and Sons,Khulna,Veg Thali,,16.98,False,2024-11-09,01029503666
+ORD00040,"Solis, Burton and Lee",Sylhet,Veg Thali,4250.52,16.8,False,2024-02-05,01584191929
+ORD00041,"Allen, Black and Brown",Chattogram,Khejur,1285.12,10.87,False,2024-09-21,01817332036
+ORD00042,"Roach, Cordova and Leonard",Khulna,Fish Curry,4377.63,17.65,False,2025-10-24,01431726702
+ORD00043,"Martin, Long and Carpenter",Chattogram,Veg Thali,763.35,1.22,False,2024-11-29,01285153221
+ORD00044,Schultz Inc,Sylhet,Khejur,1121.92,11.69,False,2024-03-11,01427954972
+ORD00045,Goodwin-Tyler,Khulna,Fish Curry,231.65,12.44,False,2024-05-27,01875766450
+ORD00046,Allen LLC,Sylhet,Khejur,1939.89,18.66,False,2024-01-07,01483348915
+ORD00047,Mitchell Ltd,Dhaka,Biryani,296.79,2.34,False,2025-06-19,01179692869
+ORD00048,Turner Inc,Sylhet,Kacchi,3616.59,1.79,False,2025-12-31,01907613479
+ORD00049,George Group,Sylhet,,2105.57,16.84,False,2025-06-06,01784314884
+ORD00050,"Cohen, Graham and Alvarado",Sylhet,Fish Curry,541.42,3.91,True,2025-05-30,01234864545
+ORD00051,"Mann, Harris and King",Sylhet,Biryani,3645.28,16.56,True,2024-12-25,01438707492
+ORD00052,"Allen, Garcia and Taylor",Chattogram,Veg Thali,1955.44,6.8,False,2024-04-10,01582334216
+ORD00053,"Delgado, Morton and Vargas",Chattogram,Fish Curry,4831.23,2.6,False,2025-12-04,01032508242
+ORD00054,Garcia-Williams,Sylhet,Khejur,3738.55,16.75,False,2025-08-31,01030522360
+ORD00055,"Arnold, Allen and Carson",Chattogram,Biryani,1046.17,9.76,True,2024-08-10,01297337128
+ORD00056,Smith Ltd,Sylhet,Khejur,711.19,16.29,True,2024-11-30,01091816330
+ORD00057,Rojas-Best,Rajshahi,Biryani,226.75,2.61,False,2024-04-02,01627252481
+ORD00058,Barber LLC,Sylhet,Biryani,3682.46,12.75,False,2024-07-03,01477159241
+ORD00059,Boyd-Torres,Chattogram,Fish Curry,2922.85,13.89,True,2025-03-02,01712016402
+ORD00060,"Nelson, Griffin and Atkinson",Chattogram,Fish Curry,3864.37,11.97,False,2024-10-06,01526032748
+ORD00061,"Hanson, Myers and White",Chattogram,Khejur,3023.47,9.12,True,2025-07-17,01820355677
+ORD00062,Watson-Johnson,Chattogram,Khejur,2909.29,6.4,True,2024-05-16,01554444381
+ORD00063,"Rose, Acosta and Moody",Khulna,Kacchi,1792.79,15.61,False,2024-08-23,01017205659
+ORD00064,Farley PLC,Chattogram,,2906.77,18.24,True,2025-05-07,01157246871
+ORD00065,Lewis-Reeves,Khulna,Biryani,2001.02,13.12,False,2025-09-09,01248076600
+ORD00066,"Mora, Brown and Finley",Khulna,Khejur,2353.52,2.87,True,2024-11-13,01807092784
+ORD00067,"Smith, Rich and Hines",Dhaka,Fish Curry,4801.39,3.83,False,2024-06-28,01833634189
+ORD00068,"Horton, Wyatt and Rich",Rajshahi,Biryani,2054.75,6.27,True,2024-02-09,01240270009
+ORD00069,Perez-Ruiz,Sylhet,Kacchi,902.04,7.08,False,2024-09-15,01061853043
+ORD00070,"Frazier, Yu and Mccormick",Rajshahi,Khejur,3809.06,15.71,False,2025-04-02,01109794627
+ORD00071,Garrett-Green,Sylhet,Veg Thali,228.8,3.12,False,2024-02-05,01902134489
+ORD00072,Torres-Allen,Sylhet,Fish Curry,2156.71,4.5,False,2025-12-10,01347409076
+ORD00073,Sullivan-Scott,Rajshahi,Khejur,4607.04,0.07,True,2024-05-25,01972414026
+ORD00074,Bradley LLC,Rajshahi,Khejur,2336.82,8.23,False,2025-06-21,01389897678
+ORD00075,Hamilton LLC,Dhaka,Fish Curry,252.7,9.53,True,2024-01-07,01378653710
+ORD00076,Skinner LLC,Chattogram,Veg Thali,4636.28,2.6,False,2024-02-20,01683815727
+ORD00077,"Hanna, Serrano and Williams",Chattogram,Veg Thali,1825.86,15.21,False,2025-05-23,01921403221
+ORD00078,Moses LLC,Chattogram,Veg Thali,1495.26,9.63,False,2025-10-27,01705365174
+ORD00079,"Morris, Patel and Robertson",Sylhet,Biryani,1294.63,8.24,False,2024-11-06,01555061252
+ORD00080,"Shaw, Wise and Rocha",Chattogram,Khejur,1754.38,13.89,True,2024-03-21,01087558701
+ORD00081,Goodwin-Gordon,Chattogram,Kacchi,1460.69,2.41,False,2025-01-20,01847046828
+ORD00082,Hubbard-Gordon,Chattogram,Veg Thali,3077.69,6.64,False,2025-06-03,01141013823
+ORD00083,Smith LLC,Sylhet,Biryani,3285.36,18.14,True,2024-01-31,01164029805
+ORD00084,Krueger and Sons,Rajshahi,Kacchi,1613.39,9.17,False,2024-10-08,01547103905
+ORD00085,Wall and Sons,Chattogram,Veg Thali,4588.48,8.94,True,2024-05-24,01834746082
+ORD00086,Stevens LLC,Sylhet,Biryani,878.33,14.97,True,2024-10-17,01287741470
+ORD00087,"Marshall, Johnson and Parsons",Chattogram,Veg Thali,4846.89,7.02,False,2024-02-26,01358559715
+ORD00088,Harris-Hernandez,Dhaka,Biryani,1233.46,17.28,True,2024-09-05,01963983860
+ORD00089,Bailey-Diaz,Sylhet,Veg Thali,1797.09,14.08,True,2024-03-07,01899702720
+ORD00090,"Garcia, Hernandez and Henry",Rajshahi,Veg Thali,,19.49,False,2025-04-22,01427587917
+ORD00091,Frazier-Marsh,Sylhet,Kacchi,1577.57,3.3,True,2024-12-29,01646135164
+ORD00092,Lawrence-Kim,Dhaka,Biryani,3768.98,0.13,True,2025-06-19,01678965496
+ORD00093,Vasquez Group,Khulna,Fish Curry,2976.12,6.39,True,2025-04-12,01923404237
+ORD00094,Bishop PLC,Sylhet,Veg Thali,3514.85,3.41,False,2024-03-26,01989533152
+ORD00095,"Elliott, Bell and Brown",Sylhet,Veg Thali,1685.78,17.06,False,2025-03-30,01492071896
+ORD00096,"Schmidt, Shepherd and Long",Khulna,Khejur,3032.81,18.22,False,2025-05-17,01242787201
+ORD00097,Houston PLC,Rajshahi,Veg Thali,1779.93,5.37,True,2025-09-02,01776556724
+ORD00098,"Terry, Gaines and Morgan",Sylhet,Veg Thali,2263.26,6.89,True,2025-07-14,01971695160
+ORD00099,"Elliott, Williams and Pitts",Chattogram,Biryani,4474.21,6.6,False,2025-10-30,01787883832
+ORD00100,Foster-Henry,Rajshahi,Biryani,4078.09,9.6,False,2025-10-23,01551696108
+ORD00101,"Graham, Chan and Montes",Rajshahi,,1391.38,16.96,True,2025-08-29,01321471312
+ORD00102,"Mills, Johnson and Chavez",Khulna,Biryani,2700.1,10.79,True,2025-10-29,01068392830
+ORD00103,"Anderson, Williams and Charles",Rajshahi,Khejur,2008.38,15.01,False,2025-09-29,01136217496
+ORD00104,"Ferguson, Jones and Horn",Rajshahi,Veg Thali,3489.63,10.56,False,2024-08-19,01366293844
+ORD00105,Ballard Group,Sylhet,Veg Thali,181.09,12.21,False,2024-08-25,01876659026
+ORD00106,"Santana, Jordan and Fisher",Rajshahi,Fish Curry,265.15,16.74,False,2025-07-09,01206488087
+ORD00107,Brady Group,Dhaka,Veg Thali,4915.01,13.39,False,2025-08-11,01799324624
+ORD00108,Kramer Group,Khulna,Veg Thali,3049.96,6.17,False,2025-04-23,01893023349
+ORD00109,Henson Inc,Khulna,Veg Thali,2531.25,15.4,True,2024-08-30,01439445312
+ORD00110,"Skinner, Buck and Jones",Sylhet,Veg Thali,3139.22,7.46,True,2024-09-21,01661305328
+ORD00111,"Norman, House and Moore",Dhaka,Biryani,4130.21,1.98,True,2025-11-04,01217278013
+ORD00112,Ortiz-Fox,Sylhet,,2676.73,12.37,False,2025-09-05,01453479402
+ORD00113,Arnold Group,Chattogram,Biryani,1477.52,0.38,False,2025-01-21,01312218256
+ORD00114,"Martinez, Thomas and Dudley",Sylhet,Fish Curry,2250.33,9.93,False,2024-08-26,01312040971
+ORD00115,Smith-Wright,Sylhet,Veg Thali,4980.45,10.77,False,2025-03-13,01371946601
+ORD00116,Rowe-Middleton,Sylhet,Khejur,,11.95,True,2024-06-26,01661774884
+ORD00117,Vasquez LLC,Chattogram,Kacchi,1414.6,6.74,True,2025-05-14,01600702931
+ORD00118,Odonnell-Hunt,Khulna,Veg Thali,3457.0,12.54,True,2024-12-28,01783724638
+ORD00119,Lee Group,Chattogram,Khejur,3172.43,13.67,False,2025-01-03,01460437412
+ORD00120,Norman-Porter,Khulna,,227.63,3.64,False,2025-04-10,01715111738

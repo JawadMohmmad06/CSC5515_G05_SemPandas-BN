@@ -1,0 +1,143 @@
+tx_id,sale_date,jela,dish_category,mot_taka,discount_applied,customer_name,payment_method
+BD-RS00001,2024-01-30,Rajshahi,Sweets,3571.52,False,শাহজাহান তালুকদার,Card
+BD-RS00002,2024-12-11,Khulna,Kacchi,1124.92,False,শান্ত সরকার,Cash
+BD-RS00003,2023-03-13,Dhaka,Fast Food,505.62,False,প্রদীপ গঙ্গোপাধ্যায়,Nagad
+BD-RS00004,2024-09-07,Barishal,Sweets,425.46,True,অনন্যা মন্ডল,Nagad
+BD-RS00005,2025-09-22,Chattogram,Biryani,3077.22,True,বিপাশা মজুমদার,bKash
+BD-RS00006,2025-01-14,Sylhet,Kacchi,3451.69,False,এনামুল রহমান,Cash
+BD-RS00007,2023-02-13,Sylhet,Fast Food,3291.91,True,অর্পিতা বন্দোপাধ্যায়,bKash
+BD-RS00008,2025-08-17,Barishal,Fast Food,565.4,False,মিষ্টি আবদুল্লাহ,Cash
+BD-RS00009,2025-01-13,Chattogram,Sweets,809.3,True,সুশান্ত চট্টোপাধ্যায়,Card
+BD-RS00010,2024-05-14,Khulna,Kacchi,3379.91,False,ইকবাল সরকার,Card
+BD-RS00011,2024-03-28,Chattogram,Kacchi,4027.84,True,মিষ্টি আচার্য্য,bKash
+BD-RS00012,2025-10-25,Chattogram,Biryani,350.13,False,শ্রাবনী মন্ডল,Card
+BD-RS00013,2025-05-03,Barishal,Sweets,3542.78,False,শাহাবাজ বিশ্বাস,Card
+BD-RS00014,2023-03-16,Chattogram,Fast Food,1380.67,False,রাজু তালুকদার,Card
+BD-RS00015,2025-11-22,Sylhet,Sweets,903.36,False,আশ্বিনী বসু,bKash
+BD-RS00016,2025-03-14,Chattogram,Biryani,4974.98,False,অলোকা কুমার,Nagad
+BD-RS00017,2023-10-05,Chattogram,Fast Food,2091.41,False,ইউসুফ বিশ্বাস,Card
+BD-RS00018,2024-03-08,Chattogram,Fast Food,2729.15,False,মিলা তাবাসসুম,bKash
+BD-RS00019,2024-05-31,Chattogram,Biryani,3358.83,False,শুভ খান,Card
+BD-RS00020,2025-10-18,Chattogram,Kacchi,1244.42,False,অহনা তালুকদার,Nagad
+BD-RS00021,2024-03-19,Barishal,Kacchi,3319.17,False,আশীষ ঘোষ,Cash
+BD-RS00022,2024-04-04,Khulna,Fast Food,294.98,True,ঋষিতা মুখার্জি,bKash
+BD-RS00023,2025-08-10,Khulna,Sweets,1234.46,False,আবু খানম,bKash
+BD-RS00024,2023-01-16,Khulna,Kacchi,796.26,True,রোহিত হক,bKash
+BD-RS00025,2023-08-30,Chattogram,Beverages,2539.53,True,মাধু চৌধুরী,bKash
+BD-RS00026,2023-07-14,Dhaka,Desserts,415.41,False,অন্তরা আক্তার,bKash
+BD-RS00027,2023-03-23,Barishal,Desserts,1992.82,True,একরামুল মন্ডল,Cash
+BD-RS00028,2023-04-26,Barishal,Biryani,811.19,True,ইশিতা মজুমদার,Cash
+BD-RS00029,2024-02-28,Khulna,Sweets,2986.98,True,এনামুল আক্তার,bKash
+BD-RS00030,2024-01-05,Chattogram,Sweets,809.44,False,প্রিতম মিঞা,Card
+BD-RS00031,2023-02-04,Barishal,Kacchi,1783.39,True,জয়ন্ত তালুকদার,bKash
+BD-RS00032,2025-02-13,Dhaka,Kacchi,379.66,True,মিষ্টি হুরাইরা,Nagad
+BD-RS00033,2025-05-12,Dhaka,Fast Food,3405.62,False,প্রিয়াঙ্কা চৌধুরী,Card
+BD-RS00034,2025-07-26,Chattogram,Sweets,2204.29,False,সৌম্য রায়,Card
+BD-RS00035,2023-05-14,Barishal,Beverages,3105.39,False,সুশান্ত বাগচী,Nagad
+BD-RS00036,2023-02-04,Khulna,Fast Food,4358.32,False,আসাদ ইসলাম,bKash
+BD-RS00037,2023-11-15,Chattogram,Sweets,2889.83,False,অনন্যা জাহান,Card
+BD-RS00038,2025-09-28,Sylhet,Kacchi,3339.74,False,শুভশ্রী মিত্র,bKash
+BD-RS00039,2025-03-01,Sylhet,Kacchi,3117.25,False,নাইম সিনহা,bKash
+BD-RS00040,2024-06-03,Sylhet,Kacchi,2791.14,False,আরুণি প্রামানিক,Card
+BD-RS00041,2025-08-18,Sylhet,Fast Food,2446.61,False,সাবের কাদের,bKash
+BD-RS00042,2024-08-05,Sylhet,Kacchi,493.31,False,আব্বাস বিশ্বাস,Nagad
+BD-RS00043,2024-08-28,Dhaka,Kacchi,1953.78,False,শেখর সিং,bKash
+BD-RS00044,2023-08-09,Khulna,Kacchi,765.84,False,বৃষ্টি সরকার,Card
+BD-RS00045,2023-10-05,Dhaka,Sweets,670.73,False,অর্ণব মজুমদার,bKash
+BD-RS00046,2023-05-06,Khulna,Beverages,873.19,False,অর্ঘ্য মৃধা,Card
+BD-RS00047,2023-04-14,Sylhet,Sweets,3032.81,False,সুরভি সেন,Card
+BD-RS00048,2023-04-21,Sylhet,Biryani,482.5,False,শাহাবাজ উদ্দিন,Card
+BD-RS00049,2023-05-18,Chattogram,Kacchi,2367.08,False,আবির বিশ্বাস,bKash
+BD-RS00050,2025-06-23,Chattogram,Fast Food,2627.24,False,সুশান্ত সিনহা,Cash
+BD-RS00051,2025-01-22,Barishal,Kacchi,3224.7,False,অলোকা প্রামানিক,Nagad
+BD-RS00052,2023-12-18,Chattogram,Sweets,694.79,True,কুনাল চৌধুরী,Nagad
+BD-RS00053,2025-07-15,Chattogram,Sweets,4355.2,False,আলিয়া আওয়াল,bKash
+BD-RS00054,2025-04-27,Chattogram,Fast Food,4805.04,False,আবু চৌধুরী,bKash
+BD-RS00055,2024-04-21,Khulna,Kacchi,3049.65,False,অনন্যা তাবাসসুম,bKash
+BD-RS00056,2023-02-04,Sylhet,Sweets,4116.43,False,মাধুরী তালুকদার,Nagad
+BD-RS00057,2024-05-24,Dhaka,Kacchi,1194.73,True,ঋষিতা যাদব,Nagad
+BD-RS00058,2024-11-14,Rajshahi,,4253.54,False,একরামুল মিঞা,bKash
+BD-RS00059,2024-08-31,Chattogram,Kacchi,4883.03,False,আশালতা সিং,Cash
+BD-RS00060,2024-04-28,Sylhet,Fast Food,370.38,False,শ্রাবন্তী হুরাইরা,Nagad
+BD-RS00061,2024-08-08,Barishal,,4642.05,False,অনন্যা বর্মন,bKash
+BD-RS00062,2023-04-10,Dhaka,Fast Food,4876.96,True,প্রত্যয় দেব,Card
+BD-RS00063,2023-10-23,Dhaka,Kacchi,1819.66,False,লিটন মজুমদার,Card
+BD-RS00064,2025-11-04,Barishal,Kacchi,4085.08,True,নাইম মজুমদার,Nagad
+BD-RS00065,2025-01-01,Khulna,Fast Food,2535.88,True,আনিস জাহান,bKash
+BD-RS00066,2023-12-23,Barishal,Kacchi,1208.04,True,শুভশ্রী চন্দ্র,Card
+BD-RS00067,2025-12-07,Sylhet,Fast Food,3807.95,False,নয়ন হক,Card
+BD-RS00068,2023-03-30,Chattogram,Fast Food,2408.13,True,আরাধ্যা সিনহা,Nagad
+BD-RS00069,2025-09-27,Chattogram,Fast Food,3435.91,True,আজম জামান,bKash
+BD-RS00070,2024-02-01,Barishal,Sweets,3913.06,False,মিম সরকার,Cash
+BD-RS00071,2025-06-14,Sylhet,Kacchi,1846.66,True,ডলি আবদুল্লাহ,Cash
+BD-RS00072,2025-05-10,Barishal,,4607.87,False,খুশি দাস,Cash
+BD-RS00073,2024-01-01,Sylhet,Kacchi,4564.11,False,ইউসুফ আলি,bKash
+BD-RS00074,2025-08-31,Barishal,Sweets,4363.67,False,আরিয়া গাঙ্গুলি,Card
+BD-RS00075,2025-10-09,Barishal,,3410.24,False,ডলি সেন,bKash
+BD-RS00076,2023-08-10,Dhaka,Fast Food,4456.02,True,আশা চৌধুরী,bKash
+BD-RS00077,2024-05-18,Barishal,Desserts,2427.16,False,অনন্যা মজুমদার,Cash
+BD-RS00078,2025-04-27,Chattogram,Kacchi,4840.64,False,অর্না মৃধা,Card
+BD-RS00079,2023-11-30,Chattogram,Fast Food,550.33,False,আনিস হুরাইরা,Card
+BD-RS00080,2024-08-29,Sylhet,Kacchi,591.91,False,সাব্বির বিশ্বাস,Cash
+BD-RS00081,2024-11-30,Chattogram,Fast Food,1176.73,True,অদৃতা আচার্য্য,bKash
+BD-RS00082,2025-12-31,Barishal,Biryani,2789.65,True,নাইম প্রামানিক,Card
+BD-RS00083,2023-12-22,Dhaka,Fast Food,4936.55,False,সুরভি আক্তার,Card
+BD-RS00084,2025-03-14,Dhaka,Biryani,2142.02,True,প্রীতি মিত্র,bKash
+BD-RS00085,2023-06-28,Chattogram,Sweets,290.08,False,কেয়া আলম,bKash
+BD-RS00086,2025-03-11,Chattogram,Sweets,2056.93,False,অন্তরা মোড়ল,Card
+BD-RS00087,2023-11-17,Chattogram,Kacchi,3002.63,True,অন্তরা আলি,bKash
+BD-RS00088,2023-12-03,Chattogram,Desserts,3579.37,False,বিদ্যা চৌধুরী,Nagad
+BD-RS00089,2024-11-28,Sylhet,Fast Food,2807.64,True,জগদীশ গাঙ্গুলি,Card
+BD-RS00090,2025-07-09,Dhaka,Sweets,2266.02,False,এনামুল মজুমদার,Card
+BD-RS00091,2023-07-31,Dhaka,Fast Food,1453.18,False,প্রত্যয় প্রধান,bKash
+BD-RS00092,2025-07-02,Chattogram,Sweets,2705.55,False,নয়ন বিশ্বাস,bKash
+BD-RS00093,2023-03-19,Barishal,Fast Food,3263.92,True,নাইম হাকিম,bKash
+BD-RS00094,2025-04-01,Barishal,Beverages,2916.36,True,আশীষ মজুমদার,Nagad
+BD-RS00095,2024-10-23,Dhaka,Kacchi,3613.86,False,করিম আওয়াল,bKash
+BD-RS00096,2024-12-11,Barishal,Fast Food,3275.3,False,মিথিলা চট্টোপাধ্যায়,Nagad
+BD-RS00097,2024-05-30,Barishal,Desserts,385.75,True,নিশিতা মৃধা,bKash
+BD-RS00098,2025-11-14,Rajshahi,Kacchi,838.89,True,সৌম্য সিনহা,bKash
+BD-RS00099,2024-08-02,Sylhet,Fast Food,4274.37,False,শাওন রহমান,bKash
+BD-RS00100,2024-12-28,Chattogram,Kacchi,1459.32,True,করিম খানম,Cash
+BD-RS00101,2024-03-20,Sylhet,Fast Food,1579.89,False,শুভ হোসাইন,Nagad
+BD-RS00102,2025-06-22,Barishal,Biryani,1394.83,False,ইশিতা গাঙ্গুলি,bKash
+BD-RS00103,2023-09-23,Sylhet,Kacchi,3023.04,False,তামিম হোসাইন,Card
+BD-RS00104,2024-08-22,Chattogram,Desserts,2426.9,False,অঞ্জনা বেগম,bKash
+BD-RS00105,2025-04-06,Sylhet,Desserts,2594.11,False,আজাদ বিশ্বাস,Nagad
+BD-RS00106,2025-02-08,Rajshahi,Sweets,1482.44,False,আরাধ্যা সিনহা,Card
+BD-RS00107,2023-06-03,Chattogram,Beverages,1241.02,True,লিটন কাদের,bKash
+BD-RS00108,2023-09-02,Sylhet,Fast Food,479.73,False,প্রিয় বর্মন,bKash
+BD-RS00109,2024-03-13,Rajshahi,Kacchi,1334.7,False,আতাহার হোসাইন,Cash
+BD-RS00110,2023-11-02,Barishal,Desserts,3692.02,False,অর্না আবদুল্লাহ,Cash
+BD-RS00111,2024-07-05,Barishal,Biryani,3501.45,True,প্রিতম ব্যানার্জি,bKash
+BD-RS00112,2023-11-27,Chattogram,Fast Food,2548.03,False,ইশতিয়াক মৃধা,Card
+BD-RS00113,2025-05-01,Sylhet,Fast Food,2348.42,False,সুরভি যাদব,Card
+BD-RS00114,2025-08-17,Chattogram,Desserts,3230.52,True,ঋষিতা প্রধান,Card
+BD-RS00115,2024-09-28,Khulna,Desserts,1119.31,False,অজিত সিং,Card
+BD-RS00116,2024-11-30,Chattogram,Fast Food,304.19,True,আরিয়া হক,bKash
+BD-RS00117,2025-10-12,Dhaka,Desserts,470.41,False,ইকবাল বিশ্বাস,bKash
+BD-RS00118,2025-02-27,Khulna,Sweets,3337.59,True,বিনা বিশ্বাস,bKash
+BD-RS00119,2023-11-05,Dhaka,Kacchi,4290.95,False,প্রীতি আরা,Card
+BD-RS00120,2025-02-14,Chattogram,Sweets,315.33,False,জয়ন্ত মৃধা,Card
+BD-RS00121,2025-12-27,Khulna,Desserts,2260.86,False,আয়ুষ চ্যাটার্জি,Card
+BD-RS00122,2024-01-21,Barishal,Sweets,1053.64,False,অভি খান,Card
+BD-RS00123,2023-07-21,Khulna,Kacchi,1372.99,False,শুভ রহমান,Card
+BD-RS00124,2025-09-08,Barishal,Kacchi,2664.14,False,বিরাট দাশগুপ্তা,Card
+BD-RS00125,2023-01-17,Barishal,Kacchi,1153.05,False,সুশান্ত সিং,Nagad
+BD-RS00126,2024-05-10,Rajshahi,Sweets,3085.48,False,শাহাবাজ উদ্দিন,Card
+BD-RS00127,2024-01-03,Sylhet,Sweets,2300.92,False,নিশিতা সরকার,bKash
+BD-RS00128,2023-08-02,Sylhet,Biryani,3112.7,False,রাসেল হুরাইরা,bKash
+BD-RS00129,2024-06-11,Barishal,Sweets,1534.22,False,প্রিয়তি মজুমদার,bKash
+BD-RS00130,2025-07-07,Dhaka,Fast Food,2710.11,False,কেয়া কান্ত,bKash
+BD-RS00131,2024-12-04,Barishal,Fast Food,530.28,True,ইশিতা হুরাইরা,bKash
+BD-RS00132,2023-01-11,Dhaka,Sweets,3614.31,True,সজীব কাদের,Cash
+BD-RS00133,2025-08-15,Chattogram,Sweets,1802.47,False,জনা দাস,Card
+BD-RS00134,2025-03-01,Sylhet,,4324.05,False,ঋষিতা সিনহা,Nagad
+BD-RS00135,2025-01-04,Dhaka,Kacchi,4091.33,False,আনিস খান,Nagad
+BD-RS00136,2025-05-21,Dhaka,Kacchi,4424.87,True,প্রদীপ সিনহা,Nagad
+BD-RS00137,2023-12-21,Chattogram,Kacchi,4744.17,False,প্রিয়ম বন্দোপাধ্যায়,Card
+BD-RS00138,2023-03-10,Sylhet,Fast Food,1223.51,True,মাধুরী মিত্র,Nagad
+BD-RS00139,2025-02-05,Barishal,Sweets,428.49,False,নিশিতা আরা,bKash
+BD-RS00140,2024-08-09,Chattogram,Biryani,1749.56,False,প্রদ্যুম্ন মন্ডল,bKash
+BD-RS00141,2024-06-09,Sylhet,Fast Food,4113.41,False,আকাশ মুখার্জি,Cash
+BD-RS00142,2023-07-09,Barishal,Sweets,616.54,True,শাহাবাজ হোসাইন,Card

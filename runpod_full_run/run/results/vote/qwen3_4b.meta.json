@@ -1,0 +1,18 @@
+{
+ "member": "qwen3_4b",
+ "model": "Qwen/Qwen3-4B",
+ "rev": "1cfa9a7208912126459214e8b04321603b3df60c",
+ "lora": false,
+ "fewshot": true,
+ "no_think": true,
+ "about": "Qwen3-4B, thinking off, 3-shot (Apache-2.0)",
+ "samples": 6,
+ "splits": {
+  "dev": 287,
+  "test_unseen": 248,
+  "test_seen": 81,
+  "human": 307
+ },
+ "minutes": 5.4,
+ "finished_utc": "2026-12-15T09:33:14+00:00"
+}

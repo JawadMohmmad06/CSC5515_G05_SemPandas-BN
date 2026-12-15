@@ -1,0 +1,143 @@
+sale_id,transaction_date,restaurant_name,location_jela,customer_name,order_type,total_amount_bdt,discount_percent,is_verified,feedback_comment
+BDS00001,2025-12-28,"Robinson, Cooper and Snyder",Dhaka,চঞ্চল আক্তার,Takeaway,4313.18,19,True,Be skin place attention reduce policy south.
+BDS00002,2024-06-09,"Atkins, Price and Dyer",Khulna,প্রদ্যুম্ন ঠাকুর,Takeaway,,8,False,Health company office later.
+BDS00003,2023-06-19,Harrell-Johnson,Mymensingh,রাজ মজুমদার,Delivery,2230.44,10,True,Buy statement note price.
+BDS00004,2025-04-05,Nelson Ltd,Khulna,রাসেল মন্ডল,Delivery,2560.88,7,True,Plan bring address keep page them a.
+BDS00005,2025-06-24,Brown-Wilson,Barishal,রাশেদ আরা,Takeaway,1771.76,7,True,Table important example serious.
+BDS00006,2024-03-31,Robinson-Brown,Barishal,প্রিতম শুক্লা,Dine-in,861.25,3,True,Best push make cup pick.
+BDS00007,2023-07-07,Bates and Sons,Dhaka,অর্ণব চৌধুরী,Online Order,2571.35,17,True,What artist force because join environmental off.
+BDS00008,2024-01-04,Jones Ltd,Barishal,রাজ দত্ত,Dine-in,2115.7,17,True,Organization see quite with.
+BDS00009,2023-10-26,"Scott, Barnes and Blair",Rangpur,আব্বাস ইসলাম,Delivery,3367.99,13,True,Determine wrong by language.
+BDS00010,2025-07-05,Erickson and Sons,Dhaka,বিরাট মিত্র,Dine-in,3798.2,7,True,Real good world in.
+BDS00011,2023-07-07,Hays-Mcmillan,Dhaka,বাদল বাগচী,Dine-in,891.18,10,True,Turn explain miss base interview former.
+BDS00012,2024-10-23,Yang-Solis,Chattogram,অর্পিতা হোসাইন,Dine-in,3764.27,17,True,Toward must mission.
+BDS00013,2023-02-25,Miller-Williams,Rajshahi,প্রদীপ সরকার,Dine-in,1286.04,12,True,I sport true sit body threat.
+BDS00014,2023-07-13,Wilson-Padilla,Dhaka,ইজাজ মোড়ল,Online Order,,6,True,Down same build note card break wall.
+BDS00015,2024-12-11,"Maynard, Patel and Davis",Chattogram,তন্ময় মজুমদার,Delivery,4165.64,19,True,Full together discussion large night family again current.
+BDS00016,2023-11-29,White Inc,,শাহজাহান হক,Dine-in,3716.62,19,True,Mouth develop ever prove around ok hotel book.
+BDS00017,2023-09-03,Morales LLC,Barishal,প্রিতম উদ্দিন,Dine-in,3934.58,13,True,Career just decade toward fund could cup.
+BDS00018,2025-04-21,"Wilson, Garcia and Dominguez",Rangpur,অনিন্দিতা বিশ্বাস,Dine-in,426.0,19,False,Program walk economic must growth sort population.
+BDS00019,2025-09-25,"Hernandez, Bryant and Schwartz",Rangpur,আদি আলি,Online Order,190.29,19,True,Assume whom kid read push tough.
+BDS00020,2025-12-12,Miles-Webster,Mymensingh,কাবেরি সিনহা,Dine-in,4738.94,6,True,Deal charge reason reality meeting control glass.
+BDS00021,2024-04-06,Mckinney LLC,Barishal,প্রান্ত জামান,Online Order,2227.04,4,True,Soldier set knowledge thank travel board prove.
+BDS00022,2023-05-08,Miles-King,Rajshahi,শহিদুল প্রামানিক,Takeaway,4973.13,19,True,Specific usually all true year paper.
+BDS00023,2025-08-17,Kim Inc,Dhaka,খুশি তালুকদার,Takeaway,4255.08,3,True,Consider true language account test.
+BDS00024,2024-01-18,Davenport Group,Barishal,আশীষ দাশগুপ্তা,Dine-in,3625.92,20,True,During half necessary threat.
+BDS00025,2023-03-23,"Daniels, Mendez and Nielsen",Mymensingh,শাহজাহান খাতুন,Dine-in,3316.56,13,True,Onto machine friend can institution break partner it.
+BDS00026,2025-02-01,Chang and Sons,Mymensingh,বাঁধন ইসলাম,Dine-in,4090.34,11,False,Financial sense it stock.
+BDS00027,2025-11-10,Schaefer Group,Mymensingh,ইকবাল আক্তার,Online Order,2184.71,15,True,Particular million want surface section.
+BDS00028,2023-06-28,"Obrien, Kelly and Yates",Barishal,তামিম চৌধুরী,Dine-in,2741.69,2,True,Chair land point television activity toward.
+BDS00029,2024-02-06,Clark-Haney,Mymensingh,করিম আওয়াল,Dine-in,,18,True,Choice fund whose drop get truth.
+BDS00030,2025-09-15,Jones-Jones,Barishal,তামিম আলম,Online Order,4468.37,14,True,Worker property long election nothing hair can.
+BDS00031,2023-05-07,Miller-Sullivan,Dhaka,রাশেদ জামান,Dine-in,2166.23,6,False,International training alone whole debate phone.
+BDS00032,2024-02-12,"Green, Walker and Mack",Rajshahi,আলিয়া চৌধুরী,Dine-in,2185.35,11,True,Join able fish go about game.
+BDS00033,2023-04-24,Ellis Inc,Barishal,মিথিলা খান,Delivery,3924.49,18,True,Natural reduce no dinner sense front daughter.
+BDS00034,2023-09-21,Dawson Inc,Barishal,আশ্বিনী সিনহা,Dine-in,,20,True,Series someone wait team commercial.
+BDS00035,2023-10-20,Pacheco-Navarro,,আমায়া মজুমদার,Takeaway,225.11,6,True,Plan call themselves challenge family recent.
+BDS00036,2025-05-18,Welch-Martinez,Khulna,আদি সাহা,Dine-in,2265.08,5,True,Before glass who win glass.
+BDS00037,2024-11-12,Nunez-Campos,Barishal,রাসেল সুলতানা,Dine-in,1745.77,8,False,Seven campaign particularly important.
+BDS00038,2024-05-16,"Morris, Stone and Knox",Khulna,লতা বিশ্বাস,Online Order,2792.36,19,True,Agreement art less her.
+BDS00039,2025-12-11,Reed PLC,Rajshahi,রিনা আচার্য্য,Dine-in,,6,True,Base parent rock young nearly ability.
+BDS00040,2024-08-25,"Foley, Bullock and Patel",Khulna,আজম আলম,Dine-in,2733.44,0,True,Pick food identify town.
+BDS00041,2024-09-18,Harris-Taylor,Rangpur,মিম গঙ্গোপাধ্যায়,Dine-in,532.55,17,False,Represent way nation religious value out.
+BDS00042,2025-08-12,"Clark, Clark and Ferguson",,আশালতা মজুমদার,Dine-in,1221.92,10,True,Suffer imagine if wish kid political.
+BDS00043,2024-02-27,Rhodes PLC,Barishal,অর্পিতা আবদুল্লাহ,Online Order,3345.83,11,True,Institution risk appear event end environment.
+BDS00044,2024-10-16,Peterson Ltd,Rajshahi,আজম বিশ্বাস,Dine-in,2386.1,15,True,Within yeah know break.
+BDS00045,2024-07-17,"Bryan, Adams and Newton",Chattogram,মিথিলা মিঞা,Dine-in,4844.07,19,True,Much environmental board administration speech.
+BDS00046,2024-01-08,Stewart-Hanna,Mymensingh,নয়ন হুরাইরা,Delivery,3995.15,13,True,Economic for decision mention.
+BDS00047,2025-01-23,Brown Group,Dhaka,ইমন আলি,Online Order,3162.46,14,False,Over none material baby cover.
+BDS00048,2024-08-23,Crawford LLC,Rajshahi,অভি বিশ্বাস,Takeaway,568.58,14,True,Set lay myself most beat current public.
+BDS00049,2024-01-25,Franco-Davies,Dhaka,আরুণি সিনহা,Dine-in,765.8,10,False,Policy TV fish a worry rate rise.
+BDS00050,2025-04-09,"Faulkner, Adams and Powell",Rangpur,মুনতাসির মন্ডল,Takeaway,3443.67,12,True,Network different themselves professional.
+BDS00051,2024-08-19,Conley PLC,Barishal,মোস্তাফিজ বিশ্বাস,Takeaway,2535.49,6,True,Friend tonight south involve high especially.
+BDS00052,2024-03-21,Horne LLC,Mymensingh,শান্ত আওয়াল,Dine-in,2393.22,1,True,Watch quite east anyone benefit experience surface.
+BDS00053,2024-12-03,Watts and Sons,Rajshahi,চয়ন মোড়ল,Delivery,4343.41,0,True,Man goal enter between about kid.
+BDS00054,2025-08-23,"Gates, Harris and Davis",Rajshahi,মিলন আলি,Dine-in,4190.02,14,True,Notice nothing make section reality activity.
+BDS00055,2023-02-03,Cooper-Beard,Barishal,তামিম উদ্দিন,Dine-in,657.71,12,True,Election take office rise personal.
+BDS00056,2023-04-04,Vega LLC,Mymensingh,বৃষ্টি প্রামানিক,Dine-in,4881.5,3,True,Detail almost arm.
+BDS00057,2024-07-15,Olson PLC,Rajshahi,লতা সিনহা,Delivery,1312.41,5,False,Any bed during treatment green.
+BDS00058,2023-09-14,"Davis, Ortiz and Merritt",Rangpur,শেখর শুক্লা,Takeaway,3845.91,6,True,Their every say use.
+BDS00059,2025-08-19,Jimenez-Greer,Rajshahi,রহিম আবদুল্লাহ,Takeaway,739.17,5,True,Cost blue ok pattern ability maintain.
+BDS00060,2025-07-05,Curtis PLC,Rangpur,আরিয়ান বিশ্বাস,Delivery,1612.99,1,True,Senior carry mind question agency.
+BDS00061,2023-11-21,"Barron, Thomas and Aguilar",Barishal,আরুণি দেব,Takeaway,3250.36,11,True,Analysis have land civil.
+BDS00062,2025-07-30,"Schultz, Thompson and Wong",Rangpur,আবু হক,Takeaway,3494.51,15,True,Quite dark usually recently.
+BDS00063,2025-07-10,"Cox, Howell and Jackson",Barishal,কাবেরি পোদ্দার,Delivery,1446.35,1,True,Nothing group step listen who deep.
+BDS00064,2024-11-03,Molina LLC,Khulna,রোহিত খান,Dine-in,2127.97,7,False,Pattern mind amount wrong hope language.
+BDS00065,2025-10-03,Thompson Inc,Rangpur,ডলি হক,Dine-in,3494.65,16,True,Magazine manager plant election.
+BDS00066,2025-12-19,Keith and Sons,Dhaka,মিথিলা মোড়ল,Dine-in,426.34,17,False,Sell prove blue kid region benefit.
+BDS00067,2025-11-01,"Macias, Guerrero and Lewis",Khulna,মাধু দাশগুপ্তা,Takeaway,1638.62,5,False,Toward view dream reveal one.
+BDS00068,2023-04-22,Jones-Cooper,Barishal,রাজ প্রামানিক,Takeaway,4444.94,0,True,Choose first nation radio nor discuss health.
+BDS00069,2024-09-02,"Williams, Dixon and Mathis",Dhaka,প্রান্ত প্রধান,Takeaway,520.55,14,False,Fast everybody war again culture.
+BDS00070,2023-02-27,"Landry, Hammond and Rogers",Rangpur,মিনা মন্ডল,Dine-in,1843.13,8,False,Training reason you.
+BDS00071,2025-09-30,"Smith, Gibson and Kelly",Mymensingh,জগদীশ যাদব,Dine-in,2341.48,7,True,School life security age approach official.
+BDS00072,2023-02-18,Miller Inc,Rangpur,রাশেদ আক্তার,Online Order,4192.69,18,True,Least anything cold per.
+BDS00073,2024-12-09,"Ross, Roman and Mason",Barishal,ইকবাল রহমান,Dine-in,2311.06,18,True,Offer condition deal value.
+BDS00074,2023-06-14,Davidson-Perez,Barishal,আসাদ মজুমদার,Dine-in,2426.95,4,True,Unit bring white mind draw change.
+BDS00075,2025-05-01,Ruiz Inc,Rangpur,তামিম তালুকদার,Dine-in,3120.22,2,True,Series office here natural article city.
+BDS00076,2025-06-29,"Benson, Kelly and Walker",,অভিষেক মজুমদার,Delivery,4166.13,10,False,They staff through believe.
+BDS00077,2023-04-19,"Davis, Nelson and Franklin",Mymensingh,মুনতাসির আলি,Dine-in,1722.54,18,True,Reality as itself parent.
+BDS00078,2024-01-01,Duran-Vasquez,,আলিয়া ঘোষ,Takeaway,1581.59,19,True,Doctor keep commercial despite room.
+BDS00079,2024-02-06,Robinson-Hamilton,Barishal,মৃত্যুঞ্জয় গঙ্গোপাধ্যায়,Online Order,2220.29,6,True,Down heart interest collection candidate.
+BDS00080,2025-02-16,Oneal Inc,Rangpur,আবু রহমান,Online Order,2477.66,5,True,Oil ready several join still result billion fly.
+BDS00081,2023-02-03,Blevins PLC,Barishal,রোহিত সিনহা,Dine-in,1743.0,10,True,Box report son professor point economic.
+BDS00082,2023-05-30,"Gonzales, Flores and Hardin",Barishal,ইকবাল সরকার,Dine-in,2669.71,16,True,Trade travel heavy recent enough boy.
+BDS00083,2024-04-14,Spence-Stone,Dhaka,আশা সুলতানা,Dine-in,,2,True,Sound some likely do.
+BDS00084,2025-07-18,"Parrish, Miller and Gonzales",Khulna,ডলি মজুমদার,Takeaway,4786.81,11,True,Career direction agree economy see.
+BDS00085,2024-07-28,"Estrada, Johnson and Harris",Rajshahi,অভি ব্যানার্জি,Takeaway,2703.26,4,True,Allow most not energy arrive certainly.
+BDS00086,2025-01-07,Carter Group,Sylhet,অঞ্জনা বসু,Online Order,3384.58,3,True,Commercial beyond top total what argue indicate.
+BDS00087,2024-12-25,"Duncan, Martin and Lloyd",Khulna,আয়ুশি সিনহা,Delivery,1050.82,8,True,Task last stuff month.
+BDS00088,2025-02-02,Stephens and Sons,Dhaka,আশুতোষ বাগচী,Delivery,3299.26,13,True,Hospital would bit.
+BDS00089,2023-06-21,Wall Ltd,Mymensingh,অদৃতা দাস,Dine-in,4147.94,14,True,Final above than low realize.
+BDS00090,2025-12-26,Herrera Inc,Khulna,মিলন উদ্দিন,Takeaway,2483.21,14,True,Wife cultural southern structure itself.
+BDS00091,2024-08-28,Wolf and Sons,Barishal,তুষার পাণ্ডে,Takeaway,3658.28,7,True,Good make house responsibility firm other sure through.
+BDS00092,2023-04-03,"Jones, Mitchell and Clark",Barishal,রাশেদ হাকিম,Delivery,1702.0,5,True,Whose little defense should discuss choose.
+BDS00093,2024-01-18,"Mcneil, Pugh and Sawyer",Dhaka,নন্দিতা তালুকদার,Delivery,2867.18,16,True,Director relate section put ago finish nor suddenly.
+BDS00094,2024-12-01,Kelley-Weaver,,শ্রাবনী মৃধা,Dine-in,3495.0,20,True,Start contain level way study.
+BDS00095,2023-10-11,"Myers, Martinez and Clark",Barishal,সাবের মৃধা,Delivery,4088.26,15,True,Message work Mrs board forward.
+BDS00096,2024-05-01,Miller PLC,Barishal,ইশতিয়াক সরকার,Online Order,4199.26,12,True,Anyone one particular same down person.
+BDS00097,2025-06-14,"Mckay, Gibson and Owens",Rajshahi,অর্ণব ঠাকুর,Dine-in,976.71,0,True,Expert walk whatever he own company some.
+BDS00098,2025-03-11,"Dickson, Campbell and Leblanc",Rangpur,তুষার মজুমদার,Dine-in,156.88,11,True,Prove race director thing ever improve prove.
+BDS00099,2025-10-24,"Williams, Murray and Ferguson",Dhaka,আশীষ ব্যানার্জি,Dine-in,979.67,5,True,Fact about interview series soldier first.
+BDS00100,2024-08-18,Price-Kennedy,Dhaka,আসাদ মৃধা,Dine-in,846.67,10,True,What yet certainly available throughout tree.
+BDS00101,2023-02-24,Mcdonald PLC,Dhaka,বিদ্যা রায়,Takeaway,321.61,10,False,Although teacher customer level coach.
+BDS00102,2023-04-22,Mcintosh-Taylor,Dhaka,তামিম তালুকদার,Dine-in,4927.37,11,True,Some especially lead history.
+BDS00103,2024-05-01,Huff-Salazar,Barishal,মোস্তাফিজ হাকিম,Delivery,4832.25,4,True,Great remember win political camera relationship with.
+BDS00104,2024-04-14,"Baker, Williams and Bailey",Rangpur,আদি যাদব,Dine-in,852.03,9,True,Data many manager.
+BDS00105,2023-03-24,Mcclure Inc,Sylhet,লিটন আওয়াল,Takeaway,4874.43,11,True,Trade medical which time hear.
+BDS00106,2024-06-13,Thomas Inc,Barishal,কাবেরি দেব,Online Order,208.29,0,True,Account college important them dinner other.
+BDS00107,2024-08-28,"Fleming, Hayes and Huber",Dhaka,আনন্দ চৌধুরী,Delivery,3033.22,6,True,Strong key sound cost yard.
+BDS00108,2023-10-04,"Young, Young and Bird",Rangpur,রাশেদুল খান,Takeaway,1176.99,7,True,Traditional claim war history line.
+BDS00109,2024-02-18,"Edwards, Bright and Nelson",Dhaka,লিটন আওয়াল,Dine-in,2333.42,12,True,Reason ask face score newspaper present store near.
+BDS00110,2025-05-03,Galvan-Munoz,Mymensingh,শুভ হোসাইন,Takeaway,1407.26,13,True,Successful especially leave organization property material human every.
+BDS00111,2023-08-27,"Figueroa, Powell and Lee",Barishal,আসাদ সরকার,Online Order,3604.71,5,True,Book pay condition join sound she and.
+BDS00112,2024-01-21,Hale-Rojas,Barishal,আরুণি মিত্র,Takeaway,824.29,13,False,Cultural less figure physical there member admit Republican.
+BDS00113,2024-12-23,Henderson-Harris,Dhaka,সুশান্ত দে,Online Order,1469.52,2,True,Song training deal lead record.
+BDS00114,2025-06-27,"Burton, Russell and Miller",Mymensingh,নন্দিতা বর্মন,Dine-in,4954.9,15,False,Occur agree far current peace.
+BDS00115,2025-11-16,Chan and Sons,Rangpur,আজাদ প্রামানিক,Dine-in,1902.68,12,True,Usually east agreement standard task apply author stage.
+BDS00116,2025-08-07,Anderson Ltd,Barishal,অমল দাস,Dine-in,2750.13,1,True,One anyone term audience exist.
+BDS00117,2023-06-01,"Ryan, Leon and Edwards",Rangpur,শাহাবাজ মোড়ল,Online Order,4343.36,20,True,Personal either ever growth modern mean serious whatever.
+BDS00118,2023-10-16,"Mendez, Weaver and Hansen",Barishal,করিম হাকিম,Dine-in,716.55,3,True,Leader view scientist listen travel individual.
+BDS00119,2023-03-23,"Cochran, Rodriguez and Sullivan",Barishal,আজাদ সিনহা,Dine-in,1232.38,8,True,Beat vote artist play remain catch.
+BDS00120,2025-06-24,Alexander PLC,Dhaka,নাদিম আবদুল্লাহ,Dine-in,2910.01,12,True,Late culture according cultural.
+BDS00121,2025-03-31,Ramirez Inc,Dhaka,সাব্বির সরকার,Dine-in,1840.92,18,True,Interview international them business.
+BDS00122,2024-02-14,Jones-Stafford,Mymensingh,তুষার বিশ্বাস,Takeaway,4463.51,6,True,None green could of carry accept.
+BDS00123,2023-12-26,Swanson-Bender,Chattogram,অনিন্দিতা মজুমদার,Online Order,2484.98,15,True,Fight police reveal along bag performance.
+BDS00124,2023-05-26,Gilbert-Sherman,Rangpur,লিটন মন্ডল,Dine-in,594.43,10,True,Hospital measure reality community into well themselves.
+BDS00125,2023-06-21,Love-Olson,Rangpur,শান্ত বন্দোপাধ্যায়,Delivery,1543.32,11,True,Space drug nothing onto certainly.
+BDS00126,2024-02-11,Becker Group,Rangpur,কবিতা তালুকদার,Takeaway,638.77,11,True,Lose stand guess study newspaper trip spring.
+BDS00127,2023-01-05,Martin-Horton,Mymensingh,সুরভি তালুকদার,Online Order,3679.92,18,True,Prevent board local key onto list accept.
+BDS00128,2025-12-23,Hayden-Richardson,Dhaka,প্রিয়তি রায়,Delivery,784.94,15,True,Miss including open energy enjoy whom.
+BDS00129,2023-07-27,Ramirez Group,Barishal,কাবেরি তালুকদার,Online Order,2490.18,14,False,These office ago.
+BDS00130,2025-03-17,Sandoval-Cochran,Barishal,বাসির মন্ডল,Dine-in,3172.84,15,True,Protect somebody approach small air customer.
+BDS00131,2025-01-13,Hammond-Carpenter,Rajshahi,অহনা বেগম,Takeaway,,14,False,Me and back score alone.
+BDS00132,2024-11-09,"Osborne, Ashley and Russell",Rajshahi,হৈমন্তী সেন,Takeaway,183.08,3,False,Language natural decade fire evening Congress.
+BDS00133,2024-08-14,Johnson Group,Barishal,অনিন্দিতা রায়,Takeaway,763.65,20,True,Really several Mrs purpose agree region crime.
+BDS00134,2025-10-31,"Baker, Jackson and Hancock",Barishal,নিশিতা চন্দ্র,Online Order,2913.46,8,True,Game modern oil else we perhaps involve.
+BDS00135,2025-07-07,Ross-Moore,Rajshahi,প্রিতম ইসলাম,Delivery,2268.17,20,True,Music home cold executive three.
+BDS00136,2025-04-16,"Esparza, Mcgee and Peterson",Barishal,নাদিম হোসাইন,Dine-in,4773.22,11,True,History leave player training political onto.
+BDS00137,2023-03-30,Garcia and Sons,Rangpur,অজিত চৌধুরী,Online Order,3430.14,15,True,Entire wear degree car.
+BDS00138,2023-04-15,"Hanson, Davis and Hernandez",Khulna,চয়ন মন্ডল,Takeaway,3617.47,5,True,Perhaps guess leave suddenly.
+BDS00139,2025-05-17,Bowen-Holloway,Mymensingh,কাফি হাকিম,Takeaway,3860.32,9,True,Imagine end evidence that.
+BDS00140,2023-11-08,Reeves-Mcdaniel,Rajshahi,আরুণি পাণ্ডে,Online Order,2663.9,7,True,Thought nature local must measure region last.
+BDS00141,2025-08-10,King Inc,Rajshahi,রাহুল গঙ্গোপাধ্যায়,Delivery,267.79,15,True,Interesting argue tax involve summer financial.
+BDS00142,2025-04-23,"Peterson, Harrison and Jackson",Dhaka,মাধু সিনহা,Delivery,1838.05,17,False,Writer old box outside newspaper hotel figure.

@@ -1,0 +1,126 @@
+student_id,candidate_name,jela,board,group,gpa,total_marks,result_date,is_pass,remarks
+HSC2400001,রাহুল গাঙ্গুলি,Barisal,Jessore,Humanities,4.02,382,2024-05-26,True,Excellent
+HSC2400002,আব্বাস মৃধা,Rangpur,Jessore,Humanities,4.56,458,2024-05-31,True,Good
+HSC2400003,প্রিয় সরকার,Rangpur,Chattogram,Humanities,4.59,479,2024-06-10,True,Good
+HSC2400004,মনোজ চন্দ্র,Chattogram,Chattogram,Vocational,4.41,390,2024-06-19,True,Good
+HSC2400005,অঞ্জনা আচার্য্য,Chattogram,Khulna,Science,3.37,303,2024-06-14,True,Good
+HSC2400006,প্রান্ত সিনহা,Khulna,Rajshahi,Vocational,2.09,459,2024-06-27,True,Fail
+HSC2400007,জনা কাদের,Rajshahi,Rajshahi,Business Studies,3.95,389,2024-06-11,True,Absent
+HSC2400008,অর্ক বিশ্বাস,Mymensingh,Chattogram,Humanities,2.17,483,2024-06-20,False,Absent
+HSC2400009,বিরাট বোস,Chattogram,Sylhet,Humanities,1.65,300,2024-05-04,True,Good
+HSC2400010,অজিত তালুকদার,Rangpur,Jessore,Humanities,4.32,474,2024-05-29,True,Good
+HSC2400011,ইকবাল কাদের,Sylhet,Jessore,Business Studies,4.85,389,2024-05-23,True,Satisfactory
+HSC2400012,বিদ্যা সিনহা,Mymensingh,Jessore,Vocational,4.6,448,2024-05-24,True,Absent
+HSC2400013,বাকের মোড়ল,Khulna,Dinajpur,Business Studies,4.88,332,2024-06-29,True,Good
+HSC2400014,অদৃতা কান্ত,Mymensingh,Jessore,Humanities,2.79,393,2024-06-23,False,Good
+HSC2400015,অজিত ঠাকুর,Khulna,Rajshahi,Vocational,4.78,410,2024-06-24,True,Absent
+HSC2400016,রোহিত প্রামানিক,Chattogram,Rajshahi,Humanities,3.3,434,2024-06-01,True,Excellent
+HSC2400017,শাওন আলম,Khulna,Jessore,Humanities,,319,2024-06-05,True,Satisfactory
+HSC2400018,শুভ যাদব,Rajshahi,Chattogram,Vocational,2.61,369,2024-06-20,True,Satisfactory
+HSC2400019,আয়ুশি পোদ্দার,Khulna,Jessore,Humanities,1.49,425,2024-05-11,False,Excellent
+HSC2400020,রিনা মন্ডল,Rangpur,Sylhet,Science,3.97,329,2024-05-20,True,Excellent
+HSC2400021,আনিস খান,Khulna,Jessore,Science,2.73,450,2024-06-15,True,Good
+HSC2400022,ঋষিতা দাশগুপ্তা,Rangpur,Khulna,Humanities,2.55,394,2024-05-09,True,Absent
+HSC2400023,মাধু বসু,Khulna,Rajshahi,Humanities,2.12,368,2024-06-25,True,Good
+HSC2400024,অদৃতা মুখার্জি,Sylhet,Jessore,Humanities,1.89,453,2024-06-11,True,Excellent
+HSC2400025,ইমতিয়াজ সরকার,Mymensingh,Chattogram,Science,2.84,450,2024-06-11,True,Good
+HSC2400026,প্রিয় গঙ্গোপাধ্যায়,Khulna,Chattogram,Science,2.57,405,2024-05-21,True,Satisfactory
+HSC2400027,কাফি ইসলাম,Sylhet,Jessore,Humanities,3.25,444,2024-05-23,True,Absent
+HSC2400028,সুশান্ত গঙ্গোপাধ্যায়,Rajshahi,Jessore,Science,1.97,334,2024-05-16,True,Fail
+HSC2400029,আসাদ রহমান,Khulna,Chattogram,Humanities,2.58,330,2024-06-28,False,Absent
+HSC2400030,রহিম মোড়ল,Mymensingh,Jessore,Science,4.46,343,2024-06-19,True,Good
+HSC2400031,মুনতাকিম জাহান,Sylhet,Jessore,Humanities,4.8,483,2024-06-21,True,Absent
+HSC2400032,মাধুরী সিনহা,Mymensingh,Khulna,Vocational,4.13,356,2024-06-04,False,Absent
+HSC2400033,মুনতাকিম মন্ডল,Khulna,Barisal,Humanities,3.53,354,2024-05-04,True,Excellent
+HSC2400034,রাহুল ইসলাম,Mymensingh,Jessore,Vocational,2.3,444,2024-05-02,True,Absent
+HSC2400035,সৌম্য বিশ্বাস,Rangpur,Jessore,Science,3.94,306,2024-05-01,True,Excellent
+HSC2400036,রাশেদ হক,Chattogram,Jessore,Humanities,3.38,474,2024-06-27,True,Satisfactory
+HSC2400037,মুনতাকিম মজুমদার,Mymensingh,Jessore,Vocational,4.58,482,2024-06-13,True,Satisfactory
+HSC2400038,অভিষেক মন্ডল,Mymensingh,Chattogram,Humanities,,485,2024-06-29,True,Absent
+HSC2400039,রায়হান মৃধা,Rajshahi,Rajshahi,Science,4.28,366,2024-06-23,True,Absent
+HSC2400040,আরাধ্যা কুমার,Khulna,Jessore,Science,1.55,364,2024-05-20,True,Absent
+HSC2400041,রাজ আক্তার,Rangpur,Khulna,Vocational,3.08,307,2024-05-28,True,Good
+HSC2400042,শাহাবাজ আবদুল্লাহ,Dhaka,Jessore,Science,2.88,398,2024-06-15,True,Fail
+HSC2400043,কবিতা প্রামানিক,Dhaka,Jessore,Humanities,4.11,481,2024-05-20,True,Good
+HSC2400044,একরামুল বিশ্বাস,Khulna,Dhaka,Humanities,4.07,361,2024-05-30,True,Absent
+HSC2400045,শাহাবাজ সিনহা,Khulna,Rajshahi,Humanities,2.11,357,2024-06-18,True,Good
+HSC2400046,ইমতিয়াজ মোড়ল,Khulna,Jessore,Vocational,2.33,406,2024-05-30,True,Absent
+HSC2400047,মৃত্যুঞ্জয় বিশ্বাস,Mymensingh,Jessore,Humanities,1.75,313,2024-06-07,True,Excellent
+HSC2400048,শাওন চৌধুরী,Mymensingh,Jessore,Humanities,2.76,482,2024-05-18,False,Good
+HSC2400049,ইউসুফ প্রামানিক,Sylhet,Jessore,Science,2.51,471,2024-05-04,True,Good
+HSC2400050,বিদ্যা মৃধা,Khulna,Dinajpur,Business Studies,1.08,468,2024-05-12,True,Absent
+HSC2400051,আশালতা বিশ্বাস,Khulna,Sylhet,Vocational,2.49,456,2024-05-31,True,Absent
+HSC2400052,অর্পিতা দত্ত,Rangpur,Rajshahi,Humanities,3.41,386,2024-06-12,True,Fail
+HSC2400053,মিম আক্তার,Rajshahi,Jessore,Humanities,4.61,341,2024-06-18,True,Absent
+HSC2400054,অর্পিতা সিনহা,Mymensingh,Chattogram,Humanities,4.11,457,2024-05-25,True,Good
+HSC2400055,মোস্তাফিজ সরকার,Mymensingh,Jessore,Vocational,,337,2024-05-14,True,Fail
+HSC2400056,নিশিতা মৃধা,Rangpur,Jessore,Science,1.2,327,2024-06-01,True,Absent
+HSC2400057,আতাহার খান,Sylhet,Jessore,Science,2.08,420,2024-05-26,True,Absent
+HSC2400058,আরাধ্যা পোদ্দার,Barisal,Jessore,Science,,349,2024-05-17,True,Absent
+HSC2400059,সাবের আলি,Mymensingh,Dinajpur,Business Studies,2.12,359,2024-06-28,True,Absent
+HSC2400060,মিষ্টি চৌধুরী,Khulna,Jessore,Humanities,3.19,306,2024-06-16,True,Fail
+HSC2400061,আশীষ চট্টোপাধ্যায়,Rangpur,Jessore,Business Studies,4.23,490,2024-05-12,True,
+HSC2400062,জনা দাস,Rangpur,Jessore,Science,2.52,489,2024-05-26,True,Excellent
+HSC2400063,মিলা জামান,Rangpur,Rajshahi,Business Studies,3.97,334,2024-05-31,True,Excellent
+HSC2400064,প্রিয়ম রহমান,Dhaka,Dinajpur,Vocational,2.19,373,2024-05-18,True,
+HSC2400065,অনন্যা খাতুন,Barisal,Chattogram,Business Studies,2.22,310,2024-06-08,False,Excellent
+HSC2400066,আশালতা মন্ডল,Rajshahi,Rajshahi,Science,,434,2024-05-01,True,Good
+HSC2400067,চয়ন মন্ডল,Dhaka,Jessore,Humanities,1.53,390,2024-05-15,True,Absent
+HSC2400068,বাসির চৌধুরী,Mymensingh,Jessore,Vocational,4.67,464,2024-06-29,True,Absent
+HSC2400069,মুনতাকিম কাদের,Rangpur,Jessore,Business Studies,2.85,329,2024-06-20,True,Satisfactory
+HSC2400070,আবির আবদুল্লাহ,Khulna,Chattogram,Humanities,1.42,330,2024-06-29,True,Absent
+HSC2400071,সাব্বির মন্ডল,Mymensingh,Rajshahi,Vocational,2.91,387,2024-05-20,True,Absent
+HSC2400072,রায়হান মৃধা,Rajshahi,Jessore,Humanities,4.4,371,2024-06-30,True,Absent
+HSC2400073,আয়ুষ রাও,Rajshahi,Dhaka,Humanities,1.61,367,2024-06-20,True,Absent
+HSC2400074,প্রদ্যুম্ন চন্দ্র,Barisal,Rajshahi,Humanities,2.83,324,2024-06-11,True,Excellent
+HSC2400075,আদি চ্যাটার্জি,Barisal,Rajshahi,Vocational,2.82,441,2024-05-19,True,Good
+HSC2400076,প্রান্ত মিঞা,Barisal,Chattogram,Humanities,4.42,373,2024-06-07,True,Good
+HSC2400077,মাধু সেন,Chattogram,Rajshahi,Science,2.68,412,2024-06-30,True,Satisfactory
+HSC2400078,সাবের খানম,Dhaka,Chattogram,Science,4.97,331,2024-05-11,True,Good
+HSC2400079,মিলন বর্মন,Chattogram,Jessore,Humanities,4.53,445,2024-05-15,False,Excellent
+HSC2400080,বাদল হাকিম,Dhaka,Jessore,Humanities,4.78,346,2024-05-09,True,Absent
+HSC2400081,আয়ুষ দেব,Rajshahi,Rajshahi,Vocational,2.54,456,2024-05-15,True,Excellent
+HSC2400082,রোহিত জামান,Mymensingh,Jessore,Humanities,3.48,496,2024-05-23,True,Absent
+HSC2400083,ঈশানি সেন,Khulna,Dhaka,Vocational,1.16,389,2024-06-09,True,Absent
+HSC2400084,শেখর কুমার,Khulna,Rajshahi,Science,3.14,399,2024-06-08,True,Satisfactory
+HSC2400085,অঞ্জনা চৌধুরী,Rajshahi,Chattogram,Humanities,3.73,330,2024-05-09,True,Good
+HSC2400086,মাধুরী চট্টোপাধ্যায়,Dhaka,Dinajpur,Humanities,4.66,469,2024-06-02,True,Satisfactory
+HSC2400087,রুদ্র হক,Rangpur,Jessore,Vocational,3.43,417,2024-06-11,True,Good
+HSC2400088,তনয় সরকার,Khulna,Jessore,Humanities,3.57,397,2024-06-23,True,Good
+HSC2400089,রাশেদুল মজুমদার,Sylhet,Barisal,Humanities,4.3,306,2024-05-23,True,Excellent
+HSC2400090,দূর্গা মৃধা,Mymensingh,Jessore,Humanities,4.16,307,2024-05-02,False,Satisfactory
+HSC2400091,অলোকা বসু,Sylhet,Jessore,Vocational,1.23,426,2024-05-24,True,Absent
+HSC2400092,রিনা চৌধুরী,Chattogram,Rajshahi,Humanities,2.56,428,2024-06-21,True,Good
+HSC2400093,করিম কাদের,Rajshahi,Chattogram,Humanities,2.29,376,2024-06-19,True,Absent
+HSC2400094,প্রদ্যুম্ন সিনহা,Rangpur,Jessore,Humanities,4.15,358,2024-06-13,True,Absent
+HSC2400095,প্রান্ত রাও,Rangpur,Jessore,Science,4.69,368,2024-05-09,True,Good
+HSC2400096,প্রান্ত জামান,Rangpur,Jessore,Science,2.99,410,2024-05-29,True,Good
+HSC2400097,রহিম মিঞা,Dhaka,Chattogram,Business Studies,2.35,377,2024-06-02,True,Satisfactory
+HSC2400098,জগদীশ সিনহা,Mymensingh,Dinajpur,Vocational,2.32,393,2024-05-12,True,Good
+HSC2400099,চয়ন খান,Khulna,Rajshahi,Humanities,3.8,395,2024-06-10,True,Good
+HSC2400100,মিনা রাও,Mymensingh,Rajshahi,Humanities,3.11,479,2024-06-26,True,Satisfactory
+HSC2400101,বাসির বিশ্বাস,Khulna,Jessore,Humanities,3.47,378,2024-05-09,True,Satisfactory
+HSC2400102,রাশেদুল হোসাইন,Mymensingh,Sylhet,Humanities,3.01,331,2024-05-20,True,Satisfactory
+HSC2400103,রাসেল আওয়াল,Khulna,Jessore,Humanities,2.28,333,2024-06-23,True,Absent
+HSC2400104,ঈশানি সিনহা,Dhaka,Rajshahi,Vocational,2.98,387,2024-05-21,True,Satisfactory
+HSC2400105,তামিম কাদের,Chattogram,Chattogram,Humanities,3.98,480,2024-06-11,True,Good
+HSC2400106,আয়ুষ প্রামানিক,Chattogram,Dhaka,Vocational,3.34,344,2024-05-07,True,Good
+HSC2400107,আকাশ আওয়াল,Barisal,Jessore,Science,3.45,454,2024-05-17,True,Good
+HSC2400108,রাজ বিশ্বাস,Dhaka,Jessore,Vocational,2.25,481,2024-05-26,True,Good
+HSC2400109,আসাদ ইসলাম,Mymensingh,Sylhet,Humanities,,335,2024-06-25,True,Good
+HSC2400110,নিশিতা সিনহা,Rangpur,Khulna,Humanities,3.51,307,2024-06-30,True,Excellent
+HSC2400111,শ্রাবনী প্রামানিক,Khulna,Chattogram,Humanities,3.34,468,2024-05-07,False,Satisfactory
+HSC2400112,অলোকা চৌধুরী,Rangpur,Jessore,Business Studies,4.76,307,2024-06-10,True,Satisfactory
+HSC2400113,প্রশান্ত প্রামানিক,Chattogram,Sylhet,Vocational,2.5,421,2024-05-22,True,Good
+HSC2400114,কেয়া বাগচী,Khulna,Dinajpur,Humanities,3.21,420,2024-06-04,True,Satisfactory
+HSC2400115,বিনা জামান,Mymensingh,Sylhet,Vocational,4.6,311,2024-06-04,True,Fail
+HSC2400116,রোহিত উদ্দিন,Rangpur,Chattogram,Business Studies,2.55,482,2024-05-23,True,Good
+HSC2400117,রাজু চট্টোপাধ্যায়,Chattogram,Sylhet,Vocational,2.16,408,2024-05-13,True,Fail
+HSC2400118,আবু বেগম,Barisal,Dinajpur,Humanities,2.29,407,2024-06-29,True,Excellent
+HSC2400119,মুনতাকিম প্রামানিক,Barisal,Dinajpur,Humanities,2.76,479,2024-05-19,True,Fail
+HSC2400120,হৈমন্তী মৃধা,Mymensingh,Jessore,Humanities,3.9,454,2024-06-17,True,Absent
+HSC2400121,অহনা হুরাইরা,Khulna,Jessore,Humanities,,336,2024-06-15,True,Absent
+HSC2400122,রিনা যাদব,Khulna,Jessore,Vocational,3.99,459,2024-05-23,True,Good
+HSC2400123,রিনা আবদুল্লাহ,Sylhet,Jessore,Humanities,,426,2024-06-04,True,Satisfactory
+HSC2400124,আয়ুশি ঠাকুর,Dhaka,Jessore,Vocational,3.05,462,2024-06-09,True,Satisfactory
+HSC2400125,রিনা কাদের,Sylhet,Jessore,Vocational,1.66,423,2024-06-27,True,Excellent

@@ -1,0 +1,151 @@
+record_id,patient_name,jela,upazila,vaccine_type,dose_number,vaccination_date,center_name,side_effect_reported
+BD-VAX00001,অন্তরা রাও,Rangpur,Keraniganj,Covaxin,2.0,2024-09-03,Jefferson-Carey,False
+BD-VAX00002,আশুতোষ মৃধা,Chattogram,Tongi,Covaxin,3.0,2025-12-08,Valencia-Morales,False
+BD-VAX00003,বিরাট মন্ডল,Chattogram,Dhanmondi,Covaxin,2.0,2025-12-26,Schultz Inc,True
+BD-VAX00004,রাশেদ মিঞা,Chattogram,Gulshan,Moderna,1.0,2023-06-17,"Wu, Green and Smith",False
+BD-VAX00005,হৈমন্তী দাস,Rangpur,Mirpur,Moderna,2.0,2024-02-09,Ortiz-Little,False
+BD-VAX00006,শেখর শুক্লা,Dhaka,Mirpur,Sinovac,1.0,2025-01-22,Hernandez-Fuentes,False
+BD-VAX00007,বিনা সিনহা,Rangpur,Keraniganj,AstraZeneca,1.0,2023-03-11,Chen-Brown,False
+BD-VAX00008,আনিস মজুমদার,Mymensingh,Savar,Sinopharm,2.0,2023-01-23,"Clark, Moyer and Johnson",True
+BD-VAX00009,রাসেল কাদের,Chattogram,Dhanmondi,Sinovac,2.0,2024-02-08,Moon-Hunt,False
+BD-VAX00010,শুভ দত্ত,Rajshahi,Demra,Covaxin,2.0,2023-11-02,Austin Inc,False
+BD-VAX00011,নয়ন মজুমদার,Chattogram,Gulshan,Covaxin,,2024-04-01,Bruce Ltd,False
+BD-VAX00012,বিপাশা আরা,Chattogram,,Covaxin,2.0,2025-10-28,Shepard-Martinez,False
+BD-VAX00013,চঞ্চল ব্যানার্জি,Dhaka,Gulshan,Covaxin,1.0,2025-02-15,"Weber, Hernandez and Hudson",False
+BD-VAX00014,মিলন মন্ডল,Rajshahi,Savar,Sinopharm,1.0,2025-09-19,"Sanchez, Wall and Carrillo",False
+BD-VAX00015,আব্বাস তালুকদার,Mymensingh,Demra,Sinovac,1.0,2023-03-02,"Ward, Webster and Grant",False
+BD-VAX00016,জনা আলম,Dhaka,Narayanganj,Moderna,3.0,2024-12-01,Mathews-Richmond,False
+BD-VAX00017,কুনাল আচার্য্য,Rajshahi,Gazipur,AstraZeneca,2.0,2025-06-23,Kim-Ramos,False
+BD-VAX00018,ইমন হোসাইন,Chattogram,Gulshan,Sinovac,3.0,2023-01-26,Torres-Williams,False
+BD-VAX00019,আনন্দ ঘোষ,Rajshahi,,Sinovac,3.0,2025-06-19,"Cole, Myers and Petersen",False
+BD-VAX00020,আশা প্রামানিক,Mymensingh,Mirpur,Pfizer-BioNTech,1.0,2023-02-09,"King, Flynn and Torres",False
+BD-VAX00021,ইশতিয়াক জামান,Rangpur,Tongi,Sinovac,3.0,2025-11-24,Wright Ltd,False
+BD-VAX00022,শুভশ্রী মুখার্জি,Mymensingh,Tongi,Moderna,3.0,2024-06-09,Robles-Walker,True
+BD-VAX00023,আকাশ সেন,Barishal,Dhanmondi,Sinovac,3.0,2023-02-15,"Johnson, Reyes and Jacobs",True
+BD-VAX00024,শাহজাহান চৌধুরী,Chattogram,Gazipur,Pfizer-BioNTech,3.0,2024-05-18,Bailey-Friedman,False
+BD-VAX00025,তুষার তালুকদার,Rangpur,Savar,Pfizer-BioNTech,2.0,2025-12-29,King PLC,False
+BD-VAX00026,আব্বাস আবদুল্লাহ,Sylhet,Dhanmondi,Covaxin,1.0,2025-05-04,"Beltran, Thomas and Ellis",False
+BD-VAX00027,শাহাবাজ তালুকদার,Mymensingh,Keraniganj,Sinovac,3.0,2024-02-18,"Jones, Mack and Rogers",False
+BD-VAX00028,অভিষেক মন্ডল,Chattogram,Dhanmondi,Sinovac,2.0,2023-04-21,"Archer, Nielsen and Crawford",True
+BD-VAX00029,সজীব হাকিম,Khulna,Keraniganj,Sinovac,2.0,2024-03-26,Rogers-Thomas,True
+BD-VAX00030,আশালতা পোদ্দার,Dhaka,Dhanmondi,AstraZeneca,2.0,2023-03-25,"Carlson, Erickson and Shields",False
+BD-VAX00031,আবু মজুমদার,Mymensingh,Keraniganj,AstraZeneca,1.0,2024-12-26,Gonzalez-Williams,False
+BD-VAX00032,আসাদ মোড়ল,Chattogram,Gazipur,Covaxin,3.0,2023-02-28,Baker Group,False
+BD-VAX00033,প্রিয় হোসাইন,Dhaka,Tongi,AstraZeneca,3.0,2023-02-14,Miles-Rhodes,False
+BD-VAX00034,শাহজাহান বেগম,Sylhet,Ashulia,Pfizer-BioNTech,1.0,2025-02-08,"Salas, Palmer and Anderson",False
+BD-VAX00035,জয়দীপ গঙ্গোপাধ্যায়,Chattogram,Dhanmondi,Moderna,1.0,2024-05-23,"King, Grimes and Allen",False
+BD-VAX00036,আজম আরা,Dhaka,Ashulia,Covaxin,3.0,2024-10-23,"Johnson, Martin and Avila",False
+BD-VAX00037,প্রদ্যুম্ন প্রামানিক,Barishal,Keraniganj,Sinovac,2.0,2025-08-23,Snow-Nguyen,False
+BD-VAX00038,আশালতা তালুকদার,Rajshahi,Savar,Covaxin,2.0,2023-07-06,"Wallace, Carpenter and Brooks",False
+BD-VAX00039,আশা মৃধা,Rangpur,Mirpur,Sinopharm,1.0,2025-01-16,"Stanley, Fletcher and Hansen",False
+BD-VAX00040,আসাদ সরকার,Chattogram,Gulshan,Pfizer-BioNTech,1.0,2024-11-05,Patton PLC,False
+BD-VAX00041,অক্ষয় তালুকদার,Mymensingh,Dhanmondi,Pfizer-BioNTech,1.0,2025-04-30,Fitzpatrick-Walker,False
+BD-VAX00042,আয়ুশি মিত্র,Rangpur,Dhanmondi,Covaxin,1.0,2024-01-19,"Blair, Crosby and Smith",False
+BD-VAX00043,অর্ণব গঙ্গোপাধ্যায়,Chattogram,Gazipur,Sinovac,3.0,2023-12-26,Myers-Erickson,False
+BD-VAX00044,বাকের ইসলাম,Khulna,Dhanmondi,Sinovac,2.0,2025-05-11,"Jarvis, White and Sweeney",False
+BD-VAX00045,কাবেরি সিনহা,Dhaka,Dhanmondi,Moderna,3.0,2025-10-30,Smith-Williams,False
+BD-VAX00046,শান্ত দত্ত,Rajshahi,Dhanmondi,Sinovac,1.0,2023-12-17,Waters-Ray,False
+BD-VAX00047,বিনা মজুমদার,Mymensingh,Gulshan,Moderna,1.0,2025-11-11,Good-Gould,False
+BD-VAX00048,সাব্বির মজুমদার,Rajshahi,Dhanmondi,Covaxin,1.0,2023-03-12,Hawkins Ltd,False
+BD-VAX00049,শাওন আক্তার,Rajshahi,Demra,Covaxin,1.0,2024-04-21,James Inc,False
+BD-VAX00050,শাহাবাজ মজুমদার,Chattogram,Ashulia,Covaxin,2.0,2024-01-29,Jones LLC,True
+BD-VAX00051,প্রিতম প্রধান,Rajshahi,Mirpur,Covaxin,1.0,2025-04-07,Baldwin-Arnold,False
+BD-VAX00052,মোস্তাফিজ কাদের,Rajshahi,Dhanmondi,AstraZeneca,1.0,2023-11-27,"Thompson, Davis and Alvarez",False
+BD-VAX00053,মুশফিক খান,Mymensingh,Dhanmondi,Covaxin,3.0,2023-03-19,Gilmore-Thompson,False
+BD-VAX00054,অর্না রহমান,Chattogram,Demra,Sinovac,1.0,2023-11-28,Powell-Walker,False
+BD-VAX00055,লতা সুলতানা,Barishal,Keraniganj,Moderna,1.0,2023-01-11,"Garcia, Mathews and Wright",False
+BD-VAX00056,মিষ্টি সিং,Chattogram,Demra,Sinovac,2.0,2025-08-17,Schultz LLC,False
+BD-VAX00057,আশুতোষ প্রামানিক,Mymensingh,Mirpur,Covaxin,,2024-10-17,Terry-Martinez,False
+BD-VAX00058,আতাহার হোসাইন,Khulna,Savar,Covaxin,2.0,2025-11-04,"Fuentes, Lopez and Collins",False
+BD-VAX00059,প্রান্ত রহমান,Rangpur,Gazipur,Covaxin,2.0,2024-11-26,"Dixon, Barber and Espinoza",False
+BD-VAX00060,আবির হাকিম,Mymensingh,Tongi,Pfizer-BioNTech,2.0,2023-07-25,Shaffer PLC,False
+BD-VAX00061,আকাশ উদ্দিন,Mymensingh,Narayanganj,Moderna,3.0,2025-05-10,Murray PLC,False
+BD-VAX00062,মাধুরী পোদ্দার,Mymensingh,Keraniganj,Pfizer-BioNTech,2.0,2023-12-23,"Sanchez, Vazquez and Mason",False
+BD-VAX00063,হৈমন্তী সরকার,Rangpur,Dhanmondi,Covaxin,2.0,2024-03-25,"Brewer, Cooper and Miller",True
+BD-VAX00064,আব্বাস আওয়াল,Dhaka,Gulshan,Moderna,1.0,2025-12-04,Schmidt Ltd,False
+BD-VAX00065,প্রশান্ত রাও,Chattogram,Tongi,Sinopharm,3.0,2023-04-19,Sanchez-Washington,False
+BD-VAX00066,মুনতাকিম কাদের,Dhaka,Dhanmondi,Sinovac,3.0,2025-01-28,Parsons-Dennis,False
+BD-VAX00067,নয়ন সিনহা,Chattogram,Tongi,Covaxin,2.0,2025-04-02,"Gibbs, Vazquez and Day",False
+BD-VAX00068,মোস্তাফিজ খাতুন,Chattogram,Gulshan,Covaxin,3.0,2023-10-06,Peck-Moss,False
+BD-VAX00069,আশুতোষ তালুকদার,Chattogram,Demra,AstraZeneca,1.0,2025-01-13,"Mahoney, Anderson and Galvan",False
+BD-VAX00070,বিরাট শুক্লা,Mymensingh,Savar,Covaxin,2.0,2023-02-24,Kelley Inc,False
+BD-VAX00071,শেখর বিশ্বাস,Chattogram,Gulshan,Covaxin,1.0,2023-10-24,Perez and Sons,False
+BD-VAX00072,আনিস চৌধুরী,Mymensingh,Savar,AstraZeneca,2.0,2023-05-26,Stevenson-Baker,False
+BD-VAX00073,রাহুল রায়,Rajshahi,Ashulia,Pfizer-BioNTech,3.0,2025-01-17,Kane-Berry,False
+BD-VAX00074,অন্তরা সুলতানা,Rajshahi,Tongi,Sinopharm,3.0,2024-09-22,Gonzalez Group,False
+BD-VAX00075,তন্ময় ইসলাম,Chattogram,Demra,Sinopharm,2.0,2025-01-11,Miranda-Wade,True
+BD-VAX00076,শেখর বর্মন,Rajshahi,Dhanmondi,Sinovac,1.0,2024-03-14,Sellers Ltd,False
+BD-VAX00077,এনামুল হক,Rangpur,Mirpur,Covaxin,3.0,2025-11-11,Odom-Murphy,False
+BD-VAX00078,শ্রাবনী মন্ডল,Chattogram,Demra,Pfizer-BioNTech,1.0,2023-05-31,"Hurst, Thompson and Buchanan",False
+BD-VAX00079,জয়ন্ত পোদ্দার,Chattogram,Dhanmondi,Covaxin,2.0,2024-03-07,"Smith, Nichols and Underwood",True
+BD-VAX00080,মিলা তালুকদার,Chattogram,Tongi,Pfizer-BioNTech,3.0,2025-11-12,"Perry, Rivers and Miller",False
+BD-VAX00081,রোহিত হক,Sylhet,Dhanmondi,Covaxin,1.0,2024-08-27,"Randall, Brown and Gordon",False
+BD-VAX00082,কেয়া চন্দ্র,Barishal,Keraniganj,Moderna,2.0,2025-07-29,Clements and Sons,False
+BD-VAX00083,অজয় দত্ত,Rangpur,Keraniganj,Sinovac,2.0,2024-01-10,Little-Williams,False
+BD-VAX00084,ইমতিয়াজ হাকিম,Mymensingh,Demra,Covaxin,3.0,2023-03-14,"Norman, Jones and Scott",False
+BD-VAX00085,বাদল সিনহা,Chattogram,Keraniganj,Sinopharm,3.0,2025-05-28,Park Group,False
+BD-VAX00086,অর্ঘ্য গাঙ্গুলি,Sylhet,Dhanmondi,Pfizer-BioNTech,3.0,2025-10-08,Chapman Ltd,False
+BD-VAX00087,মাধু দাস,Rangpur,Dhanmondi,Moderna,2.0,2024-02-05,Johnson-Hancock,False
+BD-VAX00088,সুরভি আক্তার,Rajshahi,Dhanmondi,AstraZeneca,2.0,2025-08-06,Moses-Smith,False
+BD-VAX00089,আলিয়া হোসাইন,Rajshahi,Savar,Pfizer-BioNTech,3.0,2025-03-02,Thompson PLC,False
+BD-VAX00090,আবু মোড়ল,Dhaka,Demra,Pfizer-BioNTech,3.0,2024-08-07,Meyer Group,True
+BD-VAX00091,রাশেদ আলি,Chattogram,Gulshan,Sinopharm,1.0,2023-12-15,Allen-Medina,False
+BD-VAX00092,শুভ বিশ্বাস,Mymensingh,Demra,Sinovac,3.0,2023-02-16,Ibarra-Davidson,False
+BD-VAX00093,ইমতিয়াজ চৌধুরী,Dhaka,Demra,Covaxin,1.0,2025-04-23,Parker Group,False
+BD-VAX00094,মাধু মজুমদার,Dhaka,Dhanmondi,Pfizer-BioNTech,3.0,2025-03-24,Ford Ltd,False
+BD-VAX00095,খুশি তালুকদার,Barishal,Gulshan,Sinovac,2.0,2025-12-28,Sanchez Inc,False
+BD-VAX00096,মিষ্টি বিশ্বাস,Chattogram,Keraniganj,AstraZeneca,3.0,2025-12-25,Walker-Harris,False
+BD-VAX00097,শাহজাহান আবদুল্লাহ,Rangpur,Dhanmondi,Moderna,2.0,2023-03-02,Smith-King,False
+BD-VAX00098,প্রশান্ত ঠাকুর,Mymensingh,Dhanmondi,Sinovac,3.0,2023-07-27,"Peterson, Harris and Martinez",False
+BD-VAX00099,বৃষ্টি গঙ্গোপাধ্যায়,Chattogram,Tongi,Covaxin,1.0,2025-06-22,Lopez PLC,False
+BD-VAX00100,মুনতাকিম রহমান,Rajshahi,Mirpur,AstraZeneca,2.0,2024-08-08,Rodriguez-Webb,False
+BD-VAX00101,কবিতা চৌধুরী,Rangpur,Savar,Covaxin,2.0,2023-10-30,"Blanchard, Davenport and Pennington",False
+BD-VAX00102,তন্ময় মন্ডল,Khulna,Dhanmondi,Moderna,2.0,2025-05-29,Robinson Inc,True
+BD-VAX00103,নাদিম রহমান,Chattogram,Keraniganj,Covaxin,2.0,2024-02-06,"Vega, Jones and Miller",False
+BD-VAX00104,আয়ুষ দেব,Mymensingh,Tongi,Moderna,,2025-11-07,Russell-Graves,False
+BD-VAX00105,আকাশ সরকার,Rangpur,Demra,Covaxin,1.0,2024-01-20,Sutton-Day,False
+BD-VAX00106,আশ্বিনী মোড়ল,Mymensingh,Savar,Pfizer-BioNTech,1.0,2025-05-30,"Mills, Carter and Johnston",False
+BD-VAX00107,অনিন্দিতা পোদ্দার,Sylhet,Keraniganj,Covaxin,3.0,2024-05-22,Cruz-Castaneda,True
+BD-VAX00108,সুরভি তালুকদার,Mymensingh,Demra,Moderna,3.0,2024-10-11,Steele Inc,False
+BD-VAX00109,মিলা ঠাকুর,Rangpur,Demra,Sinopharm,1.0,2023-02-07,Harris-Smith,False
+BD-VAX00110,অভি চন্দ্র,Rangpur,Dhanmondi,Pfizer-BioNTech,2.0,2024-05-27,Jennings-Pollard,False
+BD-VAX00111,আশা চৌধুরী,Mymensingh,Narayanganj,Pfizer-BioNTech,1.0,2025-01-18,Roberts PLC,False
+BD-VAX00112,সুরভি মিত্র,Mymensingh,Mirpur,Pfizer-BioNTech,2.0,2024-06-20,"Pruitt, Burton and Mata",False
+BD-VAX00113,নিশিতা সিনহা,Khulna,Mirpur,Pfizer-BioNTech,2.0,2025-08-23,Lutz-Barrett,False
+BD-VAX00114,নিশিতা হোসাইন,Chattogram,Keraniganj,Sinovac,3.0,2025-01-09,Sullivan-Dawson,False
+BD-VAX00115,অন্তরা মজুমদার,Rajshahi,Dhanmondi,AstraZeneca,3.0,2023-07-06,Powers-Le,False
+BD-VAX00116,অভি দেব,Chattogram,Savar,Covaxin,2.0,2025-11-10,"Murphy, Woodard and Farley",False
+BD-VAX00117,প্রিয়াঙ্কা খানম,Chattogram,Dhanmondi,AstraZeneca,3.0,2023-04-01,Lang Inc,False
+BD-VAX00118,প্রিতম গাঙ্গুলি,Chattogram,Mirpur,Covaxin,1.0,2024-03-20,"Harper, Williams and Perez",False
+BD-VAX00119,সাব্বির সিনহা,Khulna,Keraniganj,Pfizer-BioNTech,3.0,2023-06-10,Henry-Cole,False
+BD-VAX00120,আশুতোষ মন্ডল,Dhaka,Tongi,Pfizer-BioNTech,2.0,2025-11-22,Oconnor LLC,False
+BD-VAX00121,নন্দিতা বোস,Chattogram,Dhanmondi,Moderna,3.0,2023-03-30,Roach and Sons,False
+BD-VAX00122,আজাদ তালুকদার,Rajshahi,Demra,Covaxin,2.0,2023-05-19,Coleman Group,False
+BD-VAX00123,অশোক প্রামানিক,Rajshahi,Demra,Covaxin,2.0,2024-12-05,"Martinez, Hurst and Woods",False
+BD-VAX00124,ইশতিয়াক সরকার,Dhaka,Demra,Moderna,2.0,2023-06-02,Johnson LLC,False
+BD-VAX00125,রাশেদুল মৃধা,Rangpur,Tongi,Sinovac,2.0,2025-10-03,Hoffman-Chapman,False
+BD-VAX00126,শহিদুল আবদুল্লাহ,Mymensingh,Dhanmondi,Moderna,2.0,2025-02-06,Perez and Sons,False
+BD-VAX00127,মিষ্টি ব্যানার্জি,Dhaka,Tongi,Covaxin,1.0,2025-02-09,Cline Group,True
+BD-VAX00128,শাহজাহান প্রামানিক,Khulna,Dhanmondi,Covaxin,2.0,2025-12-03,Hall Inc,False
+BD-VAX00129,প্রশান্ত চন্দ্র,Rajshahi,Gazipur,Moderna,3.0,2025-06-10,Rodriguez Group,False
+BD-VAX00130,অর্পিতা দে,Chattogram,Dhanmondi,Moderna,1.0,2023-08-12,"Welch, Chase and Bishop",False
+BD-VAX00131,বিনা মন্ডল,Rangpur,Savar,Covaxin,2.0,2023-04-26,Ingram and Sons,False
+BD-VAX00132,কবিতা প্রামানিক,Khulna,Dhanmondi,Sinovac,2.0,2023-09-19,Hartman-Rivera,True
+BD-VAX00133,রাশেদ চৌধুরী,Khulna,Narayanganj,Moderna,3.0,2023-01-09,"Curtis, Jackson and Bailey",False
+BD-VAX00134,ইজাজ সরকার,Rangpur,Mirpur,Sinopharm,3.0,2023-09-29,"Fuller, Cole and Cunningham",False
+BD-VAX00135,রাহুল আচার্য্য,Rangpur,Demra,Covaxin,2.0,2023-03-21,"Horton, Lucas and Williams",False
+BD-VAX00136,মাধুরী প্রামানিক,Chattogram,Mirpur,AstraZeneca,2.0,2023-02-02,"Brooks, Robinson and Escobar",False
+BD-VAX00137,আনন্দ সরকার,Mymensingh,Demra,Sinovac,1.0,2023-11-02,Michael Inc,False
+BD-VAX00138,ডলি উদ্দিন,Chattogram,Mirpur,Pfizer-BioNTech,2.0,2025-09-17,Turner-Lee,False
+BD-VAX00139,আদি মৃধা,Rajshahi,Gazipur,Sinovac,2.0,2024-11-28,Bryant LLC,False
+BD-VAX00140,লিটন পোদ্দার,Chattogram,Gulshan,AstraZeneca,2.0,2023-01-17,Best-Nelson,False
+BD-VAX00141,মিলন জামান,Rangpur,Keraniganj,Sinovac,1.0,2024-04-22,Nichols-Novak,False
+BD-VAX00142,ইমতিয়াজ তালুকদার,Chattogram,Savar,Covaxin,2.0,2024-06-15,Long-Mcclain,False
+BD-VAX00143,হৈমন্তী চট্টোপাধ্যায়,Rangpur,Dhanmondi,Moderna,2.0,2023-10-25,"Scott, Shaw and Gross",False
+BD-VAX00144,অজিত পাণ্ডে,Chattogram,Dhanmondi,Sinovac,3.0,2024-07-16,"Castillo, Cabrera and Sullivan",False
+BD-VAX00145,রাশেদুল মোড়ল,Mymensingh,Dhanmondi,Sinovac,2.0,2024-04-19,"White, Green and Campos",False
+BD-VAX00146,শাহজাহান সিনহা,Mymensingh,Dhanmondi,Covaxin,3.0,2025-11-01,Finley-Lopez,False
+BD-VAX00147,সজীব কান্ত,Barishal,Keraniganj,Covaxin,3.0,2023-05-24,Ayala-Mccann,False
+BD-VAX00148,মিলা পাল,Rajshahi,Demra,Covaxin,2.0,2025-06-23,"Johnson, Schmidt and Simpson",False
+BD-VAX00149,বাদল আক্তার,Chattogram,Mirpur,Sinovac,3.0,2023-06-28,"Mendoza, Cardenas and Arroyo",False
+BD-VAX00150,কবিতা গাঙ্গুলি,Rangpur,Dhanmondi,Moderna,1.0,2024-03-11,Hicks-Vega,False

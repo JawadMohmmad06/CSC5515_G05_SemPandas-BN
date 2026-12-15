@@ -1,0 +1,121 @@
+product_id,product_name,category,unit_price_bdt,discount_percent,is_organic,jela,last_updated,supplier_name
+SP00001,Paul Lynn,Beverages,852.01,6.62,True,Sylhet,2024-04-07,Lawson-Rhodes
+SP00002,Jennifer Rose,Vegetables,1640.81,24.61,False,Barishal,2024-12-31,Stanley PLC
+SP00003,Joe Baker,Frozen Foods,3224.85,11.28,False,Barishal,2024-06-06,Hughes-Kelly
+SP00004,Dustin Jordan,Beverages,4349.82,21.79,False,Rangpur,2024-08-23,Olsen LLC
+SP00005,Lisa Morgan,Baby Products,3212.44,24.26,False,Dhaka,2024-12-04,"Ray, Page and Clark"
+SP00006,Laura Glover,Beverages,4507.87,14.32,False,Sylhet,2024-12-09,"Lee, Moore and Williams"
+SP00007,Ashley Lambert,Baby Products,1399.39,1.21,False,Dhaka,2024-04-30,"Fox, Lopez and Burke"
+SP00008,Ms. Kristin Russell MD,Baby Products,1224.58,12.54,False,Chattogram,2024-05-27,"Cohen, Boyd and Gonzales"
+SP00009,Travis Mills Jr.,Frozen Foods,50.3,24.46,False,Khulna,2024-06-27,Burke-Johnson
+SP00010,Courtney House,Frozen Foods,2359.54,15.81,False,Sylhet,2024-01-11,Christensen-Peterson
+SP00011,Lisa Williams,Dairy,1352.96,14.19,False,Barishal,2024-08-30,Casey and Sons
+SP00012,Laura Ryan,Vegetables,4404.64,2.13,True,Khulna,2024-09-24,"Mueller, Payne and Hunt"
+SP00013,Terry Smith,Dairy,4016.75,19.31,False,Mymensingh,2024-07-22,"Bryant, Wilson and Lewis"
+SP00014,John Vasquez DVM,Baby Products,3519.49,6.18,False,Rangpur,2024-03-22,Alvarado PLC
+SP00015,Kyle Klein,Vegetables,975.66,5.51,False,Barishal,2024-02-12,"Garcia, Richardson and Morrison"
+SP00016,Janet Moore,Vegetables,670.46,3.28,False,Rajshahi,2024-10-16,Bell-Green
+SP00017,Denise Stewart,Baby Products,3946.56,8.68,True,Barishal,2024-06-19,"Brooks, Johnson and Bates"
+SP00018,Amanda Jackson,Beverages,4318.97,8.86,False,Rangpur,2024-01-26,Ray PLC
+SP00019,Jason Forbes,Cleaning Supplies,1536.21,22.21,False,Khulna,2024-03-14,Miller-Stephenson
+SP00020,Daniel Richardson,Beverages,3730.59,14.26,False,Barishal,2024-03-10,Lowe LLC
+SP00021,Brandon James,Frozen Foods,1526.27,4.05,False,Rangpur,2024-08-25,"Roth, Thomas and Wade"
+SP00022,Mary Thompson,Beverages,3137.49,11.57,True,Mymensingh,2024-07-30,"Shelton, Pham and Palmer"
+SP00023,Evan Rogers,Baby Products,4931.1,2.26,True,Dhaka,2024-04-05,Stanley PLC
+SP00024,Kevin Owens,Vegetables,4258.49,24.19,False,Mymensingh,2024-11-08,Melton and Sons
+SP00025,Kimberly Carlson,Vegetables,1236.55,14.39,False,Mymensingh,2024-10-11,"Thornton, Richards and Brown"
+SP00026,Gary Brown,Frozen Foods,922.62,17.99,False,Mymensingh,2024-11-27,Beard LLC
+SP00027,Deborah Owen,Baby Products,4629.9,18.17,False,Rangpur,2024-10-10,Smith PLC
+SP00028,Kelly Jackson,Snacks,3769.04,16.52,True,Mymensingh,2024-10-04,Spears-Ward
+SP00029,Kristina Jones,Frozen Foods,3728.83,4.57,False,Mymensingh,2024-07-02,Hill LLC
+SP00030,Katherine White,Baby Products,108.61,17.53,False,Khulna,2024-03-25,Clark-Owen
+SP00031,Edward Adams,Baby Products,4344.81,9.69,False,Dhaka,2024-05-24,Meyer Inc
+SP00032,Daniel Arnold,Frozen Foods,262.11,18.57,False,Rangpur,2024-08-18,Woodward-Carter
+SP00033,Bryan Kemp,Vegetables,4485.99,22.59,False,Khulna,2024-11-18,Higgins LLC
+SP00034,Timothy Glover,Bakery,4149.24,16.18,True,Mymensingh,2024-10-15,Wright LLC
+SP00035,Catherine Chavez,Dairy,4228.52,9.44,True,Mymensingh,2024-02-08,Jones-Ward
+SP00036,Michael Fisher,Baby Products,2646.69,16.31,False,Rangpur,2024-03-03,Nichols LLC
+SP00037,Joy Young,Snacks,425.56,12.94,False,Chattogram,2024-11-27,Taylor Inc
+SP00038,Mark Vega,Bakery,143.83,1.28,False,Mymensingh,2024-09-01,"Wright, Garcia and Fuller"
+SP00039,Daniel Patel,Vegetables,1735.44,15.84,False,Khulna,2024-12-19,Bird Inc
+SP00040,Barbara Ayers,Cleaning Supplies,4637.09,16.74,False,Rangpur,2024-04-04,Blevins Group
+SP00041,Joshua Stevenson,Vegetables,668.99,13.05,False,Khulna,2024-08-16,"Scott, Wilkinson and Elliott"
+SP00042,Curtis Martin,Vegetables,607.29,14.18,False,Khulna,2024-07-04,Ellis Ltd
+SP00043,Vickie Johnson,Bakery,4468.06,15.14,False,Sylhet,2024-07-02,"Ford, Lopez and Olson"
+SP00044,Donna Bowers,Cleaning Supplies,252.87,24.24,False,Khulna,2024-06-11,"Smith, Reed and Olson"
+SP00045,Joshua Nichols DDS,Beverages,1262.75,11.17,False,Sylhet,2024-09-13,Johnson Ltd
+SP00046,Alan Nelson,,1725.65,24.48,False,Chattogram,2024-06-16,Clements PLC
+SP00047,Sara Shaffer,Vegetables,2137.35,5.9,False,Sylhet,2024-07-26,Castillo Group
+SP00048,Kimberly Chase,Baby Products,1236.63,16.13,False,Sylhet,2024-11-28,"Farmer, Miller and Hendricks"
+SP00049,Michael Henson,Baby Products,558.98,5.32,False,Rajshahi,2024-11-01,"Johnson, Castillo and Phillips"
+SP00050,Sonya Baker,Frozen Foods,529.94,3.66,False,Barishal,2024-06-07,Jackson Group
+SP00051,Victoria Craig,Beverages,1029.39,19.78,False,Khulna,2024-12-30,Howard-Brewer
+SP00052,Frank Sanders,Vegetables,4534.42,10.12,False,Sylhet,2024-09-24,Harrison PLC
+SP00053,Zoe Campos,Bakery,4228.11,4.45,False,Dhaka,2024-05-17,"Barry, Andersen and Ellison"
+SP00054,Robert Clark,Dairy,3628.31,4.23,False,Rajshahi,2024-03-01,"Montoya, Torres and Martin"
+SP00055,Joseph Hamilton,Bakery,523.9,24.82,False,Rangpur,2024-09-01,"Flores, Kennedy and Chang"
+SP00056,Rachel Chambers,Baby Products,3149.69,21.88,False,Khulna,2024-02-22,"Johnson, Cox and Friedman"
+SP00057,Richard Miller,Vegetables,766.53,7.16,False,Sylhet,2024-12-15,Vasquez PLC
+SP00058,Karen Williams PhD,Dairy,3568.46,18.52,False,Rangpur,2024-12-13,Anderson-Hurley
+SP00059,Larry Becker,Vegetables,953.53,19.12,False,Rangpur,2024-10-05,Baker Ltd
+SP00060,Darrell Walter,Rice,2642.79,5.69,False,Sylhet,2024-02-02,Rowe-Shaffer
+SP00061,Sarah Warner,Cleaning Supplies,2191.25,19.01,True,Rangpur,2024-03-15,Irwin Group
+SP00062,Dawn Mitchell,Rice,674.23,11.54,False,Khulna,2024-11-01,Wolfe-Davis
+SP00063,Francisco Obrien,Vegetables,3274.66,22.92,False,Sylhet,2024-08-02,Owens-Banks
+SP00064,Joseph Huff,Frozen Foods,4065.69,5.83,False,Mymensingh,2024-04-07,"Bradley, Butler and Elliott"
+SP00065,Rose Howell,Cleaning Supplies,4491.44,12.62,True,Barishal,2024-12-18,"Mason, Johnston and Olson"
+SP00066,Rodney Walker,Vegetables,2181.31,6.72,False,Barishal,2024-04-26,Ramos Group
+SP00067,Angela Patrick MD,Baby Products,2487.05,12.85,False,Sylhet,2024-10-03,"Chang, Serrano and Marshall"
+SP00068,Bethany Johnston,Vegetables,2893.18,21.05,False,Barishal,2024-09-28,"Chapman, Smith and Nunez"
+SP00069,Robert Stewart,Frozen Foods,2866.0,6.38,False,Sylhet,2024-08-18,Salazar-Rios
+SP00070,Heather Barker,Cleaning Supplies,3605.56,23.69,False,Dhaka,2024-04-19,Nielsen-Sims
+SP00071,Max Kennedy,Beverages,1799.51,12.81,True,Rangpur,2024-03-13,Willis-Knight
+SP00072,Morgan Obrien,Beverages,411.34,5.97,False,Rangpur,2024-12-03,Townsend Ltd
+SP00073,Brenda Miller,Vegetables,72.9,0.72,True,Rangpur,2024-03-03,"Shaw, Clay and Walters"
+SP00074,Tiffany Wright,Frozen Foods,2013.23,9.24,True,Rangpur,2024-09-16,Reed-Grant
+SP00075,Anna Ortiz,Dairy,202.71,9.6,False,Sylhet,2024-11-18,"Graves, Graham and Palmer"
+SP00076,Sheila Lawson,Bakery,3257.54,4.91,True,Dhaka,2024-02-20,"Thomas, Whitehead and Turner"
+SP00077,Catherine Stevens,Bakery,2926.45,24.05,False,Barishal,2024-01-26,Pearson-Kaiser
+SP00078,Keith Taylor,Bakery,2433.41,13.07,False,Rangpur,2024-03-17,Olson and Sons
+SP00079,David Maxwell,Vegetables,211.28,5.75,False,Dhaka,2024-07-16,Davidson Group
+SP00080,Robert Scott,Bakery,1113.52,9.07,False,Mymensingh,2024-03-25,Medina-Rose
+SP00081,David Guzman,Dairy,2024.65,2.28,True,Sylhet,2024-02-07,Gentry-Lee
+SP00082,April Christian,Vegetables,1825.49,16.87,False,Dhaka,2024-06-12,"Campbell, Weiss and Faulkner"
+SP00083,Michael Berg,Baby Products,2183.42,10.31,True,Sylhet,2024-02-13,"Mitchell, Jones and Fernandez"
+SP00084,Jennifer Pratt,Frozen Foods,4466.53,15.11,False,Dhaka,2024-07-27,"Payne, Cisneros and Nelson"
+SP00085,Ashley Benton,Bakery,1098.04,6.63,False,Khulna,2024-01-20,Mccarty-Nelson
+SP00086,Shirley Johnson,Baby Products,4289.84,18.17,False,Dhaka,2024-04-15,Contreras PLC
+SP00087,Eric Moore,Frozen Foods,2815.31,2.41,True,Rangpur,2024-03-25,"Bright, Huff and Nelson"
+SP00088,Jessica Scott,Vegetables,2164.52,23.33,False,Chattogram,2024-01-18,Hancock Ltd
+SP00089,Gary Bennett,Baby Products,269.11,18.91,False,Mymensingh,2024-09-01,"Flores, Williams and Moran"
+SP00090,Tina Sharp,Vegetables,336.37,21.75,False,Sylhet,2024-06-09,Doyle-Bailey
+SP00091,Susan Hall,Baby Products,4981.02,0.54,False,Rangpur,2024-12-18,"Petersen, Collins and Mcgee"
+SP00092,Joshua Wilson,Bakery,3567.4,18.92,True,Khulna,2024-10-17,Wallace LLC
+SP00093,Rebecca Bates,Beverages,3225.88,16.03,False,Khulna,2024-06-18,"Hawkins, Chavez and Huffman"
+SP00094,James Henry,Vegetables,,6.49,False,Sylhet,2024-06-10,Lang Inc
+SP00095,Johnathan Lam,Vegetables,4391.59,0.17,False,Mymensingh,2024-04-21,Cochran-Mcclure
+SP00096,Barbara Davis,Vegetables,2801.52,1.68,False,Chattogram,2024-05-31,"Cruz, Chan and Henry"
+SP00097,William Nichols,Vegetables,1543.51,10.84,False,Khulna,2024-01-25,Fuentes-Gilbert
+SP00098,Jacob Gray,Cleaning Supplies,2396.44,14.2,False,Chattogram,2024-07-31,"Marks, Scott and White"
+SP00099,Spencer Stephenson,Beverages,1504.33,20.13,False,Barishal,2024-05-26,"Boone, Williams and Moreno"
+SP00100,Dawn Perez,Beverages,2163.17,22.79,False,Mymensingh,2024-04-19,Williams and Sons
+SP00101,Renee Barker,Baby Products,2559.49,15.63,False,Rajshahi,2024-10-17,Davis-Juarez
+SP00102,Sonya Black,Beverages,4919.34,22.68,False,Rangpur,2024-08-19,Robertson-Smith
+SP00103,Cody Middleton,,3333.35,9.33,False,Mymensingh,2024-12-23,"Cannon, Jackson and Love"
+SP00104,David Miller,Vegetables,516.36,16.65,False,Khulna,2024-05-22,Mcguire-Curry
+SP00105,Edwin Odonnell,Cleaning Supplies,893.48,14.87,False,Sylhet,2024-01-13,Davila Ltd
+SP00106,Alec Patterson,Beverages,3276.87,19.5,False,Rangpur,2024-01-20,"Dominguez, Underwood and Simpson"
+SP00107,Krista Vazquez,Beverages,2780.77,11.6,False,Sylhet,2024-05-18,"Miller, Hickman and Lee"
+SP00108,Sabrina Gomez,Frozen Foods,1621.79,6.96,False,Mymensingh,2024-04-01,"Eaton, Johnson and Flores"
+SP00109,Christina Rodriguez,Cleaning Supplies,1838.4,2.13,False,Sylhet,2024-12-29,Owen-Stewart
+SP00110,Nicholas Wood,Beverages,1668.43,13.59,True,Rajshahi,2024-07-06,Howard-Wilson
+SP00111,Allison Whitehead,Beverages,4673.28,9.55,True,Dhaka,2024-11-12,"Hernandez, Lopez and Jacobs"
+SP00112,Charles Wilson,Vegetables,2691.04,23.99,False,Sylhet,2024-06-02,Cortez PLC
+SP00113,Mark Yang,Bakery,1505.19,9.6,True,Sylhet,2024-10-17,Mclaughlin-Rivera
+SP00114,Julia Hughes,Beverages,4712.07,22.55,False,Rangpur,2024-09-24,Thompson-Miller
+SP00115,Larry Garza,Vegetables,3598.84,13.97,False,Dhaka,2024-10-14,"Copeland, Dixon and Walters"
+SP00116,Allison Howe MD,Bakery,2579.25,0.51,False,Dhaka,2024-09-16,Meyer-Hurst
+SP00117,David Hill,Frozen Foods,1984.76,3.93,False,Mymensingh,2024-11-15,"Lee, Wolfe and Rivera"
+SP00118,Frank Mckee,Cleaning Supplies,2563.52,6.03,False,Khulna,2024-09-13,"Hamilton, Bruce and Gibson"
+SP00119,James Sutton,Rice,2775.35,19.61,False,Rangpur,2024-12-09,Walker-Donaldson
+SP00120,Lisa Kirk,Baby Products,4557.9,11.39,False,Dhaka,2024-03-27,"Knight, Johnson and Garrett"

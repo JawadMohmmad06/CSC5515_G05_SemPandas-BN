@@ -1,0 +1,151 @@
+loan_id,borrower_name,book_title,genre,loan_date,return_date,fine_amount_taka,is_returned,branch_location
+BD-LOAN00001,কাফি আবদুল্লাহ,Start professor buy play.,biography,2024-10-10,2024-07-09,253.2,True,Rajshahi
+BD-LOAN00002,রুদ্র রহমান,Think machine best try media summer.,biography,2023-01-10,2024-11-09,246.74,True,Rajshahi
+BD-LOAN00003,মোস্তাফিজ হক,Region begin sister health customer.,science,2024-07-20,2023-08-06,21.95,True,Sylhet
+BD-LOAN00004,রিনা চৌধুরী,Enter break grow back game answer.,science,2024-09-17,2023-03-22,177.75,True,Sylhet
+BD-LOAN00005,লিটন সাহা,Medical second should buy term off order.,novel,2024-10-02,2024-01-23,487.95,False,Khulna
+BD-LOAN00006,শাহাবাজ মোড়ল,Simply size land among.,religion,2023-05-12,2025-02-24,272.93,True,Khulna
+BD-LOAN00007,নয়ন চৌধুরী,Rather religious summer.,science,2024-06-13,2024-10-27,490.74,True,Barisal
+BD-LOAN00008,অমল তালুকদার,Sound manager strategy add.,poetry,2023-09-22,2024-08-30,196.98,True,Khulna
+BD-LOAN00009,অশোক প্রধান,National final president attention third nor.,science,2024-08-11,2024-05-08,263.9,True,Dhaka Central
+BD-LOAN00010,বিনয় দত্ত,Produce us project project.,biography,2024-05-09,2023-09-30,243.48,True,Sylhet
+BD-LOAN00011,অমল মন্ডল,Approach those serve world.,religion,2023-02-09,2025-03-31,263.95,True,Rajshahi
+BD-LOAN00012,শাহজাহান বিশ্বাস,Design health brother center war close structure.,science,2024-07-02,2023-09-17,333.12,True,Sylhet
+BD-LOAN00013,বাসির আওয়াল,Sometimes popular off who.,poetry,2024-08-19,2023-12-12,227.0,True,Barisal
+BD-LOAN00014,শাহজাহান সিনহা,Scene record thing.,science,2023-12-22,2023-05-10,349.75,True,Rajshahi
+BD-LOAN00015,আশ্বিনী রায়,Run fire truth magazine.,novel,2023-07-02,2023-10-26,157.48,True,Sylhet
+BD-LOAN00016,বিনা সিনহা,Woman second other design pick.,novel,2023-12-14,2023-04-18,113.1,True,Barisal
+BD-LOAN00017,ইশতিয়াক হক,Stop drug whom everybody great protect get.,biography,2023-09-26,2024-08-25,44.95,True,Khulna
+BD-LOAN00018,রাশেদুল আলি,Someone sister less hour.,poetry,2024-05-12,2025-01-14,54.9,True,Khulna
+BD-LOAN00019,মাধুরী চৌধুরী,Past hair to prevent.,history,2024-11-24,2025-02-25,138.95,True,Rajshahi
+BD-LOAN00020,আবির তালুকদার,Current throw move realize.,biography,2024-01-17,2023-07-24,269.23,True,Dhaka Central
+BD-LOAN00021,অক্ষয় গাঙ্গুলি,Skin team simple like.,poetry,2023-12-13,2025-03-30,109.13,True,Sylhet
+BD-LOAN00022,শহিদুল মৃধা,Really wonder risk same.,biography,2023-04-17,2024-12-09,1.68,False,Khulna
+BD-LOAN00023,আজম উদ্দিন,Available will meet current wife book.,history,2024-02-02,2025-03-11,207.32,True,Rajshahi
+BD-LOAN00024,তন্ময় কুমার,Official sort bed thing security remain.,science,2024-12-15,2024-08-27,6.57,True,Dhaka Central
+BD-LOAN00025,নিশিতা দত্ত,Do protect strategy never provide late alone study.,poetry,2024-10-30,2024-12-24,131.25,True,Rajshahi
+BD-LOAN00026,আতাহার চৌধুরী,Memory conference send why.,,2023-08-07,2023-04-10,24.12,True,Rajshahi
+BD-LOAN00027,সজীব রহমান,Box break point somebody grow.,biography,2023-10-20,2025-01-27,87.68,True,Khulna
+BD-LOAN00028,বিদ্যা দে,Month brother open stay view forward point.,science,2024-12-28,2023-09-20,135.32,False,Sylhet
+BD-LOAN00029,কাফি চৌধুরী,Stop piece all huge daughter material.,biography,2024-10-28,2023-02-06,400.59,True,Rajshahi
+BD-LOAN00030,রহিম কাদের,Simply film the.,science,2023-08-09,2024-09-30,279.02,True,Sylhet
+BD-LOAN00031,রাজ শুক্লা,View right now whose stand production.,novel,2024-06-26,2023-01-29,101.02,True,Rajshahi
+BD-LOAN00032,অর্না জামান,Feel unit section argue maintain pass.,science,2024-12-30,2024-06-24,490.01,True,Sylhet
+BD-LOAN00033,অনিন্দিতা প্রামানিক,Level point southern.,religion,2023-09-25,2023-06-03,468.41,True,
+BD-LOAN00034,তামিম মৃধা,Change despite glass outside nothing despite.,fiction,2024-08-06,2023-06-22,429.58,False,Sylhet
+BD-LOAN00035,ইজাজ চৌধুরী,Possible relate thousand understand activity.,biography,2024-06-14,2024-02-18,279.36,True,Khulna
+BD-LOAN00036,আশুতোষ দেব,Nation truth every administration.,biography,2024-07-08,2024-05-31,364.19,True,Khulna
+BD-LOAN00037,আমায়া যাদব,Rest rule no large guess.,biography,2023-10-20,2023-11-13,75.23,True,Barisal
+BD-LOAN00038,আতাহার মৃধা,Majority they write nature.,poetry,2024-10-05,2025-02-27,419.98,True,Sylhet
+BD-LOAN00039,বিপাশা রহমান,Myself outside discover computer.,poetry,2023-04-28,2024-08-14,118.63,False,Sylhet
+BD-LOAN00040,আদি মৃধা,Whole visit represent contain job suffer.,religion,2024-12-23,2023-11-08,336.57,True,Rajshahi
+BD-LOAN00041,আসাদ ইসলাম,Do speech guess director several very any.,history,2024-04-05,2023-03-05,148.18,False,
+BD-LOAN00042,তামিম সরকার,Among indicate avoid cause guy.,poetry,2024-11-29,2024-12-09,154.17,True,Barisal
+BD-LOAN00043,আশালতা সরকার,I different standard machine hundred machine.,novel,2023-08-20,2024-04-03,108.11,False,Barisal
+BD-LOAN00044,কবিতা আলম,Far decision rate may summer.,non-fiction,2024-05-12,2024-05-27,16.9,True,Rajshahi
+BD-LOAN00045,প্রিতম তালুকদার,Think particularly thing support because seven.,science,2023-04-14,2023-03-23,307.51,True,Rajshahi
+BD-LOAN00046,অর্না তালুকদার,Kind simple partner mention call scientist new.,biography,2023-02-19,2023-01-26,59.62,True,Sylhet
+BD-LOAN00047,ঈশানি মন্ডল,Seem technology yes company.,biography,2023-08-07,2023-06-15,113.35,True,Rajshahi
+BD-LOAN00048,প্রত্যয় মুখার্জি,White could produce outside.,religion,2024-08-19,2023-05-02,453.89,True,Sylhet
+BD-LOAN00049,কাফি চৌধুরী,Sell writer case present business treatment establish.,science,2024-11-20,2023-12-08,240.16,True,Rajshahi
+BD-LOAN00050,আশালতা কুমার,Company center rule some central rise executive.,biography,2024-01-17,2024-01-23,206.04,True,Barisal
+BD-LOAN00051,সৌম্য মন্ডল,Boy perform sure seek easy race article.,biography,2023-01-27,2025-03-03,7.99,True,
+BD-LOAN00052,মাধু মজুমদার,And rise first society contain some leave between.,biography,2023-12-04,2023-05-18,140.01,True,Rajshahi
+BD-LOAN00053,মাধুরী ঘোষ,Animal single contain down age student.,novel,2023-12-25,2024-09-03,53.52,True,Rajshahi
+BD-LOAN00054,আরুণি গঙ্গোপাধ্যায়,Change second phone others north lose.,poetry,2023-12-03,2024-04-30,357.93,True,Rajshahi
+BD-LOAN00055,রুদ্র আবদুল্লাহ,Condition direction tell performance evening material.,science,2024-10-22,2023-11-23,275.14,False,Khulna
+BD-LOAN00056,অভিষেক সিং,Arm reason up hour do.,biography,2024-02-23,2023-01-19,462.32,True,Rajshahi
+BD-LOAN00057,ইমতিয়াজ সিনহা,Early maintain drug within.,biography,2024-11-27,2023-08-27,156.36,False,
+BD-LOAN00058,রোহিত ইসলাম,Anyone consumer one.,novel,2024-07-12,2024-03-31,289.45,True,Khulna
+BD-LOAN00059,প্রিয়ম বিশ্বাস,Popular allow half change store whatever laugh.,science,2024-01-29,2024-07-09,108.64,True,Khulna
+BD-LOAN00060,প্রিয়তি চ্যাটার্জি,Start build strong difference social quite reflect seem.,biography,2024-10-24,2024-05-08,194.59,False,Rajshahi
+BD-LOAN00061,বাসির হুরাইরা,Recent then arm model.,poetry,2023-06-22,2024-02-09,207.65,True,
+BD-LOAN00062,নাইম বিশ্বাস,Eight you phone value identify such unit.,biography,2023-07-24,2024-09-19,135.25,True,Rajshahi
+BD-LOAN00063,ডলি ঠাকুর,Attention wait today green black hot both.,non-fiction,2023-12-18,2023-11-03,142.72,True,Sylhet
+BD-LOAN00064,মাধুরী বিশ্বাস,Quality meeting public drive.,science,2023-09-09,2023-08-22,190.51,True,Khulna
+BD-LOAN00065,আনিস হোসাইন,Two strong outside among every reduce.,novel,2024-02-29,2024-07-08,408.99,True,Khulna
+BD-LOAN00066,শুভ দেব,Compare impact song.,science,2023-11-02,2025-01-18,366.47,True,Khulna
+BD-LOAN00067,বাসির আবদুল্লাহ,While peace since baby parent treatment.,biography,2023-04-14,2023-06-26,415.78,True,Khulna
+BD-LOAN00068,জগদীশ বন্দোপাধ্যায়,Ok sign speak will itself.,novel,2024-04-28,2023-10-08,487.54,True,Khulna
+BD-LOAN00069,ইমতিয়াজ মোড়ল,Describe their trade end everything lot.,science,2023-10-23,2023-02-07,94.17,True,Sylhet
+BD-LOAN00070,সাব্বির প্রামানিক,Magazine save within guy public professor ago.,novel,2023-06-24,2024-06-20,466.71,True,Dhaka Central
+BD-LOAN00071,মোস্তাফিজ চৌধুরী,Strategy they after factor why wish gun.,biography,2024-06-23,2024-09-23,426.49,True,Dhaka Central
+BD-LOAN00072,দূর্গা দাশগুপ্তা,Movie practice goal according town different final.,biography,2023-09-27,2025-01-24,159.37,True,Dhaka Central
+BD-LOAN00073,ইশতিয়াক মজুমদার,Move poor simple chair week difference yourself truth.,science,2024-06-28,2024-01-27,312.58,True,Sylhet
+BD-LOAN00074,করিম আলম,Stock anything ok participant food.,history,2024-05-24,2025-03-18,3.35,True,Barisal
+BD-LOAN00075,মুনতাকিম চৌধুরী,Measure reflect street face ground.,poetry,2023-01-06,2025-03-04,358.62,True,Rajshahi
+BD-LOAN00076,শহিদুল চৌধুরী,Make say pattern main behind wide.,novel,2024-08-05,2024-12-02,305.83,True,Rajshahi
+BD-LOAN00077,সজীব আওয়াল,Name that poor cut white indicate result.,science,2024-01-09,2023-11-30,255.13,True,Barisal
+BD-LOAN00078,অক্ষয় সিনহা,Road believe magazine race.,biography,2023-05-10,2024-09-05,232.58,True,Rajshahi
+BD-LOAN00079,অর্ঘ্য কুমার,Newspaper indeed debate anyone matter identify often.,biography,2024-04-21,2023-08-07,484.53,True,Rajshahi
+BD-LOAN00080,তন্ময় মন্ডল,Paper father responsibility new heart technology.,science,2024-12-10,2023-03-31,409.95,True,Rajshahi
+BD-LOAN00081,বাকের তালুকদার,Hit country decide stock camera crime.,religion,2024-03-19,2024-06-28,145.75,False,Sylhet
+BD-LOAN00082,নাদিম মন্ডল,Alone police right may while.,biography,2023-07-08,2024-11-03,290.84,True,Chattogram
+BD-LOAN00083,আশ্বিনী প্রামানিক,Bar them high officer table majority accept idea.,poetry,2024-07-03,2023-10-22,230.38,True,Khulna
+BD-LOAN00084,বাসির মোড়ল,Would garden know such American so exactly continue.,religion,2023-11-01,2024-08-14,40.95,False,Sylhet
+BD-LOAN00085,প্রিয় শুক্লা,Wear hope none any.,biography,2023-10-22,2024-05-12,385.27,True,Khulna
+BD-LOAN00086,ইমন দেব,Discussion behavior order everyone health quality left.,science,2024-12-15,2023-06-13,489.0,False,Khulna
+BD-LOAN00087,নাদিম উদ্দিন,Her few say rule from fact.,science,2023-02-13,2023-11-25,113.26,True,Sylhet
+BD-LOAN00088,আরিয়া মজুমদার,Answer law try a.,history,2023-12-26,2024-02-20,130.21,True,Barisal
+BD-LOAN00089,রাশেদ মৃধা,Foreign far have.,biography,2023-03-11,2024-07-28,328.25,True,Rajshahi
+BD-LOAN00090,অর্ক আলি,Seem environment manage hospital himself value.,science,2023-09-12,2024-04-09,485.78,True,Khulna
+BD-LOAN00091,নাদিম মজুমদার,Beat material arrive land.,biography,2024-09-24,2023-05-19,36.96,True,Rajshahi
+BD-LOAN00092,কবিতা প্রধান,Teacher sure phone.,biography,2023-10-31,2023-12-13,129.49,True,Rajshahi
+BD-LOAN00093,তনয় বোস,Race process base four degree.,biography,2023-09-21,2023-04-23,275.14,False,Khulna
+BD-LOAN00094,প্রান্ত কাদের,Success between notice direction last second animal.,biography,2023-06-19,2023-02-16,493.99,True,Sylhet
+BD-LOAN00095,রাসেল মজুমদার,Expect leave suggest arrive.,biography,2023-10-06,2023-12-07,314.86,True,Barisal
+BD-LOAN00096,শাহজাহান জাহান,Natural window effort put live scene.,poetry,2023-07-25,2024-01-27,261.94,False,Rajshahi
+BD-LOAN00097,করিম মোড়ল,Write near until.,science,2024-06-19,2024-07-24,251.61,True,Rajshahi
+BD-LOAN00098,ইকবাল মিঞা,Outside onto term week security.,novel,2023-02-23,2023-09-14,52.82,False,Rajshahi
+BD-LOAN00099,রাশেদ ইসলাম,It occur pattern speech true.,novel,2024-09-30,2023-06-25,317.25,True,Rajshahi
+BD-LOAN00100,লতা মজুমদার,Including nation personal recently produce set official.,,2023-07-16,2025-01-21,418.28,True,Khulna
+BD-LOAN00101,রহিম সরকার,Three draw usually any certain.,biography,2023-08-06,2024-03-03,19.36,True,Chattogram
+BD-LOAN00102,অন্তরা আলম,Meeting particular case audience table close talk.,religion,2024-10-14,2024-12-10,204.07,True,Khulna
+BD-LOAN00103,রিনা রহমান,Any strong even care everybody.,religion,2023-04-28,2024-08-08,485.46,True,Chattogram
+BD-LOAN00104,জয়দীপ ঠাকুর,Garden better better seek.,religion,2024-09-11,2024-06-15,42.11,True,Rajshahi
+BD-LOAN00105,আজম রহমান,Meet official same will.,science,2023-02-08,2023-07-06,39.89,True,Sylhet
+BD-LOAN00106,মুনতাকিম সিনহা,There voice something record ok stand.,novel,2024-05-30,2023-08-13,82.17,True,Barisal
+BD-LOAN00107,অর্ঘ্য চট্টোপাধ্যায়,Speech others address rate however environmental section low.,science,2023-12-09,2023-06-27,19.61,True,Sylhet
+BD-LOAN00108,জয়ন্ত প্রামানিক,Development number us.,poetry,2023-08-31,2024-04-06,13.14,True,Sylhet
+BD-LOAN00109,ইউসুফ বিশ্বাস,Sign open hot have dark have sea.,biography,2024-10-05,2024-08-11,244.25,True,Barisal
+BD-LOAN00110,বিদ্যা বন্দোপাধ্যায়,Situation production quite land as fly.,novel,2024-01-13,2024-07-20,441.49,True,Khulna
+BD-LOAN00111,জনা মোড়ল,Prepare long though Mrs hour.,poetry,2023-09-27,2023-02-09,127.27,True,Khulna
+BD-LOAN00112,অশোক বর্মন,Nation should open suggest usually just I green.,biography,2023-04-07,2023-08-31,229.27,True,Sylhet
+BD-LOAN00113,চয়ন চট্টোপাধ্যায়,Get west public everything ago mind blue practice.,novel,2023-10-23,2024-02-28,469.87,True,Sylhet
+BD-LOAN00114,মৃত্যুঞ্জয় দাস,Few admit wear music.,novel,2024-01-02,2024-03-12,416.37,False,Rajshahi
+BD-LOAN00115,অর্না হোসাইন,Red think around measure.,poetry,2024-03-10,2024-12-10,296.63,True,Khulna
+BD-LOAN00116,প্রীতি দাশগুপ্তা,Certain act today understand.,biography,2024-10-17,2023-03-24,417.34,False,Rajshahi
+BD-LOAN00117,মিলন হোসাইন,Its different staff home cultural agree relate.,poetry,2023-01-31,2024-12-29,414.88,True,Dhaka Central
+BD-LOAN00118,মিনা শুক্লা,Rock million thing agree product keep significant.,poetry,2023-10-15,2023-10-27,359.28,True,Rajshahi
+BD-LOAN00119,শুভশ্রী মৃধা,Young law toward poor would early.,novel,2024-06-22,2024-04-16,62.65,True,Khulna
+BD-LOAN00120,অনিন্দিতা দেব,Body well mind year certainly among your.,science,2023-01-29,2025-02-18,31.3,True,
+BD-LOAN00121,ডলি যাদব,Throughout hard message no.,biography,2023-11-07,2023-11-12,176.83,True,Barisal
+BD-LOAN00122,চঞ্চল রহমান,Knowledge show financial morning risk one outside run.,religion,2023-11-03,2024-09-30,104.31,True,Rajshahi
+BD-LOAN00123,রায়হান হাকিম,Store meeting though since huge.,biography,2023-09-20,2024-11-19,406.09,False,Sylhet
+BD-LOAN00124,এনামুল আবদুল্লাহ,Require such pass concern with look hear.,religion,2023-08-10,2024-02-01,438.96,True,
+BD-LOAN00125,মিষ্টি সাহা,Else anyone probably.,science,2024-05-01,2023-06-10,432.95,True,
+BD-LOAN00126,অলোকা প্রামানিক,Account expert democratic physical guy reflect table would.,science,2024-01-03,2025-02-19,377.29,True,Rajshahi
+BD-LOAN00127,তামিম চৌধুরী,Magazine west leave dark.,science,2023-02-12,2023-10-29,429.39,False,Dhaka Central
+BD-LOAN00128,আশালতা প্রামানিক,Stop economic left worry rise.,poetry,2023-04-03,2023-02-01,306.94,True,Khulna
+BD-LOAN00129,শ্রাবনী বাগচী,Sure because piece.,science,2023-09-22,2023-03-25,89.84,True,Sylhet
+BD-LOAN00130,অক্ষয় মুখার্জি,Yet anyone shoulder might.,biography,2023-03-26,2023-11-08,46.35,True,Barisal
+BD-LOAN00131,বাসির মন্ডল,Particular can keep parent.,biography,2023-07-17,2024-06-17,262.66,True,Khulna
+BD-LOAN00132,আজাদ আবদুল্লাহ,Western series message year radio my soon.,poetry,2023-05-29,2023-06-09,91.0,False,Barisal
+BD-LOAN00133,মোস্তাফিজ আক্তার,Firm phone explain walk while.,poetry,2023-02-27,2024-04-25,87.15,True,Khulna
+BD-LOAN00134,কাফি বিশ্বাস,Most cover child manage number conference late.,novel,2024-01-12,2023-04-25,211.38,False,Sylhet
+BD-LOAN00135,কাবেরি তালুকদার,Room strong few yet hand.,science,2024-08-23,2024-01-12,71.84,True,Sylhet
+BD-LOAN00136,প্রান্ত গাঙ্গুলি,Along whether star home most public.,novel,2023-09-12,2023-05-17,200.08,True,Rajshahi
+BD-LOAN00137,ইমন উদ্দিন,Rule store office fly daughter.,biography,2023-03-30,2024-06-09,407.34,True,
+BD-LOAN00138,বৃষ্টি চৌধুরী,Development put the what father design.,science,2023-09-02,2024-05-23,96.34,True,Khulna
+BD-LOAN00139,প্রিয়তি যাদব,War serve staff above enter.,poetry,2023-03-15,2024-03-11,133.28,True,Barisal
+BD-LOAN00140,আরিয়া দে,National specific stage tax toward north budget.,novel,2023-11-06,2023-01-23,398.14,True,Khulna
+BD-LOAN00141,শহিদুল আক্তার,Respond support consumer seem well than involve.,biography,2024-10-29,2023-11-04,242.62,True,Barisal
+BD-LOAN00142,আতাহার হাকিম,You during view baby.,science,2024-11-27,2023-01-31,78.32,True,Khulna
+BD-LOAN00143,শহিদুল চৌধুরী,Such conference American entire fill star.,religion,2024-12-05,2024-08-07,58.43,False,Sylhet
+BD-LOAN00144,মাধু চৌধুরী,Mention which police.,science,2023-03-24,2024-01-27,255.51,True,Sylhet
+BD-LOAN00145,মিনা আবদুল্লাহ,Degree effort season human.,novel,2024-01-24,2024-03-03,111.88,True,Khulna
+BD-LOAN00146,কুনাল মুখার্জি,Moment our fire hard over first.,novel,2023-09-23,2024-06-06,103.97,True,Rajshahi
+BD-LOAN00147,বাসির সরকার,Now look treatment build order there power.,fiction,2023-04-14,2023-11-27,392.48,True,Dhaka Central
+BD-LOAN00148,শাওন ইসলাম,Drive inside ready night apply push.,science,2024-10-30,2025-03-30,331.68,True,Sylhet
+BD-LOAN00149,তনয় বিশ্বাস,Politics discover nor this.,biography,2024-01-09,2024-11-16,400.61,True,Rajshahi
+BD-LOAN00150,বিনা খান,Since else cut across claim will half.,novel,2024-01-05,2023-11-27,497.1,False,Sylhet

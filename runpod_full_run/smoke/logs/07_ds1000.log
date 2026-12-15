@@ -1,0 +1,6 @@
+2026-12-15 07:29:36 [07_ds1000] INFO DS-1000 revision main: 291 pandas problems
+2026-12-15 07:29:38 [07_ds1000] INFO harness self-check: 20 / 20 reference solutions pass (100.0%)
+2026-12-15 07:30:45 [07_ds1000] INFO RESULT DS-1000 pandas base: pass@1 35.0% (n=20)
+2026-12-15 07:30:56 [07_ds1000] INFO RESULT DS-1000 pandas ft_seed1: pass@1 35.0% (n=20)
+2026-12-15 07:31:07 [07_ds1000] INFO RESULT DS-1000 pandas ft_seed2: pass@1 35.0% (n=20)
+2026-12-15 07:31:07 [07_ds1000] INFO DONE DS-1000 check in 1.5 min

@@ -1,0 +1,28 @@
+{
+  "tables": 200,
+  "raw_items": 4779,
+  "kept": 3597,
+  "discard_rate": 0.247,
+  "reasons": {
+    "kept": 3597,
+    "two_generations_disagree": 931,
+    "gold_trivial_result": 132,
+    "second_generation_failed": 80,
+    "gold_code_error": 39
+  },
+  "kept_by_form": {
+    "banglish": 1823,
+    "bangla": 1254,
+    "mixed": 520
+  },
+  "kept_by_category": {
+    "filter": 834,
+    "groupby": 749,
+    "date": 553,
+    "string": 512,
+    "multi-step": 478,
+    "join": 213,
+    "pivot": 258
+  },
+  "minutes": 34.3
+}

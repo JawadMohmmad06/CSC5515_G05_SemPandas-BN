@@ -1,0 +1,5 @@
+2026-12-15 07:24:28 [04_train_qlora_seed1] INFO train examples 33 (skipped 0 too long), dev 13 (skipped 0)
+2026-12-15 07:24:50 [04_train_qlora_seed1] INFO trainable params 29933568 / 1728606208 (1.73%)
+2026-12-15 07:24:54 [04_train_qlora_seed1] INFO train {"step": 1, "epoch": 0.4, "eval_loss": 0.30627748370170593, "eval_runtime": 0.5076, "eval_samples_per_second": 25.613, "eval_steps_per_second": 3.94}
+2026-12-15 07:24:54 [04_train_qlora_seed1] INFO train {"step": 1, "epoch": 0.4, "train_runtime": 3.767, "train_samples_per_second": 2.628, "train_steps_per_second": 0.265, "total_flos": 158050867347456.0, "train_loss": 0.3743884563446045}
+2026-12-15 07:24:55 [04_train_qlora_seed1] INFO DONE training seed 1 in 0.1 min, adapter saved to /workspace/smoke/models/qlora_seed1

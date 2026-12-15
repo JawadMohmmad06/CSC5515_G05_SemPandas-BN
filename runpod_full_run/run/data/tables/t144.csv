@@ -1,0 +1,121 @@
+match_id,date,home_team,away_team,home_score,away_score,venue,attendance,is_final
+BPL00001,2024-03-06,Rahmatganj MFS,Saugata SC,,1,Chattogram International Stadium,45671,False
+BPL00002,2024-05-16,Sheikh Russel KC,Abahani Limited,1.0,0,BSC CLC Stadium,8184,False
+BPL00003,2024-03-05,,Sheikh Russel KC,1.0,1,Sher-E-Bangla National Cricket Stadium,18168,False
+BPL00004,2024-02-22,Rahmatganj MFS,Fancy FC,5.0,3,BSC CLC Stadium,31036,False
+BPL00005,2024-06-02,Brothers Union,Rahmatganj MFS,4.0,1,Bangabandhu National Stadium,8291,False
+BPL00006,2024-04-21,Sheikh Russel KC,Sheikh Russel KC,2.0,3,BSC CLC Stadium,8797,False
+BPL00007,2024-04-11,Sheikh Russel KC,Mohammedan Arambagh,1.0,4,BSC CLC Stadium,33824,False
+BPL00008,2024-02-22,Mohammedan SC,Saugata SC,2.0,3,Bangabandhu National Stadium,37085,False
+BPL00009,2024-04-14,Sheikh Russel KC,Rahmatganj MFS,4.0,2,BSC CLC Stadium,2763,False
+BPL00010,2024-02-16,Brothers Union,Saugata SC,,1,Ahsanullah Stadium,43219,False
+BPL00011,2024-01-25,Sheikh Russel KC,Saugata SC,2.0,0,BSC CLC Stadium,14375,False
+BPL00012,2024-02-27,Mohammedan SC,Saugata SC,5.0,3,Bangabandhu National Stadium,11721,False
+BPL00013,2024-03-31,Bashundhara Kings,Mohammedan Arambagh,1.0,1,Sher-E-Bangla National Cricket Stadium,42259,False
+BPL00014,2024-05-25,Mohammedan Arambagh,Sheikh Russel KC,1.0,4,BSC CLC Stadium,37647,False
+BPL00015,2024-06-22,Mohammedan SC,Brothers Union,0.0,4,Bangabandhu National Stadium,9133,False
+BPL00016,2024-06-11,Mohammedan SC,Mohammedan Arambagh,4.0,2,BSC CLC Stadium,26347,False
+BPL00017,2024-04-28,Brothers Union,Mohammedan SC,4.0,0,Bangabandhu National Stadium,1686,False
+BPL00018,2024-05-13,Mohammedan SC,Rahmatganj MFS,5.0,2,BSC CLC Stadium,31174,False
+BPL00019,2024-04-02,Mohammedan Arambagh,Mohammedan Arambagh,3.0,1,BSC CLC Stadium,40863,False
+BPL00020,2024-04-30,Sheikh Russel KC,Abahani Limited,0.0,5,BSC CLC Stadium,16941,False
+BPL00021,2024-03-11,Saugata SC,Rahmatganj MFS,,5,BSC CLC Stadium,36062,False
+BPL00022,2024-05-11,Mohammedan Arambagh,Saugata SC,5.0,5,Chattogram International Stadium,27534,False
+BPL00023,2024-06-25,Sheikh Russel KC,Mohammedan Arambagh,2.0,1,BSC CLC Stadium,42997,False
+BPL00024,2024-01-24,,Mohammedan SC,2.0,2,BSC CLC Stadium,22978,False
+BPL00025,2024-06-08,Saugata SC,Mohammedan Arambagh,5.0,2,BSC CLC Stadium,19637,True
+BPL00026,2024-03-07,Fancy FC,Rahmatganj MFS,2.0,0,Chattogram International Stadium,1679,False
+BPL00027,2024-05-12,Sheikh Russel KC,Fancy FC,2.0,1,BSC CLC Stadium,7160,False
+BPL00028,2024-01-10,Fancy FC,Mohammedan SC,1.0,1,Ahsanullah Stadium,44218,False
+BPL00029,2024-06-29,Rahmatganj MFS,Mohammedan SC,5.0,4,Bangabandhu National Stadium,33855,False
+BPL00030,2024-03-19,Bashundhara Kings,Sheikh Russel KC,0.0,2,Chattogram International Stadium,8522,False
+BPL00031,2024-01-27,Fancy FC,Rahmatganj MFS,3.0,3,Chattogram International Stadium,10325,False
+BPL00032,2024-02-24,Fancy FC,Rahmatganj MFS,5.0,5,Chattogram International Stadium,17508,False
+BPL00033,2024-01-01,Fancy FC,Saugata SC,5.0,4,Bangabandhu National Stadium,20436,False
+BPL00034,2024-05-07,Mohammedan SC,Rahmatganj MFS,0.0,0,BSC CLC Stadium,20605,False
+BPL00035,2024-03-26,Mohammedan Arambagh,Saugata SC,0.0,2,Bangabandhu National Stadium,43798,False
+BPL00036,2024-02-04,Fancy FC,Abahani Limited,1.0,2,Chattogram International Stadium,10289,False
+BPL00037,2024-06-24,Saugata SC,Brothers Union,1.0,4,Bangabandhu National Stadium,25463,False
+BPL00038,2024-05-19,Saugata SC,Sheikh Russel KC,0.0,1,BSC CLC Stadium,3534,False
+BPL00039,2024-06-03,Rahmatganj MFS,Saugata SC,3.0,5,Ahsanullah Stadium,1077,False
+BPL00040,2024-06-05,Rahmatganj MFS,Rahmatganj MFS,1.0,4,Bangabandhu National Stadium,12391,False
+BPL00041,2024-01-22,Saugata SC,Saugata SC,3.0,3,Ahsanullah Stadium,25668,False
+BPL00042,2024-02-19,Mohammedan Arambagh,Brothers Union,0.0,2,BSC CLC Stadium,48626,False
+BPL00043,2024-03-10,Brothers Union,Saugata SC,4.0,4,Chattogram International Stadium,36577,False
+BPL00044,2024-05-29,Mohammedan Arambagh,Rahmatganj MFS,2.0,2,Bangabandhu National Stadium,42696,False
+BPL00045,2024-05-17,Abahani Limited,Mohammedan Arambagh,0.0,0,BSC CLC Stadium,39636,False
+BPL00046,2024-01-06,Brothers Union,Sheikh Russel KC,1.0,5,Chattogram International Stadium,28573,False
+BPL00047,2024-01-28,Mohammedan Arambagh,Sheikh Russel KC,0.0,0,BSC CLC Stadium,17557,False
+BPL00048,2024-03-03,Abahani Limited,Mohammedan SC,5.0,0,Bangabandhu National Stadium,48409,True
+BPL00049,2024-05-12,Sheikh Russel KC,Rahmatganj MFS,4.0,0,Bangabandhu National Stadium,17758,False
+BPL00050,2024-05-27,Mohammedan SC,Mohammedan Arambagh,0.0,0,Sher-E-Bangla National Cricket Stadium,48283,False
+BPL00051,2024-02-20,Sheikh Russel KC,Rahmatganj MFS,4.0,5,Bangabandhu National Stadium,13398,False
+BPL00052,2024-02-05,Sheikh Russel KC,Sheikh Russel KC,1.0,0,Sher-E-Bangla National Cricket Stadium,20985,False
+BPL00053,2024-06-27,Padma United,Rahmatganj MFS,5.0,0,Ahsanullah Stadium,27387,False
+BPL00054,2024-02-29,Mohammedan SC,Saugata SC,5.0,4,BSC CLC Stadium,6030,True
+BPL00055,2024-06-12,Saugata SC,Rahmatganj MFS,2.0,1,BSC CLC Stadium,4492,False
+BPL00056,2024-05-31,Mohammedan Arambagh,Mohammedan SC,5.0,3,Bangabandhu National Stadium,11573,False
+BPL00057,2024-01-13,Mohammedan Arambagh,Sheikh Russel KC,2.0,2,Bangabandhu National Stadium,960,False
+BPL00058,2024-05-04,Rahmatganj MFS,Saugata SC,4.0,1,BSC CLC Stadium,39977,False
+BPL00059,2024-06-29,Sheikh Russel KC,Mohammedan Arambagh,2.0,2,BSC CLC Stadium,511,False
+BPL00060,2024-03-19,Padma United,Mohammedan SC,4.0,2,Sher-E-Bangla National Cricket Stadium,41578,False
+BPL00061,2024-01-07,Mohammedan Arambagh,Saugata SC,3.0,2,Ahsanullah Stadium,27273,True
+BPL00062,2024-06-07,Mohammedan Arambagh,Mohammedan SC,1.0,3,BSC CLC Stadium,43909,False
+BPL00063,2024-05-18,Mohammedan SC,Abahani Limited,5.0,3,BSC CLC Stadium,35880,False
+BPL00064,2024-06-12,Padma United,Padma United,2.0,4,BSC CLC Stadium,29905,False
+BPL00065,2024-06-03,Padma United,Mohammedan Arambagh,5.0,5,Bangabandhu National Stadium,26299,False
+BPL00066,2024-05-01,Fancy FC,Sheikh Russel KC,4.0,2,Chattogram International Stadium,25548,False
+BPL00067,2024-02-05,Mohammedan Arambagh,Bashundhara Kings,2.0,2,Bangabandhu National Stadium,8528,False
+BPL00068,2024-04-18,Saugata SC,Rahmatganj MFS,5.0,5,BSC CLC Stadium,5511,False
+BPL00069,2024-05-02,Abahani Limited,Mohammedan Arambagh,3.0,2,BSC CLC Stadium,5719,False
+BPL00070,2024-03-15,Padma United,Sheikh Russel KC,0.0,3,Bangabandhu National Stadium,5811,False
+BPL00071,2024-02-02,Padma United,Brothers Union,4.0,4,Bangabandhu National Stadium,5155,False
+BPL00072,2024-02-08,Brothers Union,Saugata SC,5.0,0,Bangabandhu National Stadium,12770,False
+BPL00073,2024-06-08,Padma United,Brothers Union,1.0,5,BSC CLC Stadium,26403,False
+BPL00074,2024-06-15,Mohammedan Arambagh,Rahmatganj MFS,1.0,2,BSC CLC Stadium,518,False
+BPL00075,2024-02-17,,Mohammedan Arambagh,5.0,2,BSC CLC Stadium,28312,False
+BPL00076,2024-01-29,Mohammedan Arambagh,Rahmatganj MFS,4.0,0,BSC CLC Stadium,14031,False
+BPL00077,2024-06-09,Saugata SC,Mohammedan Arambagh,4.0,3,BSC CLC Stadium,3691,False
+BPL00078,2024-06-26,Mohammedan Arambagh,Saugata SC,1.0,4,BSC CLC Stadium,49929,False
+BPL00079,2024-05-28,Mohammedan SC,Mohammedan SC,1.0,1,Bangabandhu National Stadium,6550,False
+BPL00080,2024-06-13,Sheikh Russel KC,Rahmatganj MFS,1.0,5,Bangabandhu National Stadium,17750,False
+BPL00081,2024-05-02,Fancy FC,Abahani Limited,3.0,1,Chattogram International Stadium,16671,False
+BPL00082,2024-01-17,Fancy FC,Rahmatganj MFS,3.0,1,BSC CLC Stadium,45335,False
+BPL00083,2024-01-30,Rahmatganj MFS,Rahmatganj MFS,4.0,3,BSC CLC Stadium,25797,False
+BPL00084,2024-05-31,Mohammedan SC,Saugata SC,2.0,5,BSC CLC Stadium,19650,False
+BPL00085,2024-01-31,Brothers Union,Brothers Union,5.0,2,Bangabandhu National Stadium,18685,False
+BPL00086,2024-05-04,Mohammedan Arambagh,Saugata SC,2.0,2,BSC CLC Stadium,24090,False
+BPL00087,2024-03-30,Saugata SC,Mohammedan SC,3.0,2,BSC CLC Stadium,16202,False
+BPL00088,2024-02-17,Padma United,Brothers Union,1.0,1,Sher-E-Bangla National Cricket Stadium,16106,False
+BPL00089,2024-06-30,Saugata SC,Rahmatganj MFS,5.0,5,Bangabandhu National Stadium,32929,False
+BPL00090,2024-06-05,Rahmatganj MFS,Mohammedan SC,4.0,1,BSC CLC Stadium,26700,False
+BPL00091,2024-04-22,Saugata SC,Sheikh Russel KC,5.0,2,Chattogram International Stadium,11473,False
+BPL00092,2024-02-13,Mohammedan SC,Sheikh Russel KC,3.0,0,Chattogram International Stadium,34208,False
+BPL00093,2024-03-29,Padma United,Sheikh Russel KC,0.0,0,Bangabandhu National Stadium,30186,False
+BPL00094,2024-03-07,Rahmatganj MFS,Mohammedan SC,2.0,4,Chattogram International Stadium,20505,True
+BPL00095,2024-01-23,Fancy FC,Abahani Limited,5.0,4,BSC CLC Stadium,21995,False
+BPL00096,2024-06-21,Mohammedan SC,Rahmatganj MFS,5.0,5,Chattogram International Stadium,46720,False
+BPL00097,2024-06-04,Mohammedan Arambagh,Sheikh Russel KC,4.0,0,Bangabandhu National Stadium,22955,False
+BPL00098,2024-03-15,Mohammedan Arambagh,Saugata SC,0.0,2,Bangabandhu National Stadium,33988,True
+BPL00099,2024-01-21,Padma United,Sheikh Russel KC,5.0,2,Chattogram International Stadium,10892,False
+BPL00100,2024-04-19,Rahmatganj MFS,Mohammedan Arambagh,1.0,2,Bangabandhu National Stadium,39961,False
+BPL00101,2024-04-23,Saugata SC,Sheikh Russel KC,1.0,5,Bangabandhu National Stadium,31899,False
+BPL00102,2024-04-30,Mohammedan Arambagh,Saugata SC,1.0,5,Chattogram International Stadium,17137,False
+BPL00103,2024-02-25,Bashundhara Kings,Sheikh Russel KC,0.0,3,BSC CLC Stadium,30404,False
+BPL00104,2024-06-14,Mohammedan SC,Mohammedan Arambagh,5.0,0,BSC CLC Stadium,14347,False
+BPL00105,2024-03-23,Mohammedan SC,Rahmatganj MFS,5.0,0,BSC CLC Stadium,10822,False
+BPL00106,2024-03-08,Brothers Union,Mohammedan SC,2.0,2,BSC CLC Stadium,35100,False
+BPL00107,2024-04-27,Rahmatganj MFS,Mohammedan Arambagh,3.0,4,BSC CLC Stadium,29284,False
+BPL00108,2024-03-28,Fancy FC,Rahmatganj MFS,1.0,4,Bangabandhu National Stadium,19510,False
+BPL00109,2024-05-11,Padma United,Sheikh Russel KC,2.0,1,BSC CLC Stadium,923,False
+BPL00110,2024-01-31,Sheikh Russel KC,Saugata SC,2.0,4,BSC CLC Stadium,49156,False
+BPL00111,2024-01-07,Padma United,Sheikh Russel KC,4.0,0,Bangabandhu National Stadium,1436,False
+BPL00112,2024-06-07,Saugata SC,Sheikh Russel KC,5.0,5,Bangabandhu National Stadium,8049,False
+BPL00113,2024-05-14,Rahmatganj MFS,Sheikh Russel KC,5.0,2,Chattogram International Stadium,49815,False
+BPL00114,2024-02-11,Brothers Union,Rahmatganj MFS,1.0,4,BSC CLC Stadium,11278,False
+BPL00115,2024-05-12,Sheikh Russel KC,Sheikh Russel KC,3.0,2,Sher-E-Bangla National Cricket Stadium,32737,False
+BPL00116,2024-01-17,Saugata SC,Mohammedan SC,1.0,0,Chattogram International Stadium,40389,False
+BPL00117,2024-01-05,Brothers Union,Brothers Union,2.0,0,Bangabandhu National Stadium,29438,False
+BPL00118,2024-06-21,,Rahmatganj MFS,3.0,2,Bangabandhu National Stadium,31853,False
+BPL00119,2024-06-01,Padma United,Padma United,2.0,1,BSC CLC Stadium,6785,False
+BPL00120,2024-06-17,Mohammedan Arambagh,Brothers Union,0.0,4,Chattogram International Stadium,49160,False

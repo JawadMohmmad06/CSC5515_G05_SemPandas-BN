@@ -1,0 +1,121 @@
+tx_id,date,jela,mot_taka,amount_usd,provider,is_mobile,recipient_name
+RM00001,2024-07-21,Rangpur,36248.99,184.87,Wells Fargo,False,সাব্বির চৌধুরী
+RM00002,2024-06-09,Chattogram,16304.41,486.65,,True,চয়ন মজুমদার
+RM00003,2024-12-29,Rajshahi,41773.65,193.07,Western Union,True,আতাহার রহমান
+RM00004,2024-03-06,Rajshahi,40261.99,323.12,bKash,False,অদৃতা দাশগুপ্তা
+RM00005,2024-07-01,Rangpur,34836.15,51.02,Western Union,True,চয়ন বোস
+RM00006,2024-04-07,Dhaka,25263.24,351.54,Western Union,True,রিনা সিনহা
+RM00007,2024-12-15,Barishal,13004.1,386.94,Wells Fargo,True,আকাশ মিঞা
+RM00008,2024-09-06,Mymensingh,37380.92,210.92,Nagad,True,কবিতা প্রামানিক
+RM00009,2024-09-10,Rajshahi,13996.58,267.11,Nagad,True,এনামুল আলম
+RM00010,2024-01-09,Mymensingh,7491.83,251.52,bKash,False,ইকবাল মৃধা
+RM00011,2024-01-31,Rangpur,23927.43,249.35,bKash,True,প্রিতম মৃধা
+RM00012,2024-02-06,Chattogram,47974.54,241.05,bKash,True,আব্বাস মোড়ল
+RM00013,2024-10-21,Dhaka,38381.24,297.79,Wells Fargo,True,সাবের মন্ডল
+RM00014,2024-02-06,Chattogram,33718.21,331.49,Nagad,True,কাবেরি চন্দ্র
+RM00015,2024-02-28,Sylhet,14170.99,375.82,Wells Fargo,True,মিলা দেব
+RM00016,2024-10-16,Chattogram,16287.69,461.05,Western Union,True,বিনয় যাদব
+RM00017,2024-07-05,Rajshahi,26796.42,196.82,Western Union,True,চয়ন তালুকদার
+RM00018,2024-06-07,Dhaka,16125.11,460.89,Western Union,True,আশালতা রাও
+RM00019,2024-02-18,Rangpur,47562.27,26.61,Western Union,True,শ্রাবন্তী খাতুন
+RM00020,2024-03-27,Rangpur,9925.14,199.1,Nagad,True,রাশেদুল রহমান
+RM00021,2024-08-20,Mymensingh,13396.09,362.07,Nagad,False,বাকের খান
+RM00022,2024-03-20,Chattogram,42658.42,348.01,Western Union,True,চঞ্চল মিশ্র
+RM00023,2024-07-03,Chattogram,2407.0,33.44,MoneyGram,True,প্রিয়তি তালুকদার
+RM00024,2024-03-25,Rangpur,16764.09,207.07,Wells Fargo,False,আমায়া মজুমদার
+RM00025,2024-11-10,Rangpur,42616.47,461.49,bKash,False,অদিতি দেব
+RM00026,2024-02-19,Rangpur,27873.81,89.46,Nagad,False,মৃত্যুঞ্জয় শুক্লা
+RM00027,2024-09-23,Sylhet,15103.95,235.48,Wells Fargo,True,শাওন মন্ডল
+RM00028,2024-03-08,Rangpur,22881.02,348.84,Western Union,True,রাসেল মজুমদার
+RM00029,2024-12-25,Rajshahi,5237.05,489.0,Western Union,True,অনিন্দিতা সাহা
+RM00030,2024-04-18,Rangpur,34000.12,434.57,MoneyGram,True,তন্ময় মিঞা
+RM00031,2024-02-16,Mymensingh,4668.42,123.53,Wells Fargo,True,মৃত্যুঞ্জয় বর্মন
+RM00032,2024-05-26,Chattogram,18571.08,385.72,Western Union,True,বাকের মৃধা
+RM00033,2024-07-08,Mymensingh,47513.99,280.48,Nagad,True,আব্বাস উদ্দিন
+RM00034,2024-08-12,Rangpur,12387.7,181.71,bKash,True,অলোকা সিনহা
+RM00035,2024-06-02,Mymensingh,22139.11,274.4,Nagad,True,মুনতাসির আলি
+RM00036,2024-08-11,Rangpur,34555.37,439.97,Western Union,True,বিনয় চন্দ্র
+RM00037,2024-01-12,Dhaka,27492.37,77.18,Nagad,True,শাওন সরকার
+RM00038,2024-01-25,Sylhet,18757.82,359.74,bKash,True,আলিয়া রহমান
+RM00039,2024-09-10,Dhaka,49677.86,52.45,Nagad,True,মাধুরী মজুমদার
+RM00040,2024-10-08,Rangpur,39742.53,77.83,bKash,False,শুভশ্রী দত্ত
+RM00041,2024-07-07,Chattogram,25321.66,489.68,bKash,True,অলোকা আচার্য্য
+RM00042,2024-05-02,Rangpur,19346.79,272.56,Nagad,False,রাশেদ আওয়াল
+RM00043,2024-10-30,Sylhet,13347.43,148.68,Nagad,True,অন্তরা চৌধুরী
+RM00044,2024-02-12,Chattogram,620.98,39.61,,True,মুনতাসির রহমান
+RM00045,2024-08-27,Chattogram,47384.55,491.54,bKash,True,বাসির আবদুল্লাহ
+RM00046,2024-03-26,Sylhet,19839.71,436.71,bKash,True,তামিম সিনহা
+RM00047,2024-11-08,Rangpur,3635.32,255.85,Wells Fargo,True,রায়হান প্রামানিক
+RM00048,2024-03-24,Chattogram,34639.04,250.14,Nagad,True,প্রান্ত বোস
+RM00049,2024-11-11,Dhaka,36781.15,215.47,bKash,False,অনিন্দিতা চৌধুরী
+RM00050,2024-02-08,Dhaka,33167.45,389.96,bKash,True,রাজু খান
+RM00051,2024-05-14,Sylhet,8600.15,145.65,MoneyGram,True,অদৃতা দাশগুপ্তা
+RM00052,2024-08-19,Chattogram,,114.99,Nagad,True,আবু মৃধা
+RM00053,2024-08-27,Dhaka,33014.81,179.26,Wells Fargo,True,মাধুরী চৌধুরী
+RM00054,2024-08-25,Rajshahi,42256.98,18.19,bKash,True,বিনা সুলতানা
+RM00055,2024-06-09,Sylhet,48618.97,224.13,bKash,True,রুদ্র জামান
+RM00056,2024-07-25,Chattogram,14028.45,382.48,MoneyGram,True,আশালতা সরকার
+RM00057,2024-04-20,Mymensingh,28793.69,81.56,Wells Fargo,False,বাকের হুরাইরা
+RM00058,2024-12-26,Rangpur,47550.38,211.34,MoneyGram,True,শাহজাহান তালুকদার
+RM00059,2024-11-09,Chattogram,21828.93,89.15,Wells Fargo,True,ঈশানি মিত্র
+RM00060,2024-09-14,Chattogram,20857.71,248.74,Nagad,True,প্রান্ত হুরাইরা
+RM00061,2024-08-14,Chattogram,28845.67,105.57,MoneyGram,False,কেয়া তালুকদার
+RM00062,2024-12-11,Dhaka,4941.56,172.84,bKash,True,একরামুল খানম
+RM00063,2024-04-28,Rangpur,,413.22,bKash,True,মিনা হক
+RM00064,2024-06-08,Rajshahi,49917.14,344.42,bKash,False,প্রিয়া বন্দোপাধ্যায়
+RM00065,2024-02-15,Chattogram,5735.13,94.67,Western Union,False,সজীব চ্যাটার্জি
+RM00066,2024-03-14,Sylhet,49593.49,134.39,bKash,False,আব্বাস রহমান
+RM00067,2024-05-13,Rajshahi,49885.73,287.76,bKash,True,আশা জামান
+RM00068,2024-08-22,Rajshahi,9630.84,311.51,Nagad,False,অন্তরা আরা
+RM00069,2024-10-23,Rangpur,35644.4,74.79,Nagad,True,মুশফিক আলি
+RM00070,2024-10-01,Rangpur,46303.41,174.6,MoneyGram,True,সৌম্য তালুকদার
+RM00071,2024-07-31,Rangpur,10840.68,78.5,Nagad,True,মনোজ প্রামানিক
+RM00072,2024-07-21,Rajshahi,5755.14,116.89,bKash,True,বাসির চৌধুরী
+RM00073,2024-02-02,Rangpur,7171.9,305.65,Nagad,True,মাধু মৃধা
+RM00074,2024-04-08,Rajshahi,20206.05,287.4,bKash,True,শাহজাহান মন্ডল
+RM00075,2024-07-23,Dhaka,9484.99,388.28,Nagad,False,অশোক মন্ডল
+RM00076,2024-02-04,Rangpur,24063.56,60.36,Nagad,True,বাদল সিনহা
+RM00077,2024-10-19,Rajshahi,29662.28,122.86,MoneyGram,True,বাসির হক
+RM00078,2024-03-21,Barishal,33990.57,358.31,Nagad,True,অর্না সুলতানা
+RM00079,2024-05-16,Chattogram,14215.83,373.67,bKash,False,আয়ুষ মজুমদার
+RM00080,2024-09-18,Barishal,21441.65,284.26,Wells Fargo,False,অক্ষয় বসু
+RM00081,2024-04-23,Chattogram,10090.69,336.77,Western Union,True,মুশফিক মন্ডল
+RM00082,2024-06-22,Barishal,,476.32,bKash,True,মাধুরী তালুকদার
+RM00083,2024-01-03,Dhaka,16249.01,384.65,Nagad,False,নাইম মোড়ল
+RM00084,2024-11-16,Chattogram,46932.29,236.1,Western Union,True,মৃত্যুঞ্জয় তালুকদার
+RM00085,2024-10-31,Khulna,17351.65,448.06,MoneyGram,True,লিটন সিনহা
+RM00086,2024-02-09,Rajshahi,14582.09,5.09,bKash,False,রাজু গাঙ্গুলি
+RM00087,2024-03-15,Rajshahi,14565.53,246.98,Wells Fargo,False,অজিত সেন
+RM00088,2024-03-28,Mymensingh,31819.11,351.21,,True,আবু হক
+RM00089,2024-01-20,Rajshahi,39560.21,111.43,Wells Fargo,True,কুনাল সিনহা
+RM00090,2024-11-11,Rajshahi,22276.5,38.79,MoneyGram,False,ঋষিতা মজুমদার
+RM00091,2024-11-01,Rangpur,33107.25,309.11,MoneyGram,True,কাজল সরকার
+RM00092,2024-06-23,Sylhet,44096.98,241.16,Wells Fargo,True,এনামুল প্রামানিক
+RM00093,2024-09-17,Rangpur,15358.24,161.03,MoneyGram,False,ইকবাল বেগম
+RM00094,2024-04-02,Chattogram,13437.05,174.84,bKash,True,ইশতিয়াক আবদুল্লাহ
+RM00095,2024-06-24,Dhaka,1481.07,200.71,bKash,True,শাওন তালুকদার
+RM00096,2024-12-28,Chattogram,42789.59,495.08,Wells Fargo,True,আশালতা বন্দোপাধ্যায়
+RM00097,2024-08-09,Dhaka,23981.63,174.25,MoneyGram,False,ইশতিয়াক আলি
+RM00098,2024-06-22,Rangpur,535.01,472.84,Nagad,True,আরুণি মিশ্র
+RM00099,2024-04-10,Rangpur,8301.49,38.4,Wells Fargo,False,হৈমন্তী পাণ্ডে
+RM00100,2024-04-19,Chattogram,583.76,457.48,bKash,True,প্রশান্ত যাদব
+RM00101,2024-01-05,Rangpur,2039.4,487.01,Nagad,True,প্রত্যয় উদ্দিন
+RM00102,2024-09-02,Sylhet,20713.64,230.54,Western Union,False,শুভশ্রী মজুমদার
+RM00103,2024-11-22,Rajshahi,14714.1,472.09,MoneyGram,False,কাজল হাকিম
+RM00104,2024-11-21,Mymensingh,35021.93,421.05,Nagad,True,অর্পিতা আওয়াল
+RM00105,2024-02-10,Rangpur,21289.14,135.03,Western Union,True,কেয়া প্রধান
+RM00106,2024-09-14,Barishal,28016.74,212.82,Western Union,True,ইমতিয়াজ সিনহা
+RM00107,2024-05-02,Chattogram,18414.87,225.28,bKash,True,নাদিম সরকার
+RM00108,2024-07-26,Chattogram,11923.23,109.46,Wells Fargo,True,তামিম খান
+RM00109,2024-10-08,Rangpur,37193.23,322.57,Nagad,True,শ্রাবন্তী পাল
+RM00110,2024-06-23,Dhaka,47750.53,214.45,MoneyGram,True,এনামুল তালুকদার
+RM00111,2024-01-30,Rajshahi,1059.86,29.65,MoneyGram,True,দূর্গা শুক্লা
+RM00112,2024-02-08,Chattogram,5673.86,236.18,Western Union,True,রিনা বেগম
+RM00113,2024-02-06,Barishal,43043.39,223.39,Western Union,True,জয়দীপ বাগচী
+RM00114,2024-04-01,Chattogram,26308.45,445.12,bKash,False,তনয় মৃধা
+RM00115,2024-09-18,Barishal,25333.06,214.46,bKash,True,শুভশ্রী দেব
+RM00116,2024-03-04,Rangpur,45369.73,78.6,MoneyGram,False,আনিস সিনহা
+RM00117,2024-01-02,Chattogram,23345.87,492.11,Western Union,True,মোস্তাফিজ তালুকদার
+RM00118,2024-07-07,Chattogram,45133.8,431.63,Nagad,True,কাফি আলম
+RM00119,2024-02-02,Rangpur,27693.79,342.68,Nagad,True,সজীব আলম
+RM00120,2024-07-24,Chattogram,44966.35,7.47,Nagad,True,কাফি মন্ডল

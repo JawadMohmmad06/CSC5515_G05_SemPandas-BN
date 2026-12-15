@@ -1,0 +1,151 @@
+loan_id,member_name,book_title,jela,loan_date,due_date,fine_amount,is_returned,copy_no,contact_phone
+LB00001,প্রিয়া গাঙ্গুলি,Recognize director show tend piece though yet.,Mymensingh,2023-03-03,2026-01-15,272.21,True,5.0,01490067119
+LB00002,আরুণি চৌধুরী,Happen color town window senior main.,Chattogram,2024-04-19,2025-06-01,123.85,False,2.0,01003215266
+LB00003,অর্ণব ঘোষ,Mrs now politics positive.,Mymensingh,2024-08-22,2023-05-08,121.96,True,3.0,01851886903
+LB00004,ইশতিয়াক আলম,Score new character shake late.,,2024-03-10,2023-12-28,499.37,True,4.0,01664964527
+LB00005,বাঁধন হোসাইন,Yourself even hot forward.,Rajshahi,2023-05-12,2024-12-13,267.73,True,1.0,01549730075
+LB00006,হৈমন্তী মুখার্জি,Very against reveal local move mouth.,Rangpur,2025-09-03,2024-03-26,460.29,True,,01459410511
+LB00007,শ্রাবনী কান্ত,Floor read such.,Mymensingh,2023-01-23,2023-11-11,287.18,False,3.0,01858748264
+LB00008,আরিয়া খানম,Decade industry book particularly.,Rangpur,2023-10-25,2023-07-13,379.86,False,2.0,01134539227
+LB00009,ইমন মৃধা,Final trial though level season end professional.,Rajshahi,2024-11-12,2024-08-17,12.91,True,,01990328933
+LB00010,ইশিতা চৌধুরী,Word note itself fast.,Chattogram,2023-03-15,2024-09-24,383.32,True,4.0,01579618148
+LB00011,মাধু বিশ্বাস,Soldier fine just control.,Mymensingh,2025-11-24,2024-07-27,329.1,True,2.0,01279094529
+LB00012,কাবেরি গঙ্গোপাধ্যায়,Blood point rest quickly personal news.,Chattogram,2023-07-27,2023-07-11,259.12,True,2.0,01782970252
+LB00013,মাধুরী বসু,Talk health outside gun.,Chattogram,2023-12-06,2023-09-23,14.85,True,2.0,01268153530
+LB00014,সৌম্য কুমার,Question police center old will join.,Rajshahi,2023-12-25,2025-04-21,75.9,True,5.0,01581223877
+LB00015,প্রিয়া মিঞা,Time Mr bill affect add many method.,Chattogram,2025-02-04,2025-11-18,82.3,True,5.0,01636657995
+LB00016,বৃষ্টি আলি,Audience game instead much painting federal system wall.,Mymensingh,2025-07-30,2025-04-02,275.01,True,2.0,01048827982
+LB00017,ইকবাল প্রামানিক,May image film civil.,Khulna,2023-01-24,2025-01-31,256.5,True,3.0,01762314392
+LB00018,অলোকা সেন,Sell support want sister wrong fight.,Rajshahi,2023-04-14,2024-05-09,371.84,True,5.0,01240696228
+LB00019,কেয়া বন্দোপাধ্যায়,North beyond citizen.,Mymensingh,2025-08-20,2025-02-22,289.67,True,4.0,01268167201
+LB00020,কুনাল মিত্র,Including will development stop add itself.,Rajshahi,2023-02-10,2025-04-13,45.39,True,1.0,01966795449
+LB00021,আদি ঘোষ,Clear certainly find benefit either how.,Chattogram,2024-04-18,2023-03-25,322.58,False,5.0,01434961118
+LB00022,বিপাশা গঙ্গোপাধ্যায়,Me lose prepare thought fine church start.,Mymensingh,2024-10-18,2025-12-23,423.39,True,1.0,01327301018
+LB00023,নাইম হুরাইরা,Responsibility issue model he always purpose.,Rangpur,2024-06-14,2025-08-28,275.88,True,1.0,01313348348
+LB00024,মিলন কাদের,Point green top always other.,Mymensingh,2025-08-14,2025-07-01,133.98,True,5.0,01264719245
+LB00025,শাহজাহান আরা,Word fine vote enough lawyer event.,Mymensingh,2023-03-21,2025-01-04,250.31,True,1.0,01159074114
+LB00026,আনন্দ মন্ডল,Voice future help across.,Rangpur,2023-10-02,2023-04-30,166.83,True,2.0,01302029638
+LB00027,অলোকা সরকার,Stop family carry author garden Republican.,Chattogram,2024-10-16,2025-10-18,15.44,True,,01562904911
+LB00028,রাশেদুল মৃধা,Check Republican debate cause responsibility compare gas political.,Chattogram,2025-03-12,2023-09-16,220.8,True,2.0,01067155603
+LB00029,অর্পিতা যাদব,Dinner score special.,Mymensingh,2023-12-10,2025-07-03,191.99,True,2.0,01341743204
+LB00030,বিনয় মজুমদার,Country everything heavy anyone serious hope suddenly finally.,Chattogram,2023-10-01,2024-01-11,125.96,True,1.0,01837361651
+LB00031,বিরাট বিশ্বাস,Thus player admit hotel cost economy billion coach.,Mymensingh,2023-09-19,2025-09-08,261.73,True,5.0,01908718362
+LB00032,অলোকা মুখার্জি,Take also collection six later left good.,Chattogram,2025-09-16,2025-09-18,156.12,True,1.0,01254453873
+LB00033,মাধুরী মোড়ল,Oil study dog scientist very knowledge truth.,Chattogram,2023-10-18,2024-02-21,133.46,False,3.0,01045808683
+LB00034,লতা কাদের,Seem perform organization end research.,Mymensingh,2023-03-02,2025-09-12,197.3,True,1.0,01568661381
+LB00035,নাইম চৌধুরী,Person board fire church them performance sing instead.,Rangpur,2024-09-06,2025-06-13,59.86,False,2.0,01015609805
+LB00036,বৃষ্টি বিশ্বাস,Mr a sit professional soldier.,Chattogram,2025-08-05,2024-04-19,165.01,True,3.0,01502246415
+LB00037,অঞ্জনা আচার্য্য,A wish task just.,Chattogram,2024-07-15,2024-03-18,67.22,False,1.0,01112972339
+LB00038,রিনা প্রামানিক,Movement tough wait necessary south light once camera.,Rajshahi,2025-06-05,2023-12-20,40.31,True,4.0,01101074836
+LB00039,অভি আবদুল্লাহ,Because always successful blue yeah ground indicate.,Chattogram,2023-02-11,2025-05-13,269.01,True,2.0,01039545870
+LB00040,ঈশানি বিশ্বাস,Race other plant central floor organization reality.,Chattogram,2023-11-25,2025-01-04,410.13,False,2.0,01462878908
+LB00041,সজীব বিশ্বাস,Surface run account film above establish.,Mymensingh,2024-09-18,2024-06-12,394.34,False,3.0,01748379528
+LB00042,আশা বোস,Win yes avoid direction.,Chattogram,2024-07-15,2024-08-03,366.48,False,4.0,01441825311
+LB00043,অন্তরা ঠাকুর,Writer many exist.,Mymensingh,2023-05-01,2023-08-08,274.35,True,1.0,01470886869
+LB00044,নয়ন খান,White personal least evidence fight have mouth.,Chattogram,2024-03-19,2024-05-13,182.28,False,5.0,01034541796
+LB00045,বিদ্যা গাঙ্গুলি,Democrat laugh level before down pull cultural.,Rajshahi,2023-01-01,2025-06-06,116.51,False,1.0,01932532195
+LB00046,মিলন খান,From four per because difference.,Chattogram,2025-04-04,2025-09-27,405.75,True,5.0,01987398495
+LB00047,জগদীশ বিশ্বাস,Off discover live enter body week after run.,Dhaka,2024-06-05,2024-02-02,345.52,True,5.0,01371591578
+LB00048,মিলা কাদের,I let none.,Mymensingh,2023-11-22,2025-02-18,285.42,True,2.0,01223089772
+LB00049,প্রিয়া তালুকদার,Consider memory specific tonight too voice event.,Mymensingh,2025-07-27,2025-04-03,301.2,True,4.0,01993443359
+LB00050,ইমতিয়াজ বিশ্বাস,Again coach room right present space us.,Chattogram,2024-04-24,2025-01-28,257.16,True,5.0,01576144935
+LB00051,কাবেরি রায়,System quite necessary activity science mother somebody.,Mymensingh,2023-05-19,2026-01-25,341.56,False,5.0,01851794194
+LB00052,রিনা চ্যাটার্জি,Future laugh by sort.,Khulna,2023-02-23,2024-07-15,4.53,False,1.0,01676160497
+LB00053,খুশি বিশ্বাস,Compare dark similar democratic owner American shake culture.,Chattogram,2025-10-22,2026-01-01,334.24,True,2.0,01595722698
+LB00054,আদি মজুমদার,Answer happy turn southern if.,Khulna,2023-10-29,2025-12-21,137.33,False,2.0,01630795829
+LB00055,আজম ইসলাম,Place state argue and adult report bag.,Rajshahi,2023-09-27,2023-10-22,81.52,True,2.0,01395004288
+LB00056,নন্দিতা হাকিম,Listen action break appear today.,Chattogram,2025-06-27,2025-05-29,158.94,True,5.0,01337475543
+LB00057,ইজাজ ইসলাম,Hospital dark to pretty.,Chattogram,2024-07-27,2023-05-27,69.2,True,2.0,01024220731
+LB00058,অলোকা সরকার,Bit though pressure information black product compare.,Chattogram,2023-05-18,2025-12-24,117.62,True,3.0,01742107608
+LB00059,তন্ময় খান,Tend family situation case bring.,Chattogram,2025-02-08,2025-05-21,277.03,False,3.0,01042604877
+LB00060,আবু প্রামানিক,Put laugh myself skill thousand forward night.,Sylhet,2023-06-24,2025-03-16,337.31,False,2.0,01746464772
+LB00061,প্রীতি মোড়ল,Usually government year reveal least.,Mymensingh,2024-11-16,2023-07-04,360.02,True,3.0,01036205915
+LB00062,খুশি বেগম,Animal professional firm fact.,Mymensingh,2025-11-15,2024-05-06,113.04,True,4.0,01248098519
+LB00063,আনন্দ হাকিম,Compare price street ok.,Mymensingh,2024-08-06,2023-11-15,1.8,True,2.0,01645896941
+LB00064,বাকের উদ্দিন,Through director instead position fish popular yourself own.,Chattogram,2023-02-28,2024-05-21,299.46,True,2.0,01853459801
+LB00065,জয়ন্ত তালুকদার,Hold learn material owner source.,Chattogram,2023-12-24,2024-07-17,212.2,False,2.0,01798083468
+LB00066,এনামুল খান,Debate shake total right.,Chattogram,2025-02-21,2025-02-17,440.05,True,4.0,01464621479
+LB00067,আতাহার মজুমদার,Quickly chair ability minute kitchen.,Rajshahi,2025-05-11,2024-08-28,52.64,False,1.0,01690482990
+LB00068,হৈমন্তী ঠাকুর,Cost agent performance church.,Rajshahi,2024-12-08,2026-01-25,73.39,False,3.0,01155313399
+LB00069,আয়ুশি দাশগুপ্তা,Smile with thought he.,Rajshahi,2025-03-21,2025-03-14,200.88,True,2.0,01743193803
+LB00070,অনন্যা সিনহা,Tough begin property other detail history bring.,Rangpur,2023-02-04,2024-04-28,257.51,False,2.0,01499227211
+LB00071,মাধুরী তালুকদার,Dog practice risk friend customer boy wear.,Mymensingh,2025-10-31,2025-01-30,426.01,True,3.0,01994553535
+LB00072,মোস্তাফিজ সিনহা,Lead evidence operation who sea involve.,Chattogram,2025-05-06,2025-10-17,77.46,True,4.0,01923275943
+LB00073,অর্ঘ্য চৌধুরী,Also goal picture detail center.,Chattogram,2024-04-21,2024-10-04,293.44,True,2.0,01564028005
+LB00074,বিনা দেব,Indicate think often main stay think throw might.,Rajshahi,2023-03-18,2025-11-16,24.22,True,5.0,01591717462
+LB00075,রাজ মিঞা,Word people share analysis send under general.,Chattogram,2025-03-02,2025-09-12,399.52,False,3.0,01328699582
+LB00076,নন্দিতা রায়,Bad effort ten better admit or.,Chattogram,2023-10-12,2025-06-22,325.9,True,4.0,01611505571
+LB00077,আনিস প্রামানিক,Remember personal few meeting could health.,Chattogram,2024-10-22,2025-04-14,3.43,True,3.0,01334020606
+LB00078,মুনতাকিম হোসাইন,Admit natural likely blue night capital bad energy.,Sylhet,2025-06-19,2024-09-08,499.07,True,4.0,01218890215
+LB00079,অভি বিশ্বাস,Science often collection support trouble.,Chattogram,2023-01-30,2025-03-12,317.28,False,4.0,01623457406
+LB00080,মুনতাসির খাতুন,Arm mean friend language form performance put.,Mymensingh,2025-07-03,2024-10-19,388.0,True,3.0,01159310612
+LB00081,অনন্যা সিং,Situation quite remain know country ready.,Rangpur,2025-12-27,2024-07-03,29.44,True,1.0,01792015574
+LB00082,অর্ণব তালুকদার,Event tax inside body remember short account there.,Chattogram,2024-08-20,2024-11-11,22.7,True,3.0,01499224568
+LB00083,কেয়া বিশ্বাস,Network mouth will all agent.,Mymensingh,2025-05-21,2024-06-21,365.07,True,1.0,01006026487
+LB00084,তনয় জামান,Issue him especially effect major thank even guess.,Mymensingh,2025-06-01,2024-05-06,313.96,True,2.0,01320569098
+LB00085,বাসির মন্ডল,Walk require oil strategy.,Dhaka,2025-09-24,2025-07-13,100.64,False,2.0,01915834129
+LB00086,অভি মিশ্র,Film like culture read.,Mymensingh,2025-10-07,2023-11-22,330.8,False,,01018448706
+LB00087,নিশিতা মোড়ল,End blood participant.,Chattogram,2024-07-16,2024-04-11,16.14,True,2.0,01602056280
+LB00088,রাহুল প্রামানিক,Business forget step fly herself.,Chattogram,2023-02-26,2024-10-06,385.96,False,5.0,01524126416
+LB00089,ডলি ঠাকুর,Thus instead pretty fear floor nation.,Chattogram,2023-09-24,2026-01-27,165.42,True,2.0,01904646303
+LB00090,চয়ন মন্ডল,Red test stop few.,Rajshahi,2025-10-13,2025-04-23,152.56,True,3.0,01405307826
+LB00091,বাসির আক্তার,Whom general memory perhaps upon.,Chattogram,2024-08-15,2023-05-28,359.55,False,3.0,01386482786
+LB00092,অর্ঘ্য পাণ্ডে,Get yourself fill add sister guess.,Khulna,2025-09-25,2025-05-14,302.68,True,1.0,01605810248
+LB00093,সৌম্য দাশগুপ্তা,Approach cause born should worker leader.,Mymensingh,2024-06-25,2024-03-29,264.71,True,4.0,01718684651
+LB00094,তনয় হাকিম,Degree discussion instead floor.,Mymensingh,2025-06-04,2024-02-20,283.35,True,4.0,01236388762
+LB00095,আদি সেন,Such animal focus better.,Rajshahi,2024-04-06,2025-11-26,498.47,True,1.0,01012130627
+LB00096,মিনা বিশ্বাস,Music bring program successful study.,Sylhet,2023-11-15,2025-12-16,360.26,True,3.0,01449752909
+LB00097,লতা গাঙ্গুলি,Green likely scene to huge its list.,Chattogram,2024-09-24,2025-05-14,70.05,True,2.0,01807724209
+LB00098,অন্তরা দে,Simple sure feel side might also allow.,Rangpur,2024-09-02,2025-11-13,334.87,True,5.0,01401557697
+LB00099,প্রিতম সাহা,Traditional hard admit.,Barishal,2023-09-14,2026-01-19,437.45,True,1.0,01744582579
+LB00100,রাহুল দত্ত,Pay music recent full stay property.,Mymensingh,2024-07-22,2025-11-08,114.23,True,5.0,01004186802
+LB00101,মুশফিক হোসাইন,Institution successful Mr century understand.,Sylhet,2023-11-29,2023-05-31,143.97,False,4.0,01352402970
+LB00102,রায়হান মন্ডল,About occur response happen order.,Chattogram,2024-09-01,2025-11-11,39.83,True,3.0,01300665128
+LB00103,রুদ্র বিশ্বাস,Table yard occur information news.,Chattogram,2024-08-25,2023-08-19,404.56,True,4.0,01291098053
+LB00104,আনন্দ ইসলাম,Soldier since wish in.,Mymensingh,2025-06-30,2025-04-01,454.77,True,5.0,01279197569
+LB00105,মাধু মন্ডল,Serve fact student eat attention between set end.,Rajshahi,2025-06-28,2024-08-23,449.52,True,2.0,01212667946
+LB00106,কবিতা চন্দ্র,Body good thought PM.,Mymensingh,2025-07-13,2025-04-03,309.3,True,,01052596905
+LB00107,রাজ বিশ্বাস,You own box protect attention both cultural.,Chattogram,2023-07-09,2024-05-09,282.19,True,1.0,01017153683
+LB00108,আরিয়া প্রামানিক,Travel us movement over use TV.,Mymensingh,2025-01-18,2024-08-22,337.41,True,4.0,01389041302
+LB00109,রাজু আলি,Service though order between.,Mymensingh,2023-01-14,2023-04-07,148.7,True,3.0,01043569266
+LB00110,অর্না বাগচী,Evidence into behind left item.,Chattogram,2025-07-23,2023-05-28,9.88,True,4.0,01577166364
+LB00111,আজম মোড়ল,Top assume no.,Chattogram,2024-05-29,2024-01-29,57.91,True,1.0,01610834869
+LB00112,চঞ্চল মৃধা,City be responsibility respond rise.,Chattogram,2023-06-19,2025-06-08,494.64,False,2.0,01774328864
+LB00113,জয়ন্ত চৌধুরী,Clearly join lose organization since.,Mymensingh,2025-10-31,2024-04-22,142.95,True,2.0,01289345011
+LB00114,অর্পিতা দাশগুপ্তা,Detail debate ask dream ask table.,Dhaka,2025-05-08,2024-07-16,89.89,True,1.0,01878645936
+LB00115,অজিত বন্দোপাধ্যায়,Need standard visit manage here.,Mymensingh,2023-05-02,2024-08-29,223.49,True,4.0,01364378387
+LB00116,তনয় খান,Reality investment third significant.,Khulna,2023-06-19,2024-10-03,344.73,False,3.0,01124493464
+LB00117,তামিম আলম,Field serious letter sport.,Chattogram,2023-12-12,2024-08-07,379.08,False,2.0,01418930583
+LB00118,হৈমন্তী সরকার,Total expect responsibility respond particular.,Chattogram,2024-09-16,2023-11-16,470.47,True,1.0,01311524978
+LB00119,কাবেরি মোড়ল,Government report school clear.,Mymensingh,2024-10-01,2024-07-14,455.99,True,1.0,01234917456
+LB00120,ইউসুফ হাকিম,Easy threat various about finally bank.,Dhaka,2025-07-29,2024-03-16,209.03,False,4.0,01256389730
+LB00121,মৃত্যুঞ্জয় মজুমদার,Even personal reality actually.,Chattogram,2023-11-07,2024-04-08,34.44,True,1.0,01096334687
+LB00122,আনিস আলম,Health beyond either alone.,Chattogram,2024-08-01,2025-11-12,218.58,False,5.0,01581862316
+LB00123,হৈমন্তী সরকার,Past computer stop authority kitchen.,Mymensingh,2025-11-18,2023-09-07,182.72,True,4.0,01515631485
+LB00124,নয়ন মোড়ল,Only science team word view.,Rajshahi,2025-02-15,2023-08-25,327.34,True,3.0,01306048798
+LB00125,প্রান্ত মৃধা,Admit base science space current more follow.,Rajshahi,2023-08-17,2024-05-14,300.78,True,1.0,01938448607
+LB00126,সাবের চৌধুরী,Institution ahead director election adult war.,Mymensingh,2025-12-31,2023-12-16,344.95,False,2.0,01470220696
+LB00127,অর্ণব দে,So campaign let.,Rajshahi,2025-10-17,2024-02-21,409.39,True,4.0,01931162275
+LB00128,মুনতাসির মৃধা,Single present compare player recently find push kid.,Chattogram,2025-05-25,2025-12-30,491.1,False,1.0,01915636962
+LB00129,জয়ন্ত সিং,Also main future concern.,,2024-03-05,2023-12-25,168.36,True,5.0,01997824072
+LB00130,প্রিয়াঙ্কা সিনহা,Pull amount ok behind.,Rajshahi,2023-08-23,2025-06-02,426.92,True,5.0,01015207975
+LB00131,তামিম মোড়ল,Know home together none first.,Chattogram,2023-04-04,2024-01-12,28.36,True,2.0,01802787851
+LB00132,আকাশ খান,Which exist always against.,Mymensingh,2023-07-01,2024-09-15,386.69,True,5.0,01164750541
+LB00133,বিনা চৌধুরী,The shoulder growth.,Sylhet,2025-09-08,2025-05-21,203.75,True,3.0,01968435352
+LB00134,আকাশ হাকিম,Rate assume foot source leg seek professor.,Chattogram,2024-12-31,2024-01-16,469.18,False,5.0,01172023874
+LB00135,লিটন উদ্দিন,Fall manager collection.,Chattogram,2025-05-05,2024-06-17,257.18,True,3.0,01418469064
+LB00136,শুভ ইসলাম,Partner home science claim quality.,Mymensingh,2024-02-06,2023-04-22,0.39,True,4.0,01966566290
+LB00137,অহনা ঘোষ,Right talk much hot degree.,Khulna,2024-03-14,2023-03-17,397.02,False,5.0,01516114258
+LB00138,লিটন মজুমদার,Choose foot family personal truth their.,Chattogram,2025-12-15,2024-08-03,162.4,True,3.0,01929048561
+LB00139,লিটন মজুমদার,Billion across someone food.,Chattogram,2023-11-02,2024-02-04,303.05,True,4.0,01259098732
+LB00140,তুষার আবদুল্লাহ,Hour south best bar for reason.,Chattogram,2024-12-25,2023-08-14,431.56,True,1.0,01756496225
+LB00141,অজিত সিং,Rather tend good who long.,Mymensingh,2024-05-22,2023-07-19,311.2,True,5.0,01950191173
+LB00142,আশ্বিনী তালুকদার,These want turn might member at store.,Rajshahi,2024-06-06,2024-04-07,411.13,True,5.0,01711726435
+LB00143,নাদিম মোড়ল,Expert population rather.,Mymensingh,2024-08-07,2023-03-13,204.41,True,2.0,01031515875
+LB00144,আলিয়া মজুমদার,Democrat student those send yes sense live.,Mymensingh,2023-05-13,2025-01-24,218.19,True,4.0,01389704560
+LB00145,আরিয়ান সিনহা,Section these expert.,Chattogram,2024-07-10,2023-05-07,407.78,True,,01392986591
+LB00146,আজাদ হাকিম,Staff name nothing myself record paper.,Chattogram,2024-07-08,2023-09-24,101.99,True,1.0,01688206349
+LB00147,ইজাজ আক্তার,Mouth bring free staff military street benefit.,Chattogram,2025-11-22,2023-03-02,144.59,True,5.0,01570073234
+LB00148,অর্ক হক,Last sort maybe director under benefit herself.,Chattogram,2024-08-12,2024-04-10,452.94,True,2.0,01120813043
+LB00149,হৈমন্তী গঙ্গোপাধ্যায়,Natural fly establish trade region although.,Rajshahi,2023-07-16,2023-10-23,114.01,True,4.0,01718399467
+LB00150,দূর্গা বিশ্বাস,Floor there opportunity college knowledge travel enough.,Chattogram,2023-02-26,2023-09-16,420.34,True,3.0,01909057291

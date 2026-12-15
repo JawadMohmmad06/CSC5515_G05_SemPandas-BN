@@ -1,0 +1,151 @@
+student_id,student_name,board,group,gpa,total_marks,exam_date,is_pass,jela,contact_mobile
+HSC00001,সুরভি সরকার,Dhaka,Business Studies,2.81,814,2023-11-29,True,Rajshahi,01114793598
+HSC00002,কাজল মিত্র,Chittagong,Vocational,2.21,269,2023-05-03,True,Mymensingh,01355823561
+HSC00003,প্রিয়ম পাল,Khulna,Vocational,4.8,760,2023-11-29,True,Barishal,01960758112
+HSC00004,চঞ্চল দে,Chittagong,Science,3.2,424,2023-06-20,False,Rajshahi,01499963220
+HSC00005,আতাহার সিনহা,Khulna,Humanities,1.58,827,2023-05-10,True,Rajshahi,01114423612
+HSC00006,অজিত বসু,Chittagong,Vocational,3.78,999,2024-02-09,True,Rajshahi,01128495436
+HSC00007,শান্ত তালুকদার,Dhaka,Vocational,1.37,917,2023-08-06,True,Rajshahi,01202388379
+HSC00008,তনয় প্রামানিক,Chittagong,Vocational,2.04,697,2023-03-29,True,Rangpur,01614481886
+HSC00009,রুদ্র রহমান,Dhaka,Science,2.22,637,2023-03-22,False,Dhaka,01161001472
+HSC00010,জনা হোসাইন,Khulna,Vocational,3.71,420,2023-05-27,False,,01718382195
+HSC00011,শ্রাবনী রহমান,Khulna,Science,3.02,789,2023-03-20,True,Rangpur,01782250598
+HSC00012,ইকবাল চৌধুরী,Jessore,Science,0.84,519,2023-08-28,False,Sylhet,01938393180
+HSC00013,আজাদ হুরাইরা,Sylhet,Humanities,0.11,452,2023-03-14,True,Khulna,01994749820
+HSC00014,রোহিত আবদুল্লাহ,Dhaka,Science,0.96,632,2023-02-21,True,Rangpur,01836190413
+HSC00015,ইকবাল মজুমদার,Jessore,Vocational,3.34,928,2023-09-21,True,Dhaka,01019995321
+HSC00016,আরিয়ান তালুকদার,Jessore,Science,0.91,175,2023-08-15,True,Rangpur,01056858332
+HSC00017,মোস্তাফিজ মিঞা,Dhaka,Business Studies,3.52,973,2023-09-22,False,Chattogram,01021212050
+HSC00018,একরামুল মিঞা,Jessore,Science,0.91,621,2024-02-14,True,Barishal,01705796498
+HSC00019,ঋষিতা চৌধুরী,Jessore,Science,0.5,960,2023-04-13,True,Rangpur,01626184620
+HSC00020,লতা সিনহা,Jessore,Humanities,4.79,128,2024-01-01,True,Mymensingh,01685163663
+HSC00021,আশালতা মজুমদার,Comilla,Vocational,4.57,620,2023-08-15,False,Chattogram,01485737862
+HSC00022,শান্ত উদ্দিন,Dhaka,Vocational,4.02,582,2023-10-30,True,Sylhet,01694058106
+HSC00023,বিদ্যা সিনহা,Jessore,Science,4.51,700,2024-03-02,True,Barishal,01696289324
+HSC00024,সাবের প্রামানিক,,Business Studies,1.72,377,2023-07-31,True,Barishal,01485328167
+HSC00025,মৃত্যুঞ্জয় চৌধুরী,Khulna,Science,3.41,869,2023-06-12,True,Rangpur,01207588728
+HSC00026,সাবের খান,Chittagong,Business Studies,1.91,297,2023-11-20,True,Rangpur,01108071645
+HSC00027,প্রান্ত হাকিম,,Humanities,3.29,115,2024-02-07,True,Chattogram,01276990617
+HSC00028,রাশেদুল আওয়াল,Dhaka,Business Studies,4.22,761,2023-09-15,True,Chattogram,01892542680
+HSC00029,ঋষিতা সরকার,Dhaka,Business Studies,5.0,824,2024-01-28,False,Mymensingh,01330670313
+HSC00030,কাফি বিশ্বাস,Chittagong,Business Studies,1.58,255,2023-09-29,True,Mymensingh,01463015551
+HSC00031,শাওন কান্ত,Sylhet,Science,0.63,500,2023-09-17,True,Rajshahi,01563769075
+HSC00032,আশীষ মৃধা,,Vocational,1.46,892,2023-08-30,True,Rajshahi,01181236016
+HSC00033,আশা হুরাইরা,Sylhet,Vocational,0.07,679,2023-09-04,True,Chattogram,01145118928
+HSC00034,আমায়া মন্ডল,Chittagong,Business Studies,0.87,826,2023-04-14,True,Rajshahi,01496781372
+HSC00035,আরাধ্যা সাহা,,Vocational,2.74,636,2024-02-22,True,Rajshahi,01107405080
+HSC00036,রায়হান মৃধা,Chittagong,Vocational,2.37,251,2023-06-22,True,Chattogram,01649284250
+HSC00037,রাজু সিং,Chittagong,Science,4.11,954,2024-01-29,True,Rajshahi,01029591984
+HSC00038,মুনতাসির মৃধা,Jessore,Humanities,0.36,986,2024-01-27,True,Barishal,01376421746
+HSC00039,আশা সিং,Chittagong,Business Studies,1.94,601,2023-06-11,True,Chattogram,01776386979
+HSC00040,শাহাবাজ বেগম,Comilla,Business Studies,4.95,100,2024-01-01,False,Rangpur,01855656092
+HSC00041,মিলা কুমার,Jessore,Vocational,3.37,172,2023-03-15,True,Rangpur,01050933072
+HSC00042,ঋষিতা সাহা,Chittagong,Science,0.18,493,2023-07-22,True,Chattogram,01714128137
+HSC00043,বাকের চৌধুরী,Barisal,Vocational,3.19,370,2024-02-05,True,Barishal,01745182057
+HSC00044,সুশান্ত মোড়ল,Khulna,Business Studies,3.55,286,2023-05-07,True,Dhaka,01104565571
+HSC00045,অমল তালুকদার,Chittagong,Business Studies,3.01,210,2023-03-24,True,Rajshahi,01287817322
+HSC00046,করিম মজুমদার,Khulna,Humanities,2.39,127,2023-09-05,False,,01993549553
+HSC00047,ইমন কান্ত,Sylhet,Vocational,0.98,785,2023-07-14,True,Mymensingh,01663639784
+HSC00048,প্রদীপ মন্ডল,Rajshahi,Business Studies,2.21,790,2023-05-25,True,Mymensingh,01310774676
+HSC00049,তামিম হুরাইরা,Khulna,Vocational,1.66,388,2023-02-27,True,Sylhet,01403398430
+HSC00050,রাসেল ইসলাম,,Vocational,1.06,743,2023-06-29,False,Rajshahi,01500427211
+HSC00051,মুনতাকিম রহমান,Dhaka,Business Studies,4.8,278,2023-08-15,True,,01836699645
+HSC00052,আতাহার মিঞা,Barisal,Humanities,0.08,781,2023-03-22,True,Mymensingh,01725081047
+HSC00053,মাধু বর্মন,Jessore,Vocational,4.33,350,2023-04-10,True,Chattogram,01394019342
+HSC00054,জনা আবদুল্লাহ,Jessore,Business Studies,3.95,178,2023-06-17,True,Rajshahi,01617541081
+HSC00055,শাহাবাজ মোড়ল,Jessore,Science,3.85,313,2024-03-13,True,Chattogram,01147944210
+HSC00056,ইমতিয়াজ প্রামানিক,Khulna,Business Studies,1.77,308,2024-02-10,True,Rangpur,01341867629
+HSC00057,লিটন যাদব,Comilla,Vocational,1.88,231,2024-02-20,True,Sylhet,01302734008
+HSC00058,রাহুল সিং,Chittagong,Science,4.0,378,2023-05-01,True,Barishal,01087901241
+HSC00059,আনন্দ সরকার,Chittagong,Business Studies,1.96,705,2024-02-04,True,Barishal,01229555745
+HSC00060,নাদিম ইসলাম,Comilla,Science,0.81,277,2024-03-11,True,Rangpur,01112386141
+HSC00061,সৌম্য মুখার্জি,Dhaka,Vocational,3.22,562,2023-05-22,True,Rangpur,01084148596
+HSC00062,সাবের সরকার,Barisal,Science,3.18,323,2023-09-23,True,Rajshahi,01351149710
+HSC00063,প্রিয়ম আক্তার,Khulna,Science,4.1,944,2023-11-05,True,Barishal,01946106389
+HSC00064,প্রিয় প্রামানিক,Jessore,Vocational,4.71,726,2023-11-09,True,Rajshahi,01388903245
+HSC00065,আদি প্রামানিক,Dhaka,Humanities,4.85,928,2023-03-19,False,Rajshahi,01309492318
+HSC00066,ঈশানি মন্ডল,Rajshahi,Vocational,3.9,259,2024-03-03,True,Rajshahi,01071856433
+HSC00067,রাজু মন্ডল,Khulna,Vocational,1.71,892,2023-03-05,True,Dhaka,01972595235
+HSC00068,ইজাজ আওয়াল,Comilla,Vocational,3.99,731,2023-07-21,True,Chattogram,01556062779
+HSC00069,মৃত্যুঞ্জয় সাহা,Khulna,Vocational,4.05,177,2023-06-04,True,Chattogram,01558475552
+HSC00070,আতাহার মৃধা,Dhaka,Vocational,1.73,695,2023-08-05,True,Rajshahi,01749722197
+HSC00071,প্রিয়ম যাদব,Dhaka,Science,0.43,960,2023-02-15,True,Barishal,01332938986
+HSC00072,নিশিতা চৌধুরী,Jessore,Business Studies,2.96,522,2024-02-24,True,Rangpur,01340433345
+HSC00073,নাদিম ইসলাম,Barisal,Vocational,1.22,302,2023-06-22,True,Sylhet,01918207792
+HSC00074,শহিদুল প্রামানিক,Jessore,Science,0.79,506,2024-02-04,True,Mymensingh,01883476164
+HSC00075,নাইম ইসলাম,Jessore,Vocational,0.94,360,2023-11-15,True,Mymensingh,01588307010
+HSC00076,আশুতোষ প্রামানিক,Dhaka,Business Studies,0.72,160,2023-03-04,True,Sylhet,01746311158
+HSC00077,লিটন সরকার,Chittagong,Science,0.91,181,2023-03-24,True,Mymensingh,01564145275
+HSC00078,প্রত্যয় দাশগুপ্তা,Chittagong,Vocational,4.16,312,2024-02-16,True,Dhaka,01128748043
+HSC00079,প্রিয়তি বেগম,Chittagong,Vocational,1.06,124,2023-11-26,True,Mymensingh,01268224029
+HSC00080,প্রীতি কান্ত,Chittagong,Science,4.92,954,2023-05-22,True,Chattogram,01257838456
+HSC00081,অহনা তালুকদার,Dhaka,Vocational,0.88,668,2023-08-29,True,Mymensingh,01858831075
+HSC00082,বিরাট সেন,Dhaka,Business Studies,2.69,975,2023-03-30,False,Mymensingh,01492305626
+HSC00083,বাসির ইসলাম,Jessore,Business Studies,0.15,108,2023-09-14,True,Dhaka,01143187699
+HSC00084,তনয় সাহা,Khulna,Vocational,3.2,228,2023-07-27,True,Barishal,01528294975
+HSC00085,আশীষ বোস,Comilla,Vocational,0.34,961,2024-01-14,True,Chattogram,01465955411
+HSC00086,নাইম আবদুল্লাহ,Barisal,Vocational,2.84,511,2024-01-20,True,,01831889473
+HSC00087,জগদীশ মোড়ল,Khulna,Business Studies,3.57,209,2023-07-08,True,Sylhet,01731851295
+HSC00088,শাওন কান্ত,Jessore,Business Studies,3.37,169,2023-05-18,True,Rangpur,01192531440
+HSC00089,রাশেদ মৃধা,Chittagong,Science,2.24,761,2023-06-29,True,Chattogram,01275744918
+HSC00090,মিথিলা সরকার,Khulna,Vocational,0.25,289,2023-02-21,True,Rajshahi,01874395732
+HSC00091,শুভশ্রী গাঙ্গুলি,Jessore,Science,4.37,168,2023-12-10,False,Rajshahi,01156538895
+HSC00092,শুভশ্রী মন্ডল,Dhaka,Business Studies,1.66,508,2023-04-18,True,Chattogram,01849499838
+HSC00093,ঈশানি মোড়ল,Jessore,Science,1.3,461,2023-05-04,True,Rajshahi,01486371268
+HSC00094,মোস্তাফিজ কাদের,Rajshahi,Science,1.38,667,2023-06-14,False,Mymensingh,01544196409
+HSC00095,জয়দীপ সিনহা,Chittagong,Vocational,2.35,148,2023-11-15,True,Dhaka,01355270676
+HSC00096,মিম মজুমদার,Rajshahi,Business Studies,1.54,458,2023-08-30,True,Mymensingh,01951551984
+HSC00097,রায়হান জামান,Dhaka,Vocational,1.17,703,2023-11-21,True,Rajshahi,01095675337
+HSC00098,হৈমন্তী সিং,Sylhet,Business Studies,3.36,806,2023-09-11,True,Chattogram,01024029110
+HSC00099,বৃষ্টি জামান,Dhaka,Vocational,0.21,532,2023-04-26,True,Khulna,01232725128
+HSC00100,শহিদুল মোড়ল,Dhaka,Business Studies,3.98,261,2024-03-18,True,Chattogram,01318209064
+HSC00101,শুভ সরকার,Jessore,Business Studies,0.09,621,2023-02-17,False,Chattogram,01173473273
+HSC00102,অঞ্জনা সাহা,Rajshahi,Vocational,4.87,341,2024-02-26,True,Chattogram,01612179842
+HSC00103,লতা দে,,Business Studies,0.55,791,2023-06-30,False,Chattogram,01044332157
+HSC00104,প্রদ্যুম্ন ঠাকুর,Dhaka,Science,0.75,516,2023-08-15,True,Barishal,01938259623
+HSC00105,চয়ন চন্দ্র,Khulna,Business Studies,0.35,815,2023-04-03,True,Mymensingh,01151897519
+HSC00106,আরিয়া মিঞা,Dhaka,Science,0.65,548,2023-06-20,True,Rajshahi,01551897444
+HSC00107,সাব্বির খাতুন,Barisal,Business Studies,0.26,652,2024-03-13,False,Rangpur,01240097930
+HSC00108,শাওন সিনহা,Dhaka,Science,1.3,144,2023-08-26,True,Rangpur,01495754042
+HSC00109,শাহাবাজ মিঞা,Jessore,Vocational,4.18,139,2024-03-03,True,Rangpur,01476003198
+HSC00110,বাসির হোসাইন,Jessore,Science,1.1,846,2024-01-31,True,Mymensingh,01288117528
+HSC00111,আয়ুশি চৌধুরী,,Vocational,1.15,321,2023-10-23,True,Rangpur,01646112307
+HSC00112,মুনতাকিম তালুকদার,Rajshahi,Business Studies,2.09,548,2023-03-29,True,Chattogram,01203087098
+HSC00113,প্রদ্যুম্ন তালুকদার,Chittagong,Humanities,0.12,250,2023-06-02,True,Rangpur,01900011342
+HSC00114,অলোকা সিনহা,Barisal,Vocational,2.56,966,2023-05-19,True,Dhaka,01254680818
+HSC00115,রাসেল সিনহা,Barisal,Vocational,4.47,735,2023-06-19,True,Barishal,01343950793
+HSC00116,অলোকা প্রামানিক,Chittagong,Vocational,2.68,779,2023-12-23,True,Rangpur,01179107761
+HSC00117,প্রিয়ম শুক্লা,Chittagong,Science,0.58,931,2024-01-25,True,Sylhet,01481771777
+HSC00118,মুশফিক বিশ্বাস,Chittagong,Vocational,2.08,528,2023-03-28,True,Chattogram,01429611326
+HSC00119,ইউসুফ মোড়ল,Dhaka,Science,1.79,976,2023-04-18,True,Rangpur,01785341625
+HSC00120,ইমতিয়াজ সরকার,Chittagong,Science,4.12,485,2023-03-08,False,Sylhet,01427672841
+HSC00121,শাহাবাজ চৌধুরী,Jessore,Science,4.8,496,2023-05-24,True,,01582764756
+HSC00122,প্রিয়ম হাকিম,Chittagong,Vocational,2.84,208,2024-01-21,True,Mymensingh,01160527141
+HSC00123,আবির শুক্লা,Chittagong,Vocational,0.49,862,2024-02-03,True,Mymensingh,01947069838
+HSC00124,কাফি আলি,Dhaka,Humanities,2.71,560,2024-02-01,True,Chattogram,01756543441
+HSC00125,অনন্যা মৃধা,Sylhet,Humanities,3.07,957,2023-09-04,False,Rajshahi,01234254408
+HSC00126,শহিদুল খান,Jessore,Business Studies,0.5,388,2023-08-27,False,Sylhet,01320919944
+HSC00127,আব্বাস আওয়াল,Sylhet,Vocational,3.23,453,2024-02-18,True,Mymensingh,01331149884
+HSC00128,আজাদ সরকার,Barisal,Business Studies,4.38,126,2023-11-02,True,Rajshahi,01212897566
+HSC00129,মোস্তাফিজ উদ্দিন,Chittagong,Business Studies,3.17,930,2023-12-12,True,Barishal,01492678787
+HSC00130,চয়ন কান্ত,Comilla,Vocational,0.36,339,2024-01-15,True,Rajshahi,01621602805
+HSC00131,ইশিতা আরা,Comilla,Business Studies,0.09,937,2023-07-18,False,Rangpur,01180884162
+HSC00132,মুনতাকিম কাদের,Comilla,Vocational,4.52,756,2023-06-18,True,Rangpur,01185769396
+HSC00133,বাসির আওয়াল,Chittagong,Business Studies,1.96,959,2023-03-31,True,Barishal,01996715648
+HSC00134,প্রিয়তি মজুমদার,Khulna,Science,4.15,233,2023-09-06,False,Rangpur,01858228724
+HSC00135,আনন্দ মোড়ল,Jessore,Humanities,2.16,703,2023-11-19,False,Rajshahi,01734644146
+HSC00136,সুশান্ত মৃধা,Dhaka,Humanities,3.1,576,2023-09-24,True,Barishal,01307131089
+HSC00137,বিদ্যা বিশ্বাস,Khulna,Business Studies,1.34,643,2023-06-11,True,Rangpur,01108282995
+HSC00138,মাধু সাহা,Chittagong,Vocational,1.58,651,2023-04-16,True,Sylhet,01632032966
+HSC00139,শহিদুল সুলতানা,Comilla,Business Studies,1.6,842,2023-10-15,False,Chattogram,01828785598
+HSC00140,মিনা হুরাইরা,Jessore,Vocational,2.04,638,2024-03-19,True,Rangpur,01483142123
+HSC00141,আজাদ আরা,Dhaka,Business Studies,1.75,403,2023-09-19,True,Barishal,01286978176
+HSC00142,প্রিয়াঙ্কা মোড়ল,Chittagong,Business Studies,2.08,904,2023-07-30,False,Barishal,01440213848
+HSC00143,অঞ্জনা মোড়ল,Jessore,Business Studies,4.26,736,2023-10-30,True,Dhaka,01312774534
+HSC00144,লিটন তালুকদার,Chittagong,Business Studies,1.57,120,2023-11-14,True,Rajshahi,01188054903
+HSC00145,হৈমন্তী মৃধা,Jessore,Science,1.88,435,2023-04-24,True,Barishal,01226384060
+HSC00146,অদিতি তালুকদার,Chittagong,Science,4.14,449,2023-05-18,True,Chattogram,01998148219
+HSC00147,প্রিয়তি বসু,Chittagong,Business Studies,2.86,499,2023-05-01,True,Sylhet,01191299944
+HSC00148,রোহিত বিশ্বাস,Khulna,Vocational,4.55,803,2023-05-26,True,Chattogram,01411987063
+HSC00149,কাফি হুরাইরা,Dhaka,Vocational,4.55,575,2023-12-16,True,Rangpur,01173125621
+HSC00150,হৈমন্তী দাস,Sylhet,Science,4.85,482,2023-11-07,True,Barishal,01492632635

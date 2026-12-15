@@ -1,0 +1,24 @@
+2026-12-15 09:17:27 [vote_base3b] INFO MEMBER base3b: Qwen/Qwen2.5-Coder-3B-Instruct @ 488639f1ff808d1d3d0ba301aef8c11461451ec5 | Qwen2.5-Coder-3B-Instruct, not fine-tuned, 3-shot
+2026-12-15 09:17:30 [vote_base3b] INFO few-shot: ['t000_q01', 't001_q00', 't003_q16']
+2026-12-15 09:18:06 [vote_base3b] INFO model loaded in 0.7 min
+2026-12-15 09:19:08 [vote_base3b] INFO   dev attempt 0: 1722 calls, 74 need repair
+2026-12-15 09:19:13 [vote_base3b] INFO   dev attempt 1: 74 calls, 57 need repair
+2026-12-15 09:19:17 [vote_base3b] INFO   dev attempt 2: 57 calls, 53 need repair
+2026-12-15 09:19:19 [vote_base3b] INFO   dev attempt 3: 53 calls, 0 need repair
+2026-12-15 09:19:19 [vote_base3b] INFO RESULT base3b dev: sample-0 acc 0.760 | mean acc over 6 samples 0.735 | executable 0.970
+2026-12-15 09:20:13 [vote_base3b] INFO   test_unseen attempt 0: 1488 calls, 79 need repair
+2026-12-15 09:20:19 [vote_base3b] INFO   test_unseen attempt 1: 79 calls, 59 need repair
+2026-12-15 09:20:22 [vote_base3b] INFO   test_unseen attempt 2: 59 calls, 55 need repair
+2026-12-15 09:20:25 [vote_base3b] INFO   test_unseen attempt 3: 55 calls, 0 need repair
+2026-12-15 09:20:25 [vote_base3b] INFO RESULT base3b test_unseen: sample-0 acc 0.698 | mean acc over 6 samples 0.685 | executable 0.964
+2026-12-15 09:20:42 [vote_base3b] INFO   test_seen attempt 0: 486 calls, 26 need repair
+2026-12-15 09:20:43 [vote_base3b] INFO   test_seen attempt 1: 26 calls, 18 need repair
+2026-12-15 09:20:45 [vote_base3b] INFO   test_seen attempt 2: 18 calls, 18 need repair
+2026-12-15 09:20:46 [vote_base3b] INFO   test_seen attempt 3: 18 calls, 0 need repair
+2026-12-15 09:20:46 [vote_base3b] INFO RESULT base3b test_seen: sample-0 acc 0.654 | mean acc over 6 samples 0.654 | executable 0.963
+2026-12-15 09:21:53 [vote_base3b] INFO   human attempt 0: 1842 calls, 133 need repair
+2026-12-15 09:21:58 [vote_base3b] INFO   human attempt 1: 133 calls, 113 need repair
+2026-12-15 09:22:03 [vote_base3b] INFO   human attempt 2: 113 calls, 108 need repair
+2026-12-15 09:22:07 [vote_base3b] INFO   human attempt 3: 108 calls, 0 need repair
+2026-12-15 09:22:07 [vote_base3b] INFO RESULT base3b human: sample-0 acc 0.326 | mean acc over 6 samples 0.331 | executable 0.942
+2026-12-15 09:22:07 [vote_base3b] INFO DONE base3b: 5538 rows in 4.7 min

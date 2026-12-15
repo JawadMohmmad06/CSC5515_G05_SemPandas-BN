@@ -1,0 +1,144 @@
+2026-12-15 08:56:01 [05_evaluate] INFO few-shot examples: ['t000_q01', 't001_q00', 't003_q16']
+2026-12-15 08:56:01 [05_evaluate] INFO splits: {'test_unseen': 248, 'test_seen': 81, 'human': 307}
+2026-12-15 08:56:17 [05_evaluate] INFO RESULT test_unseen retrieval: acc 0.125 (n=248)
+2026-12-15 08:56:19 [05_evaluate] INFO RESULT test_seen retrieval: acc 0.123 (n=81)
+2026-12-15 08:56:29 [05_evaluate] INFO RESULT human retrieval: acc 0.098 (n=307)
+2026-12-15 08:57:30 [05_evaluate] INFO   test_unseen/base_zero seed 1 attempt 0: 248 calls, 16 need repair
+2026-12-15 08:57:31 [05_evaluate] INFO   test_unseen/base_zero seed 1 attempt 1: 16 calls, 14 need repair
+2026-12-15 08:57:33 [05_evaluate] INFO   test_unseen/base_zero seed 1 attempt 2: 14 calls, 14 need repair
+2026-12-15 08:57:34 [05_evaluate] INFO   test_unseen/base_zero seed 1 attempt 3: 14 calls, 0 need repair
+2026-12-15 08:57:34 [05_evaluate] INFO RESULT test_unseen base_zero seed 1: single-shot acc 0.653, after 3 repairs 0.661, avg tool calls 1.18
+2026-12-15 08:57:45 [05_evaluate] INFO   test_unseen/base_zero seed 2 attempt 0: 248 calls, 13 need repair
+2026-12-15 08:57:48 [05_evaluate] INFO   test_unseen/base_zero seed 2 attempt 1: 13 calls, 11 need repair
+2026-12-15 08:57:51 [05_evaluate] INFO   test_unseen/base_zero seed 2 attempt 2: 11 calls, 11 need repair
+2026-12-15 08:57:55 [05_evaluate] INFO   test_unseen/base_zero seed 2 attempt 3: 11 calls, 0 need repair
+2026-12-15 08:57:55 [05_evaluate] INFO RESULT test_unseen base_zero seed 2: single-shot acc 0.653, after 3 repairs 0.661, avg tool calls 1.14
+2026-12-15 08:58:06 [05_evaluate] INFO   test_unseen/base_zero seed 3 attempt 0: 248 calls, 13 need repair
+2026-12-15 08:58:07 [05_evaluate] INFO   test_unseen/base_zero seed 3 attempt 1: 13 calls, 12 need repair
+2026-12-15 08:58:08 [05_evaluate] INFO   test_unseen/base_zero seed 3 attempt 2: 12 calls, 11 need repair
+2026-12-15 08:58:10 [05_evaluate] INFO   test_unseen/base_zero seed 3 attempt 3: 11 calls, 0 need repair
+2026-12-15 08:58:10 [05_evaluate] INFO RESULT test_unseen base_zero seed 3: single-shot acc 0.661, after 3 repairs 0.665, avg tool calls 1.15
+2026-12-15 08:58:18 [05_evaluate] INFO   test_unseen/base_few seed 1 attempt 0: 248 calls, 12 need repair
+2026-12-15 08:58:19 [05_evaluate] INFO   test_unseen/base_few seed 1 attempt 1: 12 calls, 11 need repair
+2026-12-15 08:58:20 [05_evaluate] INFO   test_unseen/base_few seed 1 attempt 2: 11 calls, 11 need repair
+2026-12-15 08:58:21 [05_evaluate] INFO   test_unseen/base_few seed 1 attempt 3: 11 calls, 0 need repair
+2026-12-15 08:58:21 [05_evaluate] INFO RESULT test_unseen base_few seed 1: single-shot acc 0.690, after 3 repairs 0.694, avg tool calls 1.14
+2026-12-15 08:58:30 [05_evaluate] INFO   test_unseen/base_few seed 2 attempt 0: 248 calls, 11 need repair
+2026-12-15 08:58:31 [05_evaluate] INFO   test_unseen/base_few seed 2 attempt 1: 11 calls, 10 need repair
+2026-12-15 08:58:32 [05_evaluate] INFO   test_unseen/base_few seed 2 attempt 2: 10 calls, 10 need repair
+2026-12-15 08:58:33 [05_evaluate] INFO   test_unseen/base_few seed 2 attempt 3: 10 calls, 0 need repair
+2026-12-15 08:58:33 [05_evaluate] INFO RESULT test_unseen base_few seed 2: single-shot acc 0.710, after 3 repairs 0.714, avg tool calls 1.12
+2026-12-15 08:58:42 [05_evaluate] INFO   test_unseen/base_few seed 3 attempt 0: 248 calls, 9 need repair
+2026-12-15 08:58:43 [05_evaluate] INFO   test_unseen/base_few seed 3 attempt 1: 9 calls, 8 need repair
+2026-12-15 08:58:43 [05_evaluate] INFO   test_unseen/base_few seed 3 attempt 2: 8 calls, 8 need repair
+2026-12-15 08:58:44 [05_evaluate] INFO   test_unseen/base_few seed 3 attempt 3: 8 calls, 0 need repair
+2026-12-15 08:58:44 [05_evaluate] INFO RESULT test_unseen base_few seed 3: single-shot acc 0.702, after 3 repairs 0.706, avg tool calls 1.10
+2026-12-15 08:58:54 [05_evaluate] INFO   test_unseen/ft_zero seed 1 attempt 0: 248 calls, 4 need repair
+2026-12-15 08:58:55 [05_evaluate] INFO   test_unseen/ft_zero seed 1 attempt 1: 4 calls, 4 need repair
+2026-12-15 08:58:56 [05_evaluate] INFO   test_unseen/ft_zero seed 1 attempt 2: 4 calls, 4 need repair
+2026-12-15 08:58:57 [05_evaluate] INFO   test_unseen/ft_zero seed 1 attempt 3: 4 calls, 0 need repair
+2026-12-15 08:58:57 [05_evaluate] INFO RESULT test_unseen ft_zero seed 1: single-shot acc 0.875, after 3 repairs 0.875, avg tool calls 1.05
+2026-12-15 08:59:06 [05_evaluate] INFO   test_unseen/ft_zero seed 2 attempt 0: 248 calls, 7 need repair
+2026-12-15 08:59:07 [05_evaluate] INFO   test_unseen/ft_zero seed 2 attempt 1: 7 calls, 6 need repair
+2026-12-15 08:59:09 [05_evaluate] INFO   test_unseen/ft_zero seed 2 attempt 2: 6 calls, 6 need repair
+2026-12-15 08:59:10 [05_evaluate] INFO   test_unseen/ft_zero seed 2 attempt 3: 6 calls, 0 need repair
+2026-12-15 08:59:10 [05_evaluate] INFO RESULT test_unseen ft_zero seed 2: single-shot acc 0.867, after 3 repairs 0.867, avg tool calls 1.08
+2026-12-15 08:59:19 [05_evaluate] INFO   test_unseen/ft_zero seed 3 attempt 0: 248 calls, 4 need repair
+2026-12-15 08:59:20 [05_evaluate] INFO   test_unseen/ft_zero seed 3 attempt 1: 4 calls, 4 need repair
+2026-12-15 08:59:21 [05_evaluate] INFO   test_unseen/ft_zero seed 3 attempt 2: 4 calls, 4 need repair
+2026-12-15 08:59:22 [05_evaluate] INFO   test_unseen/ft_zero seed 3 attempt 3: 4 calls, 0 need repair
+2026-12-15 08:59:22 [05_evaluate] INFO RESULT test_unseen ft_zero seed 3: single-shot acc 0.891, after 3 repairs 0.891, avg tool calls 1.05
+2026-12-15 08:59:25 [05_evaluate] INFO   test_seen/base_zero seed 1 attempt 0: 81 calls, 6 need repair
+2026-12-15 08:59:26 [05_evaluate] INFO   test_seen/base_zero seed 1 attempt 1: 6 calls, 6 need repair
+2026-12-15 08:59:27 [05_evaluate] INFO   test_seen/base_zero seed 1 attempt 2: 6 calls, 6 need repair
+2026-12-15 08:59:27 [05_evaluate] INFO   test_seen/base_zero seed 1 attempt 3: 6 calls, 0 need repair
+2026-12-15 08:59:27 [05_evaluate] INFO RESULT test_seen base_zero seed 1: single-shot acc 0.568, after 3 repairs 0.568, avg tool calls 1.22
+2026-12-15 08:59:30 [05_evaluate] INFO   test_seen/base_zero seed 2 attempt 0: 81 calls, 7 need repair
+2026-12-15 08:59:31 [05_evaluate] INFO   test_seen/base_zero seed 2 attempt 1: 7 calls, 7 need repair
+2026-12-15 08:59:32 [05_evaluate] INFO   test_seen/base_zero seed 2 attempt 2: 7 calls, 7 need repair
+2026-12-15 08:59:32 [05_evaluate] INFO   test_seen/base_zero seed 2 attempt 3: 7 calls, 0 need repair
+2026-12-15 08:59:32 [05_evaluate] INFO RESULT test_seen base_zero seed 2: single-shot acc 0.580, after 3 repairs 0.580, avg tool calls 1.26
+2026-12-15 08:59:35 [05_evaluate] INFO   test_seen/base_zero seed 3 attempt 0: 81 calls, 5 need repair
+2026-12-15 08:59:36 [05_evaluate] INFO   test_seen/base_zero seed 3 attempt 1: 5 calls, 5 need repair
+2026-12-15 08:59:37 [05_evaluate] INFO   test_seen/base_zero seed 3 attempt 2: 5 calls, 5 need repair
+2026-12-15 08:59:37 [05_evaluate] INFO   test_seen/base_zero seed 3 attempt 3: 5 calls, 0 need repair
+2026-12-15 08:59:37 [05_evaluate] INFO RESULT test_seen base_zero seed 3: single-shot acc 0.568, after 3 repairs 0.568, avg tool calls 1.19
+2026-12-15 08:59:40 [05_evaluate] INFO   test_seen/base_few seed 1 attempt 0: 81 calls, 5 need repair
+2026-12-15 08:59:41 [05_evaluate] INFO   test_seen/base_few seed 1 attempt 1: 5 calls, 4 need repair
+2026-12-15 08:59:42 [05_evaluate] INFO   test_seen/base_few seed 1 attempt 2: 4 calls, 4 need repair
+2026-12-15 08:59:42 [05_evaluate] INFO   test_seen/base_few seed 1 attempt 3: 4 calls, 0 need repair
+2026-12-15 08:59:42 [05_evaluate] INFO RESULT test_seen base_few seed 1: single-shot acc 0.667, after 3 repairs 0.679, avg tool calls 1.16
+2026-12-15 08:59:45 [05_evaluate] INFO   test_seen/base_few seed 2 attempt 0: 81 calls, 5 need repair
+2026-12-15 08:59:46 [05_evaluate] INFO   test_seen/base_few seed 2 attempt 1: 5 calls, 3 need repair
+2026-12-15 08:59:47 [05_evaluate] INFO   test_seen/base_few seed 2 attempt 2: 3 calls, 3 need repair
+2026-12-15 08:59:48 [05_evaluate] INFO   test_seen/base_few seed 2 attempt 3: 3 calls, 0 need repair
+2026-12-15 08:59:48 [05_evaluate] INFO RESULT test_seen base_few seed 2: single-shot acc 0.642, after 3 repairs 0.667, avg tool calls 1.14
+2026-12-15 08:59:50 [05_evaluate] INFO   test_seen/base_few seed 3 attempt 0: 81 calls, 5 need repair
+2026-12-15 08:59:51 [05_evaluate] INFO   test_seen/base_few seed 3 attempt 1: 5 calls, 3 need repair
+2026-12-15 08:59:52 [05_evaluate] INFO   test_seen/base_few seed 3 attempt 2: 3 calls, 3 need repair
+2026-12-15 08:59:53 [05_evaluate] INFO   test_seen/base_few seed 3 attempt 3: 3 calls, 0 need repair
+2026-12-15 08:59:53 [05_evaluate] INFO RESULT test_seen base_few seed 3: single-shot acc 0.667, after 3 repairs 0.691, avg tool calls 1.14
+2026-12-15 08:59:56 [05_evaluate] INFO   test_seen/ft_zero seed 1 attempt 0: 81 calls, 1 need repair
+2026-12-15 08:59:57 [05_evaluate] INFO   test_seen/ft_zero seed 1 attempt 1: 1 calls, 0 need repair
+2026-12-15 08:59:57 [05_evaluate] INFO RESULT test_seen ft_zero seed 1: single-shot acc 0.852, after 3 repairs 0.864, avg tool calls 1.01
+2026-12-15 09:00:00 [05_evaluate] INFO   test_seen/ft_zero seed 2 attempt 0: 81 calls, 0 need repair
+2026-12-15 09:00:00 [05_evaluate] INFO RESULT test_seen ft_zero seed 2: single-shot acc 0.877, after 3 repairs 0.877, avg tool calls 1.00
+2026-12-15 09:00:03 [05_evaluate] INFO   test_seen/ft_zero seed 3 attempt 0: 81 calls, 1 need repair
+2026-12-15 09:00:04 [05_evaluate] INFO   test_seen/ft_zero seed 3 attempt 1: 1 calls, 0 need repair
+2026-12-15 09:00:04 [05_evaluate] INFO RESULT test_seen ft_zero seed 3: single-shot acc 0.877, after 3 repairs 0.889, avg tool calls 1.01
+2026-12-15 09:00:15 [05_evaluate] INFO   human/base_zero seed 1 attempt 0: 307 calls, 26 need repair
+2026-12-15 09:00:17 [05_evaluate] INFO   human/base_zero seed 1 attempt 1: 26 calls, 24 need repair
+2026-12-15 09:00:18 [05_evaluate] INFO   human/base_zero seed 1 attempt 2: 24 calls, 22 need repair
+2026-12-15 09:00:19 [05_evaluate] INFO   human/base_zero seed 1 attempt 3: 22 calls, 0 need repair
+2026-12-15 09:00:19 [05_evaluate] INFO RESULT human base_zero seed 1: single-shot acc 0.244, after 3 repairs 0.248, avg tool calls 1.23
+2026-12-15 09:00:31 [05_evaluate] INFO   human/base_zero seed 2 attempt 0: 307 calls, 24 need repair
+2026-12-15 09:00:32 [05_evaluate] INFO   human/base_zero seed 2 attempt 1: 24 calls, 23 need repair
+2026-12-15 09:00:33 [05_evaluate] INFO   human/base_zero seed 2 attempt 2: 23 calls, 23 need repair
+2026-12-15 09:00:35 [05_evaluate] INFO   human/base_zero seed 2 attempt 3: 23 calls, 0 need repair
+2026-12-15 09:00:35 [05_evaluate] INFO RESULT human base_zero seed 2: single-shot acc 0.261, after 3 repairs 0.261, avg tool calls 1.23
+2026-12-15 09:00:47 [05_evaluate] INFO   human/base_zero seed 3 attempt 0: 307 calls, 28 need repair
+2026-12-15 09:00:50 [05_evaluate] INFO   human/base_zero seed 3 attempt 1: 28 calls, 27 need repair
+2026-12-15 09:00:53 [05_evaluate] INFO   human/base_zero seed 3 attempt 2: 27 calls, 27 need repair
+2026-12-15 09:00:56 [05_evaluate] INFO   human/base_zero seed 3 attempt 3: 27 calls, 0 need repair
+2026-12-15 09:00:56 [05_evaluate] INFO RESULT human base_zero seed 3: single-shot acc 0.251, after 3 repairs 0.251, avg tool calls 1.27
+2026-12-15 09:01:08 [05_evaluate] INFO   human/base_few seed 1 attempt 0: 307 calls, 14 need repair
+2026-12-15 09:01:09 [05_evaluate] INFO   human/base_few seed 1 attempt 1: 14 calls, 14 need repair
+2026-12-15 09:01:10 [05_evaluate] INFO   human/base_few seed 1 attempt 2: 14 calls, 14 need repair
+2026-12-15 09:01:11 [05_evaluate] INFO   human/base_few seed 1 attempt 3: 14 calls, 0 need repair
+2026-12-15 09:01:11 [05_evaluate] INFO RESULT human base_few seed 1: single-shot acc 0.332, after 3 repairs 0.332, avg tool calls 1.14
+2026-12-15 09:01:22 [05_evaluate] INFO   human/base_few seed 2 attempt 0: 307 calls, 17 need repair
+2026-12-15 09:01:23 [05_evaluate] INFO   human/base_few seed 2 attempt 1: 17 calls, 16 need repair
+2026-12-15 09:01:24 [05_evaluate] INFO   human/base_few seed 2 attempt 2: 16 calls, 16 need repair
+2026-12-15 09:01:25 [05_evaluate] INFO   human/base_few seed 2 attempt 3: 16 calls, 0 need repair
+2026-12-15 09:01:25 [05_evaluate] INFO RESULT human base_few seed 2: single-shot acc 0.319, after 3 repairs 0.322, avg tool calls 1.16
+2026-12-15 09:01:36 [05_evaluate] INFO   human/base_few seed 3 attempt 0: 307 calls, 16 need repair
+2026-12-15 09:01:37 [05_evaluate] INFO   human/base_few seed 3 attempt 1: 16 calls, 15 need repair
+2026-12-15 09:01:38 [05_evaluate] INFO   human/base_few seed 3 attempt 2: 15 calls, 15 need repair
+2026-12-15 09:01:38 [05_evaluate] INFO   human/base_few seed 3 attempt 3: 15 calls, 0 need repair
+2026-12-15 09:01:38 [05_evaluate] INFO RESULT human base_few seed 3: single-shot acc 0.332, after 3 repairs 0.336, avg tool calls 1.15
+2026-12-15 09:01:51 [05_evaluate] INFO   human/ft_zero seed 1 attempt 0: 307 calls, 7 need repair
+2026-12-15 09:01:52 [05_evaluate] INFO   human/ft_zero seed 1 attempt 1: 7 calls, 7 need repair
+2026-12-15 09:01:54 [05_evaluate] INFO   human/ft_zero seed 1 attempt 2: 7 calls, 7 need repair
+2026-12-15 09:01:56 [05_evaluate] INFO   human/ft_zero seed 1 attempt 3: 7 calls, 0 need repair
+2026-12-15 09:01:56 [05_evaluate] INFO RESULT human ft_zero seed 1: single-shot acc 0.619, after 3 repairs 0.619, avg tool calls 1.07
+2026-12-15 09:02:08 [05_evaluate] INFO   human/ft_zero seed 2 attempt 0: 307 calls, 7 need repair
+2026-12-15 09:02:09 [05_evaluate] INFO   human/ft_zero seed 2 attempt 1: 7 calls, 6 need repair
+2026-12-15 09:02:11 [05_evaluate] INFO   human/ft_zero seed 2 attempt 2: 6 calls, 6 need repair
+2026-12-15 09:02:12 [05_evaluate] INFO   human/ft_zero seed 2 attempt 3: 6 calls, 0 need repair
+2026-12-15 09:02:12 [05_evaluate] INFO RESULT human ft_zero seed 2: single-shot acc 0.612, after 3 repairs 0.616, avg tool calls 1.06
+2026-12-15 09:02:24 [05_evaluate] INFO   human/ft_zero seed 3 attempt 0: 307 calls, 8 need repair
+2026-12-15 09:02:25 [05_evaluate] INFO   human/ft_zero seed 3 attempt 1: 8 calls, 8 need repair
+2026-12-15 09:02:26 [05_evaluate] INFO   human/ft_zero seed 3 attempt 2: 8 calls, 8 need repair
+2026-12-15 09:02:28 [05_evaluate] INFO   human/ft_zero seed 3 attempt 3: 8 calls, 0 need repair
+2026-12-15 09:02:28 [05_evaluate] INFO RESULT human ft_zero seed 3: single-shot acc 0.612, after 3 repairs 0.612, avg tool calls 1.08
+2026-12-15 09:02:28 [05_evaluate] INFO DONE evaluation: 6360 result rows in 6.5 min -> per_item_results.jsonl
+2026-12-15 09:02:34 [05_evaluate] INFO few-shot examples: ['t000_q01', 't001_q00', 't003_q16']
+2026-12-15 09:02:34 [05_evaluate] INFO splits: {'human': 307}
+2026-12-15 09:06:01 [05_evaluate] INFO   human/teacher_zero seed 1 attempt 0: 307 calls, 0 need repair
+2026-12-15 09:06:01 [05_evaluate] INFO RESULT human teacher_zero seed 1: single-shot acc 0.798, after 3 repairs 0.798, avg tool calls 1.00
+2026-12-15 09:06:51 [05_evaluate] INFO   human/teacher_zero seed 2 attempt 0: 307 calls, 0 need repair
+2026-12-15 09:06:51 [05_evaluate] INFO RESULT human teacher_zero seed 2: single-shot acc 0.779, after 3 repairs 0.779, avg tool calls 1.00
+2026-12-15 09:07:41 [05_evaluate] INFO   human/teacher_zero seed 3 attempt 0: 307 calls, 1 need repair
+2026-12-15 09:07:46 [05_evaluate] INFO   human/teacher_zero seed 3 attempt 1: 1 calls, 0 need repair
+2026-12-15 09:07:46 [05_evaluate] INFO RESULT human teacher_zero seed 3: single-shot acc 0.795, after 3 repairs 0.798, avg tool calls 1.00
+2026-12-15 09:07:46 [05_evaluate] INFO DONE evaluation: 921 result rows in 5.2 min -> teacher_results.jsonl

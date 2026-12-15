@@ -1,0 +1,126 @@
+loan_id,client_name,জেলা,principal_amount_bdt,interest_rate,disbursement_date,repayment_status,is_female
+L00001,মিথিলা হক,Mymensingh,19621,0.21,2024-11-13,Default,True
+L00002,ইশতিয়াক খান,Khulna,17392,0.13,2024-04-29,Grace Period,True
+L00003,আশীষ বিশ্বাস,Mymensingh,47547,0.17,2023-11-07,Active,False
+L00004,আদি প্রধান,Chittagong,9516,0.19,2025-12-21,Active,True
+L00005,ইশতিয়াক মৃধা,Sylhet,39349,0.22,2023-10-15,Default,False
+L00006,আবু হোসাইন,Dhaka,29910,0.21,2023-10-29,Grace Period,True
+L00007,রোহিত দেব,Sylhet,34358,0.17,2024-07-07,Default,True
+L00008,জনা চট্টোপাধ্যায়,Dhaka,10334,0.25,2025-06-27,Grace Period,False
+L00009,রহিম কাদের,Chittagong,6587,0.2,2025-06-07,Default,False
+L00010,আজম আলম,Rajshahi,18610,0.18,2023-07-26,Default,True
+L00011,বাকের আলি,,25780,0.21,2023-05-28,Grace Period,True
+L00012,অভি মৃধা,Rangpur,10793,0.16,2024-05-21,Closed,False
+L00013,অক্ষয় দত্ত,Rajshahi,48972,0.2,2024-02-14,Default,False
+L00014,বিনয় দাস,Chittagong,29670,0.15,2024-08-03,Grace Period,False
+L00015,আয়ুশি প্রধান,Mymensingh,33331,0.17,2023-05-21,Grace Period,False
+L00016,রাশেদুল মোড়ল,Dhaka,28985,0.14,2024-10-10,Closed,True
+L00017,কাফি আলি,,30228,0.13,2025-12-03,Grace Period,False
+L00018,রাজু তালুকদার,Chittagong,48891,0.12,2025-02-18,Grace Period,False
+L00019,প্রিয়াঙ্কা মজুমদার,Sylhet,19614,0.2,2023-12-26,Grace Period,True
+L00020,আনিস সরকার,Dhaka,6353,0.17,2025-12-06,Default,True
+L00021,সৌম্য ঘোষ,Mymensingh,26812,0.2,2025-11-08,Active,True
+L00022,রাশেদুল প্রামানিক,Barishal,40248,0.25,2023-04-22,Default,False
+L00023,প্রিয় খান,Mymensingh,32531,0.13,2024-02-18,Closed,True
+L00024,ইমতিয়াজ তালুকদার,Mymensingh,15686,0.12,2023-01-31,Grace Period,True
+L00025,অন্তরা বোস,Khulna,49654,0.16,2025-01-26,Grace Period,False
+L00026,আশ্বিনী চট্টোপাধ্যায়,Rangpur,48832,0.13,2024-03-10,Active,True
+L00027,আশা দাস,Rangpur,9137,0.13,2025-07-16,,True
+L00028,রাশেদ সিনহা,Khulna,47636,0.2,2025-11-13,Grace Period,False
+L00029,রোহিত বন্দোপাধ্যায়,Dhaka,38325,0.22,2023-08-09,Default,False
+L00030,অর্ক উদ্দিন,Dhaka,21076,0.25,2025-12-16,Default,False
+L00031,হৈমন্তী চ্যাটার্জি,Rangpur,44655,0.23,2024-12-30,Grace Period,True
+L00032,ইমতিয়াজ বিশ্বাস,Dhaka,44387,0.23,2025-11-29,Default,True
+L00033,অর্পিতা হাকিম,Khulna,29705,0.13,2023-11-17,Default,True
+L00034,বিদ্যা সিনহা,Khulna,32185,0.21,2023-03-05,Active,False
+L00035,বাদল আলি,Sylhet,13105,0.2,2023-05-13,Default,False
+L00036,মুনতাসির কাদের,Chittagong,6254,0.13,2024-12-01,Grace Period,True
+L00037,মোস্তাফিজ মিঞা,Rajshahi,42000,0.15,2024-05-21,Grace Period,True
+L00038,প্রিতম মিঞা,Mymensingh,19881,0.19,2024-02-13,,True
+L00039,রায়হান হোসাইন,Dhaka,49192,0.16,2023-01-12,Grace Period,False
+L00040,বিনয় বিশ্বাস,,44127,0.17,2024-02-28,Active,False
+L00041,আজম সুলতানা,Sylhet,16808,0.13,2024-10-06,Active,True
+L00042,আশা তালুকদার,Rajshahi,46877,0.24,2024-12-20,Default,False
+L00043,আয়ুশি চৌধুরী,Mymensingh,42296,0.23,2024-09-04,Default,True
+L00044,অনিন্দিতা মোড়ল,,49906,0.21,2024-04-20,Default,True
+L00045,ইমন সিনহা,Chittagong,19566,0.22,2025-04-11,Default,True
+L00046,অক্ষয় পোদ্দার,Dhaka,17397,0.15,2024-12-24,Default,True
+L00047,আয়ুষ মৃধা,Barishal,48732,0.14,2024-10-13,Grace Period,False
+L00048,মোস্তাফিজ সরকার,Mymensingh,11662,0.14,2023-07-24,Default,True
+L00049,প্রিয় দত্ত,Chittagong,12612,0.16,2024-11-23,Default,True
+L00050,রাশেদ তালুকদার,Chittagong,33187,0.16,2025-01-08,Default,True
+L00051,প্রিয়তি যাদব,Sylhet,32885,0.17,2024-06-26,Grace Period,False
+L00052,অভি চৌধুরী,Mymensingh,15896,0.21,2025-09-04,Grace Period,True
+L00053,মৃত্যুঞ্জয় মজুমদার,Rangpur,17621,0.15,2024-09-28,Active,True
+L00054,মিলন চন্দ্র,Dhaka,32849,0.18,2025-04-14,Default,False
+L00055,আরিয়ান মৃধা,Dhaka,35473,0.24,2024-09-19,,True
+L00056,অনন্যা চৌধুরী,Rangpur,25940,0.17,2025-03-23,Grace Period,True
+L00057,অজিত তালুকদার,Khulna,20277,0.21,2023-12-18,Default,True
+L00058,অহনা কুমার,Khulna,49945,0.2,2023-11-07,Default,True
+L00059,প্রিয়ম বিশ্বাস,Dhaka,21004,0.2,2024-01-12,Active,False
+L00060,তন্ময় মিঞা,Khulna,20193,0.22,2024-12-06,Grace Period,True
+L00061,অনন্যা হুরাইরা,Dhaka,34213,0.17,2023-12-19,Grace Period,False
+L00062,আয়ুষ তালুকদার,Chittagong,34354,0.18,2024-06-19,Grace Period,True
+L00063,রায়হান প্রামানিক,Chittagong,30277,0.19,2025-02-04,Default,False
+L00064,বাকের বিশ্বাস,Rajshahi,16369,0.24,2025-01-22,Grace Period,False
+L00065,আজম জাহান,Dhaka,48542,0.24,2025-05-21,Grace Period,False
+L00066,রোহিত কুমার,Chittagong,23874,0.22,2024-07-03,Default,True
+L00067,বাদল আলি,Rajshahi,48886,0.21,2023-08-03,Grace Period,True
+L00068,আনিস আওয়াল,Barishal,49342,0.22,2023-04-28,Active,True
+L00069,নাদিম আক্তার,Dhaka,30137,0.21,2023-01-03,Grace Period,True
+L00070,মোস্তাফিজ তাবাসসুম,Rangpur,24327,0.16,2024-04-01,Grace Period,False
+L00071,অভি বিশ্বাস,Mymensingh,18590,0.15,2025-04-26,Default,True
+L00072,সুশান্ত সিনহা,Sylhet,16765,0.21,2024-10-27,Grace Period,True
+L00073,শুভ দেব,Dhaka,36507,0.19,2024-12-12,Closed,True
+L00074,ডলি প্রামানিক,Sylhet,30530,0.21,2025-05-03,Closed,False
+L00075,রায়হান হোসাইন,Dhaka,15706,0.21,2025-12-01,Active,True
+L00076,আশ্বিনী চট্টোপাধ্যায়,Mymensingh,39469,0.25,2023-11-07,Default,True
+L00077,আদি রাও,,41712,0.18,2025-08-17,Grace Period,True
+L00078,রাসেল বেগম,Rajshahi,12736,0.21,2025-05-21,Active,True
+L00079,ইউসুফ তালুকদার,Rajshahi,49310,0.2,2023-09-04,Active,False
+L00080,প্রান্ত দেব,,46990,0.12,2025-01-28,Active,True
+L00081,অদৃতা পাণ্ডে,Chittagong,9423,0.18,2023-09-20,Active,True
+L00082,অন্তরা আবদুল্লাহ,Barishal,36110,0.21,2023-04-12,Default,False
+L00083,লতা মৃধা,Dhaka,10582,0.24,2023-05-17,Grace Period,False
+L00084,ইউসুফ চৌধুরী,Mymensingh,44191,0.16,2025-11-06,Grace Period,True
+L00085,রাশেদ তালুকদার,Khulna,43062,0.2,2025-09-07,Default,False
+L00086,মিনা বিশ্বাস,Dhaka,29216,0.19,2024-07-03,Grace Period,False
+L00087,তুষার দাশগুপ্তা,Rajshahi,43944,0.2,2023-11-20,Grace Period,True
+L00088,শুভশ্রী দত্ত,Mymensingh,23563,0.14,2025-05-23,Active,False
+L00089,মৃনাল বর্মন,Rajshahi,24714,0.16,2025-01-24,Grace Period,False
+L00090,তুষার পাণ্ডে,Rajshahi,35741,0.24,2024-02-05,Grace Period,True
+L00091,বিদ্যা প্রামানিক,Sylhet,44966,0.19,2023-01-22,Default,True
+L00092,নাদিম সিনহা,Barishal,41263,0.21,2024-12-16,Grace Period,True
+L00093,বিপাশা ঠাকুর,Rajshahi,40236,0.16,2024-11-28,Default,True
+L00094,অনিন্দিতা মজুমদার,Sylhet,11172,0.2,2025-11-18,Grace Period,True
+L00095,প্রিয়া বন্দোপাধ্যায়,Rajshahi,5830,0.14,2024-05-15,Grace Period,True
+L00096,বিদ্যা চৌধুরী,Sylhet,34541,0.13,2025-12-09,Active,False
+L00097,ঋষিতা মৃধা,Dhaka,45230,0.14,2025-09-07,Default,False
+L00098,মৃনাল রাও,Khulna,21692,0.24,2023-03-21,Grace Period,True
+L00099,বিনয় চট্টোপাধ্যায়,Chittagong,35503,0.2,2023-06-18,Active,True
+L00100,ডলি জামান,Barishal,5610,0.14,2023-11-22,Active,True
+L00101,রাশেদ তাবাসসুম,Dhaka,5933,0.15,2025-09-02,Grace Period,True
+L00102,আশা ঘোষ,Sylhet,34437,0.23,2025-02-07,Grace Period,True
+L00103,রাহুল হক,Chittagong,37669,0.23,2025-10-21,Grace Period,True
+L00104,কুনাল সিনহা,Barishal,22426,0.17,2024-09-09,Default,False
+L00105,মাধুরী ঘোষ,Chittagong,39661,0.16,2024-07-05,Default,True
+L00106,ইমন হাকিম,Dhaka,34856,0.18,2025-10-25,Default,True
+L00107,ইমতিয়াজ রহমান,Barishal,21509,0.23,2025-03-30,Active,False
+L00108,শাহজাহান হক,Khulna,38865,0.25,2025-12-16,Default,False
+L00109,মুনতাকিম মজুমদার,Dhaka,37219,0.25,2025-09-29,Active,True
+L00110,করিম আক্তার,Dhaka,11377,0.22,2023-08-25,Active,True
+L00111,রায়হান আওয়াল,Rajshahi,27740,0.17,2023-12-15,Grace Period,False
+L00112,নয়ন কান্ত,Mymensingh,12310,0.15,2023-06-24,Grace Period,False
+L00113,অঞ্জনা মোড়ল,Mymensingh,32219,0.24,2024-04-01,Grace Period,True
+L00114,রাশেদুল উদ্দিন,Khulna,33667,0.25,2025-06-29,Default,False
+L00115,রাশেদ মৃধা,Chittagong,38884,0.25,2024-12-04,Default,True
+L00116,আজম খাতুন,Khulna,21528,0.24,2025-06-25,Grace Period,False
+L00117,আশীষ বর্মন,Dhaka,49457,0.15,2024-08-09,Grace Period,True
+L00118,মুনতাকিম প্রামানিক,Dhaka,37334,0.2,2024-01-01,Default,False
+L00119,ইউসুফ মন্ডল,Sylhet,21266,0.25,2025-02-21,Default,True
+L00120,ঋষিতা ঘোষ,Dhaka,44061,0.13,2024-06-08,Grace Period,True
+L00121,আব্বাস হোসাইন,Mymensingh,27664,0.24,2024-10-19,Grace Period,False
+L00122,প্রিতম আক্তার,Rajshahi,5212,0.16,2025-08-03,Grace Period,False
+L00123,বাঁধন দে,Barishal,22422,0.15,2025-09-06,Active,False
+L00124,রাশেদুল খান,Khulna,28787,0.2,2024-09-15,,True
+L00125,প্রদ্যুম্ন ঘোষ,Mymensingh,45390,0.24,2024-01-29,Grace Period,False

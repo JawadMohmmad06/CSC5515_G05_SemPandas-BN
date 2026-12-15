@@ -1,0 +1,151 @@
+transaction_id,date,operator,jela,mot_taka,discount_pct,is_prepaid,customer_name,phone_number,payment_method
+RC00001,2024-06-20,Airtel,Mymensingh,463,0.62,True,আরাধ্যা কুমার,01082832029,Nagad
+RC00002,2025-06-08,Banglalink,Mymensingh,299,0.1,True,ঋষিতা প্রামানিক,01000791414,Cash
+RC00003,2025-01-24,Banglalink,Mymensingh,2350,0.28,True,মাধু মুখার্জি,01191470800,Nagad
+RC00004,2025-10-24,Grameenphone,Sylhet,2902,0.98,False,বাকের সুলতানা,01156219832,Card
+RC00005,2024-06-06,Airtel,Barishal,433,0.44,False,নন্দিতা মুখার্জি,01022793343,Card
+RC00006,2025-07-22,Robi Axiata,Dhaka,379,0.74,True,সজীব কান্ত,01846943760,Card
+RC00007,2025-04-25,Grameenphone,Khulna,3767,0.8,True,শাহাবাজ খান,01677037255,Card
+RC00008,2023-07-17,Grameenphone,Rangpur,2915,0.91,True,মিম মিঞা,01304271667,Card
+RC00009,2023-06-16,Airtel,Mymensingh,3036,0.4,True,প্রান্ত সিং,01372625160,Card
+RC00010,2023-09-18,Banglalink,Chittagong,1947,0.51,True,শুভশ্রী তালুকদার,01476096035,Nagad
+RC00011,2024-03-26,Grameenphone,Chittagong,3743,0.4,True,অন্তরা ইসলাম,01786084698,Card
+RC00012,2025-03-26,Grameenphone,Dhaka,3345,0.47,True,বিরাট মিত্র,01821887491,Nagad
+RC00013,2025-07-08,Grameenphone,Mymensingh,779,0.02,True,বৃষ্টি সিনহা,01961376233,Card
+RC00014,2023-11-23,Airtel,Mymensingh,3986,0.19,True,তনয় খান,01226662849,Card
+RC00015,2023-12-15,Airtel,Khulna,1632,0.11,True,ইকবাল মোড়ল,01404589132,Card
+RC00016,2023-05-27,Airtel,,1022,0.89,True,মাধুরী তালুকদার,01300430253,Nagad
+RC00017,2025-03-28,Airtel,,1734,0.1,True,শুভশ্রী ঠাকুর,01342453333,Cash
+RC00018,2024-02-08,Banglalink,Khulna,2395,0.96,True,আজাদ তাবাসসুম,01006491867,Nagad
+RC00019,2023-07-16,Banglalink,Rajshahi,3188,0.28,True,চঞ্চল যাদব,01249403469,Card
+RC00020,2024-04-19,Robi Axiata,Chittagong,2778,0.81,True,প্রিয় কান্ত,01864541631,Card
+RC00021,2025-08-17,Airtel,Chittagong,3624,0.49,True,প্রিয়ম সরকার,01850417509,Card
+RC00022,2025-02-27,Grameenphone,Dhaka,834,0.03,True,আরুণি চ্যাটার্জি,01295993145,Nagad
+RC00023,2023-12-22,Grameenphone,Mymensingh,3632,0.92,False,আরুণি মৃধা,01564556885,Nagad
+RC00024,2024-10-30,Banglalink,Dhaka,1655,0.36,True,বিদ্যা তালুকদার,01576111178,Cash
+RC00025,2023-10-12,Grameenphone,Rangpur,2059,0.61,True,আজাদ বিশ্বাস,01676270720,Rocket
+RC00026,2025-08-21,Grameenphone,Dhaka,3486,0.3,True,ইশতিয়াক চৌধুরী,01510193168,Card
+RC00027,2025-09-29,Airtel,Chittagong,289,0.96,False,অন্তরা মজুমদার,01384446931,Card
+RC00028,2024-02-28,Grameenphone,Mymensingh,2537,0.5,True,রাশেদুল তালুকদার,01500109708,Card
+RC00029,2023-12-07,Airtel,Mymensingh,2604,0.13,False,প্রিয়ম সিনহা,01313819006,Card
+RC00030,2024-10-22,Grameenphone,Barishal,759,0.51,False,রায়হান মজুমদার,01611044974,Card
+RC00031,2023-01-22,Robi Axiata,Chittagong,803,0.88,True,চয়ন হোসাইন,01010983426,Card
+RC00032,2023-06-02,Banglalink,Dhaka,3871,0.05,True,একরামুল প্রামানিক,01733252434,Card
+RC00033,2023-12-05,Grameenphone,Rangpur,3716,0.47,False,শেখর মুখার্জি,01820171205,Card
+RC00034,2024-03-27,Grameenphone,Dhaka,1831,0.33,False,প্রত্যয় মৃধা,01885933765,Card
+RC00035,2024-05-22,Banglalink,Dhaka,1437,0.11,True,ইমন তালুকদার,01061204904,Card
+RC00036,2024-02-14,Grameenphone,Mymensingh,4192,0.05,True,তামিম তাবাসসুম,01943708300,Nagad
+RC00037,2024-07-07,Grameenphone,Chittagong,3609,0.15,True,প্রদীপ মন্ডল,01703759392,Card
+RC00038,2024-08-10,Grameenphone,Dhaka,1549,0.97,True,জয়দীপ মিশ্র,01652004716,Card
+RC00039,2023-01-26,Airtel,Chittagong,2579,0.59,True,শাওন সিনহা,01770860323,Nagad
+RC00040,2024-10-16,Airtel,Mymensingh,2794,0.3,True,আব্বাস খান,01054680005,Nagad
+RC00041,2025-06-08,Grameenphone,Dhaka,379,0.45,True,আদি মোড়ল,01035783565,Card
+RC00042,2024-07-29,Airtel,Dhaka,2385,0.73,True,মোস্তাফিজ মৃধা,01521412602,Rocket
+RC00043,2025-06-13,Airtel,Chittagong,1449,0.88,True,রাসেল চৌধুরী,01593274421,Card
+RC00044,2023-10-01,Airtel,Rangpur,3864,0.26,True,অর্পিতা তালুকদার,01729430597,Nagad
+RC00045,2025-07-22,Grameenphone,Dhaka,3652,0.97,True,প্রিতম হুরাইরা,01902824338,Nagad
+RC00046,2025-09-06,Banglalink,Mymensingh,3291,0.52,False,ইজাজ সরকার,01893645234,Card
+RC00047,2023-04-09,Grameenphone,Dhaka,4238,0.92,True,রাজ আবদুল্লাহ,01518693372,Cash
+RC00048,2024-02-01,Banglalink,Rangpur,3876,0.6,True,প্রীতি হোসাইন,01607328570,Card
+RC00049,2023-03-10,Grameenphone,Rajshahi,3169,0.51,True,ডলি আবদুল্লাহ,01537160406,Nagad
+RC00050,2024-04-18,Robi Axiata,Dhaka,1530,0.67,True,দূর্গা মৃধা,01174847751,Nagad
+RC00051,2024-09-30,Grameenphone,Dhaka,4871,0.43,False,ঈশানি শুক্লা,01712319388,Nagad
+RC00052,2024-09-11,Grameenphone,Dhaka,1060,0.5,True,হৈমন্তী প্রামানিক,01937683532,Rocket
+RC00053,2024-01-20,Robi Axiata,Rangpur,3712,0.55,True,অনিন্দিতা সেন,01283438953,Card
+RC00054,2023-09-07,Grameenphone,Dhaka,1679,0.62,False,ইকবাল সিনহা,01400319595,Nagad
+RC00055,2023-03-27,Banglalink,Barishal,4461,0.14,True,প্রিয়ম গঙ্গোপাধ্যায়,01543077047,Nagad
+RC00056,2024-08-01,Banglalink,Khulna,300,0.82,True,প্রান্ত সরকার,01711819440,Card
+RC00057,2023-10-10,Grameenphone,Mymensingh,3545,0.7,True,নিশিতা দেব,01714377815,Nagad
+RC00058,2023-02-04,Airtel,Mymensingh,3653,0.01,True,ইমতিয়াজ আক্তার,01960380221,Card
+RC00059,2024-10-26,Robi Axiata,Rangpur,1569,0.19,True,অহনা খান,01817254230,Nagad
+RC00060,2024-07-18,Airtel,Barishal,3313,0.97,True,আশা বর্মন,01680930979,Card
+RC00061,2023-02-02,Grameenphone,Chittagong,1249,0.02,True,সৌম্য মিশ্র,01138143759,Card
+RC00062,2025-04-19,Airtel,Rangpur,4094,0.32,False,বাকের মোড়ল,01414592410,Card
+RC00063,2023-04-16,Grameenphone,Rajshahi,3988,0.32,False,শাওন ঘোষ,01274513294,Card
+RC00064,2024-01-02,Airtel,Sylhet,2048,0.53,True,শুভশ্রী সেন,01833589785,bKash
+RC00065,2023-01-12,Grameenphone,Mymensingh,1361,0.3,False,কুনাল তালুকদার,01397992397,Cash
+RC00066,2023-04-03,Airtel,Chittagong,3798,0.16,True,কেয়া সিনহা,01047737505,Card
+RC00067,2023-03-14,Airtel,Mymensingh,1229,0.82,True,শ্রাবন্তী বোস,01098217366,Card
+RC00068,2025-03-06,Airtel,Dhaka,1770,0.35,False,জগদীশ মৃধা,01527261899,Card
+RC00069,2024-04-17,Grameenphone,,2606,0.53,False,রাহুল সেন,01120707013,Card
+RC00070,2025-11-21,Grameenphone,Rajshahi,3717,0.85,True,আমায়া পাণ্ডে,01444587419,Card
+RC00071,2025-05-23,Grameenphone,Dhaka,4799,0.07,True,সুশান্ত মজুমদার,01767135147,bKash
+RC00072,2024-02-22,Robi Axiata,Sylhet,2523,0.34,False,তন্ময় বিশ্বাস,01455091016,Nagad
+RC00073,2023-01-03,Grameenphone,Chittagong,4626,0.08,False,মিথিলা সিনহা,01549618616,Nagad
+RC00074,2024-11-06,Grameenphone,Dhaka,3849,0.08,True,কাফি কাদের,01611956024,Card
+RC00075,2024-11-09,Grameenphone,Rajshahi,2252,0.62,False,তুষার মৃধা,01233875401,Card
+RC00076,2023-09-26,Banglalink,Khulna,263,0.25,True,বৃষ্টি সাহা,01092235079,Nagad
+RC00077,2025-11-15,Banglalink,Barishal,3439,0.95,False,প্রীতি জামান,01918325422,Cash
+RC00078,2024-05-26,Grameenphone,Mymensingh,2105,0.6,False,শ্রাবনী কুমার,01082904308,Nagad
+RC00079,2025-10-29,Grameenphone,Khulna,3176,0.19,True,অক্ষয় দাশগুপ্তা,01729354347,Nagad
+RC00080,2023-02-11,Banglalink,Chittagong,4667,0.31,False,সাব্বির মন্ডল,01557512790,Nagad
+RC00081,2024-10-26,Grameenphone,Dhaka,472,0.75,True,অমল রায়,01253490982,Nagad
+RC00082,2024-06-03,Grameenphone,Barishal,2823,0.52,False,জয়ন্ত চৌধুরী,01701928020,Nagad
+RC00083,2024-08-13,Airtel,Rajshahi,4085,0.96,True,রায়হান সরকার,01684405993,Card
+RC00084,2023-03-14,Grameenphone,Dhaka,4320,0.9,True,সৌমিক মোড়ল,01124249951,bKash
+RC00085,2023-09-09,Airtel,Mymensingh,774,0.94,True,শহিদুল মজুমদার,01876328021,Nagad
+RC00086,2025-09-11,Robi Axiata,Khulna,1444,0.6,True,অনন্যা হক,01901013455,Rocket
+RC00087,2025-06-15,Banglalink,Rajshahi,4520,0.26,False,ইমন রহমান,01856173867,Rocket
+RC00088,2023-06-12,Grameenphone,Chittagong,3318,0.58,True,ডলি মন্ডল,01222643973,Card
+RC00089,2023-03-06,Airtel,Dhaka,645,0.84,False,নাইম হক,01932266691,Card
+RC00090,2024-07-31,Airtel,Dhaka,4701,0.33,False,ইশতিয়াক আবদুল্লাহ,01593123309,Nagad
+RC00091,2023-05-13,Banglalink,Dhaka,2535,0.92,False,তন্ময় আবদুল্লাহ,01362823302,Card
+RC00092,2023-08-28,Robi Axiata,Chittagong,1570,0.82,False,তন্ময় মন্ডল,01266405603,Nagad
+RC00093,2024-07-18,Airtel,Rangpur,4727,0.56,False,তুষার হুরাইরা,01893052804,Rocket
+RC00094,2024-01-29,Robi Axiata,Khulna,4906,0.55,True,প্রান্ত আবদুল্লাহ,01029498486,Card
+RC00095,2024-10-20,Grameenphone,Chittagong,2358,0.49,True,প্রিয়া হোসাইন,01056728910,Nagad
+RC00096,2024-12-18,Banglalink,Dhaka,2255,0.51,True,বিপাশা ঠাকুর,01236246605,Rocket
+RC00097,2024-11-29,Grameenphone,Chittagong,496,0.84,True,মৃনাল মোড়ল,01843825712,bKash
+RC00098,2025-03-23,Grameenphone,Rangpur,1679,0.39,True,আসাদ হক,01324403986,Nagad
+RC00099,2024-04-23,Grameenphone,Rangpur,4526,0.12,False,ইকবাল মিঞা,01225370761,Card
+RC00100,2024-11-19,Banglalink,Sylhet,997,0.59,True,প্রান্ত আবদুল্লাহ,01289319514,Nagad
+RC00101,2024-05-06,Airtel,Mymensingh,4267,0.43,False,আসাদ চৌধুরী,01697661293,Card
+RC00102,2023-06-14,Airtel,Khulna,2112,0.72,False,আব্বাস মোড়ল,01099715377,Card
+RC00103,2024-03-14,Airtel,Rajshahi,2841,0.4,True,বিদ্যা পাণ্ডে,01307921562,Nagad
+RC00104,2023-12-14,Banglalink,Dhaka,2080,0.08,False,কবিতা রায়,01904385397,Nagad
+RC00105,2023-09-22,Grameenphone,Chittagong,4894,0.5,True,মনোজ দে,01224777108,Card
+RC00106,2023-05-04,Grameenphone,Mymensingh,3551,0.03,True,বিদ্যা মজুমদার,01741850306,Card
+RC00107,2024-07-26,Grameenphone,Dhaka,1848,0.39,True,একরামুল আওয়াল,01941426189,Nagad
+RC00108,2023-09-27,Airtel,Rangpur,2975,,True,করিম মিঞা,01921328258,Nagad
+RC00109,2025-07-24,Airtel,Chittagong,483,0.44,False,সাবের সরকার,01164967802,Nagad
+RC00110,2025-12-03,Grameenphone,Rangpur,2800,0.19,True,রাশেদ আলি,01610042723,Nagad
+RC00111,2023-05-24,Grameenphone,Chittagong,2597,0.79,False,নয়ন মজুমদার,01186181777,Card
+RC00112,2023-01-01,Airtel,Chittagong,4048,,True,শুভশ্রী সরকার,01682053728,Rocket
+RC00113,2023-10-27,Grameenphone,Khulna,189,0.71,True,নাইম চৌধুরী,01838137786,Nagad
+RC00114,2025-11-23,Robi Axiata,Dhaka,1073,0.54,False,শ্রাবন্তী হুরাইরা,01968702154,Nagad
+RC00115,2025-09-15,Grameenphone,Barishal,4242,0.82,False,আকাশ পাণ্ডে,01259036080,Card
+RC00116,2023-09-03,Grameenphone,Dhaka,990,0.87,False,সৌমিক মিশ্র,01821778229,Card
+RC00117,2023-01-22,Robi Axiata,Khulna,2440,0.94,True,ইকবাল মৃধা,01849665027,Nagad
+RC00118,2024-02-27,Airtel,Dhaka,4328,0.51,True,অভিষেক বিশ্বাস,01146109240,bKash
+RC00119,2025-10-24,Banglalink,Chittagong,3862,0.89,True,বাসির মৃধা,01867086288,Nagad
+RC00120,2024-01-21,Airtel,Dhaka,3616,0.09,False,অলোকা বিশ্বাস,01720897038,Card
+RC00121,2025-06-01,Grameenphone,Dhaka,1227,0.76,True,মুনতাসির আলি,01381929459,Rocket
+RC00122,2024-11-14,Grameenphone,Chittagong,3798,0.54,True,আশুতোষ সেন,01815691704,Nagad
+RC00123,2024-01-05,Grameenphone,Chittagong,911,0.59,True,অর্পিতা প্রামানিক,01357863919,Card
+RC00124,2023-01-16,Airtel,Chittagong,4742,0.77,True,খুশি আচার্য্য,01614826339,Nagad
+RC00125,2025-05-01,Airtel,Chittagong,3286,0.29,True,ইশিতা চৌধুরী,01278669151,Rocket
+RC00126,2025-06-20,Airtel,Chittagong,2169,0.94,True,মাধু সরকার,01228688159,Nagad
+RC00127,2025-04-23,Airtel,Chittagong,1366,0.35,False,জয়দীপ মৃধা,01764929185,Card
+RC00128,2023-02-22,Airtel,Rangpur,2035,0.47,False,আনন্দ প্রামানিক,01834292944,Card
+RC00129,2025-07-07,Grameenphone,Chittagong,4450,0.2,True,মিষ্টি হোসাইন,01724087935,Card
+RC00130,2024-10-10,Banglalink,Mymensingh,3304,0.62,True,আসাদ মজুমদার,01206675844,Card
+RC00131,2025-06-09,Grameenphone,Dhaka,2279,0.43,True,অর্ণব আচার্য্য,01250933515,Nagad
+RC00132,2025-09-05,Robi Axiata,Mymensingh,1018,0.6,False,ঋষিতা সেন,01439309682,Card
+RC00133,2024-06-15,Airtel,Mymensingh,4609,0.48,True,রাজু বসু,01565314582,Card
+RC00134,2024-12-29,Banglalink,Chittagong,3154,0.64,True,মাধুরী মিশ্র,01435476722,Nagad
+RC00135,2023-03-18,Airtel,Chittagong,1392,0.0,True,চঞ্চল কুমার,01619670305,Card
+RC00136,2025-10-28,Airtel,Dhaka,1180,0.22,True,বাসির হাকিম,01218500530,Nagad
+RC00137,2023-01-01,Airtel,,779,0.42,True,নাদিম হুরাইরা,01285241677,Card
+RC00138,2023-03-24,Banglalink,Mymensingh,2492,0.76,False,ঋষিতা মজুমদার,01231869648,Nagad
+RC00139,2025-07-19,Grameenphone,Barishal,1463,0.64,True,আনন্দ ঠাকুর,01159930793,Card
+RC00140,2023-08-26,Airtel,Rajshahi,299,0.47,True,সাবের আলম,01820897048,Nagad
+RC00141,2023-09-26,Airtel,Rangpur,1307,0.5,True,মৃনাল সরকার,01632806582,Rocket
+RC00142,2025-07-15,Grameenphone,Dhaka,252,0.37,True,নিশিতা মন্ডল,01664750743,Card
+RC00143,2023-01-25,Banglalink,Khulna,4151,0.23,False,আনিস মজুমদার,01301013996,Card
+RC00144,2023-02-27,Airtel,Barishal,2162,0.66,True,সাবের খান,01384681486,Card
+RC00145,2025-03-05,Grameenphone,Barishal,994,0.4,True,বাদল মিশ্র,01892796401,bKash
+RC00146,2025-07-19,Airtel,Rangpur,608,0.93,True,মিলন মোড়ল,01965389038,Card
+RC00147,2023-12-02,Airtel,Dhaka,2831,0.87,False,শাওন মোড়ল,01570728692,bKash
+RC00148,2024-12-29,Banglalink,Chittagong,1975,0.42,True,কাবেরি চন্দ্র,01820501208,Cash
+RC00149,2025-05-09,Airtel,Chittagong,4751,0.5,True,আমায়া মোড়ল,01830809514,Card
+RC00150,2025-10-10,Robi Axiata,Mymensingh,1248,0.51,True,মুনতাকিম প্রামানিক,01377027005,Nagad

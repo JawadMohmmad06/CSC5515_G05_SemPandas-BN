@@ -1,0 +1,24 @@
+2026-12-15 09:33:19 [vote_phi4mini] INFO MEMBER phi4mini: microsoft/Phi-4-mini-instruct @ cfbefacb99257ffa30c83adab238a50856ac3083 | Phi-4-mini-instruct 3.8B, 3-shot (MIT)
+2026-12-15 09:33:22 [vote_phi4mini] INFO few-shot: ['t000_q01', 't001_q00', 't003_q16']
+2026-12-15 09:34:25 [vote_phi4mini] INFO model loaded in 1.1 min
+2026-12-15 09:35:36 [vote_phi4mini] INFO   dev attempt 0: 1722 calls, 476 need repair
+2026-12-15 09:35:59 [vote_phi4mini] INFO   dev attempt 1: 476 calls, 238 need repair
+2026-12-15 09:36:13 [vote_phi4mini] INFO   dev attempt 2: 238 calls, 166 need repair
+2026-12-15 09:36:25 [vote_phi4mini] INFO   dev attempt 3: 166 calls, 0 need repair
+2026-12-15 09:36:25 [vote_phi4mini] INFO RESULT phi4mini dev: sample-0 acc 0.502 | mean acc over 6 samples 0.508 | executable 0.918
+2026-12-15 09:37:25 [vote_phi4mini] INFO   test_unseen attempt 0: 1488 calls, 456 need repair
+2026-12-15 09:37:48 [vote_phi4mini] INFO   test_unseen attempt 1: 456 calls, 320 need repair
+2026-12-15 09:38:06 [vote_phi4mini] INFO   test_unseen attempt 2: 320 calls, 250 need repair
+2026-12-15 09:38:23 [vote_phi4mini] INFO   test_unseen attempt 3: 250 calls, 0 need repair
+2026-12-15 09:38:23 [vote_phi4mini] INFO RESULT phi4mini test_unseen: sample-0 acc 0.371 | mean acc over 6 samples 0.378 | executable 0.856
+2026-12-15 09:38:42 [vote_phi4mini] INFO   test_seen attempt 0: 486 calls, 136 need repair
+2026-12-15 09:38:49 [vote_phi4mini] INFO   test_seen attempt 1: 136 calls, 90 need repair
+2026-12-15 09:38:55 [vote_phi4mini] INFO   test_seen attempt 2: 90 calls, 53 need repair
+2026-12-15 09:38:59 [vote_phi4mini] INFO   test_seen attempt 3: 53 calls, 0 need repair
+2026-12-15 09:38:59 [vote_phi4mini] INFO RESULT phi4mini test_seen: sample-0 acc 0.457 | mean acc over 6 samples 0.449 | executable 0.905
+2026-12-15 09:40:15 [vote_phi4mini] INFO   human attempt 0: 1842 calls, 619 need repair
+2026-12-15 09:40:49 [vote_phi4mini] INFO   human attempt 1: 619 calls, 361 need repair
+2026-12-15 09:41:12 [vote_phi4mini] INFO   human attempt 2: 361 calls, 271 need repair
+2026-12-15 09:41:33 [vote_phi4mini] INFO   human attempt 3: 271 calls, 0 need repair
+2026-12-15 09:41:33 [vote_phi4mini] INFO RESULT phi4mini human: sample-0 acc 0.199 | mean acc over 6 samples 0.194 | executable 0.868
+2026-12-15 09:41:33 [vote_phi4mini] INFO DONE phi4mini: 5538 rows in 8.2 min

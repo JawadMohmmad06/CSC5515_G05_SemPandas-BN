@@ -1,0 +1,151 @@
+hh_id,জেলা,upazila,family_size,annual_income_bdt,has_internet,main_source_water,survey_date,head_name
+HIES00001,Rangpur,Rangpur,1.0,1871540.52,False,Borehole,2024-02-23,অঞ্জনা রহমান
+HIES00002,Rangpur,Cumilla,5.0,160606.72,True,River,2024-04-04,অমল পাল
+HIES00003,Barishal,Gazipur,9.0,3458530.25,False,Tube Well,2024-10-05,তনয় ইসলাম
+HIES00004,Barishal,Rajshahi,15.0,2034464.45,True,Tube Well,2024-09-01,মুনতাসির চৌধুরী
+HIES00005,Mymensingh,Mymensingh,11.0,3151224.94,False,Borehole,2024-07-09,বাকের মিঞা
+HIES00006,Barishal,Gazipur,3.0,2729220.56,False,Tube Well,2024-08-31,মুনতাকিম উদ্দিন
+HIES00007,Sylhet,Gazipur,7.0,2313713.69,False,Piped Water,2024-12-28,মাধুরী দাস
+HIES00008,Rangpur,Barishal,1.0,3462466.7,False,Tube Well,2024-01-03,মিলন সিনহা
+HIES00009,Rajshahi,Mymensingh,4.0,3842607.26,False,Tank,2024-01-16,অলোকা সরকার
+HIES00010,Rajshahi,Mymensingh,15.0,,True,Tube Well,2024-05-08,অর্ঘ্য বাগচী
+HIES00011,Rajshahi,Mymensingh,11.0,796122.9,True,River,2024-07-18,প্রিয়াঙ্কা জাহান
+HIES00012,Barishal,Khulna,4.0,946722.97,True,Tank,2024-08-10,প্রান্ত কান্ত
+HIES00013,Sylhet,Rajshahi,4.0,907763.13,False,Tank,2024-08-15,প্রীতি আলি
+HIES00014,Barishal,Sylhet,7.0,4462030.7,False,Hand Pump,2024-01-28,রায়হান সিনহা
+HIES00015,Barishal,Rajshahi,2.0,3153324.69,False,Tube Well,2024-08-27,অর্ঘ্য সরকার
+HIES00016,Barishal,Sylhet,4.0,2453673.38,False,Tank,2024-07-18,সাবের মৃধা
+HIES00017,Rangpur,Chattogram,12.0,3360127.75,True,River,2024-03-07,মিষ্টি শুক্লা
+HIES00018,Rajshahi,Sylhet,1.0,588310.6,False,Piped Water,2024-11-28,ইমতিয়াজ মোড়ল
+HIES00019,Barishal,Chattogram,14.0,3248105.73,True,Hand Pump,2024-04-06,কাবেরি দে
+HIES00020,Khulna,Rajshahi,1.0,2456942.67,True,Piped Water,2024-09-28,ঈশানি চ্যাটার্জি
+HIES00021,Barishal,Khulna,4.0,1658565.87,True,Tube Well,2024-01-03,শ্রাবনী খান
+HIES00022,Chattogram,Chattogram,5.0,679203.71,False,Tube Well,2024-05-01,প্রিয়াঙ্কা বাগচী
+HIES00023,Rangpur,Barishal,9.0,4523599.13,False,Borehole,2024-02-06,শহিদুল প্রামানিক
+HIES00024,Rajshahi,Sylhet,9.0,651401.4,True,River,2024-06-16,মিলন আবদুল্লাহ
+HIES00025,Khulna,Cumilla,1.0,4604488.18,True,Tank,2024-11-23,প্রিয়া সেন
+HIES00026,Rajshahi,Chattogram,11.0,1522592.61,True,Tube Well,2024-07-14,চঞ্চল আক্তার
+HIES00027,Rajshahi,Mymensingh,1.0,900570.54,False,Tube Well,2024-12-01,নাদিম হুরাইরা
+HIES00028,Rajshahi,Cumilla,7.0,3009042.12,False,Piped Water,2024-11-04,অর্ক প্রধান
+HIES00029,Barishal,Gazipur,4.0,2487640.12,True,Tank,2024-09-16,খুশি রহমান
+HIES00030,Rajshahi,Gazipur,6.0,1546910.34,True,Tube Well,2024-05-21,অশোক সেন
+HIES00031,Sylhet,Barishal,14.0,3741613.28,False,Tube Well,2024-09-27,আলিয়া উদ্দিন
+HIES00032,Rajshahi,Rajshahi,15.0,2155831.65,False,Borehole,2024-09-20,আব্বাস মৃধা
+HIES00033,Sylhet,Barishal,1.0,3357012.05,True,Tank,2024-03-30,রহিম মন্ডল
+HIES00034,Barishal,Cumilla,15.0,1509098.0,True,Tube Well,2024-11-22,একরামুল বেগম
+HIES00035,Rajshahi,Mymensingh,4.0,4698378.33,True,Tank,2024-08-03,মৃত্যুঞ্জয় মন্ডল
+HIES00036,Sylhet,Cumilla,14.0,4881999.72,True,Borehole,2024-05-02,বাসির আলি
+HIES00037,Rajshahi,Gazipur,13.0,2603389.42,True,Tank,2024-07-06,অর্ক চ্যাটার্জি
+HIES00038,Barishal,Rangpur,4.0,1386330.83,True,Tank,2024-05-07,শাওন বিশ্বাস
+HIES00039,Khulna,Sylhet,6.0,2285307.38,False,Borehole,2024-07-30,জগদীশ সরকার
+HIES00040,Rajshahi,Cumilla,6.0,1938842.36,False,Tube Well,2024-03-29,রাজ দে
+HIES00041,Barishal,Rajshahi,9.0,4320753.52,True,River,2024-06-14,আজম মন্ডল
+HIES00042,Sylhet,Rajshahi,,2914577.29,True,Tube Well,2024-04-05,রাশেদ বেগম
+HIES00043,Rajshahi,Cumilla,7.0,1411184.83,True,Tank,2024-08-01,শাহাবাজ মন্ডল
+HIES00044,Rajshahi,Sylhet,15.0,4063392.76,False,Tank,2024-06-19,আনিস বিশ্বাস
+HIES00045,Rajshahi,Khulna,10.0,3938118.48,True,Tube Well,2024-01-27,সজীব বিশ্বাস
+HIES00046,Chattogram,Dhaka,4.0,3680068.33,False,Borehole,2024-11-01,বাদল মিত্র
+HIES00047,Mymensingh,Gazipur,4.0,2802731.06,False,Tank,2024-08-16,অঞ্জনা দে
+HIES00048,Mymensingh,Chattogram,6.0,4172844.78,True,Piped Water,2024-08-03,ইউসুফ সিনহা
+HIES00049,Barishal,Mymensingh,15.0,2821468.85,False,Hand Pump,2024-10-15,ঈশানি মন্ডল
+HIES00050,Barishal,Mymensingh,5.0,2525651.17,False,Borehole,2024-04-27,জনা পাল
+HIES00051,Barishal,Rangpur,13.0,173459.02,False,Piped Water,2024-07-08,আশা বোস
+HIES00052,Sylhet,Barishal,1.0,4462427.26,False,Tank,2024-08-24,শাহাবাজ তালুকদার
+HIES00053,Barishal,Khulna,4.0,4387323.43,False,Borehole,2024-01-25,সজীব রহমান
+HIES00054,Barishal,Barishal,12.0,2402146.12,True,Hand Pump,2024-04-08,আরিয়ান খান
+HIES00055,Rajshahi,Dhaka,15.0,1949699.13,False,Hand Pump,2024-10-24,মিম প্রামানিক
+HIES00056,Rangpur,Khulna,5.0,1260094.1,False,Borehole,2024-07-19,বিদ্যা বিশ্বাস
+HIES00057,Mymensingh,Gazipur,11.0,4667837.64,False,Tube Well,2024-10-17,শ্রাবনী গাঙ্গুলি
+HIES00058,Rajshahi,Cumilla,8.0,2037618.58,True,Tube Well,2024-09-12,সুরভি উদ্দিন
+HIES00059,Sylhet,Rajshahi,6.0,460270.93,True,Tank,2024-08-30,লতা কান্ত
+HIES00060,Barishal,Sylhet,15.0,1854598.51,True,Tube Well,2024-02-02,রুদ্র বোস
+HIES00061,Rangpur,Chattogram,1.0,4916026.78,False,Tank,2024-04-12,করিম বিশ্বাস
+HIES00062,Rajshahi,Cumilla,,726882.88,False,Tube Well,2024-08-19,বাঁধন সুলতানা
+HIES00063,Chattogram,Cumilla,5.0,874337.22,True,Tube Well,2024-02-13,আরাধ্যা চৌধুরী
+HIES00064,Rajshahi,Dhaka,7.0,3840153.88,True,Tank,2024-12-12,বিরাট প্রামানিক
+HIES00065,Sylhet,Sylhet,10.0,2713601.71,False,Tube Well,2024-06-23,মোস্তাফিজ বেগম
+HIES00066,Sylhet,Chattogram,6.0,2409955.15,False,Tube Well,2024-07-08,বাদল আক্তার
+HIES00067,Khulna,Gazipur,8.0,3086830.44,False,Tube Well,2024-12-15,আরিয়া ইসলাম
+HIES00068,Chattogram,Mymensingh,12.0,2207387.23,True,Borehole,2024-06-07,অক্ষয় মন্ডল
+HIES00069,Chattogram,Khulna,13.0,3967707.4,True,Tube Well,2024-10-16,অভি আলম
+HIES00070,Barishal,Barishal,15.0,274045.18,True,Borehole,2024-04-13,ইউসুফ আক্তার
+HIES00071,Chattogram,Cumilla,1.0,180416.88,True,Borehole,2024-05-09,রায়হান সিনহা
+HIES00072,Rajshahi,Rangpur,1.0,3115551.97,False,River,2024-12-01,আতাহার হুরাইরা
+HIES00073,Rajshahi,Chattogram,1.0,4679061.03,False,Tank,2024-11-05,কেয়া আওয়াল
+HIES00074,Chattogram,Khulna,9.0,4295002.38,True,Borehole,2024-07-29,কবিতা আবদুল্লাহ
+HIES00075,Khulna,Chattogram,11.0,3052753.45,False,Hand Pump,2024-11-06,আব্বাস চৌধুরী
+HIES00076,Rajshahi,Barishal,5.0,1334163.02,True,Piped Water,2024-11-13,প্রান্ত পাল
+HIES00077,Rajshahi,Rajshahi,13.0,3386726.91,True,River,2024-10-26,রহিম প্রামানিক
+HIES00078,Rajshahi,Chattogram,14.0,3598179.73,False,Tank,2024-01-01,আয়ুষ ব্যানার্জি
+HIES00079,Rajshahi,Dhaka,11.0,3612983.04,True,Tube Well,2024-07-24,আবু আওয়াল
+HIES00080,Rangpur,Cumilla,,1709495.04,False,Borehole,2024-08-17,আরুণি মজুমদার
+HIES00081,Rajshahi,Khulna,15.0,4137116.83,True,Tank,2024-11-06,আয়ুষ বাগচী
+HIES00082,Chattogram,Rajshahi,9.0,2366315.54,False,Tube Well,2024-07-23,শ্রাবন্তী হাকিম
+HIES00083,Rajshahi,Gazipur,14.0,2965165.32,False,Piped Water,2024-04-23,কাজল জাহান
+HIES00084,Chattogram,Chattogram,,4107562.88,True,Borehole,2024-07-06,অন্তরা খাতুন
+HIES00085,Chattogram,Gazipur,9.0,1250073.04,True,Tube Well,2024-07-23,প্রিয়া সিনহা
+HIES00086,Barishal,Dhaka,6.0,1017671.04,False,Tube Well,2024-03-21,শ্রাবন্তী মজুমদার
+HIES00087,Rajshahi,Sylhet,12.0,2786599.15,True,Borehole,2024-07-12,মিনা পাণ্ডে
+HIES00088,Sylhet,Rajshahi,2.0,766434.71,False,Tube Well,2024-09-13,ঈশানি মজুমদার
+HIES00089,Sylhet,Rajshahi,15.0,3636255.88,False,River,2024-01-27,নিশিতা পোদ্দার
+HIES00090,Rangpur,Chattogram,7.0,2713335.48,True,Piped Water,2024-06-24,বৃষ্টি মন্ডল
+HIES00091,Mymensingh,Rangpur,6.0,1061496.96,False,Borehole,2024-10-29,আবু আলম
+HIES00092,Chattogram,Rangpur,4.0,1598792.01,True,Tank,2024-11-02,অদিতি দত্ত
+HIES00093,Sylhet,Cumilla,13.0,165481.8,True,River,2024-11-30,ডলি মজুমদার
+HIES00094,Rajshahi,Mymensingh,6.0,1132883.6,False,Borehole,2024-05-08,চঞ্চল সরকার
+HIES00095,Rangpur,Khulna,13.0,2401391.45,False,Tube Well,2024-02-17,প্রিয়া ঘোষ
+HIES00096,Khulna,Gazipur,5.0,3875659.59,False,Borehole,2024-10-13,রুদ্র মোড়ল
+HIES00097,Sylhet,Dhaka,10.0,1994248.55,True,Tube Well,2024-03-19,আরুণি আচার্য্য
+HIES00098,Barishal,Dhaka,5.0,710531.62,True,Tank,2024-11-23,রায়হান আবদুল্লাহ
+HIES00099,Chattogram,Sylhet,15.0,3260518.66,False,Borehole,2024-11-22,অঞ্জনা মজুমদার
+HIES00100,Rangpur,Dhaka,12.0,4069448.44,True,Tank,2024-05-13,শহিদুল বিশ্বাস
+HIES00101,Rangpur,Barishal,9.0,2610409.12,False,Tank,2024-09-16,ঈশানি দে
+HIES00102,Mymensingh,Khulna,6.0,2670365.23,False,Tank,2024-08-08,জয়দীপ বিশ্বাস
+HIES00103,Barishal,Rajshahi,4.0,3186736.33,False,Borehole,2024-11-16,আমায়া রাও
+HIES00104,Mymensingh,Gazipur,,2128708.82,False,Tube Well,2024-05-27,তন্ময় মোড়ল
+HIES00105,Sylhet,Chattogram,14.0,3487020.86,True,Piped Water,2024-10-05,খুশি সুলতানা
+HIES00106,Chattogram,Khulna,12.0,3955492.29,False,Borehole,2024-10-19,শেখর বিশ্বাস
+HIES00107,Barishal,Mymensingh,4.0,4393275.34,False,Borehole,2024-07-21,শাহাবাজ কাদের
+HIES00108,Barishal,Gazipur,12.0,2287053.9,False,Tank,2024-02-27,মিথিলা আওয়াল
+HIES00109,Chattogram,Khulna,1.0,1869458.81,True,River,2024-02-15,প্রিয়াঙ্কা উদ্দিন
+HIES00110,Barishal,Mymensingh,7.0,3907854.68,False,Tank,2024-05-12,রাসেল আলম
+HIES00111,Rajshahi,Rangpur,3.0,1267743.37,False,Tube Well,2024-10-18,বৃষ্টি প্রামানিক
+HIES00112,Mymensingh,Khulna,5.0,2552611.62,True,Hand Pump,2024-12-17,প্রিতম চৌধুরী
+HIES00113,Rajshahi,Rangpur,12.0,526763.75,True,River,2024-09-13,খুশি আক্তার
+HIES00114,Rangpur,Rangpur,4.0,1106355.65,True,River,2024-10-09,রাজ বিশ্বাস
+HIES00115,Rajshahi,Rangpur,15.0,912546.38,True,Tank,2024-02-20,বিরাট ঘোষ
+HIES00116,Sylhet,Mymensingh,3.0,3888213.98,False,Tube Well,2024-08-09,মিনা কুমার
+HIES00117,Sylhet,Cumilla,7.0,1311180.04,False,Tank,2024-03-31,শ্রাবন্তী খানম
+HIES00118,Rajshahi,Gazipur,9.0,987344.38,True,Borehole,2024-12-15,রোহিত প্রামানিক
+HIES00119,Mymensingh,Gazipur,10.0,2099381.81,False,Tank,2024-02-15,কবিতা দেব
+HIES00120,Chattogram,Barishal,14.0,3087282.85,False,Tube Well,2024-04-07,বাকের মৃধা
+HIES00121,Chattogram,Mymensingh,3.0,4076423.12,True,Borehole,2024-09-05,সাবের চৌধুরী
+HIES00122,Chattogram,Gazipur,10.0,3094975.42,False,River,2024-05-20,অঞ্জনা সিনহা
+HIES00123,Chattogram,Dhaka,9.0,3649639.03,False,Tank,2024-05-03,আরিয়ান ঘোষ
+HIES00124,Barishal,Khulna,11.0,4019163.76,False,Tube Well,2024-06-29,আরিয়া বর্মন
+HIES00125,Sylhet,Chattogram,1.0,4372931.0,True,Tank,2024-04-10,রুদ্র আলম
+HIES00126,Chattogram,Cumilla,5.0,1193677.72,True,Hand Pump,2024-02-14,রহিম উদ্দিন
+HIES00127,Chattogram,Gazipur,,60030.06,True,Tube Well,2024-03-22,আতাহার হক
+HIES00128,Sylhet,Sylhet,8.0,766811.76,True,Borehole,2024-10-31,প্রদীপ মৃধা
+HIES00129,Rajshahi,Rajshahi,7.0,2008374.22,False,River,2024-01-30,আয়ুষ সরকার
+HIES00130,Chattogram,Cumilla,13.0,2330813.13,True,Tank,2024-09-21,অন্তরা সেন
+HIES00131,Mymensingh,Rangpur,14.0,3999490.81,False,Tube Well,2024-08-01,ইকবাল সিনহা
+HIES00132,Barishal,Mymensingh,3.0,3467025.56,False,Borehole,2024-11-12,বিনয় চ্যাটার্জি
+HIES00133,Rajshahi,Rangpur,5.0,493112.04,False,Borehole,2024-11-25,নাইম মৃধা
+HIES00134,Rajshahi,Chattogram,14.0,3827578.78,False,Hand Pump,2024-12-31,অশোক প্রামানিক
+HIES00135,Barishal,Barishal,,4346546.95,False,Tank,2024-10-17,আবির আওয়াল
+HIES00136,Rajshahi,Cumilla,10.0,3446764.83,False,Tube Well,2024-03-13,আমায়া মোড়ল
+HIES00137,Khulna,Barishal,3.0,2461407.87,False,River,2024-02-07,সাবের সিনহা
+HIES00138,Rajshahi,Barishal,13.0,2111873.32,True,Borehole,2024-12-03,প্রিয়ম মজুমদার
+HIES00139,Rajshahi,Dhaka,,2880312.59,False,Tube Well,2024-12-24,কবিতা ইসলাম
+HIES00140,Rajshahi,Chattogram,2.0,821453.16,False,Tube Well,2024-09-02,ইউসুফ আরা
+HIES00141,Rajshahi,Khulna,15.0,4786849.78,True,River,2024-07-07,দূর্গা রাও
+HIES00142,Rajshahi,Sylhet,9.0,724359.59,False,Borehole,2024-03-23,তুষার আলম
+HIES00143,Sylhet,Khulna,8.0,861394.0,True,Borehole,2024-06-12,অশোক মন্ডল
+HIES00144,Rajshahi,Rangpur,13.0,1256783.82,True,Tube Well,2024-02-15,শুভ চৌধুরী
+HIES00145,Barishal,Barishal,9.0,1437227.34,True,Piped Water,2024-05-05,প্রিয়তি আওয়াল
+HIES00146,Rajshahi,Barishal,15.0,3084714.96,True,Tank,2024-09-18,বিনা আওয়াল
+HIES00147,Rangpur,Barishal,9.0,272510.53,False,Piped Water,2024-03-31,বাসির বিশ্বাস
+HIES00148,Rajshahi,Barishal,6.0,1938152.08,True,Tube Well,2024-08-06,অদিতি প্রামানিক
+HIES00149,Rajshahi,Mymensingh,13.0,4439433.16,True,Borehole,2024-01-03,জগদীশ প্রধান
+HIES00150,Barishal,Gazipur,14.0,2127135.88,True,River,2024-03-05,সুশান্ত সাহা

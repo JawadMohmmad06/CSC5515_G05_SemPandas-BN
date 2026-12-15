@@ -1,0 +1,31 @@
+{
+  "test_unseen_domains": [
+    "Padma bridge toll collection",
+    "remittance inflows by district"
+  ],
+  "dev_domains": [
+    "garments factory production",
+    "pharmacy inventory"
+  ],
+  "test_seen_csvs": [
+    "t004",
+    "t035",
+    "t047",
+    "t048",
+    "t098"
+  ],
+  "within_table_duplicates_removed": 125,
+  "train_items_removed_for_leakage": 5,
+  "sizes": {
+    "train": 2851,
+    "dev": 287,
+    "test_unseen": 248,
+    "test_seen": 81
+  },
+  "csvs": {
+    "train": 161,
+    "dev": 13,
+    "test_unseen": 13,
+    "test_seen": 5
+  }
+}

@@ -1,0 +1,151 @@
+invoice_id,consumer_name,jela,meter_reading_start,meter_reading_end,unit_consumed,slab_category,total_amount_bdt,bill_date,is_paid
+DESC00001,তনয় বোস,Rajshahi,42212.0,30602,787,Institutional,6941.66,2024-02-23,True
+DESC00002,আরুণি প্রামানিক,Barishal,49470.0,21699,532,Commercial,3375.53,2025-11-17,True
+DESC00003,বিনা চট্টোপাধ্যায়,Dhaka,17687.0,5292,581,Domestic High,13661.14,2024-12-18,True
+DESC00004,বিনা ইসলাম,Khulna,27339.0,35865,1007,Commercial,14575.81,2024-06-01,True
+DESC00005,আমায়া মজুমদার,Dhaka,17439.0,16611,1284,Institutional,1773.64,2023-11-18,True
+DESC00006,আজম মজুমদার,Rangpur,30667.0,5015,1529,Commercial,7962.32,2025-07-01,True
+DESC00007,আনিস রহমান,Rajshahi,8320.0,47331,1795,Commercial,4239.73,2024-04-17,True
+DESC00008,আবির মৃধা,Barishal,25050.0,16454,809,Institutional,7306.17,2025-12-24,True
+DESC00009,রাশেদ মজুমদার,Rajshahi,22096.0,1971,1270,Institutional,613.93,2025-09-06,True
+DESC00010,বাসির রহমান,Barishal,6264.0,27453,430,Institutional,13687.57,2024-10-15,True
+DESC00011,প্রীতি বোস,Barishal,34454.0,21705,1519,Institutional,13403.0,2025-01-01,True
+DESC00012,অর্না চট্টোপাধ্যায়,Dhaka,46279.0,42313,321,Commercial,6996.25,2023-01-25,True
+DESC00013,রুদ্র আচার্য্য,Rajshahi,7227.0,9303,1382,Institutional,5757.08,2023-06-21,True
+DESC00014,আয়ুশি চৌধুরী,Rangpur,39160.0,27791,1961,Domestic Low,6679.87,2025-02-28,True
+DESC00015,সজীব মোড়ল,Mymensingh,7239.0,42461,575,Institutional,10067.3,2025-03-18,True
+DESC00016,রায়হান খান,Barishal,34527.0,42769,421,Domestic High,,2024-11-30,True
+DESC00017,মিম বেগম,Rajshahi,29183.0,48138,1392,Domestic High,3893.04,2023-10-20,False
+DESC00018,ঈশানি পাল,Sylhet,12904.0,6177,278,Industrial,11303.75,2024-10-19,True
+DESC00019,মুনতাসির উদ্দিন,Mymensingh,7790.0,4944,714,Institutional,3526.46,2024-02-29,True
+DESC00020,ইশতিয়াক মজুমদার,Mymensingh,29308.0,46718,308,Institutional,9782.47,2024-10-23,True
+DESC00021,বাসির রহমান,Dhaka,44747.0,7852,461,Domestic High,10218.28,2025-04-03,True
+DESC00022,মাধুরী বিশ্বাস,Barishal,,13952,979,Institutional,11031.57,2025-12-10,False
+DESC00023,মিষ্টি মজুমদার,Rajshahi,31628.0,11066,628,Institutional,3933.93,2023-05-29,True
+DESC00024,সাব্বির আক্তার,Barishal,19488.0,14661,1969,Commercial,7140.91,2023-11-16,True
+DESC00025,অজয় মন্ডল,Dhaka,34575.0,37766,94,Domestic High,998.84,2024-06-01,True
+DESC00026,আশীষ সরকার,Khulna,24556.0,33996,686,Institutional,3098.9,2024-11-15,True
+DESC00027,কবিতা সিনহা,Chattogram,42115.0,4942,483,Industrial,3310.95,2025-07-26,True
+DESC00028,অভি সরকার,Rajshahi,47690.0,41116,616,Industrial,7239.16,2024-11-13,True
+DESC00029,হৈমন্তী বন্দোপাধ্যায়,Dhaka,25647.0,18141,1222,Institutional,1317.93,2023-01-09,False
+DESC00030,কাবেরি চৌধুরী,Sylhet,43512.0,50080,648,Domestic High,4612.85,2023-06-04,False
+DESC00031,রাজ আবদুল্লাহ,Dhaka,25874.0,11699,1402,Institutional,6000.57,2024-05-08,True
+DESC00032,অনিন্দিতা মজুমদার,Chattogram,35112.0,37012,1156,Institutional,3562.02,2024-01-04,True
+DESC00033,শ্রাবনী বসু,Mymensingh,11439.0,14777,227,Industrial,6038.87,2025-11-07,True
+DESC00034,মুশফিক আলম,Dhaka,11308.0,41063,1121,Institutional,2675.29,2023-09-28,True
+DESC00035,হৈমন্তী মন্ডল,Rajshahi,36886.0,37022,1694,Industrial,2069.78,2023-01-23,True
+DESC00036,ইকবাল সরকার,Rangpur,48736.0,2343,1806,Commercial,1729.01,2025-10-26,True
+DESC00037,হৈমন্তী ঠাকুর,Chattogram,38706.0,38365,1438,Domestic High,4930.45,2023-09-01,True
+DESC00038,জয়ন্ত চ্যাটার্জি,Rangpur,32385.0,1403,1488,Commercial,9795.0,2025-10-24,True
+DESC00039,আলিয়া দাশগুপ্তা,Barishal,27283.0,30715,1054,Industrial,4196.2,2024-05-25,False
+DESC00040,মুনতাসির জামান,Sylhet,12922.0,42011,590,Domestic High,9073.91,2024-05-02,True
+DESC00041,নাদিম আওয়াল,Rajshahi,42873.0,39324,1754,Institutional,13517.71,2025-02-09,True
+DESC00042,আনন্দ মৃধা,Sylhet,47886.0,50706,1477,Institutional,14974.83,2025-01-25,True
+DESC00043,আরিয়ান ইসলাম,Rajshahi,26120.0,3623,310,Institutional,12567.07,2023-03-30,True
+DESC00044,প্রদ্যুম্ন বন্দোপাধ্যায়,Dhaka,5288.0,47215,951,Institutional,4559.41,2025-05-20,True
+DESC00045,শাহজাহান উদ্দিন,Khulna,47173.0,28287,902,Institutional,14012.96,2023-05-26,True
+DESC00046,দূর্গা সরকার,Dhaka,30411.0,21573,1439,Institutional,9671.39,2023-02-21,True
+DESC00047,ঈশানি দে,Barishal,6646.0,12092,1966,Commercial,11147.4,2025-04-10,True
+DESC00048,সাবের রহমান,Dhaka,35647.0,40749,661,Institutional,3986.31,2025-08-02,True
+DESC00049,আশুতোষ মজুমদার,Dhaka,27226.0,46820,1067,Industrial,8049.52,2025-04-13,True
+DESC00050,রাসেল রহমান,Dhaka,8719.0,25647,617,Institutional,,2023-04-23,True
+DESC00051,কাজল পাণ্ডে,Dhaka,1076.0,26378,1390,Institutional,10029.44,2023-04-15,True
+DESC00052,মুনতাকিম মৃধা,Rajshahi,10547.0,2916,1564,Institutional,2971.71,2023-01-02,True
+DESC00053,নয়ন গাঙ্গুলি,Dhaka,6087.0,1602,156,Domestic High,5997.63,2025-03-09,False
+DESC00054,অভি রাও,Chattogram,,47588,600,Institutional,2132.07,2025-09-08,False
+DESC00055,প্রিতম প্রধান,Barishal,45112.0,1214,854,Commercial,11792.71,2024-04-30,True
+DESC00056,অশোক রাও,Dhaka,6057.0,47594,1181,Industrial,6288.09,2024-05-20,True
+DESC00057,মাধুরী সিনহা,Chattogram,9590.0,43280,243,Commercial,5015.63,2025-05-25,True
+DESC00058,জনা সিনহা,Chattogram,42586.0,10614,351,Industrial,12768.52,2024-05-07,True
+DESC00059,মুনতাসির উদ্দিন,Chattogram,35577.0,45000,1153,Domestic High,2732.63,2023-12-23,True
+DESC00060,সৌমিক চন্দ্র,Dhaka,30073.0,32884,1623,Institutional,14897.49,2025-08-04,True
+DESC00061,অর্ক আচার্য্য,Barishal,32161.0,10765,525,Commercial,1596.16,2023-12-20,True
+DESC00062,বিনা মিঞা,Barishal,30737.0,14643,1470,Commercial,3747.51,2024-08-30,True
+DESC00063,এনামুল বেগম,Dhaka,31311.0,43856,1056,Commercial,5710.95,2024-09-22,True
+DESC00064,আব্বাস ইসলাম,Sylhet,7205.0,39814,1699,Domestic High,13401.67,2024-10-06,True
+DESC00065,প্রত্যয় সিনহা,Dhaka,26603.0,37861,1678,Commercial,3999.52,2023-09-30,True
+DESC00066,রায়হান মজুমদার,Dhaka,48653.0,19505,895,Institutional,12632.23,2025-10-08,True
+DESC00067,নিশিতা মোড়ল,Dhaka,7193.0,29927,670,Institutional,4307.53,2024-12-07,True
+DESC00068,মাধু বসু,Khulna,29947.0,12106,1902,Institutional,769.74,2023-08-21,True
+DESC00069,রায়হান প্রামানিক,Sylhet,36490.0,18728,646,Commercial,11996.13,2023-09-15,False
+DESC00070,প্রিয়ম দাস,Dhaka,34645.0,49729,326,Institutional,1393.95,2025-05-17,True
+DESC00071,হৈমন্তী সরকার,Dhaka,45041.0,9146,176,Domestic High,5505.02,2024-09-27,True
+DESC00072,মনোজ মৃধা,Chattogram,28198.0,33940,129,Industrial,3976.32,2023-02-25,True
+DESC00073,রহিম আওয়াল,Chattogram,19454.0,37176,926,Industrial,999.63,2023-11-09,True
+DESC00074,আকাশ সেন,Barishal,8987.0,12867,1759,Domestic High,10111.63,2023-02-04,True
+DESC00075,মুনতাকিম হক,Sylhet,8017.0,16592,592,Commercial,9268.41,2025-07-15,True
+DESC00076,সুশান্ত প্রামানিক,Sylhet,23732.0,8401,207,Institutional,11624.83,2024-05-20,True
+DESC00077,বৃষ্টি সুলতানা,Mymensingh,,44447,890,Domestic High,12464.35,2023-01-18,True
+DESC00078,শুভ পোদ্দার,Mymensingh,31579.0,3897,1142,Institutional,13301.01,2025-03-17,True
+DESC00079,একরামুল মিঞা,Rajshahi,37069.0,50121,377,Industrial,1921.24,2023-09-04,True
+DESC00080,আদি সিনহা,Sylhet,21362.0,6253,86,Commercial,4293.25,2023-12-28,True
+DESC00081,রোহিত চৌধুরী,Dhaka,30523.0,32329,71,Institutional,9592.81,2024-04-17,True
+DESC00082,আশ্বিনী গাঙ্গুলি,Barishal,33808.0,46664,772,Commercial,1793.76,2025-12-18,True
+DESC00083,ইমতিয়াজ সরকার,Khulna,8394.0,15099,955,Domestic High,3168.58,2024-10-22,True
+DESC00084,ডলি সিনহা,Rajshahi,12767.0,8815,349,Domestic High,7900.94,2023-01-30,True
+DESC00085,সজীব রাও,Dhaka,11630.0,11523,1762,Domestic High,4539.19,2025-07-20,True
+DESC00086,অভিষেক হোসাইন,Sylhet,41088.0,47879,866,Commercial,1279.94,2025-10-09,False
+DESC00087,প্রিয়ম মৃধা,Rajshahi,19794.0,19730,1913,Industrial,14667.37,2025-01-04,True
+DESC00088,প্রিয়তি চৌধুরী,Dhaka,29628.0,38317,1612,Institutional,4045.7,2023-08-08,True
+DESC00089,অদৃতা বোস,Rajshahi,46128.0,9970,927,Industrial,9902.66,2024-01-29,True
+DESC00090,মৃত্যুঞ্জয় সরকার,Dhaka,31233.0,24753,1977,Domestic High,2023.26,2025-03-27,True
+DESC00091,প্রান্ত ঠাকুর,Sylhet,21414.0,21064,101,Commercial,7349.75,2023-12-08,False
+DESC00092,ইকবাল রহমান,Dhaka,38875.0,24562,908,Industrial,11811.2,2025-02-24,True
+DESC00093,দূর্গা মোড়ল,Chattogram,14484.0,43023,1658,Domestic High,12742.32,2023-10-17,False
+DESC00094,বিদ্যা বিশ্বাস,Dhaka,23995.0,26039,1885,Institutional,6537.43,2023-06-28,True
+DESC00095,রাশেদুল হুরাইরা,Rajshahi,17915.0,20185,1674,Industrial,744.97,2025-08-08,True
+DESC00096,রিনা মুখার্জি,Dhaka,4831.0,5005,1180,Industrial,6686.07,2024-01-24,True
+DESC00097,নয়ন দাস,Mymensingh,40912.0,50023,1588,Industrial,11864.93,2024-03-21,True
+DESC00098,মিথিলা মজুমদার,Rajshahi,40675.0,15670,1522,Industrial,8563.53,2023-12-01,True
+DESC00099,অলোকা মন্ডল,Rajshahi,20891.0,6112,350,Institutional,9603.95,2024-10-02,True
+DESC00100,শাহাবাজ মজুমদার,Khulna,32530.0,18822,1895,Industrial,1416.53,2024-05-02,True
+DESC00101,বৃষ্টি তালুকদার,Sylhet,46388.0,4600,761,Commercial,7517.28,2023-08-20,True
+DESC00102,অদৃতা মুখার্জি,Rajshahi,15861.0,15069,1560,Institutional,12523.01,2025-10-12,True
+DESC00103,সাবের উদ্দিন,Rajshahi,36975.0,22178,1151,Domestic High,8228.23,2023-12-02,True
+DESC00104,বিনা ঠাকুর,Barishal,40464.0,3301,55,Industrial,4526.64,2023-02-03,True
+DESC00105,মাধুরী ঠাকুর,Mymensingh,48391.0,40375,1557,Industrial,12625.95,2023-11-22,True
+DESC00106,আদি হোসাইন,Rajshahi,,26566,92,Domestic High,4317.84,2025-06-04,True
+DESC00107,মিলা খানম,Dhaka,48467.0,24810,332,Institutional,8682.83,2025-06-06,True
+DESC00108,আতাহার হুরাইরা,Barishal,23529.0,40170,1796,Domestic High,709.28,2025-03-02,True
+DESC00109,আজম আওয়াল,Dhaka,24607.0,10395,1927,Institutional,4159.67,2025-11-03,True
+DESC00110,রাজু বসু,Chattogram,35580.0,6558,1890,Industrial,7051.78,2023-06-14,True
+DESC00111,তুষার আলম,Mymensingh,1558.0,46000,1299,Institutional,14648.57,2025-05-12,True
+DESC00112,সুরভি মিত্র,Sylhet,3228.0,20985,894,Institutional,13479.81,2024-02-25,True
+DESC00113,একরামুল সরকার,Dhaka,15315.0,36215,558,Commercial,3803.85,2024-02-13,False
+DESC00114,লিটন মিশ্র,Dhaka,,49595,1871,Commercial,9419.81,2024-07-22,True
+DESC00115,ইউসুফ খাতুন,Rangpur,1687.0,16875,370,Industrial,10175.35,2025-05-17,True
+DESC00116,ইমতিয়াজ আক্তার,Chattogram,29512.0,6407,1108,Institutional,8652.49,2023-11-01,True
+DESC00117,আজাদ আবদুল্লাহ,Rajshahi,26749.0,48405,1263,Industrial,10252.68,2025-05-14,False
+DESC00118,ঋষিতা বোস,Dhaka,10857.0,29921,1263,Institutional,11276.29,2023-09-01,False
+DESC00119,অদিতি মন্ডল,Rajshahi,17097.0,11016,66,Domestic High,14420.35,2025-11-28,True
+DESC00120,আশালতা রাও,Barishal,23053.0,33794,1010,Commercial,13749.44,2023-11-23,True
+DESC00121,সজীব দাস,Dhaka,29707.0,43008,510,Institutional,1791.3,2025-05-30,True
+DESC00122,নাইম সুলতানা,Khulna,,24866,482,Industrial,3137.99,2025-04-09,False
+DESC00123,রাহুল হোসাইন,Sylhet,7048.0,10044,450,Domestic Low,14466.74,2023-08-24,True
+DESC00124,ইজাজ বেগম,Dhaka,36898.0,2650,219,Institutional,9629.09,2023-01-23,True
+DESC00125,রাহুল আওয়াল,Dhaka,40789.0,31608,683,Institutional,9395.79,2023-05-28,False
+DESC00126,নিশিতা শুক্লা,Dhaka,25623.0,22736,1164,Institutional,14894.67,2023-07-06,True
+DESC00127,বাকের সরকার,Sylhet,9764.0,7875,103,Industrial,8353.46,2024-11-14,True
+DESC00128,মিলন সেন,Dhaka,4877.0,25587,1151,Commercial,2785.17,2024-09-15,True
+DESC00129,তুষার আলি,Barishal,7839.0,17990,1529,Institutional,6762.78,2024-01-07,True
+DESC00130,আবু হক,Dhaka,35547.0,40140,325,Domestic High,12407.05,2024-03-30,True
+DESC00131,তনয় গাঙ্গুলি,Dhaka,16138.0,15017,784,Institutional,12079.65,2025-12-12,False
+DESC00132,অনিন্দিতা তালুকদার,Dhaka,4996.0,39179,1392,Commercial,6388.19,2023-04-15,True
+DESC00133,মৃত্যুঞ্জয় সরকার,Khulna,19376.0,22876,1302,Industrial,11594.4,2025-03-24,True
+DESC00134,হৈমন্তী রায়,Rajshahi,16714.0,14200,148,Commercial,8520.17,2025-08-21,True
+DESC00135,অন্তরা উদ্দিন,Barishal,28296.0,12738,1927,Domestic High,4021.56,2024-02-16,True
+DESC00136,আরুণি সিনহা,Barishal,42924.0,18465,1655,Institutional,13677.6,2024-02-17,True
+DESC00137,অদিতি বিশ্বাস,Rangpur,,34864,951,Commercial,9908.8,2025-09-26,True
+DESC00138,অন্তরা সুলতানা,Khulna,3410.0,1942,704,Industrial,,2023-02-12,True
+DESC00139,ইজাজ হুরাইরা,Barishal,22297.0,33501,368,Domestic High,4874.45,2023-10-04,True
+DESC00140,ইমন আক্তার,Barishal,11215.0,26919,1895,Industrial,3380.92,2025-08-16,False
+DESC00141,রায়হান মৃধা,Barishal,11741.0,8791,400,Institutional,12263.64,2025-07-02,True
+DESC00142,শুভ উদ্দিন,Rangpur,1876.0,34603,884,Commercial,4984.34,2025-12-13,True
+DESC00143,কাফি বিশ্বাস,Barishal,20434.0,44626,709,Institutional,8076.24,2023-12-13,True
+DESC00144,মৃত্যুঞ্জয় সিনহা,Dhaka,9875.0,39905,339,Institutional,10345.45,2024-02-06,True
+DESC00145,বিপাশা সিনহা,Dhaka,4902.0,30858,402,Domestic High,10682.47,2025-04-09,True
+DESC00146,আশীষ রাও,Chattogram,40546.0,46515,812,Commercial,5401.54,2025-05-11,True
+DESC00147,অহনা প্রামানিক,Dhaka,13056.0,29506,1218,Institutional,9936.41,2024-08-12,True
+DESC00148,জয়ন্ত সিনহা,Rajshahi,47469.0,11240,1546,Institutional,1930.23,2023-12-19,True
+DESC00149,মিলা খান,Barishal,21170.0,45739,198,Domestic High,13711.98,2024-03-14,True
+DESC00150,প্রিয়তি গাঙ্গুলি,Barishal,39113.0,10556,1813,Institutional,1088.95,2023-08-13,False

@@ -1,0 +1,8 @@
+2026-12-15 08:11:36 [02_split_dedup] INFO loaded 3597 verified items
+2026-12-15 08:11:39 [02_split_dedup] INFO removed 125 near-duplicates within tables -> 3472 items
+2026-12-15 08:11:39 [02_split_dedup] INFO removed 5 train items near-duplicate to dev/test
+2026-12-15 08:11:39 [02_split_dedup] INFO train        2851 items, 161 CSVs, forms={'banglish': 1430, 'bangla': 1011, 'mixed': 410}
+2026-12-15 08:11:39 [02_split_dedup] INFO dev           287 items,  13 CSVs, forms={'bangla': 98, 'banglish': 163, 'mixed': 26}
+2026-12-15 08:11:39 [02_split_dedup] INFO test_unseen   248 items,  13 CSVs, forms={'banglish': 133, 'bangla': 80, 'mixed': 35}
+2026-12-15 08:11:39 [02_split_dedup] INFO test_seen      81 items,   5 CSVs, forms={'banglish': 56, 'bangla': 18, 'mixed': 7}
+2026-12-15 08:11:39 [02_split_dedup] INFO DONE step 2: {"test_unseen_domains": ["Padma bridge toll collection", "remittance inflows by district"], "dev_domains": ["garments factory production", "pharmacy inventory"], "test_seen_csvs": ["t004", "t035", "t047", "t048", "t098"], "within_table_duplicates_removed": 125, "train_items_removed_for_leakage": 5, "sizes": {"train": 2851, "dev": 287, "test_unseen": 248, "test_seen": 81}, "csvs": {"train": 161, "dev": 13, "test_unseen": 13, "test_seen": 5}}

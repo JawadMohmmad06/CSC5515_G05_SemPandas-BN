@@ -1,0 +1,126 @@
+record_id,patient_name,age,district,vaccine_type,dose_number,vaccination_date,side_effects_reported,health_center
+VAX00001,প্রত্যয় হুরাইরা,83,Khulna,Sinovac,1.0,2024-09-27,False,Dhaka Medical College
+VAX00002,আবু চৌধুরী,60,Dhaka,Pfizer-BioNTech,1.0,2024-10-02,True,Chattogram Medical College
+VAX00003,মৃত্যুঞ্জয় মোড়ল,54,Barisal,Pfizer-BioNTech,2.0,2023-05-11,False,Primary Health Center-2
+VAX00004,এনামুল হাকিম,7,Khulna,Sinovac,2.0,2023-11-27,False,Chattogram Medical College
+VAX00005,রাশেদ মৃধা,1,Mymensingh,Moderna,3.0,2023-03-15,False,Chattogram Medical College
+VAX00006,সৌম্য দাশগুপ্তা,59,Rangpur,Moderna,2.0,2023-12-08,False,Community Clinic South
+VAX00007,অদিতি দত্ত,55,Mymensingh,Moderna,1.0,2024-01-15,False,Mobile Vaccination Unit B
+VAX00008,শান্ত সরকার,68,Mymensingh,Pfizer-BioNTech,1.0,2024-06-12,False,Mobile Vaccination Unit B
+VAX00009,প্রদীপ মন্ডল,32,Khulna,Moderna,2.0,2023-05-19,False,Primary Health Center-2
+VAX00010,প্রান্ত প্রধান,34,Rangpur,Novavax,1.0,2023-11-05,False,Primary Health Center-2
+VAX00011,জয়দীপ ব্যানার্জি,15,Chattogram,Pfizer-BioNTech,2.0,2024-11-30,False,Mobile Vaccination Unit B
+VAX00012,বিনা হোসাইন,63,Barisal,Sinovac,2.0,2024-02-08,False,Primary Health Center-2
+VAX00013,অলোকা মিশ্র,66,Rajshahi,AstraZeneca,3.0,2024-01-17,True,Chattogram Medical College
+VAX00014,মিথিলা হাকিম,30,Rangpur,Pfizer-BioNTech,1.0,2024-11-07,True,Mobile Vaccination Unit A
+VAX00015,জগদীশ মৃধা,10,Rangpur,Sinovac,1.0,2023-11-25,False,Chattogram Medical College
+VAX00016,কেয়া তাবাসসুম,46,Mymensingh,Novavax,2.0,2024-12-04,False,Primary Health Center-2
+VAX00017,আনন্দ কান্ত,3,Khulna,Pfizer-BioNTech,2.0,2023-04-22,True,Primary Health Center-1
+VAX00018,প্রিয়াঙ্কা ইসলাম,67,Rangpur,Pfizer-BioNTech,,2023-04-05,False,Mobile Vaccination Unit B
+VAX00019,মুনতাকিম বেগম,80,Barisal,Novavax,3.0,2023-11-23,False,Chattogram Medical College
+VAX00020,বিনা মোড়ল,69,Mymensingh,Sinovac,2.0,2024-12-29,False,Primary Health Center-2
+VAX00021,আয়ুশি মৃধা,26,Khulna,Novavax,,2023-04-25,False,Dhaka Medical College
+VAX00022,মিম খানম,3,Rangpur,Moderna,2.0,2023-10-21,False,Chattogram Medical College
+VAX00023,প্রিয়ম মৃধা,50,Khulna,Novavax,2.0,2023-11-21,False,
+VAX00024,ঈশানি তালুকদার,15,Sylhet,Novavax,3.0,2023-12-20,False,Community Clinic South
+VAX00025,প্রিয়াঙ্কা আবদুল্লাহ,21,Mymensingh,Pfizer-BioNTech,,2024-04-29,False,Dhaka Medical College
+VAX00026,আসাদ তালুকদার,27,Rangpur,Pfizer-BioNTech,2.0,2024-04-17,False,Mobile Vaccination Unit A
+VAX00027,আরিয়ান জামান,52,Mymensingh,AstraZeneca,3.0,2023-03-08,False,Mobile Vaccination Unit B
+VAX00028,শান্ত বিশ্বাস,44,Khulna,AstraZeneca,1.0,2023-04-07,False,Community Clinic South
+VAX00029,শেখর শুক্লা,31,Khulna,Moderna,2.0,2023-06-09,False,Community Clinic South
+VAX00030,আমায়া সিনহা,36,Barisal,Pfizer-BioNTech,1.0,2023-04-04,False,Mobile Vaccination Unit A
+VAX00031,চঞ্চল হক,57,Khulna,AstraZeneca,2.0,2024-07-24,False,Chattogram Medical College
+VAX00032,শান্ত চট্টোপাধ্যায়,33,Mymensingh,Pfizer-BioNTech,2.0,2024-06-24,False,Primary Health Center-2
+VAX00033,প্রিয়ম রহমান,43,Mymensingh,Pfizer-BioNTech,1.0,2023-08-23,False,Chattogram Medical College
+VAX00034,প্রীতি কান্ত,81,Mymensingh,Pfizer-BioNTech,2.0,2023-05-16,False,Primary Health Center-1
+VAX00035,অনিন্দিতা তালুকদার,62,Rangpur,Pfizer-BioNTech,3.0,2023-09-20,False,Primary Health Center-2
+VAX00036,প্রিয়াঙ্কা আলি,72,Mymensingh,Moderna,3.0,2023-06-08,False,Primary Health Center-2
+VAX00037,অর্ক প্রামানিক,87,Khulna,Pfizer-BioNTech,,2023-11-02,True,Mobile Vaccination Unit A
+VAX00038,অভিষেক তালুকদার,86,Khulna,Sinovac,1.0,2023-10-18,False,Community Clinic North
+VAX00039,নাদিম খান,50,Rangpur,Novavax,1.0,2024-04-18,False,Dhaka Medical College
+VAX00040,অদৃতা গঙ্গোপাধ্যায়,14,Barisal,Pfizer-BioNTech,1.0,2023-03-27,False,Community Clinic North
+VAX00041,চঞ্চল মৃধা,19,Mymensingh,Novavax,3.0,2023-02-17,False,Primary Health Center-2
+VAX00042,শহিদুল সিনহা,63,Khulna,AstraZeneca,1.0,2024-07-23,False,Mobile Vaccination Unit B
+VAX00043,আয়ুষ সিনহা,70,Mymensingh,AstraZeneca,2.0,2023-05-03,False,Primary Health Center-2
+VAX00044,নন্দিতা মন্ডল,17,Khulna,Pfizer-BioNTech,2.0,2024-09-15,False,Chattogram Medical College
+VAX00045,রাজ সিনহা,76,Barisal,Pfizer-BioNTech,2.0,2024-10-09,False,Mobile Vaccination Unit B
+VAX00046,ইউসুফ মন্ডল,44,Rangpur,Novavax,1.0,2023-08-09,False,Dhaka Medical College
+VAX00047,দূর্গা মোড়ল,16,Khulna,AstraZeneca,2.0,2024-05-23,False,Chattogram Medical College
+VAX00048,আকাশ মিশ্র,20,Khulna,Sinovac,2.0,2023-03-29,False,Primary Health Center-2
+VAX00049,আনন্দ হুরাইরা,36,Rangpur,Moderna,3.0,2024-01-25,False,Community Clinic South
+VAX00050,আশা মোড়ল,25,Rangpur,Moderna,3.0,2023-01-02,False,Community Clinic South
+VAX00051,তন্ময় রহমান,3,Rangpur,Novavax,2.0,2023-08-02,False,Community Clinic North
+VAX00052,ডলি দাশগুপ্তা,19,Dhaka,Moderna,1.0,2023-05-25,False,Primary Health Center-2
+VAX00053,কেয়া মোড়ল,54,Rangpur,Sinovac,3.0,2023-07-28,True,Primary Health Center-1
+VAX00054,আরুণি সেন,26,Barisal,Sinovac,2.0,2023-08-16,False,
+VAX00055,বিনা সিং,43,Barisal,Sinovac,1.0,2023-06-14,False,Dhaka Medical College
+VAX00056,অলোকা বোস,13,Rajshahi,Novavax,1.0,2023-09-01,False,Primary Health Center-2
+VAX00057,আনিস রহমান,50,Rangpur,Pfizer-BioNTech,3.0,2024-02-02,False,Primary Health Center-1
+VAX00058,রুদ্র বিশ্বাস,87,Khulna,Moderna,2.0,2024-10-19,False,
+VAX00059,মিষ্টি দাশগুপ্তা,70,Barisal,Moderna,1.0,2023-10-07,False,Chattogram Medical College
+VAX00060,দূর্গা ঠাকুর,33,Khulna,Sinovac,2.0,2024-10-15,False,Mobile Vaccination Unit B
+VAX00061,নাইম রহমান,36,Barisal,Pfizer-BioNTech,1.0,2024-10-17,False,Dhaka Medical College
+VAX00062,আয়ুষ দে,21,Barisal,Sinovac,3.0,2024-02-17,False,Primary Health Center-2
+VAX00063,সাবের তালুকদার,10,Rangpur,Pfizer-BioNTech,,2024-04-24,False,Mobile Vaccination Unit B
+VAX00064,মনোজ দেব,31,Rajshahi,Novavax,2.0,2023-11-30,True,
+VAX00065,সুরভি পাণ্ডে,46,Barisal,Novavax,1.0,2023-02-03,False,Chattogram Medical College
+VAX00066,আব্বাস কাদের,65,Barisal,Novavax,1.0,2024-09-18,True,Chattogram Medical College
+VAX00067,অমল দেব,84,Rangpur,Novavax,3.0,2024-09-01,False,Primary Health Center-2
+VAX00068,অভি সরকার,55,Mymensingh,Pfizer-BioNTech,3.0,2024-04-09,False,
+VAX00069,আশুতোষ মোড়ল,40,Rangpur,Pfizer-BioNTech,3.0,2023-08-15,False,Primary Health Center-2
+VAX00070,প্রীতি চৌধুরী,31,Mymensingh,Moderna,2.0,2024-08-17,True,Dhaka Medical College
+VAX00071,আমায়া গঙ্গোপাধ্যায়,17,Barisal,Pfizer-BioNTech,1.0,2024-12-20,False,Community Clinic South
+VAX00072,আব্বাস হক,25,Khulna,Sinovac,3.0,2024-01-19,False,Mobile Vaccination Unit A
+VAX00073,বাকের খাতুন,65,Barisal,Sinovac,1.0,2024-06-14,False,Community Clinic South
+VAX00074,প্রিয়া প্রধান,83,Barisal,AstraZeneca,2.0,2023-03-08,False,Primary Health Center-2
+VAX00075,আমায়া বসু,47,Barisal,Pfizer-BioNTech,2.0,2023-03-04,True,Chattogram Medical College
+VAX00076,বিপাশা রাও,36,Rangpur,Moderna,1.0,2024-12-08,False,Mobile Vaccination Unit B
+VAX00077,আরিয়া মোড়ল,49,Rangpur,Novavax,3.0,2023-09-01,False,Community Clinic South
+VAX00078,রাশেদ মজুমদার,72,Khulna,Pfizer-BioNTech,2.0,2024-06-01,False,Community Clinic North
+VAX00079,তনয় আওয়াল,83,Barisal,Novavax,3.0,2023-09-30,False,Chattogram Medical College
+VAX00080,আশ্বিনী বোস,32,Khulna,Novavax,1.0,2023-11-09,False,Primary Health Center-1
+VAX00081,আশুতোষ প্রামানিক,37,Mymensingh,Pfizer-BioNTech,2.0,2023-04-19,False,Community Clinic North
+VAX00082,আদি হক,17,Barisal,Pfizer-BioNTech,3.0,2023-08-15,False,Mobile Vaccination Unit B
+VAX00083,ইমতিয়াজ সিনহা,87,Rangpur,AstraZeneca,2.0,2023-02-25,True,Community Clinic North
+VAX00084,কেয়া খান,48,Rangpur,Moderna,3.0,2024-02-28,False,Primary Health Center-2
+VAX00085,মিলন মন্ডল,47,Khulna,Moderna,3.0,2023-02-19,True,Mobile Vaccination Unit A
+VAX00086,মিম মোড়ল,48,Mymensingh,Sinovac,3.0,2023-05-05,False,Primary Health Center-2
+VAX00087,মুনতাসির মোড়ল,81,Rangpur,Sinovac,1.0,2023-04-06,True,Primary Health Center-2
+VAX00088,রায়হান বেগম,84,Barisal,Pfizer-BioNTech,2.0,2024-09-08,False,Primary Health Center-2
+VAX00089,জয়দীপ সিনহা,86,Barisal,Sinovac,1.0,2024-04-25,False,Primary Health Center-2
+VAX00090,আরিয়ান সরকার,56,Rangpur,Moderna,2.0,2024-02-08,True,Mobile Vaccination Unit B
+VAX00091,অলোকা রায়,22,Barisal,Pfizer-BioNTech,1.0,2023-03-21,False,Primary Health Center-1
+VAX00092,নিশিতা রাও,43,Mymensingh,Pfizer-BioNTech,1.0,2024-06-12,False,Primary Health Center-1
+VAX00093,প্রিয়া দেব,73,Mymensingh,Pfizer-BioNTech,2.0,2023-09-03,False,Dhaka Medical College
+VAX00094,অদিতি মন্ডল,7,Rangpur,Sinovac,2.0,2024-11-28,False,Dhaka Medical College
+VAX00095,সজীব হোসাইন,45,Khulna,AstraZeneca,1.0,2024-10-06,False,Mobile Vaccination Unit B
+VAX00096,মিথিলা বিশ্বাস,51,Khulna,Pfizer-BioNTech,1.0,2024-03-04,False,Primary Health Center-2
+VAX00097,কবিতা মন্ডল,34,Khulna,Sinovac,2.0,2024-06-23,False,Dhaka Medical College
+VAX00098,আদি হাকিম,38,Khulna,Pfizer-BioNTech,3.0,2024-12-08,True,Dhaka Medical College
+VAX00099,করিম রহমান,3,Chattogram,Pfizer-BioNTech,3.0,2024-12-25,False,
+VAX00100,অজিত বোস,25,Rangpur,Sinovac,2.0,2023-07-29,False,Community Clinic North
+VAX00101,অভি আলম,23,Mymensingh,Moderna,2.0,2023-02-03,False,Chattogram Medical College
+VAX00102,নন্দিতা দেব,28,Rajshahi,Sinovac,3.0,2024-11-26,False,Chattogram Medical College
+VAX00103,অভি মোড়ল,15,Mymensingh,Pfizer-BioNTech,3.0,2023-08-25,False,Community Clinic South
+VAX00104,অন্তরা মৃধা,7,Khulna,Pfizer-BioNTech,2.0,2024-03-03,True,
+VAX00105,আশীষ ঠাকুর,24,Chattogram,Pfizer-BioNTech,3.0,2024-07-26,False,Dhaka Medical College
+VAX00106,জয়দীপ বিশ্বাস,88,Rangpur,Sinovac,1.0,2023-05-23,False,Community Clinic South
+VAX00107,মিষ্টি বাগচী,41,Khulna,Novavax,1.0,2023-08-19,True,Community Clinic South
+VAX00108,রাশেদুল খাতুন,0,Khulna,Pfizer-BioNTech,3.0,2024-07-20,False,Community Clinic North
+VAX00109,ঈশানি চৌধুরী,20,Rangpur,AstraZeneca,3.0,2023-12-15,False,Dhaka Medical College
+VAX00110,প্রত্যয় আবদুল্লাহ,71,Barisal,Sinovac,1.0,2023-11-29,False,Mobile Vaccination Unit B
+VAX00111,শহিদুল জামান,50,Barisal,Pfizer-BioNTech,2.0,2024-08-16,False,Chattogram Medical College
+VAX00112,ইমন মোড়ল,59,Barisal,Pfizer-BioNTech,,2024-07-04,False,Primary Health Center-2
+VAX00113,কাফি প্রামানিক,33,Khulna,Pfizer-BioNTech,3.0,2023-06-21,False,Mobile Vaccination Unit A
+VAX00114,বাকের রহমান,84,Barisal,Pfizer-BioNTech,1.0,2024-08-20,False,Mobile Vaccination Unit B
+VAX00115,মাধুরী বর্মন,17,Khulna,AstraZeneca,2.0,2024-02-01,False,Dhaka Medical College
+VAX00116,আকাশ হুরাইরা,37,Chattogram,Novavax,3.0,2023-04-20,False,Chattogram Medical College
+VAX00117,ইকবাল আলম,71,Khulna,Sinovac,3.0,2023-09-22,False,Community Clinic North
+VAX00118,অঞ্জনা বিশ্বাস,66,Barisal,Moderna,2.0,2024-01-20,False,Primary Health Center-1
+VAX00119,শাওন রাও,35,Barisal,Novavax,3.0,2023-02-21,False,Community Clinic North
+VAX00120,ইউসুফ প্রামানিক,71,Barisal,Sinovac,3.0,2024-07-17,False,Dhaka Medical College
+VAX00121,তন্ময় সিং,90,Khulna,Pfizer-BioNTech,1.0,2024-05-17,False,Primary Health Center-2
+VAX00122,দূর্গা গঙ্গোপাধ্যায়,69,Chattogram,Pfizer-BioNTech,3.0,2024-06-15,False,Chattogram Medical College
+VAX00123,অলোকা সিং,12,Barisal,Pfizer-BioNTech,1.0,2023-02-04,False,Dhaka Medical College
+VAX00124,তামিম চৌধুরী,35,Khulna,Moderna,2.0,2023-05-31,True,Primary Health Center-2
+VAX00125,অভিষেক তালুকদার,55,Dhaka,Sinovac,1.0,2024-03-13,False,Community Clinic North

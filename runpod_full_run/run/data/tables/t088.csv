@@ -1,0 +1,151 @@
+vacc_id,patient_name,জেলা,vaccine_type,dose_number,vaccination_date,is_fully_vaccinated,side_effect_reported,center_name,phone_no
+VAC00001,বৃষ্টি তালুকদার,Rangpur,Pfizer,1.0,2024-03-28,True,False,Barnett Inc,01853705323
+VAC00002,তনয় আওয়াল,Rajshahi,Pfizer,1.0,2023-01-18,True,False,"Wilson, Thompson and Murphy",01745021847
+VAC00003,প্রিতম মজুমদার,Chattogram,Pfizer,1.0,2024-06-22,True,False,Mercado and Sons,01277080585
+VAC00004,শ্রাবন্তী দাশগুপ্তা,Mymensingh,Pfizer,1.0,2023-04-27,True,False,"Crane, Cole and Martinez",01914247681
+VAC00005,চঞ্চল সেন,Chattogram,Covaxin,2.0,2023-04-15,False,False,Powell-Wells,01251889813
+VAC00006,আজম ইসলাম,Sylhet,Pfizer,3.0,2023-02-21,True,False,Aguilar-Rodriguez,01296590514
+VAC00007,কাজল তালুকদার,Dhaka,Covaxin,2.0,2024-03-03,True,False,Taylor Ltd,01969343274
+VAC00008,মৃনাল সরকার,Khulna,Pfizer,2.0,2024-02-01,True,False,Koch-Decker,01060670857
+VAC00009,ইকবাল সিনহা,Barishal,Pfizer,2.0,2023-05-30,True,False,Johnson-Jackson,01742798283
+VAC00010,আলিয়া ঠাকুর,Sylhet,Pfizer,2.0,2024-09-22,True,False,Curtis Inc,01712210940
+VAC00011,তুষার হাকিম,Barishal,AstraZeneca,2.0,2023-12-31,True,False,Mcclain Ltd,01846400720
+VAC00012,চয়ন জামান,Chattogram,Covaxin,2.0,2023-01-19,True,True,Rivers-Robinson,01484417537
+VAC00013,মৃনাল বোস,Dhaka,Novavax,1.0,2024-02-19,True,False,Morris Ltd,01724690344
+VAC00014,শাওন জামান,Rajshahi,Covaxin,2.0,2023-06-13,True,False,"Carr, Harrison and Cook",01647794009
+VAC00015,রাজ রায়,Sylhet,Pfizer,3.0,2023-09-23,True,False,"Krueger, Flynn and Gardner",01920618733
+VAC00016,প্রশান্ত গাঙ্গুলি,Khulna,Sinopharm,3.0,2024-01-31,True,False,Hood-Smith,01306953596
+VAC00017,আবু হাকিম,Rajshahi,Sinopharm,1.0,2023-04-28,True,False,Smith Inc,01473802444
+VAC00018,অক্ষয় ব্যানার্জি,Sylhet,AstraZeneca,2.0,2023-03-23,True,False,Hernandez PLC,01490924786
+VAC00019,প্রিয়ম খান,Rajshahi,Pfizer,1.0,2023-04-07,True,False,"Ramirez, Owens and Wallace",01424256700
+VAC00020,নাদিম প্রামানিক,Khulna,Covaxin,3.0,2023-03-15,True,False,Russell-Davis,01787387803
+VAC00021,আশীষ প্রামানিক,Mymensingh,Pfizer,2.0,2024-07-07,True,False,Butler Inc,01992890915
+VAC00022,আশীষ কান্ত,Barishal,Sinopharm,3.0,2024-08-31,False,False,Boone-Baker,01043478155
+VAC00023,মিলা বিশ্বাস,Rangpur,Covaxin,3.0,2024-11-28,False,True,Mayo-Lopez,01881253379
+VAC00024,বিপাশা মিঞা,Dhaka,Pfizer,3.0,2024-01-23,True,False,Ward-Cooper,01794062940
+VAC00025,আমায়া বিশ্বাস,Rangpur,Pfizer,,2023-07-14,True,False,Dixon-Ortiz,01500961417
+VAC00026,বিদ্যা বসু,Sylhet,Pfizer,3.0,2024-10-14,True,True,Perry Ltd,01569969973
+VAC00027,শাওন মৃধা,Khulna,Pfizer,2.0,2023-06-01,True,False,Kirk Group,01571953645
+VAC00028,আতাহার আলি,Rangpur,Novavax,1.0,2023-12-04,False,False,Miller Inc,01578541319
+VAC00029,ইউসুফ প্রামানিক,Sylhet,Pfizer,1.0,2024-08-19,True,False,"Jones, Johnson and Gordon",01636088064
+VAC00030,মিলা বাগচী,Sylhet,Covaxin,,2024-03-21,True,False,Larsen and Sons,01618946262
+VAC00031,আয়ুশি ঘোষ,Mymensingh,Novavax,1.0,2023-10-14,True,False,James PLC,01577976779
+VAC00032,আশালতা সরকার,Rangpur,Pfizer,2.0,2024-04-13,True,False,"Stewart, Kerr and Thompson",01109033481
+VAC00033,জয়দীপ মন্ডল,Khulna,Pfizer,3.0,2023-11-27,True,False,"Hall, Scott and James",01474899199
+VAC00034,আশা জামান,Rangpur,Sinopharm,3.0,2024-06-11,True,False,Foster-Durham,01763984162
+VAC00035,সুরভি প্রামানিক,Dhaka,Covaxin,3.0,2024-12-09,True,False,Donaldson-Walker,01113311745
+VAC00036,বিদ্যা সিনহা,Sylhet,Pfizer,1.0,2024-09-15,True,False,Johnson Inc,01774348763
+VAC00037,মাধু পোদ্দার,Sylhet,Covaxin,2.0,2023-03-10,True,False,"Williams, Peterson and Smith",01546457551
+VAC00038,জগদীশ চ্যাটার্জি,Sylhet,Pfizer,1.0,2024-01-14,True,False,Francis LLC,01866755678
+VAC00039,সুরভি তালুকদার,Dhaka,Pfizer,1.0,2024-05-31,True,False,Elliott LLC,01320697029
+VAC00040,রাশেদুল বিশ্বাস,Rangpur,Pfizer,1.0,2024-07-30,True,False,Morgan Inc,01561854498
+VAC00041,শেখর প্রধান,Khulna,Pfizer,3.0,2023-03-14,True,False,Carey-Spence,01543797785
+VAC00042,বিদ্যা মৃধা,Sylhet,Covaxin,3.0,2024-01-28,False,False,Holt PLC,01300369327
+VAC00043,বিনা সাহা,Mymensingh,Moderna,3.0,2023-05-05,True,False,Bradley PLC,01026896320
+VAC00044,হৈমন্তী দাশগুপ্তা,Dhaka,Sinopharm,3.0,2023-05-22,True,False,Roberts PLC,01078533689
+VAC00045,নাইম আবদুল্লাহ,Rajshahi,Pfizer,1.0,2024-03-19,True,False,Smith Group,01817247070
+VAC00046,অর্পিতা সিং,Barishal,Pfizer,2.0,2024-05-21,True,False,"Weiss, Grant and Diaz",01648352234
+VAC00047,মাধুরী মিশ্র,Khulna,Moderna,3.0,2024-01-23,True,False,Stevens and Sons,01829660898
+VAC00048,মাধুরী বিশ্বাস,Sylhet,Sinopharm,,2023-05-16,True,True,"Esparza, Allen and Harding",01340422409
+VAC00049,আদি উদ্দিন,Barishal,Moderna,3.0,2024-10-01,True,False,"Rogers, Russell and Hunt",01637569010
+VAC00050,প্রদ্যুম্ন দাশগুপ্তা,Khulna,Covaxin,1.0,2024-01-18,False,False,"Terrell, Marquez and Allen",01380351963
+VAC00051,সাবের মন্ডল,Sylhet,Sinopharm,3.0,2024-03-07,True,False,"Rojas, Wallace and Burgess",01046626008
+VAC00052,ঈশানি সরকার,Mymensingh,Novavax,2.0,2023-09-17,True,False,Lin-Roberts,01004765851
+VAC00053,নাদিম জামান,Sylhet,Pfizer,1.0,2023-12-28,True,False,"Brown, Luna and Lyons",01953506275
+VAC00054,কাজল মিঞা,Rangpur,Covaxin,2.0,2024-09-16,True,False,Clark-Jordan,01219782710
+VAC00055,ইজাজ তাবাসসুম,Dhaka,Novavax,1.0,2023-01-30,True,False,"Lane, Adams and Taylor",01024025793
+VAC00056,প্রশান্ত বোস,Sylhet,Pfizer,2.0,2024-10-29,True,False,Smith-Perry,01109343812
+VAC00057,দূর্গা বসু,Dhaka,Pfizer,1.0,2024-11-05,True,False,Brown-White,01890778527
+VAC00058,মাধু দাস,Mymensingh,Covaxin,2.0,2024-02-11,True,False,Terry-Roberts,01369565106
+VAC00059,প্রান্ত সরকার,Rajshahi,Sinopharm,1.0,2023-07-30,True,False,"Mcgee, Smith and Jones",01996536820
+VAC00060,আশা প্রধান,Rangpur,Pfizer,2.0,2023-12-07,True,False,Camacho and Sons,01880152784
+VAC00061,বিপাশা খানম,Mymensingh,Pfizer,2.0,2023-07-14,True,False,"Butler, Archer and Garcia",01600201827
+VAC00062,ডলি মৃধা,Barishal,Sinopharm,1.0,2024-12-09,True,False,"Torres, Barry and Nguyen",01019765077
+VAC00063,শ্রাবনী দাস,Rangpur,Sinopharm,2.0,2023-06-16,True,False,Brown Ltd,01416107105
+VAC00064,বিরাট পাণ্ডে,Rajshahi,Moderna,1.0,2023-12-26,True,False,Bailey-Weiss,01907753332
+VAC00065,ঈশানি মন্ডল,Rajshahi,Moderna,1.0,2023-03-20,True,False,"Williams, Hays and Garcia",01750444454
+VAC00066,ডলি হোসাইন,Sylhet,Pfizer,2.0,2024-05-29,False,False,Bates-Reyes,01388631503
+VAC00067,জগদীশ চট্টোপাধ্যায়,Dhaka,Pfizer,2.0,2023-02-28,False,False,Collins-Potter,01421120932
+VAC00068,ইজাজ মজুমদার,Sylhet,Pfizer,1.0,2024-11-11,True,False,"Hall, Mooney and Curry",01670393032
+VAC00069,আজাদ ইসলাম,Khulna,Moderna,2.0,2023-03-31,True,False,Wood Inc,01771042703
+VAC00070,মাধু প্রামানিক,Dhaka,Moderna,3.0,2024-06-28,False,False,Henderson Group,01433039199
+VAC00071,আজম তালুকদার,Rangpur,Covaxin,1.0,2023-03-17,True,True,"Williams, Adams and Sullivan",01927356387
+VAC00072,মিষ্টি প্রামানিক,Mymensingh,Pfizer,3.0,2024-09-18,True,False,Mckay Ltd,01810906834
+VAC00073,ইজাজ আলি,Dhaka,Covaxin,1.0,2023-12-06,True,False,Estrada-Lee,01304791910
+VAC00074,শুভ প্রামানিক,Khulna,,3.0,2024-09-02,True,False,Rollins Ltd,01099229639
+VAC00075,মিষ্টি সাহা,Chattogram,Sinopharm,1.0,2024-05-25,True,False,Ochoa Ltd,01675329035
+VAC00076,দূর্গা মৃধা,Rangpur,Covaxin,3.0,2023-06-18,True,False,Sexton and Sons,01174794990
+VAC00077,তনয় মুখার্জি,Sylhet,Covaxin,3.0,2024-05-06,True,False,"Perez, Merritt and Hernandez",01217820236
+VAC00078,জনা জামান,Chattogram,Pfizer,3.0,2023-06-26,True,False,Chapman-Black,01915616992
+VAC00079,বিনা পাণ্ডে,Rangpur,Pfizer,3.0,2024-06-25,True,False,Adams-Wright,01525317567
+VAC00080,বিপাশা সিনহা,Sylhet,Covaxin,3.0,2024-06-13,False,False,"Davis, Adkins and Leach",01031894112
+VAC00081,অদিতি চৌধুরী,Sylhet,Novavax,,2023-08-13,True,True,"Sweeney, White and Stafford",01913059890
+VAC00082,রহিম হক,Sylhet,Pfizer,2.0,2023-08-28,True,False,Bender Inc,01622547555
+VAC00083,রাশেদুল সরকার,Dhaka,Sinopharm,3.0,2024-08-19,True,False,Jackson-Strickland,01024895793
+VAC00084,সজীব আবদুল্লাহ,Sylhet,Covaxin,2.0,2023-06-21,True,False,Ford-Green,01988636712
+VAC00085,অভিষেক আলি,Khulna,Covaxin,1.0,2024-08-16,True,False,Hale LLC,01271585078
+VAC00086,লিটন হুরাইরা,Khulna,AstraZeneca,3.0,2023-06-01,True,False,"Romero, Short and Williams",01328915525
+VAC00087,আব্বাস আক্তার,Sylhet,Moderna,1.0,2023-09-10,True,False,Hoffman Ltd,01381963401
+VAC00088,রাশেদ বিশ্বাস,Khulna,Sinopharm,3.0,2024-04-09,True,False,"Graves, Garner and Love",01266655303
+VAC00089,প্রদ্যুম্ন রায়,Chattogram,Sinopharm,1.0,2023-11-28,True,False,George-Davis,01921527311
+VAC00090,অর্ণব মন্ডল,Dhaka,Novavax,2.0,2023-04-12,False,False,Ramos-Buchanan,01964104814
+VAC00091,অর্না আরা,Rajshahi,Covaxin,1.0,2024-12-23,True,False,Stevens PLC,01514470019
+VAC00092,চয়ন পাণ্ডে,Dhaka,Covaxin,1.0,2024-10-28,True,False,Carter Group,01624248336
+VAC00093,ইউসুফ হোসাইন,Dhaka,Moderna,2.0,2024-03-27,True,False,Torres Group,01497613504
+VAC00094,ইশিতা চৌধুরী,Sylhet,Moderna,1.0,2023-12-21,True,False,Decker-Adams,01097408335
+VAC00095,শহিদুল সিনহা,Mymensingh,Pfizer,2.0,2023-02-04,True,False,"Ryan, Ware and Ruiz",01952402638
+VAC00096,আবু হোসাইন,Mymensingh,Covaxin,3.0,2023-05-17,True,False,Rios-Warner,01123602792
+VAC00097,আরুণি বিশ্বাস,Dhaka,Covaxin,2.0,2023-04-17,True,False,Dudley LLC,01999875406
+VAC00098,আনিস হক,Sylhet,Covaxin,1.0,2024-05-27,True,False,Bates-Garner,01805368765
+VAC00099,আনিস আওয়াল,Khulna,Pfizer,1.0,2024-02-13,True,False,Jordan-Wise,01127541855
+VAC00100,ইমতিয়াজ প্রামানিক,Mymensingh,Covaxin,1.0,2024-05-02,True,False,"Anderson, Thomas and Huang",01366162186
+VAC00101,অর্ঘ্য পাল,Mymensingh,Novavax,2.0,2023-11-03,False,True,"Robertson, Meyer and Stark",01002179513
+VAC00102,লিটন সাহা,Sylhet,Pfizer,2.0,2024-02-22,True,False,Morse-Jackson,01266458539
+VAC00103,মনোজ সেন,Barishal,Sinopharm,3.0,2023-01-24,True,False,Martin-Knight,01300471817
+VAC00104,অন্তরা আলি,Rajshahi,Sinopharm,,2023-04-11,True,False,Barron LLC,01403412300
+VAC00105,আসাদ আওয়াল,Rangpur,Pfizer,3.0,2023-04-30,True,False,Dunn-Black,01745585122
+VAC00106,আসাদ খান,Sylhet,Covaxin,3.0,2023-09-04,True,False,Galloway-Carlson,01157544930
+VAC00107,আশ্বিনী বর্মন,Rangpur,Novavax,2.0,2024-03-26,True,False,Bates-Humphrey,01218836596
+VAC00108,শ্রাবনী খাতুন,Mymensingh,Moderna,2.0,2024-02-18,False,False,"Wilkinson, Hughes and Hood",01502164331
+VAC00109,রাজু যাদব,Barishal,Pfizer,3.0,2023-12-19,True,False,Gill-Robertson,01303024924
+VAC00110,প্রিয়তি হক,Mymensingh,Moderna,1.0,2024-09-22,False,True,"Choi, Caldwell and Mathis",01896670695
+VAC00111,নাইম সরকার,Dhaka,Sinopharm,1.0,2023-07-06,True,False,"Singh, Hernandez and Jones",01726584793
+VAC00112,মাধুরী রাও,Sylhet,Pfizer,2.0,2024-03-15,True,False,"Mccarthy, Fields and Newton",01615310629
+VAC00113,অলোকা সিং,Barishal,Covaxin,3.0,2024-11-17,True,False,"Webb, Trevino and Hudson",01460043172
+VAC00114,আরাধ্যা মোড়ল,Chattogram,Pfizer,2.0,2023-10-03,True,False,Barnes-Fisher,01725819164
+VAC00115,বাকের তালুকদার,Khulna,AstraZeneca,2.0,2023-12-12,True,False,Nichols LLC,01620698220
+VAC00116,আরিয়া চ্যাটার্জি,Mymensingh,Covaxin,1.0,2023-03-15,True,False,Kennedy LLC,01366790330
+VAC00117,সুরভি হাকিম,Mymensingh,AstraZeneca,1.0,2024-04-23,True,False,Nelson Inc,01618673616
+VAC00118,দূর্গা মন্ডল,Chattogram,AstraZeneca,1.0,2024-11-30,True,False,"Davis, Duncan and Silva",01690995993
+VAC00119,অদৃতা কুমার,Khulna,AstraZeneca,2.0,2023-04-18,True,False,"Branch, Patel and Crawford",01309447961
+VAC00120,বৃষ্টি বেগম,Chattogram,Pfizer,2.0,2023-11-06,True,False,"Davis, Chandler and Mercado",01585671304
+VAC00121,মুনতাসির মোড়ল,Chattogram,Pfizer,2.0,2024-03-16,True,False,Robertson-Thomas,01910890966
+VAC00122,শেখর দাস,Rangpur,Moderna,1.0,2023-06-10,True,False,Lowe-Perry,01335583673
+VAC00123,অনিন্দিতা মন্ডল,Rajshahi,Pfizer,1.0,2024-03-10,True,False,Pittman-Stanley,01365601105
+VAC00124,আশা মন্ডল,Khulna,Covaxin,2.0,2023-06-27,False,False,Walker-Williams,01118748795
+VAC00125,দূর্গা দাশগুপ্তা,Khulna,Sinopharm,1.0,2024-08-28,True,False,"Jimenez, Thomas and Ray",01452711019
+VAC00126,মুশফিক হাকিম,Khulna,Sinopharm,1.0,2024-08-05,True,False,"Rivera, Perez and Miles",01785925041
+VAC00127,মিলা চৌধুরী,Rangpur,Covaxin,3.0,2023-06-29,True,False,"Stafford, Rose and Melendez",01462415471
+VAC00128,সুশান্ত মন্ডল,Mymensingh,Pfizer,1.0,2023-12-21,True,False,"Trujillo, Cunningham and Wright",01817570265
+VAC00129,বাঁধন খাতুন,Rangpur,Covaxin,1.0,2024-09-19,True,False,"Adams, Guerra and Gross",01713928612
+VAC00130,মুনতাসির আক্তার,Rangpur,Covaxin,1.0,2024-07-09,True,False,Adams-Jackson,01754428546
+VAC00131,সুরভি মজুমদার,Mymensingh,,2.0,2024-10-04,False,False,Flores-Tucker,01591344117
+VAC00132,ইশতিয়াক হক,Dhaka,Moderna,2.0,2023-02-01,True,False,"Morris, Sanders and Lee",01410108921
+VAC00133,শাহাবাজ মজুমদার,Barishal,Pfizer,2.0,2024-03-28,False,False,"Anderson, Brown and Rogers",01177749761
+VAC00134,চঞ্চল মৃধা,Khulna,Sinopharm,1.0,2024-08-23,True,False,Saunders Inc,01230127511
+VAC00135,অনিন্দিতা পোদ্দার,Rajshahi,Moderna,2.0,2024-05-04,True,False,"Moore, Sellers and Henry",01899923636
+VAC00136,অর্না হক,Rajshahi,Covaxin,2.0,2023-02-17,True,False,Poole-Key,01466440716
+VAC00137,সাব্বির প্রামানিক,Chattogram,Covaxin,1.0,2024-01-14,True,False,"Curtis, Howard and Dickson",01210400815
+VAC00138,রোহিত রহমান,Chattogram,Moderna,2.0,2023-04-03,True,False,Marquez-Bennett,01003738258
+VAC00139,নিশিতা বোস,Mymensingh,Pfizer,1.0,2023-10-09,True,False,Anderson-Anderson,01333004237
+VAC00140,শুভ মোড়ল,Sylhet,Pfizer,1.0,2023-10-14,True,False,Adams Group,01853578484
+VAC00141,আরাধ্যা সরকার,Chattogram,Pfizer,,2024-04-15,True,False,Bryant LLC,01342297203
+VAC00142,প্রান্ত শুক্লা,Dhaka,Covaxin,2.0,2023-06-20,True,False,Boyd-Russo,01687504735
+VAC00143,সাবের ইসলাম,Barishal,Covaxin,1.0,2024-02-16,True,False,"Mathews, Rodriguez and Mccoy",01981298345
+VAC00144,আবু সরকার,Barishal,Pfizer,3.0,2024-05-04,True,False,Humphrey-Herrera,01562464044
+VAC00145,কাবেরি মোড়ল,Khulna,Pfizer,1.0,2023-04-01,True,False,"Hernandez, Robinson and Smith",01165028570
+VAC00146,আরিয়ান আওয়াল,Barishal,Pfizer,1.0,2024-02-22,True,False,Higgins-Hernandez,01956211313
+VAC00147,মাধুরী মজুমদার,Sylhet,AstraZeneca,1.0,2024-09-23,True,False,"Moore, Washington and Garcia",01542220777
+VAC00148,অন্তরা বিশ্বাস,Sylhet,Sinopharm,3.0,2024-08-13,True,False,Stevens-Walters,01551277466
+VAC00149,কাফি সরকার,Mymensingh,Novavax,1.0,2024-10-08,True,False,"Orozco, Marquez and Ramos",01710761621
+VAC00150,বাদল বাগচী,Sylhet,Novavax,1.0,2023-05-27,True,True,Thompson-Johnson,01022124389

@@ -1,0 +1,151 @@
+worker_id,full_name,garden_name,role,join_date,monthly_wage_bdt,is_permanent,phone_number
+TG00001,আবির আলি,,Field Supervisor,2021-11-01,14560.0,True,01624423671
+TG00002,আমায়া মৃধা,Lakshmipur Tea Estate,Field Supervisor,2015-06-22,11183.0,True,01497921750
+TG00003,সাবের সরকার,Dewanganj Garden,Seasonal Worker,2017-10-30,13658.0,False,01416894365
+TG00004,শাহজাহান খাতুন,Khaliajuri Plantation,Maintenance Staff,2019-12-31,12671.0,True,01615875716
+TG00005,মৃত্যুঞ্জয় পোদ্দার,Sagar Tea Garden,Plucker,2017-09-19,13088.0,True,01980078238
+TG00006,তন্ময় পাল,Dewanganj Garden,Harvest Collector,2021-06-10,11693.0,False,01108915933
+TG00007,আদি চৌধুরী,Dewanganj Garden,Maintenance Staff,2017-09-11,12723.0,False,01803261344
+TG00008,মনোজ মিশ্র,Dewanganj Garden,Maintenance Staff,2018-12-10,8843.0,True,01469391813
+TG00009,নাইম হোসাইন,Bakshiganj Estate,Seasonal Worker,2022-10-20,12229.0,False,01507802760
+TG00010,বাকের মোড়ল,Dewanganj Garden,Harvest Collector,2018-05-29,9587.0,False,01093708490
+TG00011,শাহাবাজ উদ্দিন,Khaliajuri Plantation,Plucker,2023-01-17,8747.0,True,01108016921
+TG00012,কাফি ইসলাম,Lakshmipur Tea Estate,Seasonal Worker,2017-06-12,10847.0,True,01915668042
+TG00013,নিশিতা প্রামানিক,Khaliajuri Plantation,Field Supervisor,2018-06-23,9069.0,False,01312273551
+TG00014,শ্রাবন্তী আলম,Khaliajuri Plantation,Plucker,2017-11-17,14522.0,False,01028272944
+TG00015,ঋষিতা সরকার,Sagar Tea Garden,Maintenance Staff,2023-12-15,10054.0,False,01211844887
+TG00016,তুষার চৌধুরী,Sagar Tea Garden,Maintenance Staff,2021-04-16,9375.0,True,01593650026
+TG00017,নিশিতা জামান,Dewanganj Garden,Seasonal Worker,2016-09-15,9849.0,False,01214388098
+TG00018,ইমতিয়াজ মজুমদার,Lakshmipur Tea Estate,Plucker,2017-12-27,13186.0,True,01073580213
+TG00019,শহিদুল উদ্দিন,Sagar Tea Garden,Field Supervisor,2017-05-23,11735.0,True,01229075318
+TG00020,সৌম্য পাণ্ডে,Khaliajuri Plantation,Maintenance Staff,2022-08-28,10180.0,True,01644896764
+TG00021,অভি দে,Dewanganj Garden,Seasonal Worker,2016-03-07,13164.0,False,01988262462
+TG00022,অর্ঘ্য বিশ্বাস,Lakshmipur Tea Estate,Seasonal Worker,2019-04-08,12433.0,False,01677326533
+TG00023,শুভ ইসলাম,Sagar Tea Garden,Maintenance Staff,2023-11-23,13057.0,False,01048921199
+TG00024,মনোজ মজুমদার,Sagar Tea Garden,Field Supervisor,2021-01-07,12649.0,False,01958583004
+TG00025,বিনয় চ্যাটার্জি,Lakshmipur Tea Estate,Seasonal Worker,2015-05-27,,True,01611305317
+TG00026,চঞ্চল চৌধুরী,Dewanganj Garden,Seasonal Worker,2022-11-08,8639.0,False,01125949530
+TG00027,আব্বাস মোড়ল,Lakshmipur Tea Estate,Field Supervisor,2022-09-21,14059.0,True,01257416131
+TG00028,আয়ুশি মিশ্র,Sagar Tea Garden,Seasonal Worker,2021-09-08,10858.0,False,01084722209
+TG00029,আকাশ আওয়াল,Khaliajuri Plantation,Maintenance Staff,2021-11-08,13135.0,True,01973073260
+TG00030,শাহাবাজ মন্ডল,Lakshmipur Tea Estate,Maintenance Staff,2015-09-09,9933.0,False,01704092171
+TG00031,প্রিয়তি তাবাসসুম,Sagar Tea Garden,Harvest Collector,2019-12-10,9547.0,False,01305586939
+TG00032,প্রিয়াঙ্কা বর্মন,Lakshmipur Tea Estate,Field Supervisor,2020-07-04,12588.0,False,01164077225
+TG00033,আরাধ্যা ঠাকুর,Lakshmipur Tea Estate,Seasonal Worker,2023-05-02,11888.0,False,01937651388
+TG00034,নয়ন হোসাইন,Khaliajuri Plantation,Seasonal Worker,2021-10-21,13709.0,False,01336599568
+TG00035,শান্ত মিত্র,Khaliajuri Plantation,Plucker,2022-05-04,9912.0,False,01135975335
+TG00036,কুনাল মোড়ল,Lakshmipur Tea Estate,Harvest Collector,2022-08-07,11438.0,False,01721131185
+TG00037,অনন্যা বন্দোপাধ্যায়,Lakshmipur Tea Estate,Field Supervisor,2019-09-01,12852.0,True,01580597370
+TG00038,মুনতাকিম আবদুল্লাহ,Dewanganj Garden,Plucker,2015-10-24,14852.0,False,01701565261
+TG00039,অভিষেক মিত্র,Khaliajuri Plantation,Seasonal Worker,2019-01-15,12508.0,True,01043040727
+TG00040,শুভশ্রী বসু,Sagar Tea Garden,Field Supervisor,2017-03-11,12843.0,True,01035832592
+TG00041,জয়দীপ তালুকদার,Bakshiganj Estate,Maintenance Staff,2020-04-02,9942.0,True,01820473616
+TG00042,সুরভি তালুকদার,Lakshmipur Tea Estate,Field Supervisor,2019-06-05,11926.0,True,01010561667
+TG00043,বিদ্যা পাণ্ডে,Dewanganj Garden,Plucker,2018-03-22,9674.0,False,01671236769
+TG00044,প্রিয়া উদ্দিন,Lakshmipur Tea Estate,Harvest Collector,2019-09-16,8613.0,False,01234480342
+TG00045,কাজল মোড়ল,,Plucker,2020-02-20,8167.0,True,01849493353
+TG00046,রহিম হুরাইরা,Lakshmipur Tea Estate,Field Supervisor,2015-07-21,10537.0,True,01557979712
+TG00047,অহনা খানম,Lakshmipur Tea Estate,Maintenance Staff,2022-05-26,8970.0,False,01117865176
+TG00048,অর্ক মিঞা,Khaliajuri Plantation,Plucker,2019-09-05,8829.0,False,01679097061
+TG00049,অশোক সরকার,Sagar Tea Garden,Maintenance Staff,2016-08-25,11939.0,True,01606264345
+TG00050,বিদ্যা কুমার,Lakshmipur Tea Estate,Seasonal Worker,2021-02-15,9973.0,True,01635278504
+TG00051,আয়ুষ রাও,Dewanganj Garden,Field Supervisor,2018-09-11,11002.0,False,01113849702
+TG00052,অদৃতা সরকার,Lakshmipur Tea Estate,Maintenance Staff,2019-03-17,11273.0,True,01313087427
+TG00053,আতাহার মজুমদার,Dewanganj Garden,Field Supervisor,2018-02-07,14640.0,True,01620780182
+TG00054,প্রান্ত আবদুল্লাহ,Sagar Tea Garden,Maintenance Staff,2016-06-26,10170.0,True,01505529837
+TG00055,ইমন প্রামানিক,Lakshmipur Tea Estate,Seasonal Worker,2022-05-17,9849.0,True,01642756279
+TG00056,সৌম্য সিনহা,Bakshiganj Estate,Plucker,2016-11-02,14890.0,True,01111214550
+TG00057,মিনা পাণ্ডে,Lakshmipur Tea Estate,Seasonal Worker,2016-10-08,13015.0,False,01912708566
+TG00058,অর্ক বিশ্বাস,Lakshmipur Tea Estate,Maintenance Staff,2019-11-04,10811.0,False,01229596529
+TG00059,শান্ত কান্ত,Lakshmipur Tea Estate,Seasonal Worker,2020-04-05,8209.0,False,01383924330
+TG00060,বাকের মৃধা,Dewanganj Garden,Harvest Collector,2015-05-20,9237.0,False,01948761280
+TG00061,ইশিতা চ্যাটার্জি,Khaliajuri Plantation,Seasonal Worker,2016-02-16,10962.0,True,01052660312
+TG00062,অহনা খাতুন,Khaliajuri Plantation,Field Supervisor,2017-10-09,,True,01000876187
+TG00063,প্রশান্ত আচার্য্য,Dewanganj Garden,Seasonal Worker,2016-03-16,11317.0,True,01759801152
+TG00064,একরামুল হুরাইরা,Dewanganj Garden,Plucker,2022-02-20,10410.0,True,01025299933
+TG00065,রিনা মজুমদার,Lakshmipur Tea Estate,Field Supervisor,2022-10-04,9020.0,True,01530818375
+TG00066,নন্দিতা সরকার,Lakshmipur Tea Estate,Harvest Collector,2019-06-01,13600.0,True,01846131113
+TG00067,মিম সিনহা,Khaliajuri Plantation,Field Supervisor,2023-02-25,14117.0,True,01483814003
+TG00068,আলিয়া ঠাকুর,Lakshmipur Tea Estate,Maintenance Staff,2018-08-25,12026.0,False,01007559255
+TG00069,এনামুল তাবাসসুম,Lakshmipur Tea Estate,Seasonal Worker,2020-05-09,12534.0,True,01822309396
+TG00070,অভি বাগচী,Lakshmipur Tea Estate,Seasonal Worker,2023-02-27,8917.0,True,01112985351
+TG00071,প্রীতি রাও,Khaliajuri Plantation,Plucker,2019-10-17,13322.0,False,01114978638
+TG00072,অর্ঘ্য বোস,Sagar Tea Garden,Plucker,2019-11-04,13579.0,True,01052102906
+TG00073,রাশেদুল মজুমদার,Sagar Tea Garden,Seasonal Worker,2017-05-01,10365.0,False,01778344239
+TG00074,নয়ন হোসাইন,Bakshiganj Estate,Harvest Collector,2021-03-10,12948.0,True,01826991274
+TG00075,মৃনাল সেন,Lakshmipur Tea Estate,Plucker,2020-05-13,12602.0,False,01046151526
+TG00076,আজাদ আক্তার,Bakshiganj Estate,Seasonal Worker,2019-10-29,10601.0,False,01926077277
+TG00077,আনিস মৃধা,Khaliajuri Plantation,Field Supervisor,2017-12-18,,True,01502797606
+TG00078,আরিয়ান বিশ্বাস,Khaliajuri Plantation,Plucker,2017-06-20,11376.0,True,01200684706
+TG00079,ইশতিয়াক হক,Dewanganj Garden,Maintenance Staff,2021-09-13,8738.0,True,01385663139
+TG00080,অদিতি চন্দ্র,Sagar Tea Garden,Maintenance Staff,2023-06-08,10736.0,True,01638527730
+TG00081,মুশফিক সরকার,Khaliajuri Plantation,Field Supervisor,2019-01-08,13323.0,True,01669096737
+TG00082,সাব্বির হাকিম,Khaliajuri Plantation,Maintenance Staff,2015-02-11,13488.0,True,01299690831
+TG00083,নয়ন মন্ডল,Dewanganj Garden,Maintenance Staff,2019-05-24,13247.0,True,01438569002
+TG00084,আজাদ আলি,Sagar Tea Garden,Plucker,2022-04-05,11066.0,True,01434579498
+TG00085,শুভশ্রী ব্যানার্জি,Sagar Tea Garden,Field Supervisor,2015-11-29,8141.0,False,01318027192
+TG00086,শ্রাবন্তী খান,Sagar Tea Garden,Maintenance Staff,2017-04-20,12233.0,False,01684581379
+TG00087,বিদ্যা মন্ডল,Dewanganj Garden,Plucker,2022-01-14,,False,01152197495
+TG00088,মুনতাকিম প্রামানিক,,Field Supervisor,2022-06-11,12803.0,True,01435281742
+TG00089,লতা মৃধা,Khaliajuri Plantation,Maintenance Staff,2015-03-06,12602.0,False,01822296970
+TG00090,প্রিয়তি তালুকদার,Khaliajuri Plantation,Harvest Collector,2023-11-17,11962.0,False,01213943360
+TG00091,ইমতিয়াজ বেগম,Lakshmipur Tea Estate,Plucker,2017-03-02,10623.0,True,01062824214
+TG00092,প্রান্ত মজুমদার,Lakshmipur Tea Estate,Field Supervisor,2016-02-20,13523.0,True,01023759077
+TG00093,আকাশ হাকিম,Lakshmipur Tea Estate,Field Supervisor,2016-07-24,14533.0,False,01924482656
+TG00094,মোস্তাফিজ সরকার,Lakshmipur Tea Estate,Field Supervisor,2019-04-08,9425.0,True,01810624008
+TG00095,অলোকা সিনহা,Lakshmipur Tea Estate,Seasonal Worker,2020-11-10,10109.0,True,01633115399
+TG00096,সুরভি পাল,Bakshiganj Estate,Harvest Collector,2021-11-10,9110.0,False,01344420328
+TG00097,প্রত্যয় তালুকদার,Lakshmipur Tea Estate,Plucker,2023-11-09,8421.0,True,01443406846
+TG00098,মনোজ সিনহা,Dewanganj Garden,Seasonal Worker,2015-05-02,11607.0,True,01201359052
+TG00099,অদৃতা বিশ্বাস,Sagar Tea Garden,Plucker,2020-11-09,12623.0,True,01692076130
+TG00100,আমায়া দত্ত,Dewanganj Garden,Maintenance Staff,2019-03-23,14299.0,True,01711719593
+TG00101,আশুতোষ কান্ত,Khaliajuri Plantation,Plucker,2015-02-21,10529.0,True,01373175427
+TG00102,শহিদুল মৃধা,Khaliajuri Plantation,Field Supervisor,2017-04-13,14089.0,False,01487513744
+TG00103,শাহাবাজ চৌধুরী,Dewanganj Garden,Maintenance Staff,2021-05-09,13742.0,True,01192917989
+TG00104,কাবেরি মৃধা,,Maintenance Staff,2019-03-09,11045.0,True,01759922381
+TG00105,আতাহার প্রামানিক,Sagar Tea Garden,Seasonal Worker,2017-09-24,8615.0,True,01651119313
+TG00106,আব্বাস মৃধা,Lakshmipur Tea Estate,Maintenance Staff,2022-04-19,13088.0,True,01881224296
+TG00107,আরুণি মৃধা,Sagar Tea Garden,Harvest Collector,2017-10-25,8505.0,False,01637902030
+TG00108,আশীষ সরকার,Khaliajuri Plantation,Seasonal Worker,2016-01-01,13093.0,True,01500378717
+TG00109,বিদ্যা মজুমদার,Lakshmipur Tea Estate,Seasonal Worker,2023-09-11,14403.0,True,01974297808
+TG00110,মুশফিক প্রামানিক,Khaliajuri Plantation,Maintenance Staff,2022-06-06,14000.0,True,01330077136
+TG00111,অদিতি রাও,Lakshmipur Tea Estate,Seasonal Worker,2020-04-12,10106.0,False,01723665749
+TG00112,ইমতিয়াজ আরা,Lakshmipur Tea Estate,Seasonal Worker,2015-06-14,14947.0,False,01893734767
+TG00113,বাকের হুরাইরা,Dewanganj Garden,Seasonal Worker,2018-02-10,11234.0,True,01409266307
+TG00114,মুনতাসির মজুমদার,Sagar Tea Garden,Field Supervisor,2016-02-11,11081.0,True,01702372430
+TG00115,ইজাজ মজুমদার,Sagar Tea Garden,Plucker,2019-08-07,8399.0,True,01489429223
+TG00116,মিলন চন্দ্র,Lakshmipur Tea Estate,Plucker,2022-02-11,8266.0,False,01864236942
+TG00117,মনোজ গঙ্গোপাধ্যায়,Dewanganj Garden,Field Supervisor,2016-08-15,12166.0,True,01593116340
+TG00118,মোস্তাফিজ মোড়ল,Lakshmipur Tea Estate,Maintenance Staff,2020-03-10,9034.0,True,01620121092
+TG00119,নাদিম সরকার,Lakshmipur Tea Estate,Field Supervisor,2022-06-26,11289.0,True,01561745728
+TG00120,রায়হান প্রামানিক,Bakshiganj Estate,Seasonal Worker,2018-09-25,8789.0,False,01068517606
+TG00121,বিপাশা শুক্লা,Lakshmipur Tea Estate,Seasonal Worker,2022-10-12,14857.0,False,01119990833
+TG00122,নিশিতা গঙ্গোপাধ্যায়,Lakshmipur Tea Estate,Plucker,2015-06-16,12185.0,True,01418159103
+TG00123,মৃনাল সিনহা,Lakshmipur Tea Estate,Seasonal Worker,2017-10-16,9290.0,False,01092402073
+TG00124,শাহাবাজ প্রামানিক,Lakshmipur Tea Estate,Plucker,2020-03-29,13878.0,True,01181876253
+TG00125,আসাদ মজুমদার,Sagar Tea Garden,Field Supervisor,2016-03-01,12252.0,True,01783286425
+TG00126,আরাধ্যা চৌধুরী,Lakshmipur Tea Estate,Seasonal Worker,2017-08-26,9605.0,True,01654297321
+TG00127,রাজু চট্টোপাধ্যায়,Lakshmipur Tea Estate,Field Supervisor,2016-04-22,14125.0,True,01578847430
+TG00128,শহিদুল প্রামানিক,Lakshmipur Tea Estate,Plucker,2020-11-19,8811.0,True,01134503723
+TG00129,আশুতোষ মজুমদার,Lakshmipur Tea Estate,Maintenance Staff,2016-11-06,11661.0,True,01990269638
+TG00130,কাফি উদ্দিন,Lakshmipur Tea Estate,Maintenance Staff,2015-10-20,12545.0,True,01858781392
+TG00131,রায়হান মৃধা,Dewanganj Garden,Field Supervisor,2022-06-26,9022.0,True,01725349692
+TG00132,শাহজাহান মজুমদার,Lakshmipur Tea Estate,Plucker,2021-07-12,11100.0,True,01179038360
+TG00133,জয়দীপ তালুকদার,Lakshmipur Tea Estate,Maintenance Staff,2015-07-13,14458.0,True,01974671756
+TG00134,রাজু মজুমদার,Sagar Tea Garden,Harvest Collector,2015-09-16,10833.0,False,01320577699
+TG00135,প্রিয় হক,Khaliajuri Plantation,Plucker,2017-06-09,11251.0,True,01484638999
+TG00136,আমায়া মজুমদার,Khaliajuri Plantation,Seasonal Worker,2020-02-25,,False,01568204916
+TG00137,করিম সিনহা,Khaliajuri Plantation,Seasonal Worker,2016-12-18,11772.0,True,01248070095
+TG00138,রাজ শুক্লা,Lakshmipur Tea Estate,Seasonal Worker,2020-09-08,10267.0,False,01180577754
+TG00139,কেয়া গঙ্গোপাধ্যায়,Lakshmipur Tea Estate,Plucker,2018-11-15,9827.0,False,01278924629
+TG00140,কাবেরি বাগচী,Lakshmipur Tea Estate,Field Supervisor,2020-06-30,10007.0,True,01156527314
+TG00141,বিদ্যা প্রধান,Lakshmipur Tea Estate,Seasonal Worker,2021-02-20,9319.0,True,01960949486
+TG00142,রুদ্র চৌধুরী,Lakshmipur Tea Estate,Maintenance Staff,2017-11-25,9103.0,False,01220324317
+TG00143,আনন্দ বিশ্বাস,Sagar Tea Garden,Plucker,2021-03-19,10679.0,False,01020395417
+TG00144,এনামুল হাকিম,Sagar Tea Garden,Seasonal Worker,2018-08-16,9010.0,False,01291417451
+TG00145,আশ্বিনী রায়,Khaliajuri Plantation,Seasonal Worker,2023-09-22,14985.0,True,01753391015
+TG00146,আশা মৃধা,Sagar Tea Garden,Plucker,2020-09-08,11712.0,False,01867312658
+TG00147,আলিয়া মিঞা,Lakshmipur Tea Estate,Seasonal Worker,2017-10-29,9474.0,True,01197384519
+TG00148,আয়ুষ তালুকদার,Khaliajuri Plantation,Field Supervisor,2020-03-26,12856.0,False,01458875670
+TG00149,রাহুল সরকার,Khaliajuri Plantation,Seasonal Worker,2018-05-03,9583.0,True,01068368626
+TG00150,মুশফিক জামান,Lakshmipur Tea Estate,Plucker,2023-03-14,14512.0,True,01434516445

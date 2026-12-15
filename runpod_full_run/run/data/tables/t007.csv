@@ -1,0 +1,151 @@
+budget_id,parishad_name,budget_year,allocated_amount,spending_category,submission_date,is_approved,jela
+UPB00001,কামারপাড়া উপজেলা,2023,3989611.51,Agriculture,2021-10-16,False,Narayanganj
+UPB00002,কালিয়া উপজেলা,2022,2242075.24,Agriculture,2024-03-19,True,Gazipur
+UPB00003,কালিয়া উপজেলা,2022,905525.39,Agriculture,2023-02-26,False,Dhaka
+UPB00004,সোনারগাঁ উপজেলা,2023,2062046.87,Health Care,2023-01-27,True,Dhaka
+UPB00005,শ্রীপুর উপজেলা,2024,4260148.84,Road Maintenance,2021-02-13,False,Narayanganj
+UPB00006,কালিয়া উপজেলা,2024,4570045.73,Health Care,2024-11-02,True,Dhaka
+UPB00007,শ্রীপুর উপজেলা,2022,529350.89,Agriculture,2021-08-29,True,Narayanganj
+UPB00008,কালিয়া উপজেলা,2024,119773.39,Agriculture,2024-12-21,True,Dhaka
+UPB00009,সোনারগাঁ উপজেলা,2021,321830.78,Health Care,2021-07-26,True,Narayanganj
+UPB00010,শ্রীপুর উপজেলা,2024,4502442.33,Road Maintenance,2022-11-15,True,Dhaka
+UPB00011,কামারপাড়া উপজেলা,2023,4554619.15,Health Care,2023-08-29,False,Dhaka
+UPB00012,সোনারগাঁ উপজেলা,2023,532548.99,Health Care,2022-11-17,True,Dhaka
+UPB00013,কামারপাড়া উপজেলা,2023,1542340.22,Road Maintenance,2021-06-25,False,Dhaka
+UPB00014,সোনারগাঁ উপজেলা,2021,1472951.24,Road Maintenance,2024-05-06,True,Dhaka
+UPB00015,কালিয়া উপজেলা,2023,2499738.27,Agriculture,2021-06-24,False,Dhaka
+UPB00016,সোনারগাঁ উপজেলা,2022,2216764.05,Health Care,2023-04-29,True,Dhaka
+UPB00017,সোনারগাঁ উপজেলা,2022,666211.67,Agriculture,2022-05-18,True,Narayanganj
+UPB00018,কামারপাড়া উপজেলা,2022,1842280.73,Education,2021-01-15,True,Dhaka
+UPB00019,শ্রীপুর উপজেলা,2021,4058687.42,Agriculture,2023-09-24,False,Dhaka
+UPB00020,কামারপাড়া উপজেলা,2023,3694193.5,Agriculture,2023-08-11,True,Dhaka
+UPB00021,কালিয়া উপজেলা,2023,591342.41,Education,2024-04-16,True,Dhaka
+UPB00022,সোনারগাঁ উপজেলা,2022,4930852.51,Road Maintenance,2023-09-27,True,Dhaka
+UPB00023,সোনারগাঁ উপজেলা,2024,3573259.5,Road Maintenance,2021-07-16,True,Narayanganj
+UPB00024,কামারপাড়া উপজেলা,2022,646014.78,,2023-05-02,False,Dhaka
+UPB00025,শ্রীপুর উপজেলা,2021,2898290.34,Road Maintenance,2022-11-24,True,Narayanganj
+UPB00026,কামারপাড়া উপজেলা,2022,4603493.61,Health Care,2022-09-30,True,Dhaka
+UPB00027,সোনারগাঁ উপজেলা,2022,1893685.38,Road Maintenance,2022-06-18,True,Dhaka
+UPB00028,কামারপাড়া উপজেলা,2022,1173748.72,Agriculture,2022-12-16,True,Dhaka
+UPB00029,কামারপাড়া উপজেলা,2021,3496085.09,Education,2022-02-22,True,Dhaka
+UPB00030,কামারপাড়া উপজেলা,2023,4846150.1,Agriculture,2021-10-25,True,Dhaka
+UPB00031,কামারপাড়া উপজেলা,2024,4283270.45,Health Care,2021-09-27,True,Dhaka
+UPB00032,কালিয়া উপজেলা,2024,981098.86,Road Maintenance,2022-03-23,True,Gazipur
+UPB00033,কামারপাড়া উপজেলা,2023,3608972.5,Road Maintenance,2024-02-08,True,Dhaka
+UPB00034,কালিয়া উপজেলা,2021,487646.34,Agriculture,2021-12-02,True,Dhaka
+UPB00035,কামারপাড়া উপজেলা,2022,2734516.59,Road Maintenance,2022-03-02,True,Dhaka
+UPB00036,শ্রীপুর উপজেলা,2024,2704114.53,Agriculture,2024-11-06,True,Gazipur
+UPB00037,কালিয়া উপজেলা,2023,1112181.0,Health Care,2024-07-04,True,Gazipur
+UPB00038,কালিয়া উপজেলা,2023,349161.09,Road Maintenance,2024-02-21,False,Dhaka
+UPB00039,শ্রীপুর উপজেলা,2022,500476.63,Road Maintenance,2023-08-23,False,Dhaka
+UPB00040,সোনারগাঁ উপজেলা,2024,1733008.95,Road Maintenance,2023-12-08,False,Dhaka
+UPB00041,কামারপাড়া উপজেলা,2022,4602766.85,Road Maintenance,2022-01-15,True,Dhaka
+UPB00042,কামারপাড়া উপজেলা,2021,2987206.62,Health Care,2023-05-01,True,Gazipur
+UPB00043,কামারপাড়া উপজেলা,2021,2147618.52,Education,2022-05-16,False,Dhaka
+UPB00044,সোনারগাঁ উপজেলা,2022,2947204.28,Road Maintenance,2024-02-26,False,Dhaka
+UPB00045,কামারপাড়া উপজেলা,2021,4085858.15,Road Maintenance,2023-10-01,True,Dhaka
+UPB00046,সোনারগাঁ উপজেলা,2024,130547.78,Road Maintenance,2021-09-06,True,Dhaka
+UPB00047,কামারপাড়া উপজেলা,2021,1270257.92,Health Care,2024-07-05,True,Narayanganj
+UPB00048,শ্রীপুর উপজেলা,2022,1680199.08,Agriculture,2022-12-05,True,Gazipur
+UPB00049,কামারপাড়া উপজেলা,2022,4345632.28,Agriculture,2021-07-09,False,Gazipur
+UPB00050,শ্রীপুর উপজেলা,2021,718691.79,Agriculture,2024-05-21,True,Dhaka
+UPB00051,শ্রীপুর উপজেলা,2021,3964468.03,Education,2021-04-05,False,Dhaka
+UPB00052,কামারপাড়া উপজেলা,2022,1701044.77,Agriculture,2024-04-17,True,Dhaka
+UPB00053,শ্রীপুর উপজেলা,2024,2855893.52,Agriculture,2021-04-07,False,Dhaka
+UPB00054,সোনারগাঁ উপজেলা,2023,4756833.5,Health Care,2022-12-18,True,Narayanganj
+UPB00055,সোনারগাঁ উপজেলা,2021,,Health Care,2022-09-01,True,Narayanganj
+UPB00056,সোনারগাঁ উপজেলা,2023,3947581.86,,2023-04-15,False,Dhaka
+UPB00057,শ্রীপুর উপজেলা,2024,2595244.69,Health Care,2021-04-14,True,Dhaka
+UPB00058,সোনারগাঁ উপজেলা,2023,654346.19,Health Care,2021-06-01,False,Dhaka
+UPB00059,সোনারগাঁ উপজেলা,2022,2825967.92,Health Care,2024-01-15,True,Gazipur
+UPB00060,সোনারগাঁ উপজেলা,2023,3912771.33,Agriculture,2021-04-20,True,Narayanganj
+UPB00061,সোনারগাঁ উপজেলা,2023,2894380.5,Road Maintenance,2022-10-10,True,Gazipur
+UPB00062,শ্রীপুর উপজেলা,2023,,Road Maintenance,2023-09-22,True,Dhaka
+UPB00063,সোনারগাঁ উপজেলা,2021,700545.89,Health Care,2021-09-23,True,Dhaka
+UPB00064,শ্রীপুর উপজেলা,2021,4156760.58,Education,2024-10-12,False,Dhaka
+UPB00065,কামারপাড়া উপজেলা,2023,418238.35,Road Maintenance,2022-07-08,True,Dhaka
+UPB00066,কালিয়া উপজেলা,2023,247622.75,Agriculture,2023-03-31,True,Gazipur
+UPB00067,কালিয়া উপজেলা,2021,1427864.23,Education,2021-06-23,True,Narayanganj
+UPB00068,সোনারগাঁ উপজেলা,2021,4624023.07,Agriculture,2023-12-07,True,Gazipur
+UPB00069,কামারপাড়া উপজেলা,2022,1153709.76,Road Maintenance,2021-05-01,True,Narayanganj
+UPB00070,সোনারগাঁ উপজেলা,2022,3773733.44,Road Maintenance,2021-04-03,True,Gazipur
+UPB00071,কামারপাড়া উপজেলা,2024,3579808.91,Health Care,2024-09-21,True,Dhaka
+UPB00072,সোনারগাঁ উপজেলা,2023,604706.89,Road Maintenance,2024-09-01,True,Narayanganj
+UPB00073,শ্রীপুর উপজেলা,2024,2395542.54,Health Care,2023-03-12,True,Dhaka
+UPB00074,সোনারগাঁ উপজেলা,2022,229475.84,Road Maintenance,2023-10-29,True,Gazipur
+UPB00075,কামারপাড়া উপজেলা,2022,2230043.91,Water Supply,2024-10-16,True,Dhaka
+UPB00076,কালিয়া উপজেলা,2021,4989672.3,Education,2022-05-18,True,Narayanganj
+UPB00077,কালিয়া উপজেলা,2021,4169136.07,Road Maintenance,2024-08-25,True,Narayanganj
+UPB00078,কালিয়া উপজেলা,2021,2947520.04,Health Care,2021-04-27,False,Narayanganj
+UPB00079,সোনারগাঁ উপজেলা,2022,4753910.53,Road Maintenance,2021-06-17,True,Dhaka
+UPB00080,কামারপাড়া উপজেলা,2022,,,2022-09-08,False,Narayanganj
+UPB00081,শ্রীপুর উপজেলা,2022,3912809.19,Education,2021-01-21,True,Narayanganj
+UPB00082,সোনারগাঁ উপজেলা,2021,819475.01,Road Maintenance,2022-06-14,True,Dhaka
+UPB00083,শ্রীপুর উপজেলা,2022,537674.06,Education,2023-06-14,True,Narayanganj
+UPB00084,শ্রীপুর উপজেলা,2021,3978378.7,Health Care,2021-05-12,True,Gazipur
+UPB00085,সোনারগাঁ উপজেলা,2022,4332454.89,,2022-03-23,True,Dhaka
+UPB00086,সোনারগাঁ উপজেলা,2021,4927833.54,Agriculture,2023-06-19,True,Narayanganj
+UPB00087,কামারপাড়া উপজেলা,2021,3957119.89,Health Care,2021-10-14,True,Dhaka
+UPB00088,সোনারগাঁ উপজেলা,2021,1681818.22,Agriculture,2022-09-20,True,Dhaka
+UPB00089,সোনারগাঁ উপজেলা,2022,1666716.19,Road Maintenance,2022-07-28,True,Narayanganj
+UPB00090,কামারপাড়া উপজেলা,2022,924736.68,Agriculture,2021-11-23,False,Gazipur
+UPB00091,সোনারগাঁ উপজেলা,2021,4059375.94,Road Maintenance,2022-06-16,False,Gazipur
+UPB00092,কামারপাড়া উপজেলা,2023,550221.6,Agriculture,2023-03-21,False,Dhaka
+UPB00093,কালিয়া উপজেলা,2023,3333324.52,Health Care,2024-01-15,True,Narayanganj
+UPB00094,সোনারগাঁ উপজেলা,2023,4290660.13,Road Maintenance,2023-04-13,True,Gazipur
+UPB00095,কামারপাড়া উপজেলা,2021,,Agriculture,2023-04-03,True,Dhaka
+UPB00096,শ্রীপুর উপজেলা,2022,477838.64,Agriculture,2023-03-17,False,Narayanganj
+UPB00097,কামারপাড়া উপজেলা,2021,1575267.63,Health Care,2022-05-22,True,Dhaka
+UPB00098,কালিয়া উপজেলা,2024,4522228.61,Water Supply,2021-09-06,True,Dhaka
+UPB00099,কামারপাড়া উপজেলা,2024,833826.14,Health Care,2024-03-06,True,Gazipur
+UPB00100,কালিয়া উপজেলা,2023,1061493.5,Health Care,2023-04-27,False,Dhaka
+UPB00101,সোনারগাঁ উপজেলা,2023,2806872.19,Agriculture,2024-12-13,True,Dhaka
+UPB00102,কামারপাড়া উপজেলা,2023,1613031.44,Health Care,2021-06-13,False,Narayanganj
+UPB00103,কামারপাড়া উপজেলা,2021,1442779.2,Agriculture,2023-08-02,True,Narayanganj
+UPB00104,কালিয়া উপজেলা,2022,961025.31,Road Maintenance,2024-04-28,True,Dhaka
+UPB00105,সোনারগাঁ উপজেলা,2021,3964648.97,Road Maintenance,2023-05-12,True,Dhaka
+UPB00106,সোনারগাঁ উপজেলা,2021,1603988.33,Health Care,2023-10-07,True,Narayanganj
+UPB00107,কামারপাড়া উপজেলা,2022,4563109.09,Health Care,2021-03-10,True,Dhaka
+UPB00108,শ্রীপুর উপজেলা,2024,,Education,2022-08-22,True,Dhaka
+UPB00109,সোনারগাঁ উপজেলা,2022,,Road Maintenance,2023-01-28,True,Dhaka
+UPB00110,সোনারগাঁ উপজেলা,2021,1231808.83,Health Care,2024-10-13,True,Dhaka
+UPB00111,কালিয়া উপজেলা,2023,586872.76,Road Maintenance,2021-04-01,True,Dhaka
+UPB00112,সোনারগাঁ উপজেলা,2024,3724447.21,Education,2023-02-17,True,Dhaka
+UPB00113,কামারপাড়া উপজেলা,2021,2226628.87,Education,2024-02-14,True,Dhaka
+UPB00114,কামারপাড়া উপজেলা,2023,4974125.38,Agriculture,2022-03-19,True,Dhaka
+UPB00115,সোনারগাঁ উপজেলা,2021,3323846.45,,2024-11-04,False,Dhaka
+UPB00116,সোনারগাঁ উপজেলা,2022,1255804.65,Water Supply,2024-02-07,True,Dhaka
+UPB00117,কালিয়া উপজেলা,2024,3802943.13,Agriculture,2021-06-18,True,Dhaka
+UPB00118,কামারপাড়া উপজেলা,2024,615080.98,Health Care,2024-10-23,True,Dhaka
+UPB00119,কামারপাড়া উপজেলা,2024,4278036.8,Road Maintenance,2021-11-14,False,Dhaka
+UPB00120,সোনারগাঁ উপজেলা,2023,857457.89,Agriculture,2023-07-05,False,Narayanganj
+UPB00121,কালিয়া উপজেলা,2023,3232600.48,Agriculture,2024-10-30,True,Dhaka
+UPB00122,সোনারগাঁ উপজেলা,2023,2773390.61,Agriculture,2024-12-18,True,Narayanganj
+UPB00123,সোনারগাঁ উপজেলা,2024,352093.05,Health Care,2024-03-03,True,Dhaka
+UPB00124,সোনারগাঁ উপজেলা,2022,1698884.77,Health Care,2022-04-07,True,Gazipur
+UPB00125,শ্রীপুর উপজেলা,2024,3494505.01,Health Care,2022-08-09,True,Narayanganj
+UPB00126,সোনারগাঁ উপজেলা,2023,2283482.05,Road Maintenance,2023-01-18,False,Gazipur
+UPB00127,কামারপাড়া উপজেলা,2023,975135.91,Agriculture,2022-10-16,False,Gazipur
+UPB00128,শ্রীপুর উপজেলা,2023,1144624.01,Road Maintenance,2023-08-29,False,Dhaka
+UPB00129,শ্রীপুর উপজেলা,2024,1847457.89,Agriculture,2024-12-01,True,Dhaka
+UPB00130,কালিয়া উপজেলা,2024,3434456.91,Road Maintenance,2023-12-09,True,Dhaka
+UPB00131,কালিয়া উপজেলা,2021,2212452.51,Agriculture,2023-07-31,True,Dhaka
+UPB00132,কামারপাড়া উপজেলা,2023,3425485.45,Agriculture,2024-07-30,False,Gazipur
+UPB00133,কালিয়া উপজেলা,2024,3537568.46,Agriculture,2021-11-29,True,Gazipur
+UPB00134,শ্রীপুর উপজেলা,2024,3755039.97,Road Maintenance,2022-01-20,True,Dhaka
+UPB00135,কামারপাড়া উপজেলা,2021,409139.16,Road Maintenance,2024-03-22,True,Dhaka
+UPB00136,সোনারগাঁ উপজেলা,2024,3537091.48,Agriculture,2022-03-30,True,Gazipur
+UPB00137,সোনারগাঁ উপজেলা,2024,3862149.49,Road Maintenance,2024-06-25,True,Dhaka
+UPB00138,কামারপাড়া উপজেলা,2024,3996414.26,Road Maintenance,2023-08-22,True,Dhaka
+UPB00139,কালিয়া উপজেলা,2024,1894371.72,Health Care,2024-05-25,False,Dhaka
+UPB00140,কামারপাড়া উপজেলা,2023,957635.36,Health Care,2023-01-07,True,Gazipur
+UPB00141,কালিয়া উপজেলা,2023,1636222.66,Health Care,2024-04-02,True,Dhaka
+UPB00142,কামারপাড়া উপজেলা,2024,1958312.69,Road Maintenance,2023-04-22,True,Dhaka
+UPB00143,সোনারগাঁ উপজেলা,2023,1725717.14,Health Care,2021-12-21,True,Narayanganj
+UPB00144,সোনারগাঁ উপজেলা,2023,1984024.89,Agriculture,2024-11-18,True,Dhaka
+UPB00145,কামারপাড়া উপজেলা,2024,1755394.85,Agriculture,2023-07-04,True,Dhaka
+UPB00146,সোনারগাঁ উপজেলা,2023,2807797.31,Agriculture,2024-11-10,True,Gazipur
+UPB00147,শ্রীপুর উপজেলা,2024,580504.21,Agriculture,2022-04-06,True,Dhaka
+UPB00148,সোনারগাঁ উপজেলা,2022,284033.5,Road Maintenance,2022-06-06,False,Gazipur
+UPB00149,সোনারগাঁ উপজেলা,2022,1341062.08,Health Care,2024-01-31,True,Dhaka
+UPB00150,শ্রীপুর উপজেলা,2023,4783045.92,Agriculture,2023-04-07,False,Narayanganj

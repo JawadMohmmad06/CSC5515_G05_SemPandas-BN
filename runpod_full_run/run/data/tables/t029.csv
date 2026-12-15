@@ -1,0 +1,143 @@
+product_id,product_name,price_bdt,jela,record_date,is_in_stock,supplier_name,quantity_sold
+SPU00001,Basmati Rice 5kg,253.81,Khulna,2025-06-27,True,Simmons-Cook,16.0
+SPU00002,Fresh Chicken 1kg,1582.04,Rajshahi,2024-05-08,True,Garcia LLC,448.0
+SPU00003,Maida 1kg,258.23,Chittagong,2025-09-13,True,"Allen, Rangel and Allen",455.0
+SPU00004,Soybean Oil 1L,1797.09,Dhaka,2025-02-18,True,"Rosales, Franklin and Montgomery",332.0
+SPU00005,Eggs (Dozen),66.1,Chittagong,2025-01-01,True,Harris Inc,53.0
+SPU00006,Cucumber 1kg,1165.26,Rangpur,2023-09-02,True,Gutierrez Inc,
+SPU00007,Tomato 1kg,1199.21,Rangpur,2023-05-26,True,"Choi, Underwood and Garcia",473.0
+SPU00008,Maida 1kg,1246.09,Chittagong,2023-07-07,False,"Adams, White and Finley",9.0
+SPU00009,Onion 1kg,1568.79,Chittagong,2025-09-29,True,Valdez Inc,109.0
+SPU00010,,505.67,Rangpur,2024-04-08,True,"Hobbs, King and Watson",34.0
+SPU00011,Cucumber 1kg,2360.93,Chittagong,2024-08-19,True,Monroe Ltd,377.0
+SPU00012,Eggs (Dozen),328.18,Rangpur,2024-03-12,True,Martinez Group,135.0
+SPU00013,Soybean Oil 1L,181.15,Rangpur,2024-10-02,True,Braun LLC,114.0
+SPU00014,Basmati Rice 5kg,2175.88,Chittagong,2025-01-15,True,"Flores, Hatfield and Sanchez",467.0
+SPU00015,Maida 1kg,50.33,Chittagong,2025-10-12,False,Arellano LLC,269.0
+SPU00016,Cucumber 1kg,904.84,Chittagong,2024-04-25,True,Wilkinson-Johnson,393.0
+SPU00017,Fresh Chicken 1kg,406.62,Dhaka,2025-06-16,False,Jones-Gill,250.0
+SPU00018,Cucumber 1kg,657.72,Chittagong,2025-10-23,False,Cole Group,131.0
+SPU00019,Maida 1kg,2244.97,Chittagong,2023-08-21,True,Lynch Ltd,16.0
+SPU00020,Eggs (Dozen),1782.29,Chittagong,2023-08-19,True,Smith-Moreno,286.0
+SPU00021,,1070.32,Mymensingh,2025-03-22,True,Gardner-Moreno,189.0
+SPU00022,Fresh Chicken 1kg,1459.82,Khulna,2024-01-18,True,Hobbs PLC,197.0
+SPU00023,Red Lentil (Masoor) 1kg,457.05,Khulna,2024-03-19,True,"Torres, Solis and Brown",396.0
+SPU00024,Basmati Rice 5kg,1299.31,Chittagong,2023-06-24,True,Keller-Hall,340.0
+SPU00025,Soybean Oil 1L,1433.88,Rangpur,2023-08-12,True,"Acosta, Kennedy and Gomez",303.0
+SPU00026,Maida 1kg,2363.76,Barishal,2025-04-24,False,Freeman Ltd,395.0
+SPU00027,,1186.81,Chittagong,2025-09-24,True,Gray-Martinez,137.0
+SPU00028,Basmati Rice 5kg,2312.62,Rangpur,2024-05-29,True,Brooks-Blackwell,406.0
+SPU00029,,332.82,Rangpur,2023-12-20,True,Graham Group,42.0
+SPU00030,Beef 1kg,534.86,Rajshahi,2025-05-21,False,Williams-Roberts,89.0
+SPU00031,Cucumber 1kg,87.72,Chittagong,2025-11-24,True,Garcia Group,55.0
+SPU00032,Soybean Oil 1L,84.26,Rangpur,2025-12-23,True,"Thomas, Hart and Hernandez",281.0
+SPU00033,Maida 1kg,865.89,Rangpur,2024-10-24,False,Morris-Hernandez,96.0
+SPU00034,Red Lentil (Masoor) 1kg,335.06,Chittagong,2023-10-08,True,Bush Group,87.0
+SPU00035,Cucumber 1kg,227.36,Chittagong,2025-11-15,False,"Robertson, Gill and Rodriguez",28.0
+SPU00036,Red Lentil (Masoor) 1kg,1419.64,Chittagong,2024-06-25,False,"Villarreal, Coleman and Flowers",
+SPU00037,Maida 1kg,2152.03,Chittagong,2025-02-27,True,Osborn-Patterson,113.0
+SPU00038,Maida 1kg,1006.65,Khulna,2025-07-17,False,Huffman-Lester,48.0
+SPU00039,Onion 1kg,596.88,Chittagong,2024-03-21,True,Torres-Manning,412.0
+SPU00040,Cucumber 1kg,82.94,Chittagong,2023-06-21,True,Gonzalez-Watson,126.0
+SPU00041,Eggs (Dozen),211.55,Barishal,2025-05-02,True,Mccormick-Lane,149.0
+SPU00042,Maida 1kg,98.63,Chittagong,2023-10-08,True,Allen and Sons,
+SPU00043,Beef 1kg,1847.65,Chittagong,2023-07-13,True,Richardson-Ho,22.0
+SPU00044,White Sugar 1kg,215.88,Chittagong,2025-04-23,False,"Camacho, Berry and Crane",25.0
+SPU00045,Cucumber 1kg,2117.68,Rangpur,2025-11-01,True,"Diaz, Warren and Robinson",68.0
+SPU00046,Tomato 1kg,276.77,Chittagong,2023-02-22,True,Phillips PLC,160.0
+SPU00047,Beef 1kg,1410.26,Khulna,2023-03-04,True,Simpson Ltd,52.0
+SPU00048,Tomato 1kg,1675.17,Chittagong,2024-02-07,True,Hall-Luna,128.0
+SPU00049,Red Lentil (Masoor) 1kg,291.8,Chittagong,2025-05-22,True,Clark Inc,412.0
+SPU00050,Maida 1kg,775.03,Khulna,2024-08-12,True,Chandler Group,311.0
+SPU00051,Eggs (Dozen),50.92,Chittagong,2023-06-19,False,Berry PLC,337.0
+SPU00052,Tomato 1kg,485.19,Rajshahi,2024-01-04,True,Wallace-Stokes,410.0
+SPU00053,Cucumber 1kg,1061.59,Barishal,2024-05-20,False,"Pugh, Ramos and Hawkins",477.0
+SPU00054,Cucumber 1kg,721.27,Rangpur,2024-12-29,True,"Maxwell, Jones and Miller",301.0
+SPU00055,Maida 1kg,1223.95,Khulna,2024-09-03,True,"Burch, Howard and Thomas",387.0
+SPU00056,Cucumber 1kg,2393.48,Chittagong,2024-11-15,False,Simmons-York,489.0
+SPU00057,Eggs (Dozen),928.43,Barishal,2024-04-09,True,Johnson-Watson,487.0
+SPU00058,Eggs (Dozen),1374.17,Chittagong,2025-11-07,True,Bishop-Martinez,116.0
+SPU00059,White Sugar 1kg,1105.58,Dhaka,2024-01-13,True,Campbell Inc,456.0
+SPU00060,Maida 1kg,2165.5,Rangpur,2024-12-03,True,Grant-Lewis,138.0
+SPU00061,Soybean Oil 1L,966.72,Rajshahi,2024-11-10,True,"Pollard, Mosley and Simmons",139.0
+SPU00062,Soybean Oil 1L,2279.3,Khulna,2025-08-20,True,"Jones, Woods and Foster",76.0
+SPU00063,Maida 1kg,122.2,Khulna,2024-06-11,True,Brown-Adams,334.0
+SPU00064,Eggs (Dozen),631.58,Dhaka,2023-12-27,True,"Watson, Peterson and Huber",240.0
+SPU00065,Maida 1kg,2197.42,Barishal,2023-05-25,True,Henderson and Sons,493.0
+SPU00066,Soybean Oil 1L,206.52,Rangpur,2025-07-15,False,"Ibarra, Gray and Griffin",401.0
+SPU00067,Maida 1kg,1220.43,Chittagong,2025-10-05,True,Anderson-Harrison,357.0
+SPU00068,Soybean Oil 1L,595.37,Dhaka,2025-07-12,True,"Smith, Smith and Sanchez",378.0
+SPU00069,Soybean Oil 1L,2040.74,Khulna,2025-09-07,True,Rodriguez-Johnston,186.0
+SPU00070,Maida 1kg,547.74,Rangpur,2024-06-10,False,Smith-Martinez,185.0
+SPU00071,Tomato 1kg,2331.46,Barishal,2024-06-14,True,Jones-Hawkins,441.0
+SPU00072,Maida 1kg,195.93,Chittagong,2023-04-01,False,"Rhodes, Roberts and Johnson",61.0
+SPU00073,Maida 1kg,119.15,Chittagong,2023-10-09,True,Henry-Davies,365.0
+SPU00074,Fresh Chicken 1kg,183.65,Dhaka,2025-12-06,True,"Moreno, Graham and Stevens",2.0
+SPU00075,Soybean Oil 1L,117.57,Chittagong,2025-12-25,True,"Martinez, Silva and Martinez",131.0
+SPU00076,Maida 1kg,155.97,Rangpur,2025-10-06,True,Ritter-Johnson,357.0
+SPU00077,Eggs (Dozen),420.73,Rajshahi,2023-01-31,True,Brewer-Eaton,444.0
+SPU00078,Red Lentil (Masoor) 1kg,161.25,Khulna,2024-05-25,True,Ruiz-Brown,
+SPU00079,Maida 1kg,269.64,Rangpur,2023-04-26,True,Hernandez-Weber,32.0
+SPU00080,Cucumber 1kg,1134.95,Rangpur,2023-12-03,True,"Miller, Brown and Lynch",395.0
+SPU00081,Cucumber 1kg,1258.86,Rajshahi,2024-12-06,True,Wade Inc,11.0
+SPU00082,Tomato 1kg,606.65,Barishal,2025-06-12,True,Collier-Morales,448.0
+SPU00083,Maida 1kg,1585.37,Rangpur,2024-06-06,True,Vaughn-Nixon,204.0
+SPU00084,Eggs (Dozen),1557.17,Rangpur,2024-05-05,False,"Barnett, Smith and Fitzgerald",245.0
+SPU00085,Maida 1kg,142.72,Chittagong,2024-12-18,True,Black-Lindsey,191.0
+SPU00086,Maida 1kg,1716.13,Rangpur,2025-02-16,True,"Rivera, Hines and Schaefer",323.0
+SPU00087,Basmati Rice 5kg,1982.17,Khulna,2024-04-20,True,Cook-Gutierrez,304.0
+SPU00088,Basmati Rice 5kg,2297.37,Rangpur,2025-03-12,True,Wagner-Horne,482.0
+SPU00089,Soybean Oil 1L,1290.07,Chittagong,2023-09-08,True,Johnson PLC,468.0
+SPU00090,Tomato 1kg,505.29,Barishal,2024-04-28,True,Jackson-Huber,298.0
+SPU00091,Maida 1kg,1831.11,Rangpur,2024-08-04,True,Harris Inc,12.0
+SPU00092,Maida 1kg,2420.06,Chittagong,2023-07-18,True,King-Carroll,333.0
+SPU00093,Eggs (Dozen),1726.35,Rajshahi,2025-12-13,True,Solis-Roberts,215.0
+SPU00094,Basmati Rice 5kg,51.75,Barishal,2025-09-16,True,Martin-Byrd,347.0
+SPU00095,Soybean Oil 1L,2357.41,Dhaka,2023-12-03,True,Best Inc,116.0
+SPU00096,White Sugar 1kg,274.36,Rangpur,2024-06-30,True,Dean-Ponce,121.0
+SPU00097,Beef 1kg,309.49,Barishal,2024-05-07,False,"Sawyer, Gonzalez and Welch",399.0
+SPU00098,Fresh Chicken 1kg,544.25,Rajshahi,2023-12-24,True,"Howell, Dixon and Vaughn",149.0
+SPU00099,Red Lentil (Masoor) 1kg,259.31,Barishal,2025-08-24,True,"Morton, Ellis and Flowers",54.0
+SPU00100,Maida 1kg,426.93,Barishal,2025-03-14,True,Morgan-Blankenship,301.0
+SPU00101,Maida 1kg,1849.31,Chittagong,2023-03-01,True,"Schultz, Sullivan and Benton",23.0
+SPU00102,Soybean Oil 1L,1127.8,Rajshahi,2024-07-14,True,Hayes Group,412.0
+SPU00103,Fresh Chicken 1kg,1133.85,Rajshahi,2024-07-04,False,"Anderson, Jimenez and Hart",313.0
+SPU00104,Maida 1kg,1298.55,Rangpur,2024-01-28,True,"Downs, Allen and Thompson",65.0
+SPU00105,Eggs (Dozen),1772.26,Chittagong,2023-04-19,True,Walker Group,140.0
+SPU00106,Maida 1kg,1519.7,Rangpur,2025-12-13,True,Barnes-Gross,192.0
+SPU00107,Maida 1kg,698.46,Khulna,2025-04-09,False,Holmes and Sons,163.0
+SPU00108,Cucumber 1kg,848.04,Chittagong,2024-06-21,True,"Peterson, Moss and Wells",300.0
+SPU00109,Onion 1kg,46.93,Chittagong,2025-01-26,True,"Reeves, Jones and Williams",190.0
+SPU00110,Eggs (Dozen),1976.9,Rangpur,2024-09-16,True,Schaefer-Shaw,154.0
+SPU00111,Eggs (Dozen),1676.97,Barishal,2024-10-14,True,Mcdonald-Fuller,200.0
+SPU00112,Soybean Oil 1L,178.08,Chittagong,2024-06-23,True,"Ramirez, Green and Price",
+SPU00113,Soybean Oil 1L,930.23,Chittagong,2025-05-02,True,Taylor Inc,336.0
+SPU00114,Tomato 1kg,1159.42,Rangpur,2024-05-17,True,"Simpson, King and Jackson",185.0
+SPU00115,Eggs (Dozen),1345.59,Chittagong,2023-10-11,True,Williams-Mccoy,200.0
+SPU00116,Soybean Oil 1L,1679.4,Dhaka,2024-05-07,True,Gonzalez-Mooney,215.0
+SPU00117,Beef 1kg,1684.54,Dhaka,2023-09-17,True,Hawkins-Hebert,245.0
+SPU00118,Cucumber 1kg,860.21,Chittagong,2024-02-22,False,Pierce Inc,33.0
+SPU00119,Tomato 1kg,2498.3,Barishal,2024-06-19,True,Bush-Weaver,279.0
+SPU00120,Beef 1kg,978.19,Chittagong,2023-05-03,True,"Torres, Stewart and Mora",409.0
+SPU00121,Beef 1kg,1791.6,Chittagong,2023-02-11,True,Mendez-Phillips,249.0
+SPU00122,Tomato 1kg,1288.79,Chittagong,2025-05-05,True,Baker Group,196.0
+SPU00123,Red Lentil (Masoor) 1kg,825.28,Chittagong,2024-08-23,True,"Johnson, Christian and Morris",467.0
+SPU00124,Soybean Oil 1L,2434.86,Sylhet,2024-08-14,False,Holmes-Johnson,281.0
+SPU00125,Fresh Chicken 1kg,1148.72,Rajshahi,2025-04-01,True,Gibson-Doyle,379.0
+SPU00126,Beef 1kg,1944.31,Chittagong,2024-07-03,True,Rogers-Ross,478.0
+SPU00127,Basmati Rice 5kg,1721.17,Chittagong,2025-07-24,False,"Mack, Malone and Burgess",374.0
+SPU00128,Soybean Oil 1L,1635.97,Rangpur,2025-04-13,True,Baker Inc,137.0
+SPU00129,Cucumber 1kg,351.5,Rangpur,2024-11-08,False,Taylor Ltd,498.0
+SPU00130,Red Lentil (Masoor) 1kg,1713.66,Rangpur,2025-06-13,True,"Brown, Gomez and Lowe",115.0
+SPU00131,Onion 1kg,264.24,Khulna,2023-07-12,True,"Dean, Terry and Ramirez",265.0
+SPU00132,Beef 1kg,1889.17,Rangpur,2024-07-08,True,"Frey, Hanna and Sanchez",213.0
+SPU00133,Tomato 1kg,532.45,Khulna,2025-08-21,True,Vasquez LLC,
+SPU00134,Eggs (Dozen),154.8,Rajshahi,2025-01-05,True,Torres-Greene,391.0
+SPU00135,Maida 1kg,1762.71,Barishal,2024-05-05,True,"Griffith, Rollins and Thomas",420.0
+SPU00136,Fresh Chicken 1kg,789.8,Chittagong,2025-07-29,True,Ball and Sons,199.0
+SPU00137,Soybean Oil 1L,939.96,Khulna,2025-12-16,False,Copeland-Johnson,238.0
+SPU00138,Eggs (Dozen),1982.6,Dhaka,2024-12-18,True,Carter PLC,230.0
+SPU00139,Tomato 1kg,863.3,Rangpur,2025-10-10,True,Lloyd-Wolf,291.0
+SPU00140,Basmati Rice 5kg,898.87,Chittagong,2024-09-17,True,Caldwell Inc,380.0
+SPU00141,Cucumber 1kg,1576.34,Chittagong,2025-09-20,True,"Vazquez, Briggs and White",193.0
+SPU00142,Beef 1kg,469.78,Rangpur,2023-03-27,False,"Rojas, Parsons and Smith",6.0

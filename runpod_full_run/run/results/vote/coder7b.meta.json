@@ -1,0 +1,17 @@
+{
+ "member": "coder7b",
+ "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+ "rev": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+ "lora": false,
+ "fewshot": true,
+ "about": "Qwen2.5-Coder-7B-Instruct, 3-shot (Apache-2.0)",
+ "samples": 6,
+ "splits": {
+  "dev": 287,
+  "test_unseen": 248,
+  "test_seen": 81,
+  "human": 307
+ },
+ "minutes": 5.6,
+ "finished_utc": "2026-12-15T09:27:47+00:00"
+}

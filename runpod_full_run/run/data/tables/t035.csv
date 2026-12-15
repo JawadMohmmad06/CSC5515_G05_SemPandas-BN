@@ -1,0 +1,151 @@
+route_id,origin,destination,fare_taka,trip_date,operator_name,is_express,seat_type
+DBR00001,Keraniganj,Chattogram,622.65,2023-11-22,Jones-Sanchez,False,
+DBR00002,Mirpur,Dhaka,704.9,2024-09-21,Hill-Gordon,True,Sleeper
+DBR00003,Keraniganj,Cox's Bazar,254.11,2023-09-28,Martinez LLC,True,Executive
+DBR00004,Motijheel,Chattogram,1454.12,2025-09-30,"Taylor, Flores and James",False,Sleeper
+DBR00005,Motijheel,Sylhet,1159.12,2025-01-11,"Obrien, Moreno and Conley",False,Executive
+DBR00006,Demra,Rangpur,1095.11,2023-11-09,"Collier, Harper and Ibarra",False,Sleeper
+DBR00007,Motijheel,Barisal,1394.83,2023-08-24,Myers PLC,True,Executive
+DBR00008,Motijheel,Khulna,986.76,2024-02-27,"Brown, Morgan and Silva",True,Sleeper
+DBR00009,Uttara,Sylhet,1087.52,2024-03-17,"Hernandez, Nichols and White",True,Sleeper
+DBR00010,Uttara,Chattogram,178.32,2024-05-12,"Gilbert, Reed and Henry",False,Executive
+DBR00011,Motijheel,Rangpur,105.68,2025-05-28,Simmons LLC,True,Executive
+DBR00012,Motijheel,Dhaka,344.47,2023-07-20,"Murphy, Skinner and Sutton",True,Sleeper
+DBR00013,Keraniganj,Rajshahi,1461.22,2023-08-22,Ross-Baker,False,Executive
+DBR00014,Mirpur,Barisal,1423.85,2024-11-12,"Carter, Combs and Byrd",True,Executive
+DBR00015,Motijheel,Dhaka,460.48,2025-08-27,"Stanton, Williams and Hobbs",False,Executive
+DBR00016,Keraniganj,Rangpur,136.94,2023-08-18,"Roberts, Boyd and Wilson",False,Sleeper
+DBR00017,Motijheel,Chattogram,212.19,2023-12-03,Clark-Reynolds,False,Sleeper
+DBR00018,Mirpur,Chattogram,319.03,2025-05-19,Kirby-Brown,False,Executive
+DBR00019,Tejgaon,Rangpur,1392.46,2024-04-17,Baldwin Inc,False,Executive
+DBR00020,Uttara,Barisal,356.67,2023-08-15,"Green, Marsh and Armstrong",False,Executive
+DBR00021,Keraniganj,Sylhet,290.82,2024-03-13,"Huff, Jackson and Woodard",False,Ordinary
+DBR00022,Motijheel,Chattogram,400.06,2024-12-17,Morgan LLC,True,Executive
+DBR00023,Keraniganj,Cox's Bazar,1032.27,2024-12-08,"Brown, Savage and Smith",False,Sleeper
+DBR00024,Tejgaon,Barisal,1035.15,2024-07-29,Davidson LLC,False,Executive
+DBR00025,Tejgaon,Sylhet,915.78,2024-02-02,Kim-Hammond,False,Executive
+DBR00026,Keraniganj,Chattogram,562.41,2025-09-09,Monroe-White,False,Executive
+DBR00027,Tejgaon,Barisal,62.21,2024-08-04,Smith PLC,False,
+DBR00028,Mirpur,Khulna,1474.26,2025-08-15,"Garcia, Perez and Kent",False,Sleeper
+DBR00029,Mirpur,Barisal,919.94,2023-01-18,Shaffer LLC,True,Executive
+DBR00030,Mirpur,Khulna,1185.81,2025-12-17,Wilson-Ramos,False,Executive
+DBR00031,Motijheel,Rangpur,441.8,2024-08-20,Miller-Campbell,True,Executive
+DBR00032,Motijheel,Cox's Bazar,309.1,2023-09-29,Cherry Inc,True,Sleeper
+DBR00033,Keraniganj,Barisal,761.57,2024-09-07,Glass-Phelps,True,Executive
+DBR00034,Motijheel,Sylhet,1351.05,2025-07-09,Schmidt Group,True,Sleeper
+DBR00035,Mirpur,Chattogram,871.41,2024-06-21,"Ho, Daniels and Thornton",False,Executive
+DBR00036,Tejgaon,Chattogram,1088.42,2025-03-26,Stewart Inc,False,
+DBR00037,Mirpur,Barisal,717.18,2024-04-02,"Caldwell, Dunn and Jones",False,Executive
+DBR00038,Mirpur,Dhaka,94.63,2024-07-25,Nixon LLC,False,Executive
+DBR00039,Uttara,Chattogram,1340.77,2024-09-18,Fletcher PLC,True,Executive
+DBR00040,Motijheel,Cox's Bazar,1281.39,2024-06-30,Meyer LLC,False,Executive
+DBR00041,Keraniganj,Rangpur,647.06,2024-09-21,"Barrett, Leon and Mccarthy",True,Executive
+DBR00042,Mirpur,Sylhet,1325.58,2025-09-13,Cook-Johnson,False,Executive
+DBR00043,Gulshan,Chattogram,945.02,2025-05-25,"Mason, Burton and Fleming",False,Executive
+DBR00044,Gulshan,Dhaka,345.95,2023-02-20,Garcia Ltd,False,Executive
+DBR00045,Keraniganj,Dhaka,232.59,2024-11-18,Ferguson Ltd,False,Executive
+DBR00046,Motijheel,Rajshahi,457.71,2023-01-30,"Taylor, Copeland and Vega",True,Sleeper
+DBR00047,Uttara,Dhaka,922.72,2024-04-03,Flores LLC,False,Executive
+DBR00048,Motijheel,,549.65,2024-10-05,"Davenport, Acosta and Callahan",False,Sleeper
+DBR00049,Motijheel,Rajshahi,153.32,2025-02-28,Stephens LLC,False,
+DBR00050,Demra,Sylhet,670.62,2024-08-27,Martin and Sons,False,Executive
+DBR00051,Mirpur,Barisal,486.37,2024-03-19,Ramirez PLC,False,Executive
+DBR00052,Motijheel,Barisal,150.64,2024-07-21,"Jenkins, Tate and Walls",False,Executive
+DBR00053,Motijheel,Chattogram,1152.19,2025-12-04,Smith PLC,False,Executive
+DBR00054,Gulshan,Barisal,1134.25,2025-04-29,Baker PLC,False,Executive
+DBR00055,Motijheel,Dhaka,369.46,2025-07-07,Price Ltd,True,Ordinary
+DBR00056,Motijheel,Rajshahi,908.66,2024-08-17,Ward-Richardson,False,Executive
+DBR00057,Motijheel,,70.53,2024-03-18,"Garcia, Burke and Palmer",False,Sleeper
+DBR00058,Tejgaon,Dhaka,306.17,2023-11-29,"Ware, Moore and Jones",False,Ordinary
+DBR00059,Keraniganj,Barisal,1079.65,2023-01-21,Hall PLC,True,Sleeper
+DBR00060,Gulshan,Sylhet,192.44,2023-02-26,Brown Group,False,Executive
+DBR00061,Mirpur,Rajshahi,652.77,2025-01-04,Cline Group,True,Sleeper
+DBR00062,Motijheel,Rajshahi,322.4,2025-12-28,Carter and Sons,False,Sleeper
+DBR00063,Uttara,Sylhet,1157.12,2025-04-02,"Mcconnell, Carrillo and Hunter",False,Executive
+DBR00064,Demra,Cox's Bazar,540.72,2023-03-19,Taylor LLC,False,Sleeper
+DBR00065,Gulshan,Dhaka,1445.78,2024-09-14,Howell-James,False,Executive
+DBR00066,Demra,Cox's Bazar,1267.61,2025-07-05,Thomas PLC,True,Executive
+DBR00067,Bashundhara,Barisal,981.47,2025-04-23,Huff Group,False,Ordinary
+DBR00068,Keraniganj,Dhaka,1183.11,2025-06-11,"Parker, Sampson and Williams",True,Executive
+DBR00069,Demra,Chattogram,525.32,2023-07-01,Rodriguez Inc,False,Sleeper
+DBR00070,Gulshan,Sylhet,195.96,2023-04-05,"Elliott, Glover and Long",True,Executive
+DBR00071,Gulshan,Rajshahi,79.38,2025-12-16,Soto Ltd,True,Ordinary
+DBR00072,Uttara,Barisal,54.3,2023-01-12,Li PLC,False,Sleeper
+DBR00073,Mirpur,Cox's Bazar,1358.09,2024-04-21,Smith-Cochran,True,Sleeper
+DBR00074,Keraniganj,Barisal,1349.6,2025-06-05,Schwartz Ltd,False,Executive
+DBR00075,Keraniganj,Dhaka,275.02,2025-02-28,"Maddox, Morales and Drake",False,Sleeper
+DBR00076,Uttara,Rajshahi,1346.05,2024-09-20,Day-Barnes,False,Ordinary
+DBR00077,Gulshan,Dhaka,143.07,2025-07-12,"Bright, Smith and Howard",False,Sleeper
+DBR00078,Keraniganj,Chattogram,302.25,2025-01-23,"Black, Rush and Choi",False,Executive
+DBR00079,Keraniganj,Rajshahi,1255.05,2025-08-12,Burch Inc,False,Sleeper
+DBR00080,Mirpur,Dhaka,1403.82,2024-01-27,Joseph-Lin,False,Sleeper
+DBR00081,Keraniganj,Barisal,759.24,2025-04-06,"Rivera, Rios and Turner",False,Executive
+DBR00082,Gulshan,Rangpur,467.38,2023-07-23,"Edwards, Spencer and Griffith",False,Executive
+DBR00083,Keraniganj,Chattogram,777.32,2023-08-26,Roberts Ltd,True,Executive
+DBR00084,Demra,Cox's Bazar,1138.13,2024-05-13,Bryant and Sons,True,
+DBR00085,Mirpur,Sylhet,1460.54,2025-10-01,"Cooley, Chavez and Stevens",False,Executive
+DBR00086,Mirpur,Chattogram,839.35,2023-02-10,"Soto, Dominguez and Hall",False,Executive
+DBR00087,Uttara,Sylhet,1450.81,2024-11-11,"Martin, Baker and Stein",False,Executive
+DBR00088,Keraniganj,Rajshahi,917.8,2023-12-11,Gutierrez-Brown,False,Executive
+DBR00089,Keraniganj,Rajshahi,1474.45,2025-05-16,"Maldonado, Moore and Jackson",False,Executive
+DBR00090,Keraniganj,Sylhet,1065.78,2024-01-06,Diaz PLC,False,Sleeper
+DBR00091,Motijheel,Rajshahi,1342.32,2025-11-18,"Oneal, Curry and Hendrix",True,Executive
+DBR00092,Demra,Khulna,737.53,2023-04-25,Norman PLC,False,Sleeper
+DBR00093,Mirpur,,803.83,2024-08-09,"Vaughn, Koch and Hanson",False,Ordinary
+DBR00094,Motijheel,Rangpur,278.45,2023-02-26,Cain PLC,True,Executive
+DBR00095,Uttara,Dhaka,1170.48,2024-11-12,"Rocha, Williams and Simpson",False,Executive
+DBR00096,Uttara,Dhaka,1393.74,2025-02-27,Logan Ltd,False,Executive
+DBR00097,Motijheel,Chattogram,458.65,2024-10-05,Jenkins Ltd,True,Executive
+DBR00098,Keraniganj,Sylhet,1334.23,2023-08-18,Lyons Inc,False,Sleeper
+DBR00099,Keraniganj,Sylhet,403.92,2024-10-05,Morrison-Cooper,False,Executive
+DBR00100,Bashundhara,Rajshahi,582.72,2023-07-02,Williams Group,False,Executive
+DBR00101,Mirpur,Cox's Bazar,504.1,2023-10-27,"Williams, Griffin and Graham",False,Executive
+DBR00102,Keraniganj,Chattogram,1426.51,2023-03-11,Bell Inc,True,Sleeper
+DBR00103,Gulshan,Khulna,350.1,2023-05-28,Anderson-Reed,False,Ordinary
+DBR00104,Uttara,Sylhet,780.36,2025-12-01,Gallagher Group,False,Ordinary
+DBR00105,Uttara,Rajshahi,965.03,2023-09-01,Martinez-Williams,False,Sleeper
+DBR00106,Tejgaon,Rangpur,1027.22,2023-05-08,Brooks-Spencer,False,Ordinary
+DBR00107,Gulshan,Dhaka,1244.19,2025-05-20,Martinez LLC,False,Sleeper
+DBR00108,Keraniganj,Chattogram,1234.06,2025-10-03,"Robinson, Schneider and Wilson",False,Executive
+DBR00109,Mirpur,Sylhet,1187.51,2025-03-09,"Salinas, Leonard and Harper",False,
+DBR00110,Motijheel,Rajshahi,770.5,2025-01-10,Petersen PLC,False,Executive
+DBR00111,Motijheel,Chattogram,360.71,2024-11-20,"Perez, Nunez and Peterson",False,Sleeper
+DBR00112,Mirpur,Sylhet,692.02,2025-04-22,"Barrett, Kennedy and Harris",True,Executive
+DBR00113,Motijheel,Rangpur,387.83,2023-02-02,Nielsen LLC,False,Executive
+DBR00114,Tejgaon,,1366.47,2024-04-21,Contreras-Henry,True,Ordinary
+DBR00115,Mirpur,Barisal,1007.19,2023-09-10,Shepherd-Roberts,False,Executive
+DBR00116,Gulshan,Chattogram,1317.28,2023-05-20,Thompson-Brown,False,Ordinary
+DBR00117,Gulshan,Rangpur,85.83,2025-12-10,"Nelson, Campbell and Mcdonald",False,Executive
+DBR00118,Motijheel,Rajshahi,501.71,2024-07-19,Brown Inc,False,Ordinary
+DBR00119,Gulshan,Dhaka,970.45,2023-12-19,Owens PLC,False,Executive
+DBR00120,Motijheel,Dhaka,645.66,2024-02-05,"Carter, Hammond and Ortiz",True,Executive
+DBR00121,Demra,Rajshahi,706.66,2024-05-12,Holden-Green,False,Ordinary
+DBR00122,Mirpur,Cox's Bazar,1129.63,2025-08-06,Anderson Group,False,Executive
+DBR00123,Gulshan,Dhaka,1251.2,2023-06-20,Mills and Sons,False,Executive
+DBR00124,Uttara,Dhaka,205.73,2025-04-25,Martin Inc,False,Executive
+DBR00125,Gulshan,Rajshahi,222.79,2025-05-25,Green and Sons,False,Executive
+DBR00126,Tejgaon,Chattogram,633.92,2024-02-03,Sexton LLC,True,Sleeper
+DBR00127,Gulshan,Rangpur,1097.85,2023-04-29,Leonard Ltd,False,Executive
+DBR00128,Motijheel,Barisal,1385.48,2024-04-01,Meyer Group,False,
+DBR00129,Gulshan,Sylhet,461.45,2023-01-20,"Chapman, Phillips and Barry",True,Ordinary
+DBR00130,Keraniganj,Barisal,809.14,2025-12-28,Booker and Sons,False,Executive
+DBR00131,Motijheel,,679.56,2023-07-19,Rosario Inc,False,Executive
+DBR00132,Motijheel,Rangpur,1058.68,2025-10-26,"Barnes, Willis and Moreno",False,Executive
+DBR00133,Motijheel,Dhaka,1478.44,2024-02-28,Tate Inc,False,Executive
+DBR00134,Uttara,Rajshahi,844.82,2024-07-23,Love PLC,False,Executive
+DBR00135,Keraniganj,Barisal,1351.52,2024-08-20,Myers-Dixon,True,Executive
+DBR00136,Demra,Barisal,572.53,2024-01-22,"Garcia, Copeland and Brown",True,Executive
+DBR00137,Keraniganj,,488.35,2023-07-24,Bailey LLC,False,Sleeper
+DBR00138,Mirpur,Khulna,288.4,2023-03-10,Vega Inc,False,Executive
+DBR00139,Keraniganj,Dhaka,495.69,2024-10-19,"White, Davis and Ramirez",True,Sleeper
+DBR00140,Mirpur,Barisal,101.54,2023-12-16,Bell Ltd,False,Executive
+DBR00141,Motijheel,Dhaka,1004.68,2023-04-26,Davis-Salas,False,Sleeper
+DBR00142,Mirpur,Dhaka,761.24,2025-03-16,"Brown, Galvan and Sanders",False,Executive
+DBR00143,Gulshan,Sylhet,899.41,2023-04-25,Mckee PLC,False,Executive
+DBR00144,Keraniganj,Dhaka,716.8,2025-09-07,Cook-Cox,False,Sleeper
+DBR00145,Motijheel,Chattogram,822.68,2024-12-21,"Owens, Burns and Edwards",False,Sleeper
+DBR00146,Motijheel,Sylhet,1265.05,2024-05-10,"Hubbard, Rogers and Armstrong",False,Sleeper
+DBR00147,Motijheel,Rangpur,104.37,2023-01-28,Baker-Ruiz,True,Executive
+DBR00148,Demra,,494.62,2023-06-03,"Murray, Martin and Nicholson",False,Executive
+DBR00149,Keraniganj,Barisal,1400.52,2025-06-23,Richardson Inc,True,Sleeper
+DBR00150,Tejgaon,Chattogram,617.6,2025-02-03,Kent-Fox,False,Sleeper

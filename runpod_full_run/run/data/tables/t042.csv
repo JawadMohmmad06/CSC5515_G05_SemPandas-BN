@@ -1,0 +1,151 @@
+student_id,fullname,jela,school_name,grade_level,attendance_date,is_present,reason_absent,late_minutes
+STU00001,আকাশ আলি,Barishal,"Porter, Bautista and Wood",7,2025-10-17,True,Weather,34.0
+STU00002,অশোক মোড়ল,Rajshahi,"Mcclain, Rivera and Cannon",9,2024-09-25,True,Sick,37.0
+STU00003,সাব্বির বেগম,Chittagong,Campbell Ltd,7,2024-09-03,True,Other,12.0
+STU00004,কাবেরি মোড়ল,Rajshahi,"Bass, Fisher and Becker",2,2023-01-28,True,Other,32.0
+STU00005,অর্না ইসলাম,Chittagong,"Vargas, Allison and Bowers",3,2023-02-01,True,Sick,12.0
+STU00006,প্রিয়াঙ্কা বন্দোপাধ্যায়,Barishal,"Webb, Henderson and Gonzalez",8,2024-04-06,True,Sick,19.0
+STU00007,ইশতিয়াক সিনহা,Chittagong,Franco-Lopez,10,2023-09-10,True,Sick,50.0
+STU00008,হৈমন্তী প্রামানিক,Khulna,"Davis, Bright and Parker",6,2024-07-21,True,Family Event,29.0
+STU00009,বৃষ্টি আবদুল্লাহ,Sylhet,"Barajas, Diaz and Stewart",9,2025-10-21,False,Other,43.0
+STU00010,আশালতা মজুমদার,Sylhet,Holt Ltd,5,2023-01-08,True,Sick,20.0
+STU00011,আশ্বিনী মজুমদার,Khulna,"Johnson, Page and Reilly",1,2025-05-04,True,Other,42.0
+STU00012,অনন্যা মন্ডল,Rajshahi,Jackson PLC,2,2024-07-12,True,Weather,26.0
+STU00013,শুভ প্রামানিক,Chittagong,"Daniels, Kirby and Nelson",10,2025-09-27,True,Family Event,27.0
+STU00014,কাজল রায়,Barishal,"Hernandez, Hobbs and Berry",8,2025-10-13,True,Travel,22.0
+STU00015,আবির হক,Rajshahi,"Contreras, Curtis and Collins",10,2023-01-03,True,Weather,44.0
+STU00016,জয়দীপ মজুমদার,Khulna,Jones Group,4,2024-02-15,False,N/A,11.0
+STU00017,করিম তালুকদার,Rajshahi,Carter Inc,6,2023-10-17,True,Family Event,48.0
+STU00018,সুশান্ত প্রধান,Barishal,"Weaver, Spencer and Carroll",8,2025-11-17,False,N/A,25.0
+STU00019,মৃনাল বোস,Chittagong,Bowman Ltd,4,2023-06-30,True,Sick,51.0
+STU00020,রাশেদ আলম,Sylhet,Davis-Berry,8,2025-05-18,True,Sick,20.0
+STU00021,মুশফিক কাদের,Barishal,Burns Group,2,2025-12-10,True,Weather,40.0
+STU00022,মুশফিক মৃধা,Khulna,Waller-Kelly,6,2023-05-25,False,N/A,27.0
+STU00023,ইমন মজুমদার,Rajshahi,"Sanders, Barker and Bishop",4,2023-03-09,False,Sick,40.0
+STU00024,ইকবাল আওয়াল,Khulna,"Martin, Jordan and Mitchell",8,2023-06-22,True,Sick,
+STU00025,আবির হাকিম,Khulna,Beck-Taylor,2,2024-06-13,True,N/A,42.0
+STU00026,ইজাজ মোড়ল,Rajshahi,"Rodriguez, Vaughn and Taylor",10,2024-04-24,True,Weather,7.0
+STU00027,বিপাশা সরকার,Rajshahi,Ramos LLC,9,2024-07-24,True,N/A,45.0
+STU00028,বিনয় দেব,Rajshahi,Villegas Group,2,2025-03-09,True,Weather,46.0
+STU00029,মাধুরী প্রামানিক,Barishal,White-Williams,7,2024-05-08,True,Weather,20.0
+STU00030,হৈমন্তী চৌধুরী,Rajshahi,"Young, Kennedy and Watson",1,2024-01-11,True,Weather,58.0
+STU00031,বৃষ্টি বোস,Mymensingh,"Taylor, Santos and Tucker",4,2024-08-24,True,Sick,8.0
+STU00032,আতাহার মৃধা,Rajshahi,"Matthews, Stevens and Lee",4,2024-10-14,True,Sick,56.0
+STU00033,রাজ মন্ডল,Rajshahi,"Paul, Mitchell and Gallegos",1,2023-09-05,False,Weather,48.0
+STU00034,প্রিয়া প্রামানিক,Dhaka,"Reed, Pena and Armstrong",9,2025-02-10,True,Sick,29.0
+STU00035,রাজ মন্ডল,Khulna,Abbott-Price,4,2023-02-12,True,Travel,12.0
+STU00036,শহিদুল হক,Rajshahi,Wilson-Shelton,4,2025-12-31,True,Sick,27.0
+STU00037,প্রশান্ত বর্মন,Khulna,Burgess-Andrews,5,2023-06-03,True,Sick,5.0
+STU00038,প্রত্যয় আক্তার,Khulna,"Perez, Edwards and Bentley",8,2023-11-27,True,Sick,52.0
+STU00039,অর্ক মোড়ল,Rajshahi,Montgomery and Sons,9,2023-12-31,True,Weather,33.0
+STU00040,লিটন চন্দ্র,Dhaka,"Robinson, Richmond and Garcia",5,2023-06-13,True,Weather,2.0
+STU00041,আবু বিশ্বাস,,Hernandez-Moore,5,2023-08-31,True,N/A,11.0
+STU00042,বিপাশা আক্তার,Rajshahi,Brown and Sons,6,2023-04-11,True,Weather,23.0
+STU00043,আশা সিনহা,Mymensingh,Oconnell-Christensen,7,2024-10-03,True,Sick,3.0
+STU00044,মোস্তাফিজ জামান,Sylhet,"Stevenson, Robles and Herrera",3,2023-09-22,True,Family Event,26.0
+STU00045,নাদিম মৃধা,Mymensingh,Moore and Sons,4,2023-03-30,False,Sick,31.0
+STU00046,একরামুল জাহান,Khulna,Rivera Ltd,5,2024-01-30,True,Travel,18.0
+STU00047,আশা মিঞা,Khulna,Bennett Group,9,2024-11-13,True,Travel,18.0
+STU00048,আব্বাস আক্তার,Dhaka,Trujillo-Chapman,10,2023-01-01,False,Sick,46.0
+STU00049,রহিম জামান,Barishal,Jimenez-Atkins,10,2023-06-09,True,Weather,22.0
+STU00050,অঞ্জনা চৌধুরী,Khulna,Scott Ltd,10,2023-01-09,True,N/A,60.0
+STU00051,শুভশ্রী মোড়ল,Barishal,Nixon and Sons,3,2025-08-29,False,Weather,54.0
+STU00052,মাধু প্রামানিক,Chittagong,Owens LLC,2,2025-11-10,True,Other,14.0
+STU00053,বাদল আচার্য্য,Barishal,Smith Ltd,8,2023-01-08,True,N/A,44.0
+STU00054,সাব্বির তালুকদার,Chittagong,"Anthony, Mason and Sullivan",4,2025-03-29,True,N/A,59.0
+STU00055,রাশেদুল জামান,Rajshahi,Thompson-Gordon,1,2025-01-27,True,Sick,59.0
+STU00056,নয়ন রায়,Sylhet,"Edwards, Lewis and Martin",5,2025-02-17,True,Sick,20.0
+STU00057,আদি প্রামানিক,Khulna,Gregory-Knapp,10,2024-05-26,True,N/A,18.0
+STU00058,অন্তরা আক্তার,Dhaka,Shaw and Sons,9,2024-02-12,True,Weather,44.0
+STU00059,জগদীশ প্রধান,Rajshahi,Price-Duffy,10,2025-10-30,True,Weather,33.0
+STU00060,মিম মোড়ল,Chittagong,Porter and Sons,9,2024-03-05,True,N/A,43.0
+STU00061,সুশান্ত সিং,Khulna,Randolph Inc,5,2024-05-06,True,N/A,38.0
+STU00062,অক্ষয় মজুমদার,Chittagong,"Fox, Freeman and Greene",7,2025-10-07,True,Weather,29.0
+STU00063,আনিস তালুকদার,Rajshahi,Rojas Group,5,2025-02-02,True,Family Event,12.0
+STU00064,রাজু পাল,Mymensingh,Jones Inc,7,2025-03-03,True,Weather,58.0
+STU00065,বিনয় মৃধা,Mymensingh,Garza-Houston,8,2023-04-25,True,Sick,59.0
+STU00066,অর্না দত্ত,Rajshahi,Floyd-Fields,1,2023-12-07,False,Weather,40.0
+STU00067,বাকের কাদের,Sylhet,"Powell, Lee and Johnson",4,2025-05-06,True,Sick,48.0
+STU00068,আনিস মজুমদার,Khulna,Collins PLC,8,2025-12-31,True,Weather,32.0
+STU00069,সাব্বির জামান,Barishal,Johnson Group,7,2023-02-12,True,N/A,59.0
+STU00070,মিষ্টি হক,Sylhet,Nichols-Cain,6,2024-04-22,True,Weather,25.0
+STU00071,অন্তরা গাঙ্গুলি,Mymensingh,"Lopez, King and Clark",5,2025-02-03,True,Weather,33.0
+STU00072,অহনা বিশ্বাস,,"Johnson, Rodriguez and Decker",9,2023-06-26,True,Weather,3.0
+STU00073,আলিয়া তাবাসসুম,Chittagong,"Henry, Hale and Rivera",3,2024-04-15,True,Travel,38.0
+STU00074,সাবের ইসলাম,Dhaka,Watkins-Jones,9,2023-08-28,True,N/A,23.0
+STU00075,শাহাবাজ চৌধুরী,Barishal,"Garcia, Harris and Leonard",7,2023-12-20,True,Weather,39.0
+STU00076,আরিয়ান হোসাইন,Dhaka,Watts-Walters,1,2024-01-22,True,Sick,13.0
+STU00077,বাসির তাবাসসুম,Chittagong,Johnson PLC,9,2024-03-15,True,N/A,20.0
+STU00078,মিম দত্ত,Rajshahi,"Li, Collins and Mercer",4,2025-02-27,True,Weather,34.0
+STU00079,লিটন গঙ্গোপাধ্যায়,Khulna,Richardson-Combs,9,2023-03-30,True,Other,36.0
+STU00080,বাসির মজুমদার,,"Stone, Smith and Levine",10,2023-04-29,True,Other,52.0
+STU00081,আয়ুশি শুক্লা,Sylhet,Sullivan PLC,8,2025-05-09,True,Weather,41.0
+STU00082,রিনা রহমান,Khulna,"Wilson, Woods and Ruiz",10,2025-05-21,True,N/A,55.0
+STU00083,আশীষ শুক্লা,,Salazar LLC,10,2023-05-30,True,Sick,55.0
+STU00084,জগদীশ মন্ডল,Chittagong,Phillips-Grant,7,2025-10-15,True,Weather,58.0
+STU00085,অলোকা বিশ্বাস,Rajshahi,"Moore, Johnson and Garcia",2,2025-10-24,True,Sick,19.0
+STU00086,মুনতাসির প্রামানিক,Rajshahi,"Mack, Moore and Mcknight",10,2025-12-17,True,N/A,15.0
+STU00087,আশা তালুকদার,Khulna,Collins-Rodriguez,3,2024-06-30,True,Weather,7.0
+STU00088,অহনা মন্ডল,Rajshahi,"Collins, Young and Allen",6,2024-06-02,True,Sick,16.0
+STU00089,রাজু সিনহা,Mymensingh,"Lee, Burke and Martinez",6,2023-02-05,True,Other,55.0
+STU00090,আমায়া মৃধা,Khulna,"Ramirez, Tucker and Brown",1,2025-08-07,True,N/A,38.0
+STU00091,অঞ্জনা মজুমদার,Rajshahi,"Marquez, Thomas and Welch",9,2024-03-09,False,Weather,
+STU00092,অলোকা দে,Khulna,Gould PLC,2,2023-09-24,True,Sick,56.0
+STU00093,মাধুরী মৃধা,Khulna,Jones Ltd,2,2024-02-15,True,Weather,16.0
+STU00094,অর্ক বোস,Khulna,Smith and Sons,4,2025-01-21,True,Weather,14.0
+STU00095,তনয় ব্যানার্জি,Khulna,Lewis-Scott,6,2024-03-24,True,Weather,0.0
+STU00096,এনামুল সরকার,Rajshahi,Herrera and Sons,6,2025-12-28,False,Weather,59.0
+STU00097,আদি সিনহা,Khulna,Chang and Sons,6,2023-01-29,True,Family Event,28.0
+STU00098,বিপাশা বাগচী,Barishal,Bailey-Brown,10,2025-05-16,True,Weather,50.0
+STU00099,করিম রহমান,Khulna,Salazar Ltd,8,2025-04-27,True,Other,9.0
+STU00100,অর্ণব দাশগুপ্তা,Chittagong,Hill Group,3,2024-06-07,True,N/A,2.0
+STU00101,আতাহার তালুকদার,Khulna,"Johnson, Wilson and Wright",5,2025-12-15,True,Sick,0.0
+STU00102,আয়ুশি মুখার্জি,Sylhet,Harris Ltd,2,2023-02-18,True,Sick,8.0
+STU00103,শাহজাহান হক,Sylhet,"Williams, Barrera and Davis",8,2024-12-31,True,Other,35.0
+STU00104,প্রিয়তি আওয়াল,Chittagong,Johnson LLC,1,2025-09-16,True,Weather,26.0
+STU00105,শহিদুল আলম,Rajshahi,"Davis, Le and Cox",5,2023-04-22,True,Sick,49.0
+STU00106,অভিষেক প্রামানিক,Sylhet,"Maldonado, Castillo and Bond",9,2023-11-17,True,Sick,2.0
+STU00107,মিনা জামান,Rajshahi,Duncan-Powell,3,2025-06-27,True,Sick,25.0
+STU00108,শহিদুল জামান,Sylhet,Patton-Andrews,1,2024-10-25,True,Weather,27.0
+STU00109,শান্ত চৌধুরী,Barishal,Haynes and Sons,3,2025-07-28,True,Travel,60.0
+STU00110,জনা হক,Rajshahi,"White, King and Hernandez",8,2025-10-12,True,Weather,41.0
+STU00111,রিনা গঙ্গোপাধ্যায়,Barishal,Smith-Stone,4,2024-06-16,True,Sick,19.0
+STU00112,শেখর মৃধা,Khulna,Ingram-Bryant,9,2023-07-24,True,Weather,1.0
+STU00113,শ্রাবনী হুরাইরা,Khulna,Adams LLC,3,2023-09-12,True,N/A,33.0
+STU00114,অর্ঘ্য সিং,Rajshahi,Haney Inc,7,2025-07-22,True,Weather,29.0
+STU00115,অর্ণব প্রামানিক,Chittagong,Fuentes-Bird,3,2025-03-05,True,Weather,43.0
+STU00116,মিনা তালুকদার,Rajshahi,"Sanchez, Fields and Parker",5,2023-01-14,True,N/A,40.0
+STU00117,রুদ্র জামান,Sylhet,Woods Inc,10,2025-11-14,True,Weather,13.0
+STU00118,অদৃতা সাহা,Khulna,Stephens Inc,3,2024-01-09,True,Sick,39.0
+STU00119,ঋষিতা বিশ্বাস,Barishal,Ryan-Hampton,6,2024-03-19,True,Sick,9.0
+STU00120,রুদ্র চট্টোপাধ্যায়,Mymensingh,"Jackson, Hardy and Hampton",10,2024-09-01,True,Sick,18.0
+STU00121,নিশিতা সিনহা,Rajshahi,Cruz PLC,7,2024-11-01,True,Sick,33.0
+STU00122,ঈশানি বিশ্বাস,Sylhet,Mitchell PLC,2,2025-03-08,True,Sick,24.0
+STU00123,লিটন আলি,Chittagong,Jordan-Cole,5,2024-02-08,True,Weather,34.0
+STU00124,প্রিয়াঙ্কা চৌধুরী,Barishal,Knox PLC,10,2024-08-12,True,Sick,12.0
+STU00125,রাজু আলি,Sylhet,Briggs-Reynolds,9,2023-02-14,True,N/A,30.0
+STU00126,আনিস আলি,Barishal,Zimmerman-Patterson,2,2025-11-01,True,Weather,10.0
+STU00127,অহনা জামান,Rajshahi,Smith-Kim,8,2023-01-07,False,Sick,
+STU00128,প্রদ্যুম্ন পাণ্ডে,Chittagong,"Yang, Howard and Phelps",3,2023-04-25,True,Sick,50.0
+STU00129,আরিয়ান জামান,Khulna,Hansen-Blackburn,2,2024-01-08,True,Weather,24.0
+STU00130,অর্ঘ্য রাও,Rajshahi,"Edwards, Palmer and Mora",5,2025-06-14,True,Weather,10.0
+STU00131,বাসির মিঞা,Chittagong,Garcia-Luna,5,2024-05-16,True,Sick,26.0
+STU00132,ইজাজ হোসাইন,Khulna,Cochran Group,4,2023-02-17,False,Travel,17.0
+STU00133,ঋষিতা মজুমদার,Rajshahi,"Ward, Moore and Anderson",7,2024-07-17,True,Sick,54.0
+STU00134,অঞ্জনা মৃধা,Barishal,Bean LLC,1,2024-12-25,True,Weather,57.0
+STU00135,হৈমন্তী মৃধা,Rajshahi,Moore-Mcclain,1,2024-12-18,True,N/A,11.0
+STU00136,আশুতোষ সিনহা,Rajshahi,Barnett and Sons,3,2025-02-20,True,Weather,39.0
+STU00137,আবু আলি,Rajshahi,Ramirez-Jackson,6,2025-09-11,True,Sick,13.0
+STU00138,চঞ্চল কাদের,Chittagong,Daniels-Barnett,10,2023-11-27,True,N/A,54.0
+STU00139,কুনাল বিশ্বাস,Rajshahi,"Johnson, Friedman and Jones",5,2024-10-16,True,Sick,58.0
+STU00140,মৃত্যুঞ্জয় চট্টোপাধ্যায়,,"Briggs, York and Russell",3,2023-04-20,True,Travel,23.0
+STU00141,মিম তালুকদার,Chittagong,Peters-Marshall,10,2025-06-06,True,Weather,15.0
+STU00142,নিশিতা মোড়ল,Khulna,Yu-Davis,3,2025-03-05,True,Weather,7.0
+STU00143,বিপাশা উদ্দিন,Rajshahi,Rivers-Thompson,10,2025-10-12,False,Sick,7.0
+STU00144,আশুতোষ চৌধুরী,Sylhet,"Jackson, Myers and Brown",3,2023-02-18,False,Weather,37.0
+STU00145,কাফি চৌধুরী,Khulna,Ross-Tucker,4,2025-12-17,True,Weather,36.0
+STU00146,সৌমিক আচার্য্য,Sylhet,Alvarez-Juarez,2,2024-04-03,False,Sick,3.0
+STU00147,অদৃতা কুমার,Khulna,"Foster, Smith and Garcia",1,2023-02-08,True,N/A,57.0
+STU00148,মনোজ মিত্র,Khulna,Davis Ltd,8,2024-08-04,True,Sick,56.0
+STU00149,করিম সুলতানা,Khulna,"Boone, Rangel and Reed",8,2025-06-20,True,Weather,13.0
+STU00150,ইজাজ মন্ডল,Sylhet,Cortez-Cowan,4,2025-05-13,True,Weather,28.0

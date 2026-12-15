@@ -1,0 +1,151 @@
+txn_id,product_name,category,unit_price_taka,quantity_sold,total_amount,payment_method,store_location,is_member,sales_date
+BDTX00001,Eggs Dozen,Household,997.57,30.0,9273.56,Card,Sylhet City,False,2023-07-14
+BDTX00002,Eggs Dozen,Grocery,1476.02,46.0,951.18,Card,Sylhet City,False,2023-09-13
+BDTX00003,Sugar 1kg,Beverages,194.44,18.0,3294.33,bKash,Sylhet City,True,2024-12-19
+BDTX00004,Red Lentils 1kg,Grocery,997.26,21.0,2164.09,bKash,"Uttara, Dhaka",True,2023-05-16
+BDTX00005,Red Lentils 1kg,Household,1893.27,10.0,3990.94,bKash,Sylhet City,True,2024-03-30
+BDTX00006,Tea 200g,Meat,1983.06,43.0,4678.44,Nagad,Chattogram City,False,2024-05-07
+BDTX00007,Onion 1kg,Dairy,64.47,27.0,6639.34,bKash,"Uttara, Dhaka",True,2024-01-06
+BDTX00008,Red Lentils 1kg,Dairy,2324.51,26.0,1915.55,Nagad,Chattogram City,False,2023-11-29
+BDTX00009,Tuna Fish Can,Meat,1459.66,33.0,5848.48,Card,"Badda, Dhaka",False,2023-09-06
+BDTX00010,Onion 1kg,Household,355.13,3.0,6421.23,bKash,Sylhet City,False,2023-08-02
+BDTX00011,Chicken Breast 1kg,Dairy,1747.34,13.0,2664.23,bKash,"Gulshan, Dhaka",True,2023-03-29
+BDTX00012,Tuna Fish Can,Meat,617.38,19.0,1406.36,Card,"Gulshan, Dhaka",False,2024-04-29
+BDTX00013,Red Lentils 1kg,Meat,2076.4,46.0,2371.84,Nagad,"Gulshan, Dhaka",True,2023-06-30
+BDTX00014,Eggs Dozen,Beverages,555.77,4.0,1111.79,bKash,"Motijheel, Dhaka",True,2023-03-01
+BDTX00015,Sugar 1kg,Snacks,2420.87,34.0,5936.37,Card,"Gulshan, Dhaka",True,2023-01-20
+BDTX00016,Tuna Fish Can,Grocery,1811.91,44.0,7027.54,Bank Transfer,Chattogram City,False,2023-10-19
+BDTX00017,Eggs Dozen,Meat,731.99,17.0,3318.56,bKash,Sylhet City,False,2023-07-19
+BDTX00018,Red Lentils 1kg,Household,736.51,13.0,1338.23,Nagad,Chattogram City,True,2023-04-06
+BDTX00019,Eggs Dozen,Snacks,1651.28,21.0,8273.31,Bank Transfer,Chattogram City,False,2024-10-16
+BDTX00020,Tuna Fish Can,Meat,2267.34,6.0,1377.3,Nagad,"Gulshan, Dhaka",True,2024-07-28
+BDTX00021,Eggs Dozen,,2362.42,9.0,7869.0,bKash,"Gulshan, Dhaka",False,2023-01-27
+BDTX00022,Chicken Breast 1kg,,526.16,5.0,8934.79,Cash,"Gulshan, Dhaka",True,2024-10-20
+BDTX00023,Chicken Breast 1kg,Meat,540.9,25.0,3277.91,Nagad,Sylhet City,False,2023-10-10
+BDTX00024,Chicken Breast 1kg,Meat,1438.1,20.0,5886.15,Cash,"Gulshan, Dhaka",True,2023-03-23
+BDTX00025,Chicken Breast 1kg,Dairy,1522.94,10.0,3857.99,bKash,Sylhet City,False,2023-03-21
+BDTX00026,Tea 200g,Meat,1509.26,3.0,4721.95,Card,"Gulshan, Dhaka",False,2023-07-13
+BDTX00027,Potato 1kg,Grocery,1857.88,45.0,1119.03,bKash,Sylhet City,False,2024-01-21
+BDTX00028,Eggs Dozen,Snacks,351.44,6.0,6647.55,bKash,"Uttara, Dhaka",True,2023-04-21
+BDTX00029,Chicken Breast 1kg,Meat,956.73,20.0,5947.93,Card,Sylhet City,False,2024-08-27
+BDTX00030,Milk 1L,Meat,2324.89,21.0,9157.09,bKash,Sylhet City,True,2024-11-23
+BDTX00031,Tuna Fish Can,Household,1054.12,44.0,936.33,Nagad,"Uttara, Dhaka",True,2023-08-18
+BDTX00032,Tea 200g,Household,690.59,11.0,7975.24,Nagad,Chattogram City,True,2023-05-06
+BDTX00033,Onion 1kg,Beverages,1136.92,25.0,3794.35,Card,Chattogram City,True,2024-09-23
+BDTX00034,Onion 1kg,Meat,787.62,33.0,2420.02,Nagad,Chattogram City,False,2024-09-17
+BDTX00035,Chicken Breast 1kg,Household,2165.26,45.0,3691.3,bKash,"Motijheel, Dhaka",False,2023-03-02
+BDTX00036,Red Lentils 1kg,Meat,756.86,32.0,242.45,Cash,Chattogram City,False,2023-05-19
+BDTX00037,Tea 200g,Meat,835.98,1.0,7827.91,bKash,"Uttara, Dhaka",True,2023-08-07
+BDTX00038,Potato 1kg,Beverages,1534.74,38.0,9431.87,Card,Chattogram City,False,2024-06-26
+BDTX00039,Tuna Fish Can,Dairy,1883.67,49.0,5377.7,Nagad,"Uttara, Dhaka",False,2024-02-07
+BDTX00040,Potato 1kg,Beverages,318.29,21.0,3931.72,Bank Transfer,"Gulshan, Dhaka",False,2024-12-06
+BDTX00041,Tuna Fish Can,Meat,1393.63,19.0,9494.73,Cash,Sylhet City,False,2024-01-07
+BDTX00042,Basmati Rice 5kg,,873.18,2.0,4727.45,bKash,"Mirpur, Dhaka",False,2024-12-01
+BDTX00043,Sugar 1kg,Household,1979.45,34.0,5612.02,Nagad,"Gulshan, Dhaka",False,2023-03-01
+BDTX00044,Eggs Dozen,Dairy,2405.51,27.0,950.35,Cash,"Mirpur, Dhaka",False,2024-04-16
+BDTX00045,Red Lentils 1kg,Meat,1529.2,36.0,3319.72,bKash,"Gulshan, Dhaka",False,2024-11-08
+BDTX00046,Sugar 1kg,Dairy,665.14,13.0,87.65,Bank Transfer,"Motijheel, Dhaka",True,2024-02-17
+BDTX00047,Red Lentils 1kg,Household,34.91,35.0,4301.88,Card,Sylhet City,False,2023-10-21
+BDTX00048,Onion 1kg,Beverages,1142.9,26.0,2446.05,bKash,Sylhet City,False,2023-03-22
+BDTX00049,Red Lentils 1kg,Meat,674.85,44.0,1553.93,Nagad,"Gulshan, Dhaka",False,2023-06-01
+BDTX00050,Onion 1kg,Meat,818.32,32.0,5771.45,Bank Transfer,"Gulshan, Dhaka",True,2023-12-22
+BDTX00051,Red Lentils 1kg,Household,914.65,13.0,879.24,Cash,Chattogram City,False,2024-08-12
+BDTX00052,Sunflower Oil 1L,Grocery,2447.42,,3795.36,Bank Transfer,"Gulshan, Dhaka",False,2023-09-10
+BDTX00053,Eggs Dozen,Snacks,672.57,19.0,648.76,bKash,Chattogram City,True,2023-09-06
+BDTX00054,Sugar 1kg,Snacks,24.56,27.0,3114.04,bKash,"Motijheel, Dhaka",False,2023-05-11
+BDTX00055,Milk 1L,Meat,266.38,40.0,6256.64,bKash,"Mirpur, Dhaka",False,2024-08-21
+BDTX00056,Eggs Dozen,Meat,1732.0,1.0,2745.63,Bank Transfer,Sylhet City,True,2024-08-23
+BDTX00057,Red Lentils 1kg,,290.57,35.0,2359.59,bKash,Chattogram City,False,2024-12-16
+BDTX00058,Onion 1kg,Meat,111.94,33.0,6722.01,Bank Transfer,Chattogram City,True,2023-06-29
+BDTX00059,Tea 200g,Household,189.91,29.0,6847.89,Card,Chattogram City,False,2023-03-17
+BDTX00060,Eggs Dozen,Meat,1933.64,47.0,4505.84,Cash,"Gulshan, Dhaka",True,2023-04-15
+BDTX00061,Eggs Dozen,Meat,507.52,11.0,7288.94,Cash,"Gulshan, Dhaka",True,2024-07-08
+BDTX00062,Tuna Fish Can,Snacks,2142.98,26.0,9687.64,Nagad,"Uttara, Dhaka",True,2023-06-17
+BDTX00063,Tuna Fish Can,Meat,131.71,9.0,5089.38,bKash,Sylhet City,True,2023-06-13
+BDTX00064,Eggs Dozen,Meat,688.42,27.0,2623.37,bKash,"Motijheel, Dhaka",False,2023-09-18
+BDTX00065,Chicken Breast 1kg,Grocery,1336.54,1.0,9875.05,bKash,"Gulshan, Dhaka",True,2023-04-02
+BDTX00066,Tuna Fish Can,Beverages,2388.88,29.0,7421.75,Cash,"Uttara, Dhaka",False,2024-01-27
+BDTX00067,Tea 200g,Snacks,2312.48,49.0,6090.74,bKash,Chattogram City,False,2024-07-07
+BDTX00068,Onion 1kg,Meat,2460.31,20.0,1983.76,Card,"Gulshan, Dhaka",False,2023-05-05
+BDTX00069,Red Lentils 1kg,Household,1191.34,13.0,7483.28,Card,"Badda, Dhaka",False,2024-12-20
+BDTX00070,Sugar 1kg,Snacks,1456.91,32.0,6935.95,bKash,"Gulshan, Dhaka",False,2023-01-03
+BDTX00071,Eggs Dozen,Household,881.75,24.0,2278.18,Card,Chattogram City,False,2023-11-22
+BDTX00072,Tea 200g,Dairy,2287.98,27.0,5758.19,bKash,"Gulshan, Dhaka",True,2024-02-25
+BDTX00073,Onion 1kg,Grocery,292.63,44.0,8635.09,bKash,"Mirpur, Dhaka",False,2024-08-20
+BDTX00074,Onion 1kg,Household,1088.6,24.0,9079.39,bKash,Sylhet City,False,2024-07-18
+BDTX00075,Eggs Dozen,Meat,458.49,25.0,724.92,Nagad,"Badda, Dhaka",False,2024-11-13
+BDTX00076,Chicken Breast 1kg,,1342.97,14.0,6278.32,Card,"Uttara, Dhaka",False,2024-08-21
+BDTX00077,Tuna Fish Can,Dairy,1072.71,30.0,4724.29,Card,Sylhet City,False,2023-04-27
+BDTX00078,Sugar 1kg,Meat,1097.35,47.0,5638.88,Nagad,Chattogram City,True,2023-10-23
+BDTX00079,Bread Loaf,Snacks,2269.05,37.0,8366.77,Nagad,Chattogram City,True,2024-02-12
+BDTX00080,Sugar 1kg,Meat,2433.2,28.0,6300.64,Bank Transfer,Sylhet City,True,2023-09-20
+BDTX00081,Sugar 1kg,,737.18,39.0,1003.05,Card,"Gulshan, Dhaka",False,2023-11-09
+BDTX00082,Sugar 1kg,Dairy,696.59,37.0,809.56,Nagad,"Gulshan, Dhaka",False,2023-03-11
+BDTX00083,Onion 1kg,Dairy,882.55,19.0,7646.44,Nagad,"Mirpur, Dhaka",False,2023-01-13
+BDTX00084,Eggs Dozen,Meat,2114.79,50.0,2979.14,Nagad,Chattogram City,False,2024-04-11
+BDTX00085,Sugar 1kg,Meat,2494.7,,6884.28,Card,Chattogram City,True,2023-06-18
+BDTX00086,Tea 200g,Snacks,1042.89,29.0,9692.1,Nagad,Chattogram City,False,2024-02-29
+BDTX00087,Tea 200g,Beverages,1484.59,2.0,390.15,Nagad,Chattogram City,False,2024-11-15
+BDTX00088,Eggs Dozen,Snacks,405.33,47.0,963.28,bKash,Sylhet City,True,2024-08-06
+BDTX00089,Red Lentils 1kg,Snacks,1997.31,2.0,3091.95,bKash,"Motijheel, Dhaka",False,2023-04-11
+BDTX00090,Potato 1kg,Beverages,2237.56,28.0,3101.19,Cash,"Motijheel, Dhaka",False,2024-05-22
+BDTX00091,Eggs Dozen,Snacks,503.94,19.0,9521.97,Nagad,"Uttara, Dhaka",True,2023-07-28
+BDTX00092,Red Lentils 1kg,Beverages,2466.33,48.0,2272.28,bKash,Sylhet City,False,2024-06-09
+BDTX00093,Sugar 1kg,Beverages,1054.19,37.0,3091.18,Nagad,Sylhet City,False,2023-03-28
+BDTX00094,Tuna Fish Can,Meat,1515.5,2.0,8734.17,bKash,"Badda, Dhaka",False,2023-11-14
+BDTX00095,Onion 1kg,Meat,640.63,30.0,7826.99,bKash,"Gulshan, Dhaka",False,2023-03-14
+BDTX00096,Onion 1kg,Meat,902.53,1.0,2787.03,bKash,Sylhet City,False,2023-08-06
+BDTX00097,Onion 1kg,,1571.06,36.0,2207.9,bKash,"Gulshan, Dhaka",True,2024-05-21
+BDTX00098,Eggs Dozen,Beverages,1971.43,3.0,8811.13,Cash,Sylhet City,False,2023-01-25
+BDTX00099,Eggs Dozen,Household,2258.03,2.0,5947.1,Cash,"Gulshan, Dhaka",True,2024-07-12
+BDTX00100,Onion 1kg,Beverages,2098.44,16.0,3801.01,bKash,Chattogram City,False,2024-09-11
+BDTX00101,Eggs Dozen,Household,1421.42,29.0,6609.08,Nagad,"Gulshan, Dhaka",False,2023-08-17
+BDTX00102,Eggs Dozen,Meat,2428.9,47.0,3649.92,bKash,"Gulshan, Dhaka",False,2023-06-14
+BDTX00103,Red Lentils 1kg,Grocery,744.1,28.0,8761.41,Cash,Chattogram City,True,2024-08-26
+BDTX00104,Onion 1kg,Snacks,698.97,8.0,2476.15,Bank Transfer,"Gulshan, Dhaka",False,2024-01-15
+BDTX00105,Eggs Dozen,Household,2185.04,23.0,6642.08,Card,"Gulshan, Dhaka",False,2024-01-26
+BDTX00106,Eggs Dozen,Beverages,1522.11,1.0,6842.18,Bank Transfer,"Gulshan, Dhaka",True,2024-08-31
+BDTX00107,Bread Loaf,Household,2229.82,7.0,4845.58,Cash,Chattogram City,False,2024-04-20
+BDTX00108,Sugar 1kg,Household,1293.75,1.0,6566.33,Nagad,"Mirpur, Dhaka",True,2024-12-04
+BDTX00109,Chicken Breast 1kg,Household,1045.9,30.0,4800.7,bKash,Sylhet City,False,2023-05-03
+BDTX00110,Tea 200g,Snacks,2092.67,46.0,8729.64,Nagad,"Gulshan, Dhaka",True,2023-09-30
+BDTX00111,Eggs Dozen,Snacks,1973.06,33.0,5231.02,Nagad,Sylhet City,False,2024-08-09
+BDTX00112,Potato 1kg,Snacks,571.68,32.0,235.64,Card,"Gulshan, Dhaka",False,2023-07-01
+BDTX00113,Sugar 1kg,Beverages,573.13,50.0,5395.88,bKash,Chattogram City,False,2023-09-30
+BDTX00114,Milk 1L,Snacks,1113.9,16.0,4510.91,bKash,"Mirpur, Dhaka",False,2024-09-12
+BDTX00115,Chicken Breast 1kg,Snacks,829.2,6.0,521.47,bKash,Chattogram City,False,2023-09-01
+BDTX00116,Potato 1kg,Meat,1928.62,24.0,5174.59,bKash,"Gulshan, Dhaka",True,2023-06-08
+BDTX00117,Tea 200g,Snacks,1617.22,12.0,4610.13,bKash,"Uttara, Dhaka",False,2024-04-16
+BDTX00118,Tuna Fish Can,Grocery,831.65,1.0,6465.72,Card,"Uttara, Dhaka",False,2024-05-23
+BDTX00119,Red Lentils 1kg,Meat,1032.47,42.0,852.81,Card,"Gulshan, Dhaka",True,2024-03-21
+BDTX00120,Eggs Dozen,,1244.18,27.0,3550.73,Bank Transfer,Sylhet City,False,2023-10-17
+BDTX00121,Onion 1kg,Meat,1917.84,24.0,2438.84,Bank Transfer,"Gulshan, Dhaka",True,2023-12-06
+BDTX00122,Eggs Dozen,Dairy,531.79,32.0,9637.39,bKash,"Gulshan, Dhaka",False,2023-12-16
+BDTX00123,Eggs Dozen,Dairy,1953.71,25.0,2399.67,Nagad,"Gulshan, Dhaka",True,2023-03-31
+BDTX00124,Chicken Breast 1kg,Beverages,2492.86,4.0,5890.63,Cash,"Gulshan, Dhaka",False,2023-03-11
+BDTX00125,Onion 1kg,Dairy,731.52,21.0,2497.39,bKash,Sylhet City,True,2023-11-09
+BDTX00126,Tea 200g,Dairy,1618.11,25.0,562.95,Nagad,Chattogram City,False,2024-11-10
+BDTX00127,Tuna Fish Can,Beverages,1023.7,39.0,7481.94,bKash,"Gulshan, Dhaka",False,2023-02-14
+BDTX00128,Eggs Dozen,Household,884.21,30.0,5675.85,Nagad,Chattogram City,False,2024-02-13
+BDTX00129,Sunflower Oil 1L,Beverages,1581.76,49.0,9539.8,Card,"Badda, Dhaka",False,2024-03-09
+BDTX00130,Chicken Breast 1kg,Household,94.99,40.0,9131.08,Cash,"Gulshan, Dhaka",True,2023-02-06
+BDTX00131,Potato 1kg,Beverages,2225.53,42.0,6746.45,bKash,"Gulshan, Dhaka",True,2024-03-07
+BDTX00132,Chicken Breast 1kg,Dairy,2272.23,41.0,7263.16,Card,"Motijheel, Dhaka",True,2024-12-16
+BDTX00133,Potato 1kg,Household,1265.39,15.0,6461.07,bKash,"Gulshan, Dhaka",False,2023-10-15
+BDTX00134,Milk 1L,Meat,2053.59,49.0,4386.86,Cash,Chattogram City,False,2024-04-14
+BDTX00135,Eggs Dozen,Meat,969.73,42.0,2617.16,bKash,"Gulshan, Dhaka",False,2023-10-10
+BDTX00136,Eggs Dozen,Snacks,2326.12,46.0,4535.52,Nagad,Chattogram City,True,2024-01-05
+BDTX00137,Tea 200g,Meat,2231.53,6.0,8365.74,Bank Transfer,Sylhet City,False,2023-06-09
+BDTX00138,Tea 200g,Beverages,1547.69,26.0,9572.1,Card,"Gulshan, Dhaka",False,2023-11-10
+BDTX00139,Eggs Dozen,Meat,1554.63,40.0,6055.18,Bank Transfer,Sylhet City,False,2023-07-11
+BDTX00140,Red Lentils 1kg,,1130.24,13.0,4310.97,Bank Transfer,Chattogram City,False,2024-04-08
+BDTX00141,Chicken Breast 1kg,Dairy,1330.65,41.0,2873.68,Card,"Gulshan, Dhaka",True,2024-04-16
+BDTX00142,Sunflower Oil 1L,Beverages,1236.76,26.0,8592.89,Bank Transfer,"Gulshan, Dhaka",True,2024-04-13
+BDTX00143,Red Lentils 1kg,Meat,592.08,26.0,8731.22,Cash,"Gulshan, Dhaka",False,2024-02-26
+BDTX00144,Red Lentils 1kg,Meat,2291.2,42.0,5746.24,bKash,Chattogram City,True,2023-01-01
+BDTX00145,Eggs Dozen,Grocery,1963.74,26.0,9900.92,Nagad,"Motijheel, Dhaka",True,2023-02-05
+BDTX00146,Eggs Dozen,Household,1220.12,13.0,9108.88,Nagad,"Mirpur, Dhaka",False,2024-12-12
+BDTX00147,Eggs Dozen,Grocery,1606.67,17.0,7814.98,bKash,Chattogram City,False,2024-06-02
+BDTX00148,Onion 1kg,Meat,2392.36,2.0,3265.89,Cash,Sylhet City,False,2024-04-19
+BDTX00149,Tea 200g,Beverages,823.81,28.0,7503.37,Card,"Gulshan, Dhaka",True,2024-06-21
+BDTX00150,Onion 1kg,Dairy,912.35,26.0,5239.47,Card,"Gulshan, Dhaka",True,2024-11-11

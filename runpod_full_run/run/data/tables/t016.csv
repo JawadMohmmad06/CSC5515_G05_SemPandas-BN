@@ -1,0 +1,121 @@
+station_id,date,jela,rainfall_mm,station_name,is_valid,obs_time
+BDS00001,2023-08-15,Dhaka,137.31,Jessica White,True,6
+BDS00002,2023-06-24,Sylhet,118.45,Ann Wilson,True,20
+BDS00003,2023-07-05,Dhaka,196.5,John Mcneil,True,3
+BDS00004,2023-06-08,Chattogram,167.58,Troy Black,True,11
+BDS00005,2023-07-03,Rajshahi,203.02,Kimberly Wise,True,0
+BDS00006,2023-08-09,Chattogram,122.06,Kyle Clark,False,21
+BDS00007,2023-08-26,,74.5,Tara Myers,True,14
+BDS00008,2023-06-22,Chattogram,219.56,Leah Tucker,False,19
+BDS00009,2023-09-26,Chattogram,218.47,Tina Alvarez,False,17
+BDS00010,2023-09-30,Rajshahi,103.7,Gabrielle Randall,True,7
+BDS00011,2023-07-20,Chattogram,165.96,Dr. Jeremy Cole,True,15
+BDS00012,2023-09-24,Dhaka,115.07,Dr. Jason Kelley,True,7
+BDS00013,2023-08-01,Chattogram,99.62,Timothy Jones,True,23
+BDS00014,2023-08-21,Rajshahi,88.33,Kathryn Smith,True,5
+BDS00015,2023-06-22,Chattogram,104.61,Michelle Smith,True,14
+BDS00016,2023-07-21,Chattogram,86.56,Megan Mccarty,True,9
+BDS00017,2023-06-13,Rajshahi,209.19,Martha Mccoy,True,0
+BDS00018,2023-08-21,Rajshahi,211.87,Alyssa Carr,False,17
+BDS00019,2023-09-13,Chattogram,214.27,Emily Peterson,True,4
+BDS00020,2023-07-19,Rajshahi,202.52,Lindsey Mcdaniel,True,17
+BDS00021,2023-08-15,Dhaka,118.61,Travis Lane,True,20
+BDS00022,2023-06-08,Dhaka,185.59,Emily Zuniga,True,17
+BDS00023,2023-08-11,Rajshahi,46.1,Adam Hernandez Jr.,True,11
+BDS00024,2023-06-09,Rajshahi,116.28,Travis Owen,True,17
+BDS00025,2023-06-28,Rajshahi,136.19,James Suarez,True,10
+BDS00026,2023-08-04,Dhaka,67.32,Jason Whitaker,True,17
+BDS00027,2023-07-23,Chattogram,92.95,Dale Johnson,True,0
+BDS00028,2023-06-13,Sylhet,85.71,Rebekah Campbell,True,6
+BDS00029,2023-07-24,Khulna,114.8,Edward Ortiz MD,False,9
+BDS00030,2023-06-17,Chattogram,190.99,Brian Smith,True,13
+BDS00031,2023-06-13,Dhaka,218.84,Jessica Brown,True,19
+BDS00032,2023-07-18,Rangpur,97.96,Michael Pena,True,1
+BDS00033,2023-06-09,Rajshahi,7.37,Philip Martinez,True,19
+BDS00034,2023-06-12,Chattogram,49.03,Mark Jackson,True,23
+BDS00035,2023-09-02,Sylhet,71.57,Dean Smith,False,21
+BDS00036,2023-08-07,Dhaka,153.47,Kyle Chang,True,12
+BDS00037,2023-06-05,Dhaka,66.08,Christopher Hurst,True,5
+BDS00038,2023-08-27,Dhaka,112.25,Alejandro Jackson,False,11
+BDS00039,2023-06-06,Khulna,185.5,Kathryn Gibson,True,1
+BDS00040,2023-08-30,Chattogram,149.4,Joshua Brewer,True,17
+BDS00041,2023-06-08,Sylhet,84.13,Amy Morales,True,4
+BDS00042,2023-06-11,Rajshahi,219.51,Kevin Cohen,False,9
+BDS00043,2023-06-12,Rajshahi,72.01,Adam Chen,True,1
+BDS00044,2023-06-15,Rangpur,,Erika Park,True,14
+BDS00045,2023-08-12,Rajshahi,33.02,Heather Peters,False,10
+BDS00046,2023-07-17,Rangpur,120.92,Tracy Washington,True,17
+BDS00047,2023-06-01,Rajshahi,122.02,Tina Mcdonald DDS,True,17
+BDS00048,2023-06-23,Mymensingh,46.98,Christy Mann,True,7
+BDS00049,2023-07-16,Barisal,211.02,Brian Rivas,True,14
+BDS00050,2023-06-16,Chattogram,59.64,Daniel Trevino,True,2
+BDS00051,2023-09-24,Khulna,139.61,Steven Hunt,True,18
+BDS00052,2023-09-11,Chattogram,127.97,Melissa York,True,3
+BDS00053,2023-07-07,Dhaka,247.32,Miss Kayla Martin MD,True,11
+BDS00054,2023-08-31,Rajshahi,59.1,Mr. Bruce Valenzuela,False,16
+BDS00055,2023-08-23,Dhaka,93.13,Ms. Anna Smith,False,6
+BDS00056,2023-06-26,Rajshahi,20.97,Michael Cooley,True,1
+BDS00057,2023-08-13,Sylhet,192.6,Kurt Merritt,True,7
+BDS00058,2023-09-12,Chattogram,238.53,Elizabeth Rodgers,True,11
+BDS00059,2023-06-07,Chattogram,151.81,Kelly Mccoy,True,18
+BDS00060,2023-09-17,Dhaka,210.97,Christina Harris,False,5
+BDS00061,2023-06-19,Rajshahi,44.53,Jennifer Freeman MD,True,5
+BDS00062,2023-09-10,Dhaka,165.27,Heather Waters,True,9
+BDS00063,2023-07-02,,76.26,Donald Cannon,True,7
+BDS00064,2023-06-11,Chattogram,,Jason Ortega,True,16
+BDS00065,2023-07-16,Rajshahi,38.67,Erica Clark,True,23
+BDS00066,2023-06-22,Dhaka,197.59,Mary Tran,True,11
+BDS00067,2023-07-28,Rajshahi,155.97,Julie Salinas,True,14
+BDS00068,2023-07-23,Dhaka,104.8,Ronald Villegas PhD,True,21
+BDS00069,2023-07-04,Dhaka,72.06,Jennifer Peters,True,14
+BDS00070,2023-08-20,Sylhet,144.32,Brooke Davidson,True,23
+BDS00071,2023-06-30,Sylhet,94.65,Nicholas Lee,True,2
+BDS00072,2023-09-05,Chattogram,11.54,Joshua Oneal,True,13
+BDS00073,2023-07-18,Rajshahi,16.3,Joseph Sims,True,17
+BDS00074,2023-06-02,Mymensingh,111.89,Tyler Sanchez,True,2
+BDS00075,2023-06-18,Dhaka,149.12,Nicholas Moore,True,13
+BDS00076,2023-09-06,Chattogram,231.32,Matthew Burgess,True,14
+BDS00077,2023-06-17,Sylhet,175.59,John Hudson,True,5
+BDS00078,2023-07-07,Mymensingh,100.67,Diane Bird,False,8
+BDS00079,2023-09-07,Rajshahi,197.43,Clinton Robinson,False,13
+BDS00080,2023-09-26,Dhaka,246.53,Kristin Gonzalez,True,8
+BDS00081,2023-09-07,Rajshahi,76.73,Sandra Lopez,True,12
+BDS00082,2023-07-10,Barisal,113.14,Tiffany Weeks,True,15
+BDS00083,2023-08-16,Dhaka,126.84,Johnny Pitts,True,14
+BDS00084,2023-07-19,Dhaka,10.1,Caroline Alvarez,True,20
+BDS00085,2023-07-01,Barisal,38.45,Jonathan Jones,True,10
+BDS00086,2023-08-09,Chattogram,175.76,Amber Edwards,True,15
+BDS00087,2023-09-19,Mymensingh,169.03,John Wagner,True,7
+BDS00088,2023-07-11,Dhaka,209.28,Patrick Burke,True,9
+BDS00089,2023-08-14,Chattogram,85.58,Erica Greene,True,7
+BDS00090,2023-09-23,Dhaka,246.48,Charles Thompson,True,1
+BDS00091,2023-06-11,Rajshahi,81.54,Cynthia Colon,True,20
+BDS00092,2023-07-09,Rajshahi,62.21,Amy Hahn,True,14
+BDS00093,2023-09-19,Chattogram,20.93,Mark Bell,False,8
+BDS00094,2023-07-08,Rajshahi,83.77,Elizabeth Gonzalez,True,0
+BDS00095,2023-06-04,Rajshahi,117.47,Brandy Holmes,True,16
+BDS00096,2023-09-26,Rajshahi,192.46,Melissa Hernandez,True,17
+BDS00097,2023-07-06,Chattogram,134.21,Hannah Meyer,True,22
+BDS00098,2023-09-26,Dhaka,82.15,Andrea Williams,True,16
+BDS00099,2023-06-15,Chattogram,66.09,Johnathan Brown,True,0
+BDS00100,2023-06-19,Sylhet,229.52,Sarah Reed,True,15
+BDS00101,2023-06-14,Mymensingh,17.44,Cynthia Ross,True,0
+BDS00102,2023-09-05,Chattogram,238.77,Michael Smith,True,2
+BDS00103,2023-08-14,Rangpur,147.88,Christine Jones,True,15
+BDS00104,2023-09-09,Sylhet,198.67,Mr. Christopher Garcia,False,9
+BDS00105,2023-07-04,Khulna,137.67,Katie Armstrong,False,10
+BDS00106,2023-08-22,Dhaka,240.93,Brandon Church,True,0
+BDS00107,2023-06-07,Dhaka,231.09,Dana Garcia,True,17
+BDS00108,2023-09-19,Chattogram,12.34,Melissa Montgomery,True,22
+BDS00109,2023-06-24,Mymensingh,126.29,Laura Mcguire,False,14
+BDS00110,2023-07-18,Dhaka,,Mrs. Brenda Love,True,19
+BDS00111,2023-06-01,Chattogram,40.17,Sean Wells,False,4
+BDS00112,2023-09-29,Mymensingh,191.26,Barbara Camacho,True,21
+BDS00113,2023-09-18,Dhaka,86.29,Jesus Schultz,True,19
+BDS00114,2023-06-07,Rajshahi,243.32,Robert Reynolds,True,15
+BDS00115,2023-07-05,Chattogram,54.25,Scott Long,True,4
+BDS00116,2023-09-01,Dhaka,47.75,Richard Mcdaniel,True,5
+BDS00117,2023-09-21,Sylhet,1.57,Richard Schultz,True,20
+BDS00118,2023-06-23,Rangpur,,William Clark,True,23
+BDS00119,2023-08-04,Dhaka,23.8,Amy Hansen,True,15
+BDS00120,2023-06-06,Chattogram,4.51,Dr. Deborah Henson,False,19

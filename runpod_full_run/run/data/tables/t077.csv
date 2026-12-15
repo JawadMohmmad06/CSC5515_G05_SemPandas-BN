@@ -1,0 +1,146 @@
+loan_id,borrower_name,জেলা,mot_taka,disbursed_date,loan_purpose,is_active,monthly_installment
+NGO00001,শান্ত আলি,Chattogram,46592.35,2024-03-02,Emergency,True,1781
+NGO00002,রাজু সরকার,Khulna,7630.65,2025-11-01,Small Business,True,3839
+NGO00003,মনোজ ব্যানার্জি,Dhaka,45123.72,2023-08-12,Livestock,False,1810
+NGO00004,ইজাজ হুরাইরা,Mymensingh,17126.36,2023-03-23,,False,2312
+NGO00005,ইকবাল খান,Mymensingh,31735.83,2025-12-21,Small Business,True,2283
+NGO00006,আরিয়া খানম,Barisal,17181.63,2024-02-29,Small Business,False,1206
+NGO00007,একরামুল হোসাইন,Rangpur,8907.48,2023-11-25,Emergency,True,869
+NGO00008,আমায়া সিনহা,Rangpur,22055.7,2024-01-14,Livestock,True,2667
+NGO00009,করিম হক,Rangpur,8648.62,2023-02-08,Emergency,False,1671
+NGO00010,সাব্বির আবদুল্লাহ,Mymensingh,45507.75,2024-11-09,Small Business,True,2855
+NGO00011,এনামুল সরকার,Barisal,30760.4,2023-07-07,Livestock,True,1771
+NGO00012,শ্রাবন্তী প্রামানিক,Dhaka,9008.04,2025-09-02,Small Business,True,4352
+NGO00013,প্রত্যয় ইসলাম,Sylhet,42230.0,2023-10-21,Livestock,False,4234
+NGO00014,অর্না মজুমদার,Mymensingh,33220.52,2025-07-26,Livestock,True,1094
+NGO00015,ঈশানি রাও,Dhaka,26264.26,2024-04-07,Education,True,2746
+NGO00016,বাসির মজুমদার,Dhaka,39530.22,2024-04-26,Agriculture,True,4359
+NGO00017,আবু আওয়াল,Sylhet,7902.21,2023-11-15,Small Business,True,1355
+NGO00018,ঈশানি রাও,Mymensingh,9119.95,2023-10-03,Livestock,True,1981
+NGO00019,শহিদুল মৃধা,Dhaka,40165.43,2025-05-16,Livestock,False,3867
+NGO00020,সুশান্ত পাণ্ডে,Barisal,12390.8,2025-10-07,Livestock,True,3379
+NGO00021,আয়ুশি পোদ্দার,Chattogram,15866.63,2025-02-16,Emergency,False,3081
+NGO00022,তুষার মন্ডল,Sylhet,21804.03,2025-01-06,Agriculture,False,4119
+NGO00023,চয়ন সিং,Dhaka,32057.52,2025-06-20,Small Business,False,2079
+NGO00024,শহিদুল সুলতানা,Dhaka,10279.64,2025-05-13,Small Business,True,1000
+NGO00025,মুনতাকিম চৌধুরী,Khulna,46488.42,2024-06-01,Livestock,False,4290
+NGO00026,প্রত্যয় হুরাইরা,Dhaka,7314.7,2023-09-24,Livestock,True,4111
+NGO00027,আশ্বিনী পাণ্ডে,Barisal,44061.16,2024-06-10,Emergency,True,585
+NGO00028,প্রত্যয় মৃধা,Dhaka,24902.52,2025-03-02,Livestock,False,4864
+NGO00029,খুশি গাঙ্গুলি,Chattogram,17231.53,2023-12-07,Small Business,True,1423
+NGO00030,বৃষ্টি আলি,Mymensingh,36035.94,2024-10-09,Small Business,False,2578
+NGO00031,সৌম্য তালুকদার,Rangpur,21526.78,2023-11-06,Agriculture,True,2486
+NGO00032,আশা মজুমদার,Rajshahi,49984.96,2024-08-30,Emergency,True,924
+NGO00033,সৌম্য মিত্র,Chattogram,5850.69,2024-11-14,Livestock,True,796
+NGO00034,রাশেদ হোসাইন,Dhaka,10845.39,2025-06-10,Agriculture,True,4432
+NGO00035,প্রদীপ যাদব,Mymensingh,41565.08,2023-08-05,Agriculture,True,4684
+NGO00036,আব্বাস আলি,Barisal,45083.01,2023-10-15,Livestock,False,4578
+NGO00037,আবির মিঞা,Dhaka,49689.68,2025-08-08,Livestock,True,4227
+NGO00038,কাফি আক্তার,Chattogram,49255.94,2024-04-11,Livestock,True,1442
+NGO00039,প্রদীপ সরকার,Mymensingh,8572.5,2024-10-22,Small Business,True,4029
+NGO00040,আজম জাহান,Sylhet,12639.84,2025-09-21,Small Business,False,3084
+NGO00041,মিনা মজুমদার,Dhaka,39423.4,2025-01-06,Livestock,True,3883
+NGO00042,আব্বাস সিনহা,Sylhet,12521.92,2024-03-11,Livestock,False,3262
+NGO00043,আরাধ্যা মৃধা,Barisal,8896.16,2024-03-13,Emergency,True,1406
+NGO00044,ইশিতা সেন,Rajshahi,39308.69,2024-10-26,Agriculture,False,1039
+NGO00045,অক্ষয় চ্যাটার্জি,Sylhet,21231.06,2024-08-25,Small Business,False,3076
+NGO00046,লিটন চন্দ্র,Sylhet,46255.62,2024-10-23,Small Business,True,2118
+NGO00047,আয়ুশি চন্দ্র,Mymensingh,22162.78,2025-02-24,Agriculture,False,3140
+NGO00048,শ্রাবনী হোসাইন,Dhaka,45239.39,2025-11-18,Livestock,True,1006
+NGO00049,প্রদীপ সিনহা,Rangpur,27971.52,2023-02-16,Emergency,False,4180
+NGO00050,আব্বাস মোড়ল,Barisal,29058.54,2025-10-04,Livestock,True,2520
+NGO00051,প্রান্ত বিশ্বাস,Mymensingh,47023.11,2025-09-28,Small Business,True,611
+NGO00052,আশ্বিনী বন্দোপাধ্যায়,Dhaka,38188.88,2025-11-12,Emergency,True,2886
+NGO00053,রাসেল উদ্দিন,Chattogram,41213.36,2025-05-31,Small Business,False,3203
+NGO00054,মনোজ দত্ত,Khulna,38023.29,2025-02-06,Emergency,True,2948
+NGO00055,তুষার আলি,Mymensingh,23947.87,2024-09-30,Livestock,True,3505
+NGO00056,ইশিতা সিনহা,Rajshahi,39244.21,2025-08-14,Emergency,True,4857
+NGO00057,ইকবাল মজুমদার,Dhaka,42851.9,2023-06-04,Emergency,False,558
+NGO00058,আজম মৃধা,Dhaka,22546.5,2023-08-19,Small Business,True,1609
+NGO00059,বিনয় পোদ্দার,Dhaka,44605.28,2023-10-22,Small Business,True,2491
+NGO00060,সাবের বিশ্বাস,Dhaka,25789.74,2024-01-21,Livestock,True,4528
+NGO00061,শাওন বোস,Rangpur,19243.07,2025-09-08,Small Business,True,549
+NGO00062,শহিদুল তালুকদার,Dhaka,32403.36,2023-05-03,Small Business,True,2524
+NGO00063,অর্ঘ্য যাদব,Sylhet,36624.86,2024-12-11,Livestock,True,1879
+NGO00064,আজম আওয়াল,Khulna,34965.11,2024-01-09,Small Business,True,1182
+NGO00065,অনন্যা তাবাসসুম,Sylhet,36416.92,2025-11-26,Agriculture,False,2213
+NGO00066,সাব্বির কাদের,Barisal,33893.38,2024-08-09,Small Business,False,4384
+NGO00067,প্রান্ত প্রামানিক,Chattogram,20096.42,2023-09-14,Small Business,False,3489
+NGO00068,রাশেদুল আলি,Sylhet,38330.3,2023-07-19,Agriculture,True,1792
+NGO00069,শাহাবাজ প্রামানিক,Rangpur,20882.66,2024-12-06,Small Business,False,2716
+NGO00070,জনা রহমান,Mymensingh,11132.73,2023-05-30,Livestock,True,4068
+NGO00071,বাদল আওয়াল,Chattogram,18271.46,2024-05-31,Livestock,True,4175
+NGO00072,অভি কাদের,Mymensingh,20967.6,2024-04-12,Small Business,True,748
+NGO00073,শান্ত প্রধান,Rajshahi,13802.48,2025-11-14,Small Business,False,4174
+NGO00074,বৃষ্টি খান,Dhaka,34691.33,2025-02-26,Emergency,True,4184
+NGO00075,মনোজ যাদব,Barisal,12088.57,2025-12-11,Small Business,True,814
+NGO00076,নাদিম তালুকদার,Barisal,7090.06,2025-03-05,Agriculture,False,4990
+NGO00077,আতাহার আলি,Mymensingh,27550.53,2024-09-26,Agriculture,True,1945
+NGO00078,চঞ্চল মিঞা,Rangpur,32228.08,2024-07-21,Livestock,True,3329
+NGO00079,প্রিতম বোস,Chattogram,41250.57,2024-10-27,Emergency,True,4802
+NGO00080,বিনা সিনহা,Sylhet,26043.42,2023-03-23,Small Business,True,1028
+NGO00081,জয়ন্ত দে,Khulna,33817.12,2025-01-03,Education,True,1607
+NGO00082,মুনতাসির মৃধা,Dhaka,11804.31,2023-09-26,Emergency,True,4672
+NGO00083,আরুণি রায়,Dhaka,17272.58,2025-05-04,Education,True,1155
+NGO00084,প্রিয়া আলি,Khulna,46312.38,2024-08-21,Agriculture,True,3133
+NGO00085,ইজাজ রহমান,Chattogram,19362.46,2023-10-28,Livestock,False,3752
+NGO00086,বিরাট চট্টোপাধ্যায়,Mymensingh,21021.11,2025-01-05,Education,True,3037
+NGO00087,আশালতা বোস,Barisal,13548.52,2023-09-21,Agriculture,False,1135
+NGO00088,রাশেদুল মোড়ল,Dhaka,23609.59,2024-07-01,Small Business,True,3326
+NGO00089,বিরাট বর্মন,Mymensingh,19313.05,2025-04-01,Livestock,True,1447
+NGO00090,অভিষেক ইসলাম,Sylhet,24320.39,2023-03-12,Education,True,2300
+NGO00091,তামিম রহমান,Rajshahi,29822.64,2024-03-16,Agriculture,True,1228
+NGO00092,অমল বন্দোপাধ্যায়,Mymensingh,47802.81,2023-07-19,Small Business,True,4762
+NGO00093,হৈমন্তী প্রামানিক,Sylhet,13223.68,2025-09-19,Livestock,True,1197
+NGO00094,রিনা চৌধুরী,Sylhet,30542.04,2025-02-24,Small Business,True,2017
+NGO00095,বাসির হক,Dhaka,46423.37,2024-02-19,Small Business,True,1391
+NGO00096,রোহিত সরকার,Chattogram,30219.11,2024-06-27,Small Business,True,2623
+NGO00097,কাজল তাবাসসুম,Mymensingh,32071.34,2024-05-12,Agriculture,True,4464
+NGO00098,কাফি মিঞা,Rangpur,43989.57,2025-02-15,Agriculture,True,4206
+NGO00099,অনিন্দিতা সিনহা,Mymensingh,41987.88,2023-01-17,Livestock,True,1439
+NGO00100,প্রিয় আবদুল্লাহ,Mymensingh,21988.02,2023-03-08,Emergency,True,3144
+NGO00101,সৌমিক মুখার্জি,Mymensingh,41267.65,2025-10-19,Livestock,True,3114
+NGO00102,আবির খান,Rajshahi,25475.36,2023-02-06,Small Business,True,1562
+NGO00103,মিথিলা হক,Dhaka,49773.65,2023-05-08,Agriculture,True,2146
+NGO00104,তুষার উদ্দিন,Dhaka,33776.47,2025-03-26,Emergency,True,3249
+NGO00105,আনিস প্রামানিক,Sylhet,18517.94,2024-10-30,Livestock,True,4955
+NGO00106,নন্দিতা মন্ডল,Dhaka,24912.63,2023-03-24,Agriculture,False,4785
+NGO00107,নাইম বিশ্বাস,Dhaka,25975.99,2023-12-10,Agriculture,True,985
+NGO00108,রাশেদ মজুমদার,Dhaka,47321.79,2024-10-30,Agriculture,True,3283
+NGO00109,শাহাবাজ মজুমদার,Khulna,27305.17,2025-01-31,Agriculture,True,1241
+NGO00110,আরুণি বসু,,18781.08,2024-08-30,Education,True,3357
+NGO00111,তনয় ঘোষ,Rangpur,44675.1,2023-10-08,Agriculture,True,1989
+NGO00112,রাশেদুল প্রামানিক,Chattogram,49250.57,2024-02-22,Small Business,True,2201
+NGO00113,বিদ্যা মৃধা,Chattogram,36144.16,2025-11-03,,True,4334
+NGO00114,রায়হান কাদের,Sylhet,25940.79,2025-02-20,Small Business,True,3908
+NGO00115,রহিম প্রামানিক,Rajshahi,34068.19,2025-05-27,Small Business,True,1854
+NGO00116,জয়ন্ত পাল,Chattogram,23951.39,2023-10-10,Small Business,True,2377
+NGO00117,অজয় দত্ত,Chattogram,44651.77,2025-11-19,Education,False,661
+NGO00118,তনয় চ্যাটার্জি,Mymensingh,45498.29,2023-10-09,Small Business,False,1301
+NGO00119,নাইম উদ্দিন,Sylhet,24249.28,2024-11-15,Small Business,False,1020
+NGO00120,ইমন মন্ডল,Mymensingh,27851.15,2024-09-24,Small Business,True,853
+NGO00121,মাধু পোদ্দার,Barisal,39913.47,2024-01-14,Emergency,False,1427
+NGO00122,ইজাজ আরা,Dhaka,12121.98,2023-10-13,Small Business,True,1994
+NGO00123,বাদল মিঞা,Dhaka,47853.23,2024-05-25,Education,True,3380
+NGO00124,অর্পিতা আলম,Khulna,32520.36,2025-12-07,Emergency,True,4221
+NGO00125,প্রিয় ইসলাম,Dhaka,22597.36,2025-10-14,Education,True,3974
+NGO00126,চয়ন প্রধান,Rajshahi,32402.87,2025-03-19,Agriculture,True,1702
+NGO00127,আরাধ্যা কুমার,Chattogram,26499.86,2024-08-18,Livestock,True,3370
+NGO00128,দূর্গা রাও,Rajshahi,33159.68,2023-08-15,Education,True,541
+NGO00129,চঞ্চল মোড়ল,Barisal,19377.0,2024-05-01,Small Business,True,2255
+NGO00130,মিনা আলি,Dhaka,35058.86,2024-01-21,Emergency,False,2871
+NGO00131,কাজল মন্ডল,Rangpur,32598.03,2024-04-02,Small Business,False,4319
+NGO00132,শ্রাবন্তী প্রামানিক,Sylhet,45506.11,2023-06-18,Small Business,False,1525
+NGO00133,করিম সিনহা,Rangpur,41352.05,2024-05-18,Livestock,True,3606
+NGO00134,হৈমন্তী বিশ্বাস,Chattogram,35273.69,2025-05-18,Small Business,True,4325
+NGO00135,মাধুরী চৌধুরী,Dhaka,37974.87,2024-12-07,Emergency,False,2410
+NGO00136,রহিম সরকার,Barisal,5238.13,2025-01-25,Small Business,True,4365
+NGO00137,আলিয়া হক,Khulna,9888.13,2025-10-21,Livestock,False,734
+NGO00138,ইশতিয়াক মজুমদার,Dhaka,35396.9,2024-08-16,Livestock,False,4021
+NGO00139,মিলা গঙ্গোপাধ্যায়,Dhaka,22574.96,2025-12-14,Small Business,True,1722
+NGO00140,তন্ময় প্রামানিক,Mymensingh,20641.23,2025-11-23,Emergency,False,1040
+NGO00141,কাবেরি বোস,Rangpur,5682.19,2023-01-27,Small Business,True,2406
+NGO00142,মিথিলা হক,Dhaka,11432.08,2024-08-28,Small Business,True,3068
+NGO00143,রাহুল মোড়ল,Rangpur,41780.98,2024-11-22,Agriculture,True,4086
+NGO00144,সুশান্ত দাস,Rangpur,9610.08,2023-08-14,Small Business,False,1903
+NGO00145,প্রিয়ম উদ্দিন,Mymensingh,12737.44,2024-12-21,Livestock,True,1189

@@ -1,0 +1,261 @@
+parcel_id,booking_date,from_hub,to_district,ojon_kg,delivery_charge,cod_amount,status,din_lagse
+PCL00001,2025-09-04,Dhaka,Tangail,15.64,439,12289.0,Returned,4
+PCL00002,2025-06-16,Chattogram,Noakhali,6.71,354,10326.0,Returned,8
+PCL00003,2025-09-12,Chattogram,Pabna,16.65,612,9738.0,Delivered,6
+PCL00004,2025-08-24,Dhaka,Noakhali,13.02,307,3448.0,In transit,5
+PCL00005,2025-08-04,Sylhet,Noakhali,24.68,263,637.0,Delivered,4
+PCL00006,2025-08-11,Sylhet,Dinajpur,14.63,567,7929.0,Delivered,6
+PCL00007,2025-07-12,Sylhet,Tangail,1.56,535,11479.0,Returned,2
+PCL00008,2025-09-19,Chattogram,Dinajpur,19.54,354,6316.0,Returned,2
+PCL00009,2025-08-25,Rajshahi,Tangail,15.39,311,1330.0,Returned,2
+PCL00010,2025-09-23,Khulna,Feni,5.87,121,,Returned,6
+PCL00011,2025-06-05,Sylhet,Feni,6.81,412,3268.0,Returned,7
+PCL00012,2025-07-01,Sylhet,Bogura,22.08,445,3885.0,Returned,7
+PCL00013,2025-07-22,Dhaka,Feni,12.24,199,2195.0,In transit,6
+PCL00014,2025-06-02,Chattogram,Noakhali,2.59,480,13596.0,Cancelled,3
+PCL00015,2025-06-04,Khulna,Jashore,14.43,127,2824.0,Cancelled,3
+PCL00016,2025-09-10,Sylhet,Jashore,4.04,158,7885.0,Returned,5
+PCL00017,2025-08-23,Dhaka,Noakhali,8.94,402,1951.0,Delivered,5
+PCL00018,2025-07-27,Khulna,Feni,14.43,71,9785.0,Returned,1
+PCL00019,2025-07-03,Sylhet,Feni,11.02,305,13266.0,Returned,6
+PCL00020,2025-07-08,Dhaka,Dinajpur,8.98,227,8897.0,Cancelled,2
+PCL00021,2025-09-05,Dhaka,Bogura,14.01,258,8999.0,Returned,2
+PCL00022,2025-07-13,Dhaka,Noakhali,23.16,62,656.0,Delivered,3
+PCL00023,2025-07-24,Dhaka,Cumilla,6.96,118,9266.0,Returned,5
+PCL00024,2025-06-23,Khulna,Feni,6.15,250,2336.0,Cancelled,8
+PCL00025,2025-09-15,Khulna,Pabna,23.89,640,6492.0,Returned,3
+PCL00026,2025-09-25,Khulna,Dinajpur,16.15,318,3028.0,In transit,7
+PCL00027,2025-07-09,Rajshahi,Cumilla,12.78,169,8085.0,Delivered,3
+PCL00028,2025-08-12,Dhaka,Feni,18.07,632,14255.0,Returned,5
+PCL00029,2025-06-10,Chattogram,Pabna,0.24,222,3093.0,Returned,5
+PCL00030,2025-07-31,Dhaka,Dinajpur,2.09,535,3242.0,In transit,7
+PCL00031,2025-08-19,Dhaka,Tangail,13.63,221,5376.0,Returned,3
+PCL00032,2025-08-04,Sylhet,Feni,17.8,270,7272.0,In transit,6
+PCL00033,2025-08-18,Khulna,Dinajpur,8.61,203,1982.0,Returned,8
+PCL00034,2025-08-26,Rajshahi,Noakhali,16.88,433,2408.0,Returned,5
+PCL00035,2025-09-20,Dhaka,Tangail,0.87,448,8199.0,Returned,6
+PCL00036,2025-06-24,Dhaka,Noakhali,11.17,519,12414.0,In transit,4
+PCL00037,2025-06-23,Sylhet,Bogura,17.74,95,13897.0,Cancelled,2
+PCL00038,2025-08-03,Chattogram,Pabna,18.24,250,14092.0,In transit,6
+PCL00039,2025-06-11,Sylhet,Noakhali,15.39,509,9459.0,Returned,1
+PCL00040,2025-09-19,Sylhet,Tangail,9.83,223,74.0,In transit,5
+PCL00041,2025-07-26,Khulna,Bogura,0.6,425,2819.0,In transit,6
+PCL00042,2025-08-01,Khulna,Jashore,18.71,223,5586.0,Returned,1
+PCL00043,2025-08-31,Dhaka,Feni,18.02,614,10515.0,,7
+PCL00044,2025-09-03,Dhaka,Cumilla,6.54,645,12535.0,Delivered,6
+PCL00045,2025-09-02,Dhaka,Noakhali,14.72,648,2167.0,Returned,8
+PCL00046,2025-07-01,Dhaka,Noakhali,22.81,163,4239.0,Delivered,5
+PCL00047,2025-09-05,Chattogram,Noakhali,22.32,315,1637.0,In transit,7
+PCL00048,2025-09-13,Dhaka,Pabna,21.64,105,115.0,Delivered,3
+PCL00049,2025-06-13,Rajshahi,Noakhali,18.54,423,7485.0,In transit,6
+PCL00050,2025-08-22,Chattogram,Noakhali,5.37,147,,Cancelled,2
+PCL00051,2025-08-28,Khulna,Noakhali,24.87,483,4153.0,In transit,7
+PCL00052,2025-09-20,Rajshahi,Bogura,17.87,512,259.0,Cancelled,1
+PCL00053,2025-07-04,Khulna,Noakhali,9.09,616,8534.0,Cancelled,7
+PCL00054,2025-06-28,Dhaka,Feni,13.54,67,10686.0,Returned,5
+PCL00055,2025-08-13,Sylhet,Pabna,3.64,540,14493.0,Cancelled,4
+PCL00056,2025-09-16,Dhaka,Tangail,11.54,285,11993.0,Delivered,5
+PCL00057,2025-08-05,Rajshahi,Jashore,7.61,104,1328.0,Cancelled,7
+PCL00058,2025-07-14,Chattogram,Noakhali,16.33,615,915.0,Returned,5
+PCL00059,2025-09-24,Sylhet,Pabna,21.84,266,14545.0,Delivered,5
+PCL00060,2025-08-20,Dhaka,Tangail,17.08,95,4117.0,Returned,2
+PCL00061,2025-09-11,Khulna,Cumilla,15.75,127,5686.0,Returned,1
+PCL00062,2025-08-20,Sylhet,Dinajpur,0.67,640,1764.0,In transit,4
+PCL00063,2025-06-16,Khulna,Noakhali,21.07,609,13523.0,Returned,2
+PCL00064,2025-06-02,Khulna,Pabna,16.79,339,5921.0,Cancelled,8
+PCL00065,2025-09-13,Chattogram,Noakhali,18.54,315,6175.0,In transit,5
+PCL00066,2025-06-09,Sylhet,Feni,12.42,93,12149.0,Returned,4
+PCL00067,2025-08-27,Sylhet,Feni,18.19,81,7635.0,Cancelled,7
+PCL00068,2025-08-30,Rajshahi,Bogura,1.75,414,11390.0,In transit,2
+PCL00069,2025-08-27,Dhaka,Cumilla,21.3,630,,Delivered,2
+PCL00070,2025-07-30,Dhaka,Pabna,1.31,414,12643.0,Cancelled,6
+PCL00071,2025-06-29,Rajshahi,Tangail,23.7,358,12096.0,Cancelled,3
+PCL00072,2025-06-17,Sylhet,Jashore,24.33,277,3027.0,Returned,5
+PCL00073,2025-08-19,Khulna,Cumilla,21.62,69,197.0,Cancelled,1
+PCL00074,2025-06-25,Rajshahi,Jashore,0.83,87,9426.0,Cancelled,3
+PCL00075,2025-06-04,Rajshahi,Dinajpur,15.5,171,10428.0,Delivered,1
+PCL00076,2025-06-12,Khulna,Noakhali,16.0,642,4440.0,In transit,7
+PCL00077,2025-07-06,Dhaka,Noakhali,24.08,110,4187.0,Returned,8
+PCL00078,2025-07-03,Chattogram,Bogura,17.19,565,4148.0,Cancelled,1
+PCL00079,2025-07-18,Dhaka,Feni,5.81,151,954.0,,5
+PCL00080,2025-09-27,Dhaka,Pabna,23.26,474,12706.0,In transit,3
+PCL00081,2025-09-11,Chattogram,Noakhali,8.93,164,11003.0,Returned,3
+PCL00082,2025-07-03,Dhaka,Noakhali,15.18,491,14971.0,Returned,6
+PCL00083,2025-06-02,Chattogram,Pabna,3.61,229,6827.0,Returned,2
+PCL00084,2025-08-11,Dhaka,Jashore,1.46,302,10150.0,Returned,1
+PCL00085,2025-08-31,Dhaka,Dinajpur,22.87,588,2515.0,Returned,7
+PCL00086,2025-06-27,Chattogram,Jashore,15.22,642,3827.0,Returned,6
+PCL00087,2025-07-04,Dhaka,Jashore,21.54,240,5599.0,Returned,1
+PCL00088,2025-08-10,Chattogram,Pabna,15.66,602,2419.0,Returned,8
+PCL00089,2025-09-17,Dhaka,Bogura,18.47,148,4605.0,Returned,8
+PCL00090,2025-08-20,Dhaka,Pabna,24.08,150,11407.0,Returned,5
+PCL00091,2025-09-17,Dhaka,Noakhali,0.92,559,10167.0,Returned,5
+PCL00092,2025-09-01,Khulna,Pabna,15.06,237,14558.0,Returned,4
+PCL00093,2025-09-24,Khulna,Feni,17.13,471,4490.0,Delivered,7
+PCL00094,2025-09-14,Chattogram,Noakhali,18.24,410,8491.0,Returned,2
+PCL00095,2025-06-09,Dhaka,Pabna,22.47,193,5921.0,Returned,7
+PCL00096,2025-08-13,Khulna,Dinajpur,6.99,163,384.0,Returned,4
+PCL00097,2025-08-09,Chattogram,Feni,17.67,269,9967.0,Returned,1
+PCL00098,2025-08-20,Khulna,Noakhali,23.34,140,2828.0,Delivered,4
+PCL00099,2025-09-11,Khulna,Feni,3.37,395,6614.0,Cancelled,3
+PCL00100,2025-08-31,Dhaka,Cumilla,7.04,176,12932.0,Returned,1
+PCL00101,2025-06-29,Dhaka,Noakhali,3.4,91,14332.0,Returned,6
+PCL00102,2025-09-04,Sylhet,Dinajpur,22.5,563,717.0,In transit,3
+PCL00103,2025-06-28,Dhaka,Bogura,22.89,62,8884.0,Delivered,6
+PCL00104,2025-08-13,Khulna,Noakhali,12.57,541,3425.0,,2
+PCL00105,2025-09-09,Chattogram,Noakhali,11.44,645,14952.0,Cancelled,7
+PCL00106,2025-09-03,Sylhet,Bogura,4.65,585,683.0,Returned,5
+PCL00107,2025-08-13,Khulna,Dinajpur,17.93,520,6155.0,Delivered,2
+PCL00108,2025-07-05,Dhaka,Noakhali,15.75,607,6580.0,Returned,1
+PCL00109,2025-06-21,Dhaka,Dinajpur,11.77,106,11685.0,Returned,1
+PCL00110,2025-06-30,Khulna,Noakhali,20.17,617,12098.0,Delivered,2
+PCL00111,2025-07-05,Chattogram,Dinajpur,17.18,494,12542.0,Cancelled,6
+PCL00112,2025-06-03,Dhaka,Pabna,7.17,308,8005.0,In transit,7
+PCL00113,2025-09-12,Sylhet,Noakhali,23.39,242,8331.0,Returned,2
+PCL00114,2025-09-19,Sylhet,Pabna,1.79,112,6358.0,Returned,5
+PCL00115,2025-06-11,Dhaka,Jashore,20.72,167,7461.0,Returned,4
+PCL00116,2025-07-29,Sylhet,Feni,23.78,561,7156.0,In transit,3
+PCL00117,2025-06-12,Dhaka,Pabna,5.02,509,6780.0,,3
+PCL00118,2025-08-02,Dhaka,Dinajpur,6.97,75,10800.0,Returned,1
+PCL00119,2025-08-20,Rajshahi,Noakhali,24.88,546,8723.0,In transit,2
+PCL00120,2025-06-17,Chattogram,Dinajpur,13.37,444,1887.0,In transit,4
+PCL00121,2025-09-04,Dhaka,Feni,13.37,142,1939.0,Returned,5
+PCL00122,2025-07-04,Dhaka,Bogura,13.78,159,11882.0,In transit,1
+PCL00123,2025-06-03,Rajshahi,Pabna,21.55,544,11951.0,Returned,8
+PCL00124,2025-09-12,Dhaka,Feni,7.48,555,12521.0,In transit,3
+PCL00125,2025-08-24,Dhaka,Noakhali,1.01,241,12997.0,Cancelled,7
+PCL00126,2025-08-01,Dhaka,Noakhali,15.35,623,11459.0,Cancelled,8
+PCL00127,2025-07-08,Dhaka,Feni,9.68,581,3679.0,Returned,2
+PCL00128,2025-07-01,Dhaka,Tangail,9.82,214,,In transit,7
+PCL00129,2025-07-25,Dhaka,Dinajpur,19.23,545,5640.0,Delivered,8
+PCL00130,2025-09-15,Dhaka,Feni,13.12,583,10250.0,In transit,8
+PCL00131,2025-06-23,Dhaka,Cumilla,24.83,608,7571.0,,8
+PCL00132,2025-09-26,Dhaka,Noakhali,4.38,472,3523.0,In transit,2
+PCL00133,2025-09-28,Sylhet,Dinajpur,21.95,365,4546.0,In transit,7
+PCL00134,2025-06-13,Rajshahi,Noakhali,1.06,464,13277.0,Delivered,5
+PCL00135,2025-07-07,Dhaka,Noakhali,12.78,177,8672.0,Delivered,3
+PCL00136,2025-08-12,Khulna,Pabna,15.96,495,10603.0,In transit,7
+PCL00137,2025-06-20,Sylhet,Pabna,17.19,283,9174.0,In transit,3
+PCL00138,2025-06-26,Khulna,Noakhali,11.09,547,8855.0,Returned,5
+PCL00139,2025-07-10,Khulna,Noakhali,20.32,129,11195.0,Delivered,8
+PCL00140,2025-06-29,Sylhet,Jashore,19.82,89,13433.0,Returned,3
+PCL00141,2025-06-30,Dhaka,Feni,19.64,439,6924.0,,7
+PCL00142,2025-07-23,Sylhet,Noakhali,2.41,151,1613.0,In transit,5
+PCL00143,2025-06-13,Khulna,Tangail,12.75,286,2073.0,Cancelled,7
+PCL00144,2025-07-03,Dhaka,Noakhali,3.59,364,5833.0,Cancelled,2
+PCL00145,2025-06-13,Dhaka,Dinajpur,13.49,401,5128.0,Delivered,8
+PCL00146,2025-06-03,Khulna,Noakhali,16.42,449,9387.0,Cancelled,6
+PCL00147,2025-06-19,Rajshahi,Pabna,1.54,133,3032.0,Delivered,7
+PCL00148,2025-07-14,Rajshahi,Feni,12.93,281,3217.0,Cancelled,6
+PCL00149,2025-07-25,Dhaka,Bogura,8.9,256,6422.0,In transit,1
+PCL00150,2025-09-17,Khulna,Pabna,19.5,490,13602.0,Returned,7
+PCL00151,2025-09-15,Dhaka,Cumilla,5.2,154,3392.0,Delivered,5
+PCL00152,2025-08-23,Chattogram,Noakhali,22.56,369,4624.0,Returned,2
+PCL00153,2025-06-04,Rajshahi,Noakhali,12.32,516,12851.0,Returned,1
+PCL00154,2025-09-10,Dhaka,Noakhali,5.11,400,4631.0,In transit,6
+PCL00155,2025-08-26,Dhaka,Tangail,10.69,444,11374.0,Returned,6
+PCL00156,2025-08-08,Khulna,Noakhali,20.13,308,12389.0,Delivered,2
+PCL00157,2025-06-09,Chattogram,Noakhali,5.96,369,740.0,Returned,5
+PCL00158,2025-08-14,Chattogram,Dinajpur,1.37,571,,In transit,2
+PCL00159,2025-06-27,Dhaka,Noakhali,3.91,546,14309.0,In transit,8
+PCL00160,2025-08-14,Chattogram,Bogura,3.64,531,27.0,Returned,6
+PCL00161,2025-09-01,Sylhet,Cumilla,12.18,549,11894.0,In transit,1
+PCL00162,2025-07-17,Dhaka,Tangail,7.2,563,5704.0,Delivered,6
+PCL00163,2025-06-22,Khulna,Feni,6.81,514,13075.0,Cancelled,7
+PCL00164,2025-06-24,Dhaka,Cumilla,5.86,551,4064.0,In transit,1
+PCL00165,2025-09-16,Khulna,Dinajpur,24.95,109,9840.0,In transit,1
+PCL00166,2025-09-16,Sylhet,Noakhali,8.44,489,2985.0,Returned,2
+PCL00167,2025-08-08,Rajshahi,Noakhali,19.12,236,8095.0,Returned,1
+PCL00168,2025-07-30,Chattogram,Cumilla,16.14,135,10021.0,Returned,2
+PCL00169,2025-07-08,Dhaka,Noakhali,21.01,308,5511.0,In transit,5
+PCL00170,2025-08-12,Dhaka,Tangail,11.1,146,11049.0,In transit,4
+PCL00171,2025-06-25,Rajshahi,Noakhali,11.84,283,14653.0,Delivered,3
+PCL00172,2025-06-12,Khulna,Cumilla,2.27,383,10229.0,Delivered,3
+PCL00173,2025-09-20,Dhaka,Pabna,15.71,485,11286.0,Returned,2
+PCL00174,2025-08-30,Dhaka,Noakhali,15.6,105,1209.0,Returned,3
+PCL00175,2025-09-01,Rajshahi,Feni,5.48,323,10213.0,In transit,7
+PCL00176,2025-09-17,Dhaka,Tangail,3.62,129,5914.0,Returned,6
+PCL00177,2025-06-01,Dhaka,Noakhali,17.79,311,9787.0,In transit,2
+PCL00178,2025-09-23,Dhaka,Feni,8.63,501,10867.0,Returned,5
+PCL00179,2025-08-04,Dhaka,Noakhali,16.26,344,7327.0,Cancelled,2
+PCL00180,2025-09-05,Chattogram,Noakhali,20.19,549,3554.0,Cancelled,1
+PCL00181,2025-06-14,Sylhet,Dinajpur,19.57,309,6186.0,Returned,4
+PCL00182,2025-09-21,Khulna,Noakhali,3.32,608,2502.0,Returned,5
+PCL00183,2025-09-20,Khulna,Noakhali,9.54,325,12962.0,Returned,8
+PCL00184,2025-09-05,Dhaka,Noakhali,21.68,143,11742.0,Returned,7
+PCL00185,2025-08-13,Rajshahi,Noakhali,21.6,320,362.0,Returned,6
+PCL00186,2025-07-12,Dhaka,Noakhali,24.08,136,3927.0,In transit,3
+PCL00187,2025-06-24,Sylhet,Noakhali,18.58,480,13902.0,Returned,3
+PCL00188,2025-08-11,Khulna,Pabna,13.38,281,11943.0,Delivered,4
+PCL00189,2025-06-09,Dhaka,Dinajpur,16.11,414,11965.0,In transit,2
+PCL00190,2025-07-19,Sylhet,Feni,8.27,435,8596.0,Returned,7
+PCL00191,2025-07-03,Sylhet,Tangail,13.11,81,2849.0,In transit,8
+PCL00192,2025-08-07,Dhaka,Tangail,19.76,600,10102.0,Cancelled,3
+PCL00193,2025-09-09,Chattogram,Cumilla,18.03,329,7.0,In transit,6
+PCL00194,2025-07-20,Dhaka,Cumilla,9.3,390,4420.0,In transit,3
+PCL00195,2025-06-01,Dhaka,Noakhali,17.15,399,9950.0,Returned,5
+PCL00196,2025-07-01,Dhaka,Feni,6.61,143,13008.0,Delivered,6
+PCL00197,2025-08-15,Sylhet,Noakhali,15.15,137,11961.0,In transit,7
+PCL00198,2025-09-17,Dhaka,Dinajpur,14.58,263,5544.0,Returned,7
+PCL00199,2025-08-26,Dhaka,Pabna,22.14,536,7269.0,Cancelled,1
+PCL00200,2025-08-03,Khulna,Bogura,19.64,222,12395.0,Delivered,3
+PCL00201,2025-07-14,Khulna,Noakhali,12.9,358,8385.0,Returned,8
+PCL00202,2025-06-21,Dhaka,Dinajpur,15.73,242,13647.0,Returned,7
+PCL00203,2025-09-06,Khulna,Dinajpur,19.67,292,2807.0,Cancelled,3
+PCL00204,2025-07-23,Dhaka,Noakhali,10.54,99,5537.0,Cancelled,6
+PCL00205,2025-07-21,Dhaka,Feni,0.47,137,2983.0,Returned,5
+PCL00206,2025-08-28,Dhaka,Cumilla,23.86,260,1636.0,Delivered,7
+PCL00207,2025-08-07,Khulna,Noakhali,24.69,234,5877.0,,4
+PCL00208,2025-08-26,Dhaka,Bogura,15.42,315,5244.0,In transit,3
+PCL00209,2025-07-29,Sylhet,Noakhali,0.96,526,11329.0,In transit,7
+PCL00210,2025-08-07,Rajshahi,Dinajpur,22.82,232,1305.0,Returned,8
+PCL00211,2025-07-03,Khulna,Cumilla,12.12,179,805.0,Returned,3
+PCL00212,2025-08-05,Dhaka,Cumilla,21.32,546,1221.0,Returned,8
+PCL00213,2025-09-12,Rajshahi,Feni,22.79,137,9985.0,,6
+PCL00214,2025-09-09,Rajshahi,Dinajpur,11.41,162,5429.0,Delivered,3
+PCL00215,2025-07-17,Khulna,Pabna,23.45,536,1855.0,Returned,2
+PCL00216,2025-08-30,Khulna,Tangail,12.01,583,7266.0,Returned,3
+PCL00217,2025-09-05,Dhaka,Noakhali,22.53,650,635.0,In transit,3
+PCL00218,2025-06-17,Khulna,Dinajpur,6.94,598,11064.0,In transit,5
+PCL00219,2025-06-09,Chattogram,Noakhali,4.62,389,10276.0,In transit,5
+PCL00220,2025-07-04,Chattogram,Bogura,10.75,371,6199.0,Cancelled,7
+PCL00221,2025-08-29,Rajshahi,Feni,24.83,441,4853.0,Returned,6
+PCL00222,2025-08-13,Dhaka,Noakhali,11.04,189,5338.0,In transit,3
+PCL00223,2025-08-23,Sylhet,Feni,20.12,400,14546.0,In transit,8
+PCL00224,2025-06-14,Dhaka,Pabna,5.92,137,,Returned,7
+PCL00225,2025-09-06,Khulna,Noakhali,15.76,570,14404.0,In transit,3
+PCL00226,2025-09-11,Dhaka,Jashore,17.9,477,13397.0,In transit,8
+PCL00227,2025-09-06,Sylhet,Noakhali,4.14,294,5820.0,In transit,7
+PCL00228,2025-06-29,Sylhet,Noakhali,8.22,623,3995.0,Returned,4
+PCL00229,2025-09-09,Khulna,Cumilla,5.77,448,3417.0,In transit,5
+PCL00230,2025-08-14,Chattogram,Noakhali,7.82,264,5331.0,Returned,7
+PCL00231,2025-09-29,Sylhet,Feni,10.0,622,1624.0,Returned,7
+PCL00232,2025-09-28,Chattogram,Bogura,22.68,293,1359.0,In transit,5
+PCL00233,2025-06-05,Sylhet,Feni,17.34,593,6052.0,Cancelled,8
+PCL00234,2025-08-12,Dhaka,Pabna,1.58,391,4709.0,Delivered,5
+PCL00235,2025-08-22,Sylhet,Pabna,18.93,610,14665.0,Delivered,8
+PCL00236,2025-09-12,Sylhet,Noakhali,13.13,596,9645.0,Delivered,3
+PCL00237,2025-09-14,Chattogram,Noakhali,2.52,217,4114.0,In transit,6
+PCL00238,2025-07-28,Dhaka,Jashore,8.56,326,3217.0,Cancelled,8
+PCL00239,2025-07-12,Khulna,Bogura,17.9,251,12696.0,In transit,6
+PCL00240,2025-06-24,Sylhet,Noakhali,5.7,133,,In transit,5
+PCL00241,2025-09-21,Chattogram,Tangail,13.96,603,1777.0,Returned,6
+PCL00242,2025-08-17,Dhaka,Jashore,22.74,372,1857.0,Returned,8
+PCL00243,2025-07-04,Rajshahi,Cumilla,18.02,372,9118.0,Returned,5
+PCL00244,2025-06-01,Chattogram,Feni,22.67,308,10744.0,,6
+PCL00245,2025-07-22,Sylhet,Pabna,24.27,321,12277.0,Returned,6
+PCL00246,2025-07-14,Khulna,Noakhali,18.64,497,6086.0,Cancelled,6
+PCL00247,2025-09-21,Khulna,Jashore,9.78,214,2153.0,Returned,5
+PCL00248,2025-09-08,Dhaka,Pabna,11.96,204,9259.0,Cancelled,6
+PCL00249,2025-08-11,Dhaka,Noakhali,21.66,259,10926.0,Returned,8
+PCL00250,2025-06-20,Rajshahi,Jashore,2.66,606,14067.0,Delivered,1
+PCL00251,2025-08-28,Sylhet,Noakhali,20.69,613,6323.0,Returned,6
+PCL00252,2025-09-09,Sylhet,Cumilla,23.98,253,434.0,In transit,5
+PCL00253,2025-06-12,Dhaka,Bogura,21.99,607,12323.0,Cancelled,4
+PCL00254,2025-09-08,Dhaka,Tangail,12.07,546,5542.0,Returned,5
+PCL00255,2025-06-12,Chattogram,Feni,12.36,333,11655.0,Cancelled,3
+PCL00256,2025-09-04,Dhaka,Jashore,4.41,131,6957.0,Returned,8
+PCL00257,2025-07-20,Sylhet,Tangail,5.11,617,10672.0,In transit,4
+PCL00258,2025-09-26,Rajshahi,Tangail,17.28,64,4725.0,Returned,3
+PCL00259,2025-06-10,Sylhet,Tangail,14.28,76,10984.0,Returned,6
+PCL00260,2025-08-27,Rajshahi,Noakhali,16.47,391,3703.0,Returned,2

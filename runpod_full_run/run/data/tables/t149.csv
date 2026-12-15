@@ -1,0 +1,151 @@
+tx_id,product_name,jela,unit_price_bdt,quantity,transaction_date,is_discounted,supplier_name
+BD00001,Onions 1kg,Mymensingh,65.52,47,2024-09-10,False,"Carrillo, Green and Brown"
+BD00002,Onions 1kg,Mymensingh,3263.41,19,2025-08-01,False,Nichols-Sutton
+BD00003,Tuna Fish Canned,Rangpur,173.5,24,2024-03-31,False,Martinez-Moore
+BD00004,Onions 1kg,Chattogram,605.11,4,2023-06-01,False,"Snow, Weaver and Jordan"
+BD00005,Onions 1kg,Sylhet,4130.63,30,2023-09-21,False,Koch Group
+BD00006,Onions 1kg,Mymensingh,3407.83,36,2024-05-17,False,Baker and Sons
+BD00007,Instant Noodles,Rangpur,4764.09,43,2024-05-17,False,Nguyen and Sons
+BD00008,Milk 1L,Rajshahi,3760.07,17,2025-12-15,False,"Powers, Johnson and Henry"
+BD00009,Cooking Oil 1L,Khulna,2972.2,14,2023-03-17,False,"Thompson, Jackson and Perez"
+BD00010,Cooking Oil 1L,Chattogram,1133.67,46,2024-08-24,False,Rogers Group
+BD00011,Tuna Fish Canned,Mymensingh,1946.24,5,2024-05-15,True,Hebert-Kline
+BD00012,Tuna Fish Canned,Chattogram,1674.66,24,2023-07-14,False,Hill-Martinez
+BD00013,Red Lentils 1kg,Mymensingh,1487.44,44,2024-03-22,False,"Gibson, Green and Reed"
+BD00014,Cooking Oil 1L,Rajshahi,2242.61,1,2023-12-07,True,James-Wood
+BD00015,Onions 1kg,Barishal,1831.63,39,2023-08-15,False,"Washington, Williams and Marshall"
+BD00016,Salt 1kg,Rangpur,1383.37,20,2023-04-03,False,Leon PLC
+BD00017,Salt 1kg,Rangpur,1671.43,43,2023-01-08,False,Lyons-Robinson
+BD00018,Salt 1kg,Rangpur,2518.29,40,2023-07-15,False,Hendrix-Hickman
+BD00019,Fresh Chicken 1kg,Chattogram,4635.79,36,2024-10-13,False,"Hall, Barber and Fry"
+BD00020,Cooking Oil 1L,Mymensingh,3244.34,17,2023-08-03,True,Werner and Sons
+BD00021,Milk 1L,Mymensingh,3030.24,47,2025-09-05,False,Nichols-Wise
+BD00022,Red Lentils 1kg,Chattogram,1745.8,43,2025-03-28,False,"Martinez, Hernandez and Bryant"
+BD00023,Salt 1kg,Rangpur,3634.96,41,2023-12-19,False,"Bolton, Russell and Chapman"
+BD00024,Cooking Oil 1L,Mymensingh,1888.45,50,2025-03-02,False,"Hunter, Gregory and Moore"
+BD00025,Onions 1kg,Khulna,3647.8,22,2024-01-22,False,"Swanson, Bennett and Anderson"
+BD00026,Potatoes 1kg,Mymensingh,4861.14,12,2024-10-30,False,Underwood PLC
+BD00027,Cooking Oil 1L,,1666.56,1,2024-04-15,False,Mejia Group
+BD00028,Salt 1kg,Khulna,4479.15,12,2023-08-31,True,"Bonilla, Brown and Williams"
+BD00029,Onions 1kg,Barishal,1321.6,18,2024-04-08,False,Vasquez-Floyd
+BD00030,Onions 1kg,Khulna,2493.47,32,2023-08-10,False,Jones-Gillespie
+BD00031,Milk 1L,Dhaka,3816.1,48,2024-12-13,False,Anderson-Crawford
+BD00032,Potatoes 1kg,Rangpur,2153.61,37,2025-09-20,False,"Torres, Mullins and Baker"
+BD00033,Instant Noodles,Mymensingh,2777.26,49,2023-08-18,False,Murray-Ellis
+BD00034,Onions 1kg,Mymensingh,4762.64,32,2025-10-22,False,Klein-Dixon
+BD00035,Red Lentils 1kg,,1538.7,46,2023-06-19,True,Alvarado Group
+BD00036,Tuna Fish Canned,Khulna,4805.72,9,2025-11-20,False,Yu and Sons
+BD00037,Cooking Oil 1L,Barishal,857.35,1,2025-08-11,False,Cole and Sons
+BD00038,Red Lentils 1kg,Chattogram,2342.01,36,2024-06-15,False,Brown-Hensley
+BD00039,Tuna Fish Canned,Dhaka,1368.61,36,2024-05-24,False,Monroe-Welch
+BD00040,Milk 1L,Khulna,2479.37,34,2025-05-06,False,"Brown, Harris and Cruz"
+BD00041,Instant Noodles,Mymensingh,4841.77,21,2023-02-02,False,"Lane, Thomas and Proctor"
+BD00042,Tea Powder 500g,Dhaka,4075.69,32,2023-11-06,False,Long PLC
+BD00043,Cooking Oil 1L,Mymensingh,2997.74,3,2024-01-13,False,Chandler LLC
+BD00044,Instant Noodles,,3892.69,21,2023-12-31,False,"Davis, Donovan and Martinez"
+BD00045,Salt 1kg,Sylhet,749.64,26,2023-08-18,False,"Alvarez, Alexander and Ellis"
+BD00046,,Rangpur,2798.64,19,2025-11-29,False,Bender-Thomas
+BD00047,Cooking Oil 1L,Chattogram,64.02,34,2023-09-19,False,"Keller, Greene and Shaw"
+BD00048,Sugar 1kg,Barishal,2093.13,49,2023-02-16,False,Thompson-Williams
+BD00049,Potatoes 1kg,Chattogram,4122.41,31,2024-07-23,False,"Whitaker, Gray and Barber"
+BD00050,Potatoes 1kg,Rangpur,1753.94,25,2023-06-24,False,Powell Inc
+BD00051,Cooking Oil 1L,Chattogram,1652.07,30,2025-12-17,True,Davis-Rosales
+BD00052,Salt 1kg,Chattogram,2417.72,36,2025-07-22,False,Perez Ltd
+BD00053,Instant Noodles,Rangpur,1474.91,42,2024-06-25,False,Harris-Rodgers
+BD00054,Potatoes 1kg,Rajshahi,81.6,40,2023-08-04,False,Gomez LLC
+BD00055,Red Lentils 1kg,Chattogram,3142.27,27,2023-02-25,False,"Black, Compton and Parker"
+BD00056,Red Lentils 1kg,Khulna,68.92,7,2025-06-11,False,Caldwell-Grant
+BD00057,Fresh Chicken 1kg,Khulna,447.71,48,2023-07-04,False,Morris Inc
+BD00058,Sugar 1kg,Rajshahi,3092.54,19,2025-04-16,False,"Peterson, Allen and Byrd"
+BD00059,Onions 1kg,Rangpur,4216.43,44,2025-10-17,False,Marsh-Johnson
+BD00060,Sugar 1kg,Chattogram,1812.71,32,2024-12-01,True,"Donaldson, Kennedy and Chambers"
+BD00061,Sugar 1kg,Chattogram,4589.8,12,2024-05-20,False,"Robinson, Carrillo and Owens"
+BD00062,Salt 1kg,Mymensingh,1915.57,20,2024-05-07,True,Hayes-Levy
+BD00063,Red Lentils 1kg,Mymensingh,1609.2,8,2023-11-20,False,"Rivers, Carter and Perez"
+BD00064,Salt 1kg,Barishal,1858.73,24,2024-07-03,False,Foster LLC
+BD00065,Instant Noodles,Mymensingh,1236.31,31,2024-09-26,False,Cruz PLC
+BD00066,Cooking Oil 1L,Mymensingh,1571.16,29,2024-05-27,False,Hill Ltd
+BD00067,Onions 1kg,,2626.93,34,2023-08-22,False,Reyes LLC
+BD00068,Potatoes 1kg,Chattogram,1657.33,39,2023-01-04,False,Acevedo-Maxwell
+BD00069,Instant Noodles,Sylhet,4327.82,1,2023-01-18,True,"Kim, Fischer and Edwards"
+BD00070,Cooking Oil 1L,Sylhet,550.79,34,2025-03-17,False,Hardy-Benson
+BD00071,Onions 1kg,Rangpur,2868.03,13,2024-10-23,True,"Whitaker, Sawyer and Rodriguez"
+BD00072,Milk 1L,Chattogram,331.74,16,2024-10-05,False,"Mendoza, Martin and Giles"
+BD00073,Red Lentils 1kg,Rajshahi,4098.11,1,2023-06-27,False,Soto Group
+BD00074,Cooking Oil 1L,Chattogram,3092.75,29,2025-10-17,False,Harris-Wood
+BD00075,Onions 1kg,Barishal,1593.64,31,2025-06-20,False,Dillon-Ryan
+BD00076,Cooking Oil 1L,Barishal,1803.77,13,2023-04-10,False,Lewis Inc
+BD00077,Instant Noodles,Dhaka,2501.8,33,2023-10-10,False,Glover-Jones
+BD00078,Onions 1kg,Rangpur,4736.71,24,2023-10-09,False,Scott PLC
+BD00079,Instant Noodles,Khulna,1331.38,4,2023-04-01,False,Colon and Sons
+BD00080,Salt 1kg,Chattogram,529.91,7,2024-01-21,False,Jackson-Wilson
+BD00081,Onions 1kg,Chattogram,4863.56,41,2025-07-11,True,"Scott, Patterson and Ortiz"
+BD00082,Onions 1kg,Mymensingh,4690.08,40,2024-12-14,False,"Mcbride, Wood and Pierce"
+BD00083,Red Lentils 1kg,Chattogram,2072.58,28,2025-03-20,False,Harrison and Sons
+BD00084,Salt 1kg,Chattogram,3604.03,7,2025-07-11,False,"Barrera, Miller and Gordon"
+BD00085,Instant Noodles,Mymensingh,1608.64,23,2023-06-21,False,Best-Freeman
+BD00086,Onions 1kg,Dhaka,1370.69,28,2024-07-24,False,Guzman-Allen
+BD00087,Salt 1kg,Barishal,284.81,8,2023-11-03,False,"Lamb, Reese and Buck"
+BD00088,Salt 1kg,Chattogram,2647.63,15,2023-03-26,True,West-Mann
+BD00089,Onions 1kg,Khulna,843.03,13,2025-10-27,False,Turner-Sandoval
+BD00090,Cooking Oil 1L,Mymensingh,2084.15,15,2023-08-03,False,Mejia Inc
+BD00091,Tuna Fish Canned,Rangpur,3570.91,6,2024-08-15,False,Taylor-Gallagher
+BD00092,Potatoes 1kg,Chattogram,4735.28,13,2025-08-29,False,Owens-Lewis
+BD00093,Instant Noodles,Rangpur,1445.0,18,2024-12-20,False,Jones-Shelton
+BD00094,Salt 1kg,Khulna,1994.0,37,2024-04-07,False,Cruz-Cook
+BD00095,Salt 1kg,Mymensingh,4734.87,9,2025-02-23,False,Sanchez-Sanders
+BD00096,Instant Noodles,Mymensingh,1688.03,17,2023-07-29,False,"Rich, Hodges and Anderson"
+BD00097,Fresh Chicken 1kg,Khulna,4890.86,49,2024-10-29,True,Thomas-Johnson
+BD00098,Sugar 1kg,Rangpur,374.0,3,2024-02-20,False,Crane-Foley
+BD00099,Onions 1kg,Barishal,2521.64,3,2025-07-19,True,"Clark, Mack and Gallagher"
+BD00100,Tuna Fish Canned,Rangpur,484.59,37,2023-12-17,False,Colon-Christian
+BD00101,Sugar 1kg,Mymensingh,3391.23,8,2024-07-09,False,Gomez-Schmidt
+BD00102,Salt 1kg,Barishal,523.73,9,2024-06-21,False,Garrett LLC
+BD00103,Onions 1kg,Rangpur,4683.42,47,2024-06-21,False,Richardson Ltd
+BD00104,Cooking Oil 1L,Rangpur,4716.89,39,2023-03-24,False,"Herrera, Chan and Solis"
+BD00105,Red Lentils 1kg,Rangpur,4061.36,42,2025-12-28,False,"Williams, Wells and Meadows"
+BD00106,Onions 1kg,Dhaka,1536.26,9,2023-10-14,True,Coleman-Pittman
+BD00107,Instant Noodles,Khulna,2002.49,30,2023-07-03,True,Walker LLC
+BD00108,Tuna Fish Canned,Rangpur,1481.04,24,2024-10-28,False,"Baldwin, White and Robinson"
+BD00109,Cooking Oil 1L,Khulna,1977.59,49,2023-06-12,False,"George, Harmon and English"
+BD00110,Instant Noodles,Sylhet,2159.43,15,2023-05-07,True,"Hernandez, Burke and Scott"
+BD00111,Instant Noodles,Chattogram,2599.49,24,2023-05-19,False,Smith Group
+BD00112,Milk 1L,Chattogram,63.46,2,2024-05-13,False,"Pena, Jensen and Lowery"
+BD00113,Onions 1kg,Rangpur,2460.83,41,2025-01-11,False,"Green, Hanna and Rose"
+BD00114,Onions 1kg,Khulna,998.97,4,2023-08-09,False,"Ortiz, Miller and Johnson"
+BD00115,Cooking Oil 1L,Rangpur,992.6,20,2023-02-19,True,Tanner-Oneal
+BD00116,Onions 1kg,Khulna,2543.64,13,2025-07-04,False,Ryan-Smith
+BD00117,Cooking Oil 1L,Khulna,3840.33,45,2025-10-25,False,Rodriguez Ltd
+BD00118,Tea Powder 500g,Sylhet,3011.04,48,2025-04-14,False,"Warren, Perez and Young"
+BD00119,Salt 1kg,Rangpur,151.48,47,2025-02-09,False,"Newman, Shaffer and Miller"
+BD00120,Cooking Oil 1L,Rangpur,1003.94,38,2023-04-24,False,Sweeney and Sons
+BD00121,Salt 1kg,Rangpur,2845.89,7,2024-09-03,False,Castillo Ltd
+BD00122,Instant Noodles,Mymensingh,4546.17,27,2025-06-26,False,Ewing and Sons
+BD00123,Cooking Oil 1L,Barishal,130.61,20,2024-09-14,True,Evans Inc
+BD00124,Onions 1kg,Khulna,3422.69,26,2024-03-14,True,Stafford PLC
+BD00125,Red Lentils 1kg,Barishal,1612.25,34,2025-09-27,False,Leon PLC
+BD00126,Instant Noodles,Khulna,3409.36,34,2025-08-07,True,Graves-Richmond
+BD00127,Onions 1kg,Chattogram,4249.42,33,2023-04-27,False,Miller PLC
+BD00128,Cooking Oil 1L,Rangpur,3287.97,37,2024-09-01,False,Beard PLC
+BD00129,Red Lentils 1kg,Chattogram,3104.04,8,2024-10-14,False,"Davidson, Smith and Williams"
+BD00130,Cooking Oil 1L,Barishal,2173.53,7,2025-08-05,False,Hart-Robbins
+BD00131,Milk 1L,Dhaka,3685.06,1,2025-06-29,False,"Cole, Mathews and Wilson"
+BD00132,Salt 1kg,,1967.04,23,2025-08-17,True,Stone Group
+BD00133,Onions 1kg,Mymensingh,1075.01,20,2024-02-29,True,Berger-Reyes
+BD00134,Sugar 1kg,Rangpur,1132.73,38,2024-11-23,False,Taylor-Grant
+BD00135,Cooking Oil 1L,Barishal,3505.59,20,2024-10-22,False,Riggs-Gentry
+BD00136,Fresh Chicken 1kg,Mymensingh,3216.35,10,2024-04-06,False,"Grimes, Hayes and Morse"
+BD00137,Instant Noodles,Chattogram,4293.34,28,2024-05-13,False,Thompson-Hernandez
+BD00138,Red Lentils 1kg,Rangpur,542.9,49,2025-08-31,False,Jackson-White
+BD00139,Onions 1kg,Chattogram,3653.08,6,2023-03-04,False,"Collins, Rice and Miller"
+BD00140,Onions 1kg,Rajshahi,1463.43,17,2025-02-26,True,Nelson-Harris
+BD00141,Salt 1kg,Barishal,4211.04,43,2024-08-10,False,Reyes Group
+BD00142,Tuna Fish Canned,Chattogram,3671.41,44,2023-11-12,False,Bean-Paul
+BD00143,Sugar 1kg,Mymensingh,4849.59,13,2025-10-30,False,Miller PLC
+BD00144,Onions 1kg,Chattogram,1546.22,30,2023-03-08,False,"Williams, Morgan and Castillo"
+BD00145,Cooking Oil 1L,Chattogram,2651.36,46,2025-08-27,False,Wilkerson-Smith
+BD00146,Red Lentils 1kg,Mymensingh,453.07,5,2023-09-03,False,Stevens-Guzman
+BD00147,Onions 1kg,Mymensingh,699.8,48,2023-06-30,True,Wagner-Simpson
+BD00148,Cooking Oil 1L,Khulna,299.68,41,2024-08-26,False,Mitchell Inc
+BD00149,Onions 1kg,Mymensingh,2356.35,24,2024-05-21,False,Cook Inc
+BD00150,Tuna Fish Canned,Mymensingh,4755.32,27,2025-05-29,False,Zamora PLC

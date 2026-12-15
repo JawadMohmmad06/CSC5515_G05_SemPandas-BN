@@ -1,0 +1,151 @@
+batch_id,production_date,garment_type,units_produced,defect_rate_pct,shift_type,line_manager,is_qualified
+GB00001,2023-11-12,Jeans,,3.82,Evening,Vincent Hawkins,True
+GB00002,2023-11-15,T-Shirt,4288.0,0.87,Night,Mr. Larry Harris DDS,True
+GB00003,2023-01-14,T-Shirt,2993.0,2.35,Morning,William Harrington,True
+GB00004,2023-03-02,Hoodie,3248.0,0.54,Morning,Jon Escobar,True
+GB00005,2024-05-19,Hoodie,2726.0,2.89,Night,Jessica Smith,True
+GB00006,2023-11-05,Polo Shirt,3060.0,4.3,Morning,Terri Ruiz,True
+GB00007,2023-01-22,T-Shirt,1765.0,0.57,Night,Anthony Lee,False
+GB00008,2023-07-21,Jeans,2640.0,4.13,Night,Jesse Cook,True
+GB00009,2024-04-27,Hoodie,1593.0,3.09,Morning,Paul Reynolds,True
+GB00010,2023-09-02,Jeans,4892.0,3.7,Night,Melissa Woodward,True
+GB00011,2023-04-05,T-Shirt,3556.0,3.93,Night,Kevin Short,True
+GB00012,2023-01-11,Polo Shirt,2727.0,3.1,Night,Carol Morgan,False
+GB00013,2024-01-12,Jeans,4237.0,4.07,Night,Karina Thomas,False
+GB00014,2024-03-07,Hoodie,773.0,4.5,Morning,Michael Martin,True
+GB00015,2024-11-08,Jeans,2559.0,4.47,Night,Stacey Pacheco,True
+GB00016,2023-02-08,Jeans,506.0,2.34,Morning,Andrew Miranda,True
+GB00017,2024-07-10,Jeans,,0.81,Night,Robert Cross,True
+GB00018,2023-06-30,T-Shirt,2698.0,4.14,Night,Kara Smith,True
+GB00019,2023-10-31,Hoodie,1969.0,0.02,Night,Phillip Williams,True
+GB00020,2024-09-07,Hoodie,4826.0,0.51,Night,Joyce Harvey,True
+GB00021,2023-12-26,Jeans,3845.0,2.82,,John Jones,True
+GB00022,2024-05-24,Sweater,868.0,0.68,Night,Christopher Bowman,True
+GB00023,2023-02-21,Polo Shirt,2009.0,2.68,Night,Bryan Taylor,True
+GB00024,2023-04-23,T-Shirt,2022.0,2.74,Morning,Matthew Lynch,True
+GB00025,2024-10-17,Sweater,607.0,4.34,Night,Veronica Austin,True
+GB00026,2024-09-29,T-Shirt,1270.0,2.87,Night,Allison White,True
+GB00027,2024-09-12,Jeans,4127.0,2.78,Morning,Hannah Hawkins,True
+GB00028,2024-06-05,Jeans,696.0,2.0,Night,Lori Higgins,True
+GB00029,2024-08-16,T-Shirt,2432.0,1.71,Night,Jose Tyler,True
+GB00030,2023-10-02,Jeans,1387.0,2.87,Night,Heather Bennett,True
+GB00031,2023-10-21,T-Shirt,2839.0,1.58,Night,Andrew Lee,True
+GB00032,2024-12-26,Hoodie,3511.0,3.93,Morning,Erin Walker,True
+GB00033,2023-08-19,Polo Shirt,4418.0,2.46,Night,David Thompson,True
+GB00034,2023-08-18,Hoodie,2793.0,1.62,Night,Olivia Velasquez,False
+GB00035,2024-10-10,Polo Shirt,1277.0,4.12,Night,Alexandra Crosby,True
+GB00036,2023-01-12,Hoodie,1800.0,3.77,,Billy Gilbert,True
+GB00037,2023-08-31,Jeans,3485.0,3.74,Night,Kimberly Banks,True
+GB00038,2024-02-03,Hoodie,1766.0,0.17,Night,Heather Ellis,True
+GB00039,2024-07-14,Jeans,2452.0,4.4,Evening,Nicole Edwards,True
+GB00040,2023-06-03,Polo Shirt,2854.0,0.16,Night,Gregory Cruz,True
+GB00041,2024-02-09,Hoodie,578.0,3.86,Morning,James Rose,True
+GB00042,2023-10-23,Hoodie,3675.0,2.08,Night,Kathryn Hernandez,True
+GB00043,2024-05-05,Jeans,4489.0,1.77,Night,John Smith,True
+GB00044,2024-02-18,Jeans,3274.0,2.65,Morning,Patricia Bell,True
+GB00045,2024-03-14,Jeans,2146.0,4.85,Night,Jill Taylor,True
+GB00046,2023-09-28,Hoodie,4245.0,0.81,Morning,Tina Gill,True
+GB00047,2024-12-08,Hoodie,666.0,1.47,Night,Lisa Woodward,True
+GB00048,2023-11-27,Jeans,1795.0,0.95,Night,Walter Jordan,False
+GB00049,2023-04-20,Hoodie,4015.0,3.08,Night,Brandon Harvey,False
+GB00050,2024-12-20,Jeans,1421.0,2.06,Night,Angie Morgan,True
+GB00051,2023-08-31,T-Shirt,795.0,1.91,Morning,Alexander Smith,True
+GB00052,2023-02-16,T-Shirt,4640.0,2.93,Night,Mr. Peter Nguyen,True
+GB00053,2023-04-06,Jeans,4367.0,3.74,Night,Audrey Cunningham,False
+GB00054,2024-07-21,Jeans,1134.0,1.98,Night,Katherine Tapia,True
+GB00055,2023-02-19,T-Shirt,4517.0,4.85,Night,Michael Mann,True
+GB00056,2024-02-20,T-Shirt,2859.0,0.21,Night,Rebecca Walters,True
+GB00057,2024-06-19,Hoodie,1933.0,1.19,Night,Kenneth Smith,True
+GB00058,2023-06-10,Polo Shirt,1175.0,0.37,Night,Cynthia Russell,True
+GB00059,2023-01-11,Jeans,4928.0,3.65,Night,William Saunders,True
+GB00060,2024-02-06,Jeans,1370.0,1.05,Morning,Elizabeth Miller,True
+GB00061,2023-10-04,Hoodie,1281.0,2.29,Night,Paul Mckinney,True
+GB00062,2023-08-20,Hoodie,4905.0,2.94,Night,Dustin Lee,True
+GB00063,2023-06-09,Hoodie,3564.0,4.94,Night,David Schneider,True
+GB00064,2024-11-20,Polo Shirt,2518.0,0.76,Morning,Mr. James Vasquez,True
+GB00065,2023-04-05,Jeans,1364.0,1.34,Night,Shawn Hall MD,True
+GB00066,2023-09-07,Hoodie,1346.0,1.95,Night,Scott Schaefer,True
+GB00067,2024-09-07,Polo Shirt,,2.92,Night,Jean Park,True
+GB00068,2023-01-28,Jeans,3548.0,1.53,Night,Anita Bailey,True
+GB00069,2023-04-21,Jeans,3098.0,2.01,Night,Dennis West,True
+GB00070,2023-03-10,T-Shirt,4523.0,2.9,Night,Sheila Watson,True
+GB00071,2023-01-31,Jeans,4850.0,1.6,Night,Jacob Gordon,True
+GB00072,2024-03-13,Polo Shirt,3275.0,1.04,Night,Jonathan Howard,True
+GB00073,2023-12-26,Hoodie,4736.0,2.61,Night,David Carpenter,True
+GB00074,2023-04-04,Jeans,977.0,1.47,Night,Jordan Downs III,True
+GB00075,2023-02-21,Polo Shirt,2462.0,2.71,Morning,Mary Santana,True
+GB00076,2023-07-21,Polo Shirt,2681.0,0.94,Night,Crystal Young,True
+GB00077,2023-03-23,Jeans,4613.0,3.9,Morning,Karl Williams,True
+GB00078,2023-07-10,Hoodie,1124.0,2.16,Night,Emily Reeves,True
+GB00079,2023-11-14,Jeans,1334.0,3.09,Night,Anthony Clements,True
+GB00080,2023-06-10,Jeans,1915.0,3.91,Morning,Charles Johnson,True
+GB00081,2023-06-13,Jeans,1513.0,3.25,Evening,Sharon Fisher,True
+GB00082,2023-06-24,Jeans,929.0,3.23,Morning,Joshua Parker,True
+GB00083,2024-01-06,Hoodie,1776.0,1.56,,Justin Gonzalez,True
+GB00084,2023-11-01,Jeans,959.0,3.61,Night,Andrew Atkins,True
+GB00085,2023-01-13,Hoodie,,3.25,Evening,Hannah Stephenson,True
+GB00086,2024-04-22,Hoodie,4662.0,4.55,Night,Pamela Henderson,True
+GB00087,2023-01-01,T-Shirt,946.0,4.12,,Joanna Ortega,True
+GB00088,2023-07-24,Polo Shirt,2549.0,1.59,Night,Courtney Baker,True
+GB00089,2024-06-23,Jeans,1374.0,0.95,Night,Craig Conley PhD,True
+GB00090,2024-08-15,Polo Shirt,3525.0,0.44,Night,Hunter Barnes,False
+GB00091,2024-11-10,Hoodie,917.0,1.34,Night,Mark Ramirez,True
+GB00092,2024-08-03,Hoodie,3927.0,0.98,Night,Brenda Perry,True
+GB00093,2023-01-15,Jeans,2948.0,2.53,Night,Katherine Murray,True
+GB00094,2023-03-01,Hoodie,1990.0,0.55,Morning,Daniel Williams,True
+GB00095,2024-08-05,Polo Shirt,2666.0,0.98,Night,Patrick Salas,True
+GB00096,2023-07-11,Hoodie,2457.0,3.2,Night,Michael Martinez,True
+GB00097,2024-09-25,Hoodie,3477.0,0.03,Morning,Heidi Adams,True
+GB00098,2024-01-04,Hoodie,2023.0,3.61,Night,Timothy Bonilla,True
+GB00099,2023-10-28,Jeans,3086.0,1.33,Morning,Travis Rivera,True
+GB00100,2024-08-03,Hoodie,3858.0,3.6,Night,Lori Kim,False
+GB00101,2023-11-17,Jeans,4914.0,2.55,Night,Angel Li,True
+GB00102,2023-08-05,Polo Shirt,4034.0,1.16,Night,Krystal Nguyen,True
+GB00103,2024-09-05,Jeans,2662.0,3.55,Night,Dawn Swanson,True
+GB00104,2024-07-22,Jeans,3920.0,1.67,Night,Deborah Barton,True
+GB00105,2024-04-18,Polo Shirt,2395.0,4.16,Night,Patricia Collins,False
+GB00106,2023-11-16,T-Shirt,1820.0,1.37,Night,Charles Hardin,True
+GB00107,2024-01-08,Polo Shirt,1762.0,2.56,Night,Rebecca Dorsey,True
+GB00108,2024-03-08,Jeans,,1.3,Morning,Raven Smith,True
+GB00109,2023-06-02,Polo Shirt,4212.0,3.62,Night,Mario Jacobson,True
+GB00110,2024-07-11,Polo Shirt,4360.0,2.19,Night,Charles Clark DDS,True
+GB00111,2024-07-22,Jeans,2167.0,2.69,Night,Keith Gamble,True
+GB00112,2023-01-27,Jeans,1046.0,4.43,Night,Thomas King,True
+GB00113,2023-01-26,T-Shirt,2747.0,0.46,Night,Michael Weaver,True
+GB00114,2024-11-16,Jeans,1678.0,2.19,Morning,Michelle Gordon,True
+GB00115,2024-03-16,Jeans,2042.0,2.04,Morning,Hannah Turner,True
+GB00116,2023-07-29,Polo Shirt,4596.0,2.68,Morning,Scott Solis,True
+GB00117,2023-03-21,Jeans,4037.0,1.92,Night,Gerald Thompson,False
+GB00118,2023-04-21,Jeans,2306.0,4.73,Night,David Adams,True
+GB00119,2023-11-17,Jeans,4965.0,3.61,Night,Dominic Barnett,True
+GB00120,2024-03-25,Jeans,4194.0,4.39,Night,Vincent Martinez,True
+GB00121,2023-12-29,Jeans,3167.0,3.02,Night,Mr. Allen Arnold,True
+GB00122,2023-06-24,Jeans,699.0,2.55,Night,Clinton Mitchell,False
+GB00123,2024-10-23,Jeans,2048.0,3.87,Night,Pedro Stanton,True
+GB00124,2024-02-18,Jeans,2410.0,3.59,Night,Tamara Frost,True
+GB00125,2023-08-17,Hoodie,991.0,3.85,Night,Monique Williams,True
+GB00126,2024-11-22,T-Shirt,1338.0,2.64,Night,Karen Gardner,True
+GB00127,2024-10-30,Hoodie,3922.0,3.01,Night,Tara Nguyen,True
+GB00128,2024-11-26,Jeans,1761.0,0.94,Night,Matthew Wright,False
+GB00129,2024-09-05,Jeans,4848.0,0.2,Night,Michael Williams,True
+GB00130,2024-01-31,Jeans,2353.0,3.52,Night,Nathaniel James,True
+GB00131,2023-02-02,Jeans,4203.0,3.1,Night,Joshua Wolf,True
+GB00132,2024-04-17,Polo Shirt,3201.0,3.99,Night,Mary Campbell,True
+GB00133,2024-06-27,Jeans,2308.0,0.68,,Thomas Fletcher,True
+GB00134,2024-02-18,Hoodie,925.0,0.48,Morning,Jacob Hayes,True
+GB00135,2023-03-02,Hoodie,2145.0,3.25,Night,Rachel Gonzalez,True
+GB00136,2023-10-01,T-Shirt,4913.0,4.48,Morning,Connie Reyes,True
+GB00137,2024-12-22,Hoodie,4990.0,3.77,Night,Leonard Rodriguez,True
+GB00138,2023-11-13,Jeans,1795.0,0.8,Night,Heather Bennett,True
+GB00139,2023-03-09,Jeans,4214.0,1.0,Night,Kyle Baker,False
+GB00140,2023-11-04,Hoodie,4433.0,3.11,Night,Andrew Davis,True
+GB00141,2024-02-09,Jeans,1884.0,0.97,Night,Krista Delgado,True
+GB00142,2024-03-24,Hoodie,799.0,0.06,Night,Eric Miller,False
+GB00143,2023-07-13,Polo Shirt,4682.0,4.97,Night,Mrs. Dawn Fitzgerald,True
+GB00144,2024-03-28,Hoodie,3092.0,0.75,Morning,Sara Francis,True
+GB00145,2024-05-30,Hoodie,2698.0,3.44,Night,Alexis Turner,True
+GB00146,2024-06-16,Jeans,2571.0,4.2,Night,Lisa Kennedy,True
+GB00147,2024-04-30,Sweater,1969.0,1.08,Night,Hayden Schaefer,True
+GB00148,2024-12-29,Jeans,4832.0,4.21,Morning,Michele Wood,True
+GB00149,2024-05-23,Hoodie,652.0,3.22,Night,Thomas Frank,True
+GB00150,2024-09-23,Polo Shirt,1629.0,3.9,Night,Ian Maynard,True

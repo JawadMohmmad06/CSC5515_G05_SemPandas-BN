@@ -1,0 +1,151 @@
+student_id,course_code,semester,final_mark,credit_load,submission_date,is_attended,department,student_name
+STU00001,ENG-101,Spring 2024,74,3.0,2024-03-22,True,Physics,অহনা দাস
+STU00002,BBA-202,Fall 2023,49,2.0,2023-01-17,True,English Literature,শাহজাহান ইসলাম
+STU00003,CSE-202,Fall 2024,60,3.0,2023-10-14,True,English Literature,কুনাল প্রামানিক
+STU00004,BBA-202,Fall 2023,68,2.0,2025-08-02,False,Physics,আরুণি দেব
+STU00005,CSE-101,Fall 2023,84,1.0,2025-11-04,True,Computer Science,ঈশানি সাহা
+STU00006,ENG-202,Spring 2024,69,2.0,2024-06-12,True,Physics,নয়ন শুক্লা
+STU00007,CSE-202,Fall 2023,68,1.0,2023-10-12,True,Physics,সাব্বির মজুমদার
+STU00008,BBA-202,Fall 2023,100,4.0,2025-06-17,True,Physics,মোস্তাফিজ জামান
+STU00009,BBA-202,Spring 2024,43,5.0,2024-09-24,True,Physics,তুষার হাকিম
+STU00010,CSE-202,Spring 2024,76,2.0,2023-12-06,True,Physics,অর্না বেগম
+STU00011,BBA-101,Spring 2024,64,2.0,2024-07-05,True,Business Administration,আতাহার বিশ্বাস
+STU00012,CSE-101,Fall 2024,93,1.0,2025-01-28,True,English Literature,ইজাজ মিঞা
+STU00013,CSE-202,Spring 2024,59,3.0,2024-09-30,False,Physics,মিনা কান্ত
+STU00014,BBA-101,Fall 2023,91,,2023-07-30,True,Physics,অনিন্দিতা দত্ত
+STU00015,PHY-202,Spring 2025,38,3.0,2024-02-03,False,English Literature,আশীষ মোড়ল
+STU00016,CSE-101,Spring 2024,44,2.0,2024-10-31,True,English Literature,আরিয়ান সরকার
+STU00017,BBA-101,Spring 2024,83,1.0,2023-02-19,True,English Literature,আজাদ চৌধুরী
+STU00018,EEE-202,Fall 2023,62,2.0,2024-08-17,True,Business Administration,আজাদ আলম
+STU00019,PHY-202,Fall 2023,48,5.0,2024-08-01,True,Physics,এনামুল তালুকদার
+STU00020,CSE-101,Fall 2023,74,4.0,2024-02-21,True,English Literature,আরাধ্যা রাও
+STU00021,BBA-202,Spring 2025,93,1.0,2023-07-28,False,English Literature,আরিয়ান চৌধুরী
+STU00022,ENG-101,Spring 2025,69,3.0,2023-05-27,True,Physics,বিনা শুক্লা
+STU00023,EEE-101,Fall 2023,86,5.0,2024-05-09,True,Physics,বিদ্যা মৃধা
+STU00024,PHY-202,Fall 2024,62,1.0,2024-03-26,True,Physics,ইমন সরকার
+STU00025,CSE-101,Fall 2023,58,1.0,2025-08-20,True,English Literature,আদি বাগচী
+STU00026,CSE-202,Fall 2024,45,1.0,2023-10-28,True,Physics,শেখর মিশ্র
+STU00027,ENG-202,Spring 2024,43,4.0,2025-06-23,True,Business Administration,সুরভি রহমান
+STU00028,BBA-202,Fall 2023,82,4.0,2025-03-12,True,Physics,শান্ত দেব
+STU00029,PHY-202,Spring 2025,92,3.0,2024-02-29,True,Business Administration,অন্তরা বসু
+STU00030,BBA-202,Spring 2025,85,3.0,2024-04-21,False,English Literature,সজীব আলম
+STU00031,ENG-101,Fall 2023,58,1.0,2024-07-18,True,Business Administration,অদিতি দে
+STU00032,BBA-202,Fall 2023,76,5.0,2024-10-14,True,English Literature,জনা উদ্দিন
+STU00033,CSE-101,Fall 2024,48,3.0,2024-11-17,True,English Literature,শেখর তালুকদার
+STU00034,BBA-202,Fall 2024,81,5.0,2024-07-12,True,English Literature,কাজল গাঙ্গুলি
+STU00035,ENG-202,Fall 2023,39,3.0,2025-03-06,True,Physics,অর্পিতা আক্তার
+STU00036,CSE-101,Fall 2024,46,2.0,2025-08-28,True,Computer Science,সুরভি উদ্দিন
+STU00037,BBA-101,Spring 2024,38,3.0,2024-06-14,True,Computer Science,বৃষ্টি শুক্লা
+STU00038,ENG-202,Fall 2023,38,1.0,2024-11-23,True,English Literature,প্রান্ত আলি
+STU00039,PHY-202,Fall 2023,95,1.0,2023-01-02,True,Physics,ইশিতা মন্ডল
+STU00040,PHY-101,Fall 2024,52,4.0,2025-05-24,True,Physics,আরিয়ান মৃধা
+STU00041,PHY-202,Fall 2024,47,4.0,2025-12-07,True,English Literature,আতাহার তালুকদার
+STU00042,EEE-101,Spring 2024,90,1.0,2025-08-18,False,Physics,বিদ্যা মন্ডল
+STU00043,BBA-202,Spring 2024,84,4.0,2024-05-18,True,English Literature,অর্ক পোদ্দার
+STU00044,BBA-202,Spring 2025,89,3.0,2024-02-13,True,Physics,আবু মিঞা
+STU00045,BBA-202,Spring 2024,100,3.0,2023-07-18,False,Computer Science,প্রদ্যুম্ন আচার্য্য
+STU00046,CSE-101,Spring 2024,72,1.0,2023-05-26,True,,রহিম হুরাইরা
+STU00047,EEE-202,Spring 2025,92,3.0,2025-03-07,True,Business Administration,আবু হক
+STU00048,BBA-202,Fall 2023,74,2.0,2023-08-26,True,English Literature,সাব্বির সুলতানা
+STU00049,BBA-202,Spring 2024,35,3.0,2023-09-28,True,English Literature,অনিন্দিতা শুক্লা
+STU00050,CSE-101,Spring 2024,43,1.0,2025-02-17,False,Business Administration,অনিন্দিতা বিশ্বাস
+STU00051,BBA-101,Spring 2025,94,4.0,2025-06-29,True,Business Administration,অদৃতা সিনহা
+STU00052,EEE-202,Spring 2024,97,4.0,2025-01-18,True,English Literature,অনন্যা ঠাকুর
+STU00053,BBA-202,Spring 2024,43,2.0,2024-12-28,True,Physics,প্রিতম মজুমদার
+STU00054,BBA-202,Fall 2023,35,4.0,2024-06-11,False,Physics,কাজল বোস
+STU00055,CSE-101,Spring 2024,56,2.0,2025-06-07,False,Business Administration,আবির চৌধুরী
+STU00056,ENG-202,Fall 2023,58,5.0,2025-05-04,True,Physics,প্রদীপ সিনহা
+STU00057,EEE-101,Fall 2023,95,1.0,2025-02-17,False,English Literature,শুভশ্রী মজুমদার
+STU00058,CSE-101,Spring 2025,50,,2025-06-22,False,,আশ্বিনী বিশ্বাস
+STU00059,CSE-202,Spring 2024,60,3.0,2024-11-01,True,Computer Science,মাধু বিশ্বাস
+STU00060,BBA-101,Spring 2024,77,1.0,2024-08-06,True,Physics,অদৃতা বন্দোপাধ্যায়
+STU00061,CSE-101,Spring 2025,92,5.0,2024-08-27,True,Physics,অহনা মজুমদার
+STU00062,BBA-202,Fall 2024,97,4.0,2024-05-16,True,Computer Science,একরামুল তালুকদার
+STU00063,CSE-101,Fall 2023,39,4.0,2024-03-24,True,Business Administration,ইশিতা সিনহা
+STU00064,EEE-101,Spring 2025,57,3.0,2024-07-13,True,Physics,রাসেল চৌধুরী
+STU00065,EEE-202,Fall 2023,61,1.0,2023-01-04,True,English Literature,শুভশ্রী চৌধুরী
+STU00066,CSE-101,Spring 2025,58,4.0,2024-02-12,True,Business Administration,সাবের রহমান
+STU00067,BBA-101,Fall 2023,67,5.0,2025-12-21,True,Physics,রায়হান মন্ডল
+STU00068,BBA-101,Fall 2023,88,5.0,2025-03-03,True,Physics,বিপাশা হুরাইরা
+STU00069,CSE-202,Fall 2024,88,3.0,2024-08-02,True,Computer Science,আশ্বিনী মৃধা
+STU00070,PHY-202,Fall 2024,52,2.0,2024-03-24,True,Computer Science,আবির সেন
+STU00071,ENG-202,Fall 2023,47,5.0,2025-06-10,True,Physics,ইকবাল প্রামানিক
+STU00072,BBA-202,Fall 2023,60,4.0,2025-07-19,True,Physics,অঞ্জনা প্রামানিক
+STU00073,ENG-101,Spring 2024,94,1.0,2025-08-26,False,Computer Science,আসাদ সিনহা
+STU00074,CSE-101,Fall 2023,45,5.0,2024-11-04,True,Physics,মুশফিক আলম
+STU00075,BBA-202,Fall 2024,73,5.0,2025-12-13,False,,শাহজাহান বেগম
+STU00076,PHY-202,Spring 2024,83,5.0,2023-07-17,True,Physics,আনন্দ মজুমদার
+STU00077,PHY-202,Spring 2025,85,2.0,2023-04-05,False,Physics,রাসেল উদ্দিন
+STU00078,BBA-101,Spring 2024,38,3.0,2024-10-29,False,English Literature,কাফি হুরাইরা
+STU00079,CSE-202,Spring 2024,93,2.0,2025-08-08,True,Computer Science,আরাধ্যা মৃধা
+STU00080,CSE-101,Spring 2025,98,1.0,2024-02-23,True,Physics,চঞ্চল আলম
+STU00081,ENG-202,Spring 2025,81,5.0,2024-12-15,True,Physics,অক্ষয় রায়
+STU00082,BBA-101,Spring 2024,53,4.0,2025-12-01,True,English Literature,দূর্গা তালুকদার
+STU00083,BBA-101,Fall 2023,67,2.0,2024-12-02,True,English Literature,আনন্দ হাকিম
+STU00084,CSE-101,Fall 2023,67,5.0,2025-10-26,True,Computer Science,রাজ রহমান
+STU00085,ENG-202,Spring 2024,38,5.0,2023-09-29,True,English Literature,সৌমিক মজুমদার
+STU00086,BBA-101,Spring 2025,60,3.0,2025-11-01,True,English Literature,আরিয়া মন্ডল
+STU00087,EEE-101,Spring 2024,70,2.0,2023-11-24,True,Computer Science,অলোকা দাস
+STU00088,CSE-101,Spring 2024,94,1.0,2025-05-22,True,Business Administration,মৃনাল তালুকদার
+STU00089,CSE-101,Spring 2024,96,1.0,2023-01-26,True,Business Administration,হৈমন্তী দাশগুপ্তা
+STU00090,CSE-202,Fall 2023,59,1.0,2023-12-22,True,English Literature,রাশেদ বিশ্বাস
+STU00091,BBA-202,Fall 2023,93,5.0,2025-03-11,True,English Literature,রায়হান কাদের
+STU00092,EEE-101,Spring 2024,37,5.0,2024-02-26,True,Business Administration,শ্রাবনী দত্ত
+STU00093,PHY-202,Spring 2025,61,4.0,2023-01-17,False,Physics,কাবেরি সরকার
+STU00094,CSE-101,Spring 2024,100,4.0,2025-12-06,True,Computer Science,ইমতিয়াজ রহমান
+STU00095,ENG-101,Spring 2024,92,5.0,2024-11-06,True,Physics,প্রান্ত মজুমদার
+STU00096,CSE-101,Spring 2025,53,5.0,2025-06-06,True,Physics,নন্দিতা হুরাইরা
+STU00097,BBA-202,Spring 2024,55,5.0,2023-07-04,True,Physics,বিপাশা খানম
+STU00098,BBA-101,Fall 2024,92,3.0,2023-11-26,False,Business Administration,আবির মিশ্র
+STU00099,CSE-202,Spring 2025,99,1.0,2023-04-18,True,Physics,আনন্দ মোড়ল
+STU00100,CSE-202,Spring 2025,72,3.0,2024-04-25,True,English Literature,রিনা হক
+STU00101,CSE-202,Spring 2025,48,1.0,2025-12-24,False,Business Administration,অন্তরা গঙ্গোপাধ্যায়
+STU00102,EEE-202,Spring 2024,57,1.0,2025-10-06,True,English Literature,নাদিম খানম
+STU00103,BBA-202,Fall 2023,100,3.0,2023-12-21,True,English Literature,ডলি বিশ্বাস
+STU00104,CSE-101,Spring 2025,39,2.0,2025-05-26,True,Business Administration,মিথিলা হোসাইন
+STU00105,CSE-101,Spring 2024,80,2.0,2025-02-07,True,Computer Science,বাদল হুরাইরা
+STU00106,CSE-101,Fall 2024,76,3.0,2025-11-15,True,,আরুণি ঘোষ
+STU00107,BBA-202,Spring 2024,65,5.0,2025-03-01,True,Business Administration,মিলন দেব
+STU00108,BBA-202,Fall 2023,65,4.0,2024-04-01,True,Business Administration,দূর্গা বর্মন
+STU00109,CSE-202,Spring 2024,38,4.0,2023-05-28,True,English Literature,মুনতাকিম আবদুল্লাহ
+STU00110,BBA-202,Fall 2023,68,4.0,2023-01-18,True,,অভিষেক সরকার
+STU00111,CSE-101,Spring 2024,44,4.0,2025-01-11,False,Physics,লিটন বিশ্বাস
+STU00112,PHY-202,Spring 2024,75,5.0,2023-08-08,True,Physics,হৈমন্তী মজুমদার
+STU00113,ENG-202,Spring 2025,90,5.0,2024-03-28,True,English Literature,আব্বাস সিনহা
+STU00114,CSE-202,Fall 2023,50,3.0,2023-07-20,True,Physics,অহনা সিনহা
+STU00115,ENG-202,Spring 2024,36,2.0,2023-12-15,True,Business Administration,সাব্বির হক
+STU00116,CSE-202,Fall 2024,98,4.0,2025-08-23,True,Physics,আনন্দ মন্ডল
+STU00117,CSE-101,Spring 2025,44,2.0,2023-07-06,True,Business Administration,আশ্বিনী ঠাকুর
+STU00118,CSE-202,Fall 2023,44,2.0,2023-10-08,False,Computer Science,আলিয়া যাদব
+STU00119,EEE-101,Fall 2023,93,4.0,2025-10-04,True,Electrical Engineering,মিষ্টি মন্ডল
+STU00120,EEE-101,Spring 2024,78,5.0,2025-05-21,False,Physics,হৈমন্তী চৌধুরী
+STU00121,ENG-101,Fall 2023,75,5.0,2023-05-25,True,English Literature,বিপাশা জামান
+STU00122,BBA-202,Spring 2024,79,4.0,2024-03-11,True,Physics,ইমন রহমান
+STU00123,CSE-101,Spring 2025,69,2.0,2023-03-06,True,Physics,অর্ক বন্দোপাধ্যায়
+STU00124,ENG-202,Spring 2024,77,5.0,2025-05-13,True,Physics,একরামুল আবদুল্লাহ
+STU00125,BBA-202,Spring 2024,56,5.0,2025-10-30,True,,প্রিয়ম বিশ্বাস
+STU00126,CSE-101,Fall 2023,40,5.0,2023-04-21,True,Physics,দূর্গা দেব
+STU00127,BBA-202,Fall 2023,58,4.0,2023-02-27,True,Computer Science,ইমতিয়াজ প্রামানিক
+STU00128,ENG-101,Fall 2023,66,1.0,2025-01-15,True,Physics,বাদল সিনহা
+STU00129,CSE-101,Spring 2024,95,1.0,2025-06-16,False,English Literature,প্রশান্ত বিশ্বাস
+STU00130,EEE-101,Spring 2025,61,2.0,2023-08-12,True,Computer Science,আয়ুষ গঙ্গোপাধ্যায়
+STU00131,EEE-202,Fall 2023,50,5.0,2024-12-07,True,Physics,জগদীশ চৌধুরী
+STU00132,PHY-202,Spring 2025,80,5.0,2024-10-14,True,Business Administration,আজাদ মৃধা
+STU00133,CSE-101,Fall 2023,90,5.0,2025-07-20,True,Computer Science,রাশেদুল সিনহা
+STU00134,CSE-202,Fall 2024,84,1.0,2025-11-13,True,English Literature,অনিন্দিতা তালুকদার
+STU00135,CSE-101,Spring 2024,94,1.0,2025-03-31,True,Computer Science,আয়ুশি কুমার
+STU00136,CSE-101,Spring 2024,90,5.0,2024-09-12,True,English Literature,বাসির খাতুন
+STU00137,BBA-101,Spring 2024,59,2.0,2023-08-19,True,Physics,আতাহার আলি
+STU00138,EEE-101,Fall 2024,36,1.0,2024-08-10,True,English Literature,অভিষেক উদ্দিন
+STU00139,ENG-101,Fall 2023,47,,2025-09-07,True,Physics,কাবেরি সরকার
+STU00140,CSE-101,Fall 2023,79,4.0,2024-08-05,True,Physics,প্রিয়াঙ্কা দেব
+STU00141,BBA-202,Fall 2023,74,3.0,2023-10-18,True,English Literature,মাধুরী চৌধুরী
+STU00142,BBA-101,Fall 2023,51,2.0,2024-01-12,True,English Literature,বৃষ্টি কুমার
+STU00143,ENG-101,Spring 2025,49,3.0,2023-12-13,True,Business Administration,মৃনাল মন্ডল
+STU00144,EEE-202,Fall 2024,89,2.0,2025-05-13,True,Computer Science,মিনা বর্মন
+STU00145,BBA-202,Spring 2025,50,3.0,2025-06-12,True,Computer Science,নাদিম উদ্দিন
+STU00146,CSE-101,Spring 2025,98,3.0,2023-05-16,True,Physics,মাধুরী মন্ডল
+STU00147,BBA-202,Fall 2024,79,4.0,2023-01-10,True,,অক্ষয় কুমার
+STU00148,BBA-202,Spring 2024,74,4.0,2024-07-27,True,Physics,ঋষিতা সরকার
+STU00149,PHY-202,Spring 2024,62,4.0,2023-11-25,True,English Literature,নাইম চৌধুরী
+STU00150,BBA-101,Spring 2025,46,4.0,2025-11-27,True,Computer Science,অভিষেক চ্যাটার্জি

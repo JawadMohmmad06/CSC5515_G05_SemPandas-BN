@@ -1,0 +1,32 @@
+2026-12-15 07:19:55 UTC | environment recorded -> logs/00_environment.txt
+2026-12-15 07:19:55 UTC | PIPELINE START (N_CSV=14, Q_PER_CSV=8, seeds=1 2)
+2026-12-15 07:19:55 UTC | STAGE START: 01_teacher_generate
+2026-12-15 07:22:36 UTC | STAGE END:   01_teacher_generate  (ok, 2 min)
+2026-12-15 07:22:36 UTC | STAGE START: 02_split_dedup
+2026-12-15 07:22:37 UTC | STAGE END:   02_split_dedup  (ok, 0 min)
+2026-12-15 07:22:37 UTC | STAGE START: 03_pack_human
+2026-12-15 07:24:23 UTC | STAGE END:   03_pack_human  (ok, 1 min)
+2026-12-15 07:24:23 UTC | STAGE START: 04_train_qlora_seed1
+2026-12-15 07:24:56 UTC | STAGE END:   04_train_qlora_seed1  (ok, 0 min)
+2026-12-15 07:24:56 UTC | STAGE START: 04_train_qlora_seed2
+2026-12-15 07:25:30 UTC | STAGE END:   04_train_qlora_seed2  (ok, 0 min)
+2026-12-15 07:25:30 UTC | STAGE START: 05_evaluate
+2026-12-15 07:28:03 UTC | STAGE END:   05_evaluate  (ok, 2 min)
+2026-12-15 07:28:03 UTC | STAGE START: 05b_evaluate_teacher
+2026-12-15 07:29:32 UTC | STAGE END:   05b_evaluate_teacher  (ok, 1 min)
+2026-12-15 07:29:32 UTC | STAGE START: 06_report
+2026-12-15 07:29:35 UTC | STAGE END:   06_report  (ok, 0 min)
+2026-12-15 07:29:35 UTC | background downloads finished (see logs/00_background_download.log)
+2026-12-15 07:29:35 UTC | STAGE START: 07_ds1000 (optional)
+2026-12-15 07:31:11 UTC | STAGE END:   07_ds1000  (ok, 1 min)
+2026-12-15 07:31:11 UTC | STAGE START: 08_vote_ft3b (optional)
+2026-12-15 07:33:28 UTC | STAGE END:   08_vote_ft3b  (ok, 2 min)
+2026-12-15 07:33:28 UTC | STAGE START: 08_vote_base3b (optional)
+2026-12-15 07:34:48 UTC | STAGE END:   08_vote_base3b  (ok, 1 min)
+2026-12-15 07:34:48 UTC | STAGE START: 08_vote_qwen3_4b (optional)
+2026-12-15 07:36:27 UTC | STAGE END:   08_vote_qwen3_4b  (ok, 1 min)
+2026-12-15 07:36:27 UTC | STAGE START: 09_vote_analyze (optional)
+2026-12-15 07:36:29 UTC | STAGE END:   09_vote_analyze  (ok, 0 min)
+2026-12-15 07:36:29 UTC | STAGE START: 10_report_final
+2026-12-15 07:36:32 UTC | STAGE END:   10_report_final  (ok, 0 min)
+2026-12-15 07:36:32 UTC | PIPELINE DONE

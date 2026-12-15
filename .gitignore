@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# generated locally by make_report_assets.py (the report is not part of the code repo)
+report_assets/
+# trained adapters are too large for git
+**/models/
+*.safetensors
+*.gguf

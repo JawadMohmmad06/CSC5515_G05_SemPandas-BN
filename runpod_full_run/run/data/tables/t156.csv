@@ -1,0 +1,121 @@
+txn_id,transaction_date,vehicle_type,toll_amount,payment_method,lane_number,is_congested,operator_name
+PB00001,2024-07-21,Microbus,4990.0,e-Challan,8.0,True,রুদ্র রহমান
+PB00002,2024-12-25,Bus,250.0,e-Challan,2.0,False,আনিস সিনহা
+PB00003,2024-07-09,Tractor,3513.0,Mobile Banking,5.0,False,নয়ন হুরাইরা
+PB00004,2024-05-05,Suzuki,1549.0,e-Challan,2.0,False,অভি মিশ্র
+PB00005,2024-08-28,Microbus,1315.0,Cash,3.0,False,চঞ্চল হোসাইন
+PB00006,2024-09-14,Microbus,2468.0,Mobile Banking,8.0,False,প্রিয়ম হোসাইন
+PB00007,2024-05-01,Car,2596.0,Card,8.0,False,প্রীতি মজুমদার
+PB00008,2024-12-16,Truck,2077.0,Cash,3.0,False,করিম তাবাসসুম
+PB00009,2024-10-01,Car,1655.0,Mobile Banking,4.0,False,রাজু চৌধুরী
+PB00010,2024-10-05,Microbus,2683.0,Cash,6.0,False,আদি যাদব
+PB00011,2024-08-07,Truck,4520.0,Cash,1.0,False,কবিতা মজুমদার
+PB00012,2024-11-17,Microbus,2322.0,Cash,4.0,True,ইশিতা খানম
+PB00013,2024-08-25,Suzuki,2843.0,Card,3.0,False,মিলা তাবাসসুম
+PB00014,2024-09-19,Microbus,4403.0,Cash,8.0,False,শেখর প্রামানিক
+PB00015,2024-06-26,Microbus,4097.0,Cash,,False,অভি মোড়ল
+PB00016,2024-08-28,Microbus,1735.0,Card,6.0,False,প্রিয় জামান
+PB00017,2024-05-17,Truck,586.0,Mobile Banking,1.0,False,ইশিতা সিনহা
+PB00018,2024-10-16,Bus,3130.0,Card,1.0,False,শুভশ্রী তালুকদার
+PB00019,2024-09-26,Microbus,3618.0,Mobile Banking,8.0,True,অজিত ঠাকুর
+PB00020,2024-11-17,Car,4486.0,Cash,1.0,False,শুভ মোড়ল
+PB00021,2024-11-30,Microbus,368.0,Cash,1.0,True,অজয় সরকার
+PB00022,2024-11-05,Bus,1049.0,Card,6.0,False,শেখর সিং
+PB00023,2024-01-11,Microbus,2429.0,Cash,6.0,False,আকাশ দত্ত
+PB00024,2024-03-10,Truck,573.0,Cash,8.0,True,চঞ্চল বিশ্বাস
+PB00025,2024-08-14,Truck,1306.0,e-Challan,2.0,False,আকাশ কুমার
+PB00026,2024-01-12,Bus,2679.0,e-Challan,4.0,False,তুষার রহমান
+PB00027,2024-07-18,Truck,3194.0,Card,2.0,False,জগদীশ মন্ডল
+PB00028,2024-06-16,Microbus,217.0,Mobile Banking,1.0,False,প্রত্যয় প্রামানিক
+PB00029,2024-03-09,Truck,3030.0,Card,1.0,False,অর্পিতা বাগচী
+PB00030,2024-04-13,Bus,1835.0,Mobile Banking,5.0,False,কেয়া আরা
+PB00031,2024-10-08,Microbus,585.0,e-Challan,3.0,False,আরাধ্যা বিশ্বাস
+PB00032,2024-03-12,Bus,708.0,Cash,6.0,False,রিনা শুক্লা
+PB00033,2024-12-10,Car,3871.0,e-Challan,7.0,False,এনামুল মিঞা
+PB00034,2024-02-20,Truck,3075.0,Card,5.0,False,আশালতা গাঙ্গুলি
+PB00035,2024-10-12,Suzuki,2072.0,e-Challan,1.0,False,অদিতি বর্মন
+PB00036,2024-04-18,Bus,2241.0,Cash,1.0,False,মিলন হোসাইন
+PB00037,2024-09-21,Car,3134.0,Cash,8.0,False,বিদ্যা সিনহা
+PB00038,2024-11-03,Suzuki,4439.0,Mobile Banking,7.0,False,তামিম মোড়ল
+PB00039,2024-10-13,Truck,4914.0,e-Challan,5.0,False,লিটন মিঞা
+PB00040,2024-01-21,Microbus,4784.0,Cash,1.0,True,বাকের মৃধা
+PB00041,2024-01-20,Truck,3324.0,Cash,4.0,False,সাবের সিনহা
+PB00042,2024-05-22,Bus,2394.0,Cash,8.0,False,রাশেদুল মিঞা
+PB00043,2024-04-07,Car,4574.0,Cash,6.0,True,মুনতাকিম মিঞা
+PB00044,2024-02-25,Microbus,1546.0,Cash,5.0,False,অর্ঘ্য ঘোষ
+PB00045,2024-06-04,Car,4342.0,Cash,6.0,False,প্রিয় আলি
+PB00046,2024-02-05,Bus,1021.0,Cash,2.0,True,রাজ যাদব
+PB00047,2024-12-01,Bus,981.0,Cash,8.0,False,অভিষেক মিঞা
+PB00048,2024-04-19,Bus,3555.0,Cash,8.0,False,ইমতিয়াজ কাদের
+PB00049,2024-11-26,Microbus,3577.0,Card,4.0,True,সাব্বির আক্তার
+PB00050,2024-01-30,Bus,4986.0,e-Challan,3.0,False,প্রিতম সরকার
+PB00051,2024-01-03,Truck,1619.0,Card,8.0,False,মিথিলা কুমার
+PB00052,2024-07-28,Car,3977.0,Cash,6.0,False,আরিয়ান পোদ্দার
+PB00053,2024-09-22,Tractor,2310.0,Cash,3.0,False,অর্ঘ্য মোড়ল
+PB00054,2024-03-14,Car,175.0,e-Challan,6.0,True,মিষ্টি মৃধা
+PB00055,2024-11-27,Car,3350.0,Cash,2.0,False,বৃষ্টি যাদব
+PB00056,2024-03-18,Microbus,3460.0,Cash,5.0,False,প্রীতি গাঙ্গুলি
+PB00057,2024-10-16,Truck,445.0,Cash,3.0,False,বিরাট মজুমদার
+PB00058,2024-01-28,Microbus,1872.0,Cash,1.0,False,বাকের আলি
+PB00059,2024-01-18,Car,4111.0,Card,,False,ইউসুফ হাকিম
+PB00060,2024-12-12,Microbus,2697.0,Mobile Banking,1.0,False,প্রিয় দাস
+PB00061,2024-02-21,Bus,4385.0,e-Challan,4.0,False,রায়হান ইসলাম
+PB00062,2024-04-09,Tractor,4314.0,Mobile Banking,6.0,False,রোহিত আলম
+PB00063,2024-05-10,Bus,2272.0,Cash,7.0,False,জগদীশ মন্ডল
+PB00064,2024-09-01,Truck,846.0,Cash,1.0,False,কেয়া মজুমদার
+PB00065,2024-08-30,Truck,4718.0,Cash,6.0,False,আবু আলম
+PB00066,2024-02-27,Tractor,1655.0,Card,6.0,False,আনন্দ আলম
+PB00067,2024-08-22,Bus,1170.0,e-Challan,2.0,False,বৃষ্টি চ্যাটার্জি
+PB00068,2024-08-05,Bus,3126.0,Card,2.0,False,শেখর দাস
+PB00069,2024-12-03,Tractor,2197.0,Cash,2.0,False,নন্দিতা আরা
+PB00070,2024-08-23,Truck,3477.0,Mobile Banking,8.0,False,সৌম্য মোড়ল
+PB00071,2024-04-18,Car,1297.0,Card,4.0,False,রায়হান তালুকদার
+PB00072,2024-04-08,Car,4615.0,Mobile Banking,5.0,False,হৈমন্তী বর্মন
+PB00073,2024-11-09,Car,4625.0,Mobile Banking,,False,প্রান্ত প্রধান
+PB00074,2024-11-07,Car,93.0,Cash,5.0,False,ইমতিয়াজ কাদের
+PB00075,2024-01-15,Car,,Cash,1.0,False,বৃষ্টি আক্তার
+PB00076,2024-06-21,Car,3515.0,Cash,4.0,True,অক্ষয় প্রামানিক
+PB00077,2024-08-13,Truck,1450.0,Cash,6.0,True,অর্ক আক্তার
+PB00078,2024-02-28,Tractor,2604.0,Cash,7.0,False,আকাশ জামান
+PB00079,2024-02-06,Truck,3201.0,Mobile Banking,4.0,True,সাবের মন্ডল
+PB00080,2024-04-18,Car,2738.0,e-Challan,8.0,False,রিনা কাদের
+PB00081,2024-10-02,Car,1471.0,Mobile Banking,3.0,True,অহনা দে
+PB00082,2024-07-21,Microbus,2676.0,Cash,2.0,True,শুভশ্রী বিশ্বাস
+PB00083,2024-06-10,Suzuki,758.0,Cash,3.0,True,আকাশ বিশ্বাস
+PB00084,2024-04-10,Microbus,3922.0,Cash,2.0,False,জগদীশ বিশ্বাস
+PB00085,2024-04-08,Truck,3112.0,e-Challan,6.0,False,অন্তরা মন্ডল
+PB00086,2024-08-24,Tractor,3607.0,Cash,1.0,True,অলোকা মোড়ল
+PB00087,2024-03-05,Microbus,2253.0,Mobile Banking,8.0,False,তামিম মজুমদার
+PB00088,2024-05-27,Truck,2074.0,Cash,7.0,False,অদিতি মজুমদার
+PB00089,2024-02-26,Bus,1648.0,Mobile Banking,8.0,False,রাজ মজুমদার
+PB00090,2024-05-29,Truck,2827.0,Cash,4.0,True,শ্রাবন্তী মজুমদার
+PB00091,2024-02-19,Suzuki,3912.0,Cash,5.0,False,ঋষিতা তালুকদার
+PB00092,2024-04-06,Tractor,2811.0,Cash,6.0,False,আতাহার মিঞা
+PB00093,2024-04-01,Car,4152.0,e-Challan,8.0,False,মোস্তাফিজ রহমান
+PB00094,2024-03-26,Bus,4435.0,Cash,4.0,True,একরামুল ইসলাম
+PB00095,2024-07-10,Car,3590.0,Cash,2.0,False,শান্ত মৃধা
+PB00096,2024-01-23,Bus,655.0,Cash,3.0,False,প্রিতম মন্ডল
+PB00097,2024-04-08,Microbus,3018.0,Cash,8.0,False,কুনাল রাও
+PB00098,2024-05-28,Suzuki,3087.0,Cash,7.0,False,অনিন্দিতা বন্দোপাধ্যায়
+PB00099,2024-04-02,Bus,95.0,Mobile Banking,3.0,False,আশ্বিনী প্রামানিক
+PB00100,2024-05-30,Car,2479.0,Card,1.0,True,মাধুরী প্রামানিক
+PB00101,2024-08-01,Truck,4450.0,Mobile Banking,4.0,True,আব্বাস বিশ্বাস
+PB00102,2024-04-30,Microbus,1232.0,Card,1.0,False,অদিতি মিশ্র
+PB00103,2024-09-24,Microbus,3075.0,e-Challan,1.0,False,মিম মৃধা
+PB00104,2024-10-24,Microbus,4692.0,Cash,8.0,True,মাধুরী চৌধুরী
+PB00105,2024-05-18,Truck,3938.0,Card,7.0,False,মিলা বিশ্বাস
+PB00106,2024-11-01,Truck,265.0,e-Challan,4.0,False,ঈশানি বিশ্বাস
+PB00107,2024-02-24,Bus,477.0,e-Challan,5.0,True,প্রত্যয় মন্ডল
+PB00108,2024-11-27,Microbus,3834.0,Mobile Banking,3.0,False,সুরভি ইসলাম
+PB00109,2024-05-06,Microbus,1169.0,Card,1.0,False,আদি উদ্দিন
+PB00110,2024-04-14,Truck,1861.0,e-Challan,5.0,False,এনামুল সিনহা
+PB00111,2024-02-22,Car,652.0,Cash,2.0,False,শাহজাহান খান
+PB00112,2024-03-06,Car,2579.0,Mobile Banking,2.0,False,বিনয় মজুমদার
+PB00113,2024-05-02,Microbus,4507.0,Cash,5.0,False,মিম মজুমদার
+PB00114,2024-10-10,Microbus,891.0,Card,1.0,False,মাধু তালুকদার
+PB00115,2024-01-10,Truck,526.0,Card,7.0,False,বাঁধন খানম
+PB00116,2024-04-21,Microbus,2986.0,Mobile Banking,7.0,False,আরাধ্যা প্রামানিক
+PB00117,2024-04-23,Truck,1312.0,e-Challan,4.0,False,ডলি বিশ্বাস
+PB00118,2024-10-30,Truck,3805.0,Cash,3.0,True,কাবেরি মন্ডল
+PB00119,2024-12-08,Microbus,3387.0,Cash,2.0,False,অজিত সেন
+PB00120,2024-03-26,Truck,534.0,Cash,8.0,False,চঞ্চল আলম

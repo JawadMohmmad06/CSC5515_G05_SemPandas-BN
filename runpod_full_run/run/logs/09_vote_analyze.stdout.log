@@ -1,0 +1,55 @@
+2026-12-15 09:50:54 [vote_analyze] INFO members: ['ft3b', 'base3b', 'coder7b', 'granite8b', 'phi4mini', 'qwen3_4b'] | splits: {'dev': 287, 'test_unseen': 248, 'test_seen': 81, 'human': 307}
+2026-12-15 09:50:54 [vote_analyze] INFO dev weights: {'ft3b': 0.927, 'base3b': 0.76, 'coder7b': 0.822, 'granite8b': 0.774, 'phi4mini': 0.502, 'qwen3_4b': 0.812}
+2026-12-15 09:50:56 [vote_analyze] INFO abstention threshold (from dev): 0.55
+2026-12-15 09:51:21 [vote_analyze] INFO wrote /workspace/run/results/vote/VOTE_RESULTS.md
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen single:ft3b      88.3%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen single:base3b    69.8%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen single:coder7b   75.4%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen single:granite8b 66.1%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen single:phi4mini  37.1%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen single:qwen3_4b  77.4%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen sc6:ft3b         89.1%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen sc6:base3b       70.6%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen sc6:coder7b      77.0%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen sc6:granite8b    71.0%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen sc6:phi4mini     41.9%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen sc6:qwen3_4b     79.0%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen cross6           85.9%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen cross6_w         85.5%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen cross5_no_ft     77.8%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen all36_w          85.1%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_unseen oracle6          96.0%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen single:ft3b      86.4%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen single:base3b    65.4%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen single:coder7b   75.3%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen single:granite8b 60.5%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen single:phi4mini  45.7%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen single:qwen3_4b  67.9%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen sc6:ft3b         86.4%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen sc6:base3b       69.1%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen sc6:coder7b      74.1%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen sc6:granite8b    66.7%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen sc6:phi4mini     44.4%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen sc6:qwen3_4b     67.9%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen cross6           82.7%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen cross6_w         82.7%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen cross5_no_ft     74.1%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen all36_w          82.7%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT test_seen oracle6          96.3%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human single:ft3b      61.9%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human single:base3b    32.6%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human single:coder7b   55.4%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human single:granite8b 42.7%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human single:phi4mini  19.9%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human single:qwen3_4b  44.6%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human sc6:ft3b         63.5%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human sc6:base3b       35.8%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human sc6:coder7b      57.0%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human sc6:granite8b    45.0%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human sc6:phi4mini     22.8%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human sc6:qwen3_4b     46.9%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human cross6           61.6%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human cross6_w         61.2%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human cross5_no_ft     53.1%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human all36_w          64.2%
+2026-12-15 09:51:21 [vote_analyze] INFO RESULT human oracle6          73.6%

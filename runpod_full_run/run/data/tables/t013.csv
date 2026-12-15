@@ -1,0 +1,151 @@
+admission_id,patient_name,jela,admission_date,bill_amount_bdt,is_critical,treatment_type,payment_status
+BD-HOSP00001,অনন্যা আলম,Chattogram,2024-08-02,247402.0,False,ICU,Pending
+BD-HOSP00002,তনয় গাঙ্গুলি,Rangpur,2024-10-16,238135.0,True,Day Care,Waived
+BD-HOSP00003,জয়দীপ মোড়ল,Rangpur,2024-08-18,82727.0,False,Day Care,Waived
+BD-HOSP00004,অনিন্দিতা গাঙ্গুলি,Barishal,2024-07-19,213863.0,False,Day Care,Partial
+BD-HOSP00005,প্রিয়াঙ্কা পাল,Dhaka,2024-12-23,56152.0,False,Day Care,Pending
+BD-HOSP00006,রায়হান আওয়াল,Barishal,2024-08-05,207973.0,False,Day Care,Paid
+BD-HOSP00007,অজয় গাঙ্গুলি,Sylhet,2024-06-27,40806.0,False,Inpatient,Partial
+BD-HOSP00008,বাদল মজুমদার,Rangpur,2024-02-25,164415.0,False,ICU,Pending
+BD-HOSP00009,মাধুরী সিনহা,Dhaka,2024-10-04,48204.0,False,Day Care,Pending
+BD-HOSP00010,অনন্যা কাদের,Rajshahi,2024-10-17,171602.0,False,Day Care,Partial
+BD-HOSP00011,লিটন দাস,Rangpur,2024-09-08,28941.0,False,ICU,Waived
+BD-HOSP00012,হৈমন্তী পাল,Dhaka,2024-02-29,88714.0,False,Emergency,Partial
+BD-HOSP00013,অর্পিতা আলি,Dhaka,2024-12-06,26740.0,True,Day Care,Partial
+BD-HOSP00014,অর্না সরকার,Mymensingh,2024-01-24,57777.0,False,Day Care,Partial
+BD-HOSP00015,আলিয়া পাল,Chattogram,2024-11-17,196896.0,False,ICU,Paid
+BD-HOSP00016,ইজাজ মন্ডল,Rangpur,2024-01-18,29293.0,False,Day Care,Pending
+BD-HOSP00017,অহনা বেগম,Barishal,2024-07-29,50454.0,False,ICU,Waived
+BD-HOSP00018,বাসির জামান,Barishal,2024-12-07,116593.0,True,ICU,Pending
+BD-HOSP00019,আসাদ আলি,Dhaka,2024-07-14,121327.0,False,Day Care,Pending
+BD-HOSP00020,আরাধ্যা দাস,Dhaka,2024-03-22,57954.0,False,Inpatient,Pending
+BD-HOSP00021,আনন্দ খান,Rajshahi,2024-04-16,183850.0,False,Inpatient,Partial
+BD-HOSP00022,রাশেদ হোসাইন,Khulna,2024-08-24,148505.0,False,Day Care,Partial
+BD-HOSP00023,ইউসুফ আওয়াল,Chattogram,2024-10-25,129555.0,False,Day Care,Partial
+BD-HOSP00024,প্রান্ত হক,Rajshahi,2024-08-11,224645.0,True,Day Care,Partial
+BD-HOSP00025,এনামুল তালুকদার,Khulna,2024-04-11,15928.0,True,Emergency,Waived
+BD-HOSP00026,মোস্তাফিজ মন্ডল,Rangpur,2024-05-11,89281.0,False,Emergency,Pending
+BD-HOSP00027,নয়ন মোড়ল,Dhaka,2024-11-04,6705.0,False,Day Care,Pending
+BD-HOSP00028,আজম তালুকদার,Mymensingh,2024-05-11,9338.0,False,ICU,Paid
+BD-HOSP00029,আবির দত্ত,Rangpur,2024-09-06,14347.0,False,Day Care,Waived
+BD-HOSP00030,মাধুরী সিনহা,Rangpur,2024-03-30,215790.0,False,Day Care,Waived
+BD-HOSP00031,করিম সরকার,Dhaka,2024-09-18,82769.0,False,ICU,Partial
+BD-HOSP00032,বাসির আরা,Khulna,2024-03-02,129169.0,False,Day Care,Partial
+BD-HOSP00033,আকাশ ব্যানার্জি,Rangpur,2024-03-18,48268.0,False,ICU,Partial
+BD-HOSP00034,শুভ শুক্লা,Mymensingh,2024-06-09,214946.0,False,Emergency,Partial
+BD-HOSP00035,আশীষ বিশ্বাস,Rajshahi,2024-09-09,20136.0,True,Day Care,Waived
+BD-HOSP00036,মৃত্যুঞ্জয় সরকার,Rangpur,2024-02-17,189652.0,False,ICU,Pending
+BD-HOSP00037,নিশিতা চৌধুরী,Dhaka,2024-01-04,,False,Day Care,Pending
+BD-HOSP00038,মাধু সিং,Rangpur,2024-12-25,83612.0,True,ICU,Waived
+BD-HOSP00039,অর্না মজুমদার,Rangpur,2024-12-24,47195.0,False,Inpatient,Partial
+BD-HOSP00040,মনোজ মজুমদার,Barishal,2024-12-11,190904.0,False,Emergency,Pending
+BD-HOSP00041,অর্না সিং,Barishal,2024-10-24,116242.0,False,Day Care,Paid
+BD-HOSP00042,আয়ুশি তালুকদার,Chattogram,2024-10-28,,True,Emergency,Waived
+BD-HOSP00043,আয়ুশি দেব,Chattogram,2024-07-25,177343.0,False,Inpatient,Waived
+BD-HOSP00044,বাকের খান,Barishal,2024-12-15,115826.0,True,Emergency,Partial
+BD-HOSP00045,অলোকা সাহা,Mymensingh,2024-06-10,212795.0,True,Day Care,Waived
+BD-HOSP00046,অজিত মন্ডল,Chattogram,2024-04-23,235238.0,False,Day Care,Paid
+BD-HOSP00047,আকাশ মোড়ল,Chattogram,2024-02-07,143484.0,False,ICU,Paid
+BD-HOSP00048,অজয় চৌধুরী,,2024-03-12,230544.0,False,ICU,Partial
+BD-HOSP00049,অনন্যা সরকার,Barishal,2024-06-21,30775.0,False,Day Care,Waived
+BD-HOSP00050,শাহজাহান আলি,Chattogram,2024-05-05,33807.0,False,ICU,Paid
+BD-HOSP00051,আরাধ্যা প্রামানিক,Dhaka,2024-02-17,214590.0,False,Day Care,Paid
+BD-HOSP00052,নাইম সরকার,Dhaka,2024-06-06,44111.0,False,Day Care,Pending
+BD-HOSP00053,অর্না হোসাইন,Barishal,2024-03-25,151076.0,False,ICU,Partial
+BD-HOSP00054,তনয় সরকার,Barishal,2024-02-18,74362.0,False,Day Care,Waived
+BD-HOSP00055,রোহিত আবদুল্লাহ,Rangpur,2024-09-30,233937.0,False,ICU,Pending
+BD-HOSP00056,রাজ মিশ্র,Dhaka,2024-09-28,203997.0,True,Emergency,Waived
+BD-HOSP00057,রাশেদুল ইসলাম,Chattogram,2024-06-22,,False,Day Care,Waived
+BD-HOSP00058,একরামুল উদ্দিন,Rajshahi,2024-01-14,125112.0,False,ICU,Partial
+BD-HOSP00059,আবু প্রামানিক,Barishal,2024-06-05,165644.0,False,Day Care,Paid
+BD-HOSP00060,বিদ্যা তালুকদার,Dhaka,2024-02-20,74083.0,False,Day Care,Waived
+BD-HOSP00061,মাধু সিনহা,Rajshahi,2024-10-24,184148.0,False,Day Care,Waived
+BD-HOSP00062,আশ্বিনী মোড়ল,Mymensingh,2024-12-25,53560.0,False,Inpatient,Pending
+BD-HOSP00063,বিরাট মোড়ল,Barishal,2024-07-10,78977.0,True,ICU,Waived
+BD-HOSP00064,দূর্গা প্রধান,Barishal,2024-10-30,23447.0,False,Day Care,Partial
+BD-HOSP00065,ইউসুফ মজুমদার,Rangpur,2024-02-28,154244.0,False,Day Care,Waived
+BD-HOSP00066,আব্বাস মৃধা,Mymensingh,2024-10-05,197458.0,False,Emergency,Partial
+BD-HOSP00067,জয়দীপ দত্ত,Chattogram,2024-01-04,7774.0,False,Emergency,Waived
+BD-HOSP00068,লতা দাস,Rangpur,2024-08-30,140392.0,False,Day Care,Pending
+BD-HOSP00069,মৃনাল কুমার,Mymensingh,2024-05-05,193946.0,True,Day Care,Waived
+BD-HOSP00070,তনয় মজুমদার,Rajshahi,2024-12-28,59218.0,False,ICU,Paid
+BD-HOSP00071,অর্পিতা সিনহা,Rajshahi,2024-08-01,38325.0,True,Emergency,Waived
+BD-HOSP00072,রাজ মজুমদার,Rajshahi,2024-04-05,161988.0,False,Inpatient,Pending
+BD-HOSP00073,বিনয় সিনহা,Dhaka,2024-05-07,136785.0,False,Day Care,Waived
+BD-HOSP00074,আবির তালুকদার,Rajshahi,2024-02-16,213024.0,False,Day Care,Partial
+BD-HOSP00075,এনামুল উদ্দিন,Chattogram,2024-05-27,249842.0,True,ICU,Paid
+BD-HOSP00076,রায়হান রহমান,Rajshahi,2024-03-22,86040.0,False,Inpatient,Paid
+BD-HOSP00077,মিথিলা বাগচী,Mymensingh,2024-05-22,143312.0,False,Day Care,Partial
+BD-HOSP00078,আবু আবদুল্লাহ,Dhaka,2024-08-03,198062.0,False,Emergency,Paid
+BD-HOSP00079,সাব্বির আওয়াল,Rajshahi,2024-05-30,186292.0,False,Day Care,Waived
+BD-HOSP00080,শাহজাহান বিশ্বাস,Chattogram,2024-09-19,67950.0,False,Day Care,Waived
+BD-HOSP00081,বিদ্যা মন্ডল,Rangpur,2024-01-16,101905.0,False,Day Care,Paid
+BD-HOSP00082,সাব্বির আওয়াল,Dhaka,2024-08-05,142974.0,False,ICU,Partial
+BD-HOSP00083,কুনাল প্রামানিক,Barishal,2024-01-05,193443.0,False,Emergency,Paid
+BD-HOSP00084,অদিতি মন্ডল,Barishal,2024-04-02,176394.0,False,Day Care,Partial
+BD-HOSP00085,নাইম সিনহা,Barishal,2024-02-01,,False,Day Care,Paid
+BD-HOSP00086,বাদল রায়,Rajshahi,2024-11-06,241417.0,False,Day Care,Partial
+BD-HOSP00087,ঋষিতা বসু,Rangpur,2024-07-23,59338.0,False,Day Care,Pending
+BD-HOSP00088,জয়ন্ত চন্দ্র,Barishal,2024-11-13,131513.0,True,Emergency,Paid
+BD-HOSP00089,অলোকা মৃধা,Barishal,2024-10-30,28389.0,False,Day Care,Paid
+BD-HOSP00090,অর্ঘ্য কুমার,Chattogram,2024-05-18,159200.0,False,Inpatient,Paid
+BD-HOSP00091,মাধু সাহা,Rajshahi,2024-05-18,77783.0,False,ICU,Pending
+BD-HOSP00092,রায়হান আক্তার,Rajshahi,2024-01-14,110597.0,False,Day Care,Paid
+BD-HOSP00093,চঞ্চল চৌধুরী,Rajshahi,2024-08-17,6771.0,False,Day Care,Pending
+BD-HOSP00094,অভি দাস,Mymensingh,2024-02-28,41980.0,False,Day Care,Partial
+BD-HOSP00095,শ্রাবনী মন্ডল,Rangpur,2024-08-11,24415.0,False,Day Care,Paid
+BD-HOSP00096,সজীব সাহা,Mymensingh,2024-11-10,112915.0,False,Inpatient,Pending
+BD-HOSP00097,প্রিয় মন্ডল,Rajshahi,2024-08-31,196062.0,False,ICU,Pending
+BD-HOSP00098,রাজু খান,Barishal,2024-02-12,78876.0,False,Day Care,Pending
+BD-HOSP00099,অহনা আক্তার,Dhaka,2024-09-19,185687.0,True,Emergency,Waived
+BD-HOSP00100,জগদীশ দেব,Dhaka,2024-07-23,227075.0,False,ICU,Partial
+BD-HOSP00101,সজীব প্রামানিক,Barishal,2024-06-12,129701.0,False,Day Care,Waived
+BD-HOSP00102,সাব্বির আবদুল্লাহ,Rangpur,2024-01-02,149726.0,False,Day Care,Pending
+BD-HOSP00103,শ্রাবন্তী প্রামানিক,Dhaka,2024-11-27,223817.0,False,ICU,Waived
+BD-HOSP00104,শাহজাহান কাদের,Rangpur,2024-01-14,68169.0,False,Emergency,Waived
+BD-HOSP00105,মোস্তাফিজ মৃধা,Dhaka,2024-12-18,136397.0,True,Day Care,Pending
+BD-HOSP00106,আসাদ তাবাসসুম,Barishal,2024-01-09,226977.0,False,ICU,Partial
+BD-HOSP00107,বাকের জামান,Sylhet,2024-08-20,239738.0,True,Day Care,Partial
+BD-HOSP00108,শেখর সিনহা,Chattogram,2024-04-26,208037.0,False,Emergency,Waived
+BD-HOSP00109,মুশফিক খান,Dhaka,2024-09-27,141842.0,False,Day Care,Pending
+BD-HOSP00110,কুনাল কান্ত,Dhaka,2024-09-06,184791.0,True,Day Care,Partial
+BD-HOSP00111,রাসেল মৃধা,Rangpur,2024-02-03,230395.0,False,Inpatient,Partial
+BD-HOSP00112,রুদ্র জামান,Dhaka,2024-08-30,79167.0,False,Inpatient,Pending
+BD-HOSP00113,বাসির মজুমদার,Sylhet,2024-09-29,,True,Inpatient,Waived
+BD-HOSP00114,রুদ্র ইসলাম,Rangpur,2024-10-23,12642.0,True,Inpatient,Waived
+BD-HOSP00115,শান্ত হোসাইন,Rangpur,2024-01-20,227959.0,True,Emergency,Paid
+BD-HOSP00116,সাব্বির হোসাইন,Barishal,2024-01-30,,False,ICU,Paid
+BD-HOSP00117,আদি হোসাইন,Barishal,2024-04-30,147978.0,False,Inpatient,Waived
+BD-HOSP00118,নাদিম বিশ্বাস,Chattogram,2024-02-07,186809.0,True,Day Care,Paid
+BD-HOSP00119,রুদ্র আলম,,2024-08-28,136210.0,False,Day Care,Pending
+BD-HOSP00120,আজাদ কাদের,Barishal,2024-12-29,50871.0,False,Emergency,Pending
+BD-HOSP00121,মিনা পোদ্দার,Chattogram,2024-10-17,84902.0,False,Inpatient,Paid
+BD-HOSP00122,দূর্গা মৃধা,Dhaka,2024-06-14,88220.0,False,Day Care,Pending
+BD-HOSP00123,মোস্তাফিজ রহমান,Rajshahi,2024-01-12,61362.0,False,Day Care,Waived
+BD-HOSP00124,মিলন মুখার্জি,Dhaka,2024-06-01,19097.0,False,Inpatient,Partial
+BD-HOSP00125,মুনতাকিম বিশ্বাস,Mymensingh,2024-05-23,134189.0,False,Day Care,Partial
+BD-HOSP00126,আজম উদ্দিন,Barishal,2024-07-31,135347.0,True,Emergency,Paid
+BD-HOSP00127,অজিত মৃধা,Sylhet,2024-10-27,166593.0,False,Inpatient,Waived
+BD-HOSP00128,প্রিয়ম মজুমদার,Rajshahi,2024-01-01,38115.0,False,Day Care,Paid
+BD-HOSP00129,শান্ত প্রামানিক,Barishal,2024-01-30,204261.0,False,Emergency,Partial
+BD-HOSP00130,এনামুল সরকার,Rangpur,2024-05-17,,False,Day Care,Paid
+BD-HOSP00131,প্রিয় মন্ডল,Mymensingh,2024-02-28,42847.0,False,Day Care,Pending
+BD-HOSP00132,সুরভি দাস,Sylhet,2024-09-14,214789.0,True,Day Care,Partial
+BD-HOSP00133,নাদিম খান,Chattogram,2024-11-22,176131.0,False,ICU,Partial
+BD-HOSP00134,আকাশ বিশ্বাস,Barishal,2024-02-04,189283.0,False,ICU,Pending
+BD-HOSP00135,আশা মুখার্জি,Rajshahi,2024-07-28,111785.0,False,Day Care,Paid
+BD-HOSP00136,আজম আলি,Dhaka,2024-01-14,19828.0,False,Day Care,Waived
+BD-HOSP00137,ইউসুফ আওয়াল,,2024-06-05,67313.0,False,ICU,Paid
+BD-HOSP00138,অজিত প্রামানিক,Rajshahi,2024-02-10,220255.0,False,ICU,Pending
+BD-HOSP00139,আবু সরকার,Rajshahi,2024-09-07,194762.0,True,Day Care,Partial
+BD-HOSP00140,অনিন্দিতা আচার্য্য,Rangpur,2024-01-23,67499.0,False,Day Care,Pending
+BD-HOSP00141,আসাদ মিঞা,Barishal,2024-06-18,132217.0,False,Emergency,Partial
+BD-HOSP00142,রাশেদুল ইসলাম,Rangpur,2024-03-06,238403.0,False,ICU,Pending
+BD-HOSP00143,সুশান্ত বাগচী,Rajshahi,2024-10-21,99255.0,False,Day Care,Paid
+BD-HOSP00144,মুনতাসির মোড়ল,Barishal,2024-11-20,171214.0,False,Day Care,Waived
+BD-HOSP00145,রাশেদ প্রামানিক,Dhaka,2024-04-25,146628.0,False,Day Care,Waived
+BD-HOSP00146,মোস্তাফিজ আলি,Chattogram,2024-07-02,167379.0,True,Day Care,Waived
+BD-HOSP00147,শ্রাবন্তী মোড়ল,,2024-09-26,69119.0,False,Emergency,Partial
+BD-HOSP00148,ইকবাল বিশ্বাস,Barishal,2024-07-26,111436.0,False,ICU,Waived
+BD-HOSP00149,লিটন তালুকদার,Rangpur,2024-12-24,58174.0,True,Emergency,Partial
+BD-HOSP00150,ইশতিয়াক মন্ডল,Chattogram,2024-12-13,205642.0,False,ICU,Partial

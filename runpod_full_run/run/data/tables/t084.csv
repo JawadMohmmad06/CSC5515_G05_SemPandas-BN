@@ -1,0 +1,121 @@
+match_id,date,home_team,away_team,home_goals,away_goals,venue,attendance,man_of_the_match,was_derby
+BPL00001,2024-03-09,Mohammedan SC,Brothers Union,5,3,,43834,Alexis Landry,False
+BPL00002,2024-03-21,Mohammedan SC,Brothers Union,0,1,Bangabandhu National Stadium,13847,Benjamin Gonzalez,False
+BPL00003,2024-04-22,Sheikh Russel KC,Brothers Union,2,2,Bangabandhu National Stadium,5595,Courtney Compton,False
+BPL00004,2024-04-15,Sheikh Russel KC,Brothers Union,5,2,Bangabandhu National Stadium,38257,Catherine Schultz,True
+BPL00005,2024-03-31,Padma United,Bashundhara Kings,5,0,Bangabandhu National Stadium,34045,Jason Zamora,False
+BPL00006,2024-04-01,Abahani Limited,Padma United,5,2,Bangabandhu National Stadium,10854,Amanda Chandler,False
+BPL00007,2024-03-15,Muktijoddha Sangsad KC,Mohammedan SC,5,5,Gazirabad Stadium,27763,Lindsay Collins,False
+BPL00008,2024-03-24,Muktijoddha Sangsad KC,Brothers Union,1,2,Sher-e-Bangla National Cricket Stadium,7837,Melinda Atkins,False
+BPL00009,2024-03-24,Sheikh Russel KC,Abahani Limited,3,4,Sher-e-Bangla National Cricket Stadium,20953,Chelsea Martin,True
+BPL00010,2024-03-27,Sheikh Russel KC,Bashundhara Kings,2,3,Sher-e-Bangla National Cricket Stadium,43917,Sarah Jones,True
+BPL00011,2024-03-19,Sheikh Russel KC,Padma United,4,1,Sher-e-Bangla National Cricket Stadium,44137,Vincent Horne,False
+BPL00012,2024-03-27,Muktijoddha Sangsad KC,Brothers Union,0,5,Gazirabad Stadium,35201,Susan Martinez,False
+BPL00013,2024-03-30,Bashundhara Kings,Sheikh Russel KC,4,2,Sher-e-Bangla National Cricket Stadium,6702,Karen Green,False
+BPL00014,2024-03-09,Bashundhara Kings,Bashundhara Kings,1,3,Bangabandhu National Stadium,6479,Jason Dunn,True
+BPL00015,2024-04-19,Abahani Limited,Sheikh Russel KC,4,5,Bangabandhu National Stadium,47135,Aaron Harris,False
+BPL00016,2024-03-11,Muktijoddha Sangsad KC,Sheikh Russel KC,4,1,Gazirabad Stadium,5099,Ann Orozco,False
+BPL00017,2024-03-30,Bashundhara Kings,Brothers Union,5,1,Fenikavidha Stadium,34717,Stephanie Kennedy,True
+BPL00018,2024-03-03,Muktijoddha Sangsad KC,Brothers Union,2,1,Bangabandhu National Stadium,15966,Janet Mason,False
+BPL00019,2024-03-13,Dhaka Mohammedan,Sheikh Russel KC,4,3,Bangabandhu National Stadium,34451,Jerry Morales,False
+BPL00020,2024-03-01,Abahani Limited,Bashundhara Kings,4,5,,49068,Jeffery Jones,False
+BPL00021,2024-04-14,Padma United,Brothers Union,5,0,Gazirabad Stadium,33172,Charles Johnston,False
+BPL00022,2024-04-24,Bashundhara Kings,Brothers Union,3,5,Gazirabad Stadium,41011,Christina Jacobs,False
+BPL00023,2024-03-19,Muktijoddha Sangsad KC,Dhaka Mohammedan,1,4,Bangabandhu National Stadium,12401,Victoria Stewart,False
+BPL00024,2024-03-13,Bashundhara Kings,Dhaka Mohammedan,0,0,Bangabandhu National Stadium,30087,Jessica Fernandez,False
+BPL00025,2024-03-30,Muktijoddha Sangsad KC,Brothers Union,5,3,Sher-e-Bangla National Cricket Stadium,2225,Anthony Obrien,False
+BPL00026,2024-04-09,Sheikh Russel KC,Padma United,4,5,Bangabandhu National Stadium,39743,Kimberly Miller,False
+BPL00027,2024-04-02,Mohammedan SC,Abahani Limited,4,4,Gazirabad Stadium,27996,Brian Ford,False
+BPL00028,2024-04-23,Bashundhara Kings,Brothers Union,5,5,Sher-e-Bangla National Cricket Stadium,46690,Tom Kim,False
+BPL00029,2024-04-18,Mohammedan SC,Muktijoddha Sangsad KC,5,0,Sher-e-Bangla National Cricket Stadium,5527,Elaine Clark,True
+BPL00030,2024-04-16,Muktijoddha Sangsad KC,Abahani Limited,1,1,Bangabandhu National Stadium,34016,Diane Burns,False
+BPL00031,2024-03-03,Brothers Union,Bashundhara Kings,0,5,Sher-e-Bangla National Cricket Stadium,35952,Mike Martinez,True
+BPL00032,2024-04-12,Padma United,Brothers Union,4,5,Bangabandhu National Stadium,11338,Charles Glass,False
+BPL00033,2024-03-02,Sheikh Russel KC,Brothers Union,2,5,Bangabandhu National Stadium,12408,Kathleen Freeman,False
+BPL00034,2024-03-04,Muktijoddha Sangsad KC,Padma United,3,4,Sher-e-Bangla National Cricket Stadium,43303,Joseph Castro,False
+BPL00035,2024-04-04,Sheikh Russel KC,Dhaka Mohammedan,4,0,Bangabandhu National Stadium,38682,Mary Vega,False
+BPL00036,2024-04-06,Sheikh Russel KC,Dhaka Mohammedan,4,5,Gazirabad Stadium,33115,Chase Hayes,False
+BPL00037,2024-03-03,Mohammedan SC,Brothers Union,5,5,Bangabandhu National Stadium,40167,Rebekah Ward,True
+BPL00038,2024-04-02,Abahani Limited,Bashundhara Kings,2,1,Sher-e-Bangla National Cricket Stadium,30738,William Lee,False
+BPL00039,2024-04-15,Padma United,Brothers Union,0,5,Bangabandhu National Stadium,7187,Bobby Cortez,False
+BPL00040,2024-03-01,Sheikh Russel KC,Mohammedan SC,2,1,Sher-e-Bangla National Cricket Stadium,3190,Victoria Brown,True
+BPL00041,2024-04-02,Padma United,,0,0,,47877,Tracy Singh,False
+BPL00042,2024-03-10,Sheikh Russel KC,Sheikh Russel KC,3,5,Bangabandhu National Stadium,19724,William Castillo,False
+BPL00043,2024-04-19,Sheikh Russel KC,Brothers Union,3,1,Gazirabad Stadium,23190,Amanda Henderson,False
+BPL00044,2024-03-05,Muktijoddha Sangsad KC,Dhaka Mohammedan,2,2,Bangabandhu National Stadium,31261,Kimberly Moore,False
+BPL00045,2024-03-02,Dhaka Mohammedan,Bashundhara Kings,1,5,Sher-e-Bangla National Cricket Stadium,35482,Eric Phillips,False
+BPL00046,2024-04-29,Mohammedan SC,Dhaka Mohammedan,1,3,Bangabandhu National Stadium,40458,Kelly Baird,False
+BPL00047,2024-03-05,Muktijoddha Sangsad KC,Dhaka Mohammedan,1,4,Sher-e-Bangla National Cricket Stadium,2867,Ruth Rodgers,False
+BPL00048,2024-04-08,Abahani Limited,Bashundhara Kings,1,1,Fenikavidha Stadium,4894,Mark Zuniga,False
+BPL00049,2024-04-04,Mohammedan SC,Brothers Union,2,0,Bangabandhu National Stadium,4237,James Sharp,False
+BPL00050,2024-03-25,Sheikh Russel KC,,4,1,Bangabandhu National Stadium,36337,Shawn West,False
+BPL00051,2024-04-10,Padma United,Dhaka Mohammedan,3,0,Bangabandhu National Stadium,32987,Laura Green,False
+BPL00052,2024-04-05,Mohammedan SC,Bashundhara Kings,0,0,Bangabandhu National Stadium,26413,Angel Moran,False
+BPL00053,2024-03-28,Bashundhara Kings,Mohammedan SC,3,1,Sher-e-Bangla National Cricket Stadium,46964,Zachary Cruz,False
+BPL00054,2024-04-19,Sheikh Russel KC,,2,1,Fenikavidha Stadium,43488,William Mcdowell,False
+BPL00055,2024-04-02,Sheikh Russel KC,Dhaka Mohammedan,0,5,Sher-e-Bangla National Cricket Stadium,49789,Johnny Woods,True
+BPL00056,2024-04-18,Brothers Union,Bashundhara Kings,3,4,Bangabandhu National Stadium,2897,Angela Clark,False
+BPL00057,2024-03-27,Muktijoddha Sangsad KC,Brothers Union,0,3,Bangabandhu National Stadium,41595,Antonio Holland,False
+BPL00058,2024-03-12,Mohammedan SC,Mohammedan SC,3,2,Gazirabad Stadium,24788,Christian Campbell,False
+BPL00059,2024-03-26,Muktijoddha Sangsad KC,Dhaka Mohammedan,3,4,Bangabandhu National Stadium,26879,Ashley Potts,False
+BPL00060,2024-03-22,Muktijoddha Sangsad KC,Brothers Union,0,4,Bangabandhu National Stadium,16648,Amy Martin,False
+BPL00061,2024-04-09,Padma United,Sheikh Russel KC,2,4,Bangabandhu National Stadium,24153,Jonathan Stewart,False
+BPL00062,2024-03-30,Muktijoddha Sangsad KC,Sheikh Russel KC,2,0,Bangabandhu National Stadium,35374,Catherine Phillips,True
+BPL00063,2024-04-07,Bashundhara Kings,Dhaka Mohammedan,4,2,,25629,April Barnes,False
+BPL00064,2024-04-25,Dhaka Mohammedan,Bashundhara Kings,4,3,Bangabandhu National Stadium,24993,Ryan Williams,False
+BPL00065,2024-04-02,Mohammedan SC,Brothers Union,1,3,Gazirabad Stadium,18412,Pamela Rivas,False
+BPL00066,2024-03-06,Dhaka Mohammedan,Brothers Union,2,3,Sher-e-Bangla National Cricket Stadium,22722,Judy Lyons,False
+BPL00067,2024-03-02,Abahani Limited,Mohammedan SC,1,3,Bangabandhu National Stadium,6650,Kristen Mcdaniel,False
+BPL00068,2024-03-07,Bashundhara Kings,Dhaka Mohammedan,2,2,,15400,Nicolas Bell,False
+BPL00069,2024-04-01,Sheikh Russel KC,Brothers Union,0,4,Gazirabad Stadium,16215,Brian Hill,True
+BPL00070,2024-04-10,Sheikh Russel KC,Padma United,3,2,Sher-e-Bangla National Cricket Stadium,34307,Matthew Mack,False
+BPL00071,2024-03-24,Muktijoddha Sangsad KC,Dhaka Mohammedan,5,3,Bangabandhu National Stadium,20493,Nicole Price,False
+BPL00072,2024-04-17,Sheikh Russel KC,Brothers Union,4,0,Bangabandhu National Stadium,1796,Cheyenne Hurley,False
+BPL00073,2024-03-20,Padma United,Padma United,5,1,Gazirabad Stadium,18296,Mr. Kyle Dixon,False
+BPL00074,2024-04-10,Brothers Union,Dhaka Mohammedan,2,5,Bangabandhu National Stadium,541,Christopher Walsh,False
+BPL00075,2024-03-08,Mohammedan SC,Bashundhara Kings,4,3,Bangabandhu National Stadium,16208,Andrew Wright,False
+BPL00076,2024-03-03,Muktijoddha Sangsad KC,Dhaka Mohammedan,3,4,Sher-e-Bangla National Cricket Stadium,37450,Sheila Levy,False
+BPL00077,2024-04-09,Bashundhara Kings,Bashundhara Kings,2,5,Bangabandhu National Stadium,44547,Gary Wilkinson,False
+BPL00078,2024-03-14,Sheikh Russel KC,Sheikh Russel KC,2,0,Gazirabad Stadium,15853,Patrick Morgan,False
+BPL00079,2024-04-02,Mohammedan SC,Brothers Union,0,5,Bangabandhu National Stadium,27806,David Simon,False
+BPL00080,2024-03-07,Sheikh Russel KC,Dhaka Mohammedan,1,3,Bangabandhu National Stadium,47408,Jessica Randall,False
+BPL00081,2024-03-01,Brothers Union,Dhaka Mohammedan,2,5,Bangabandhu National Stadium,12364,Kelly Smith,False
+BPL00082,2024-04-20,Sheikh Russel KC,,1,0,Gazirabad Stadium,19908,David Hughes,False
+BPL00083,2024-04-03,Sheikh Russel KC,Brothers Union,1,5,Gazirabad Stadium,9568,Jesse Young,False
+BPL00084,2024-03-18,Sheikh Russel KC,Muktijoddha Sangsad KC,1,3,Bangabandhu National Stadium,40140,Jodi Taylor,False
+BPL00085,2024-03-08,Sheikh Russel KC,Dhaka Mohammedan,3,5,Gazirabad Stadium,19707,Allison Ramirez,False
+BPL00086,2024-04-20,Mohammedan SC,Brothers Union,5,0,Bangabandhu National Stadium,14746,David Michael,False
+BPL00087,2024-04-16,Dhaka Mohammedan,Brothers Union,0,0,Sher-e-Bangla National Cricket Stadium,46497,Lori Evans,False
+BPL00088,2024-03-09,Padma United,Dhaka Mohammedan,4,2,Bangabandhu National Stadium,709,Jeremy Williams,False
+BPL00089,2024-03-28,Sheikh Russel KC,Padma United,1,4,Sher-e-Bangla National Cricket Stadium,5407,Amanda Reynolds DDS,False
+BPL00090,2024-04-10,Muktijoddha Sangsad KC,Brothers Union,2,3,Bangabandhu National Stadium,5761,Taylor Lucas,False
+BPL00091,2024-03-16,Brothers Union,Muktijoddha Sangsad KC,3,5,Bangabandhu National Stadium,28348,Jennifer Ortiz,True
+BPL00092,2024-04-02,Abahani Limited,Padma United,5,0,Gazirabad Stadium,7259,Joseph Pierce,False
+BPL00093,2024-03-19,Muktijoddha Sangsad KC,Dhaka Mohammedan,0,4,Gazirabad Stadium,37414,Tammy Patel,True
+BPL00094,2024-03-19,Mohammedan SC,Brothers Union,4,3,Gazirabad Stadium,49043,Samuel Bowman,False
+BPL00095,2024-04-11,Sheikh Russel KC,Abahani Limited,0,2,Bangabandhu National Stadium,36083,Brent Lopez,False
+BPL00096,2024-04-28,Bashundhara Kings,Brothers Union,2,3,Bangabandhu National Stadium,38964,Felicia Cordova,False
+BPL00097,2024-03-16,Muktijoddha Sangsad KC,Sheikh Russel KC,0,2,Bangabandhu National Stadium,35921,Juan Taylor,False
+BPL00098,2024-03-16,Dhaka Mohammedan,Dhaka Mohammedan,2,3,Gazirabad Stadium,4753,Richard Terry,False
+BPL00099,2024-03-29,Dhaka Mohammedan,Brothers Union,3,2,Gazirabad Stadium,39474,Terrance Williams,False
+BPL00100,2024-03-06,Padma United,Bashundhara Kings,0,1,Bangabandhu National Stadium,45681,Christian Banks,False
+BPL00101,2024-03-10,Mohammedan SC,Brothers Union,5,2,Gazirabad Stadium,9895,Eric Johnston,False
+BPL00102,2024-03-04,Abahani Limited,Bashundhara Kings,2,0,Bangabandhu National Stadium,18167,Scott Martin,True
+BPL00103,2024-03-09,Mohammedan SC,Bashundhara Kings,5,0,Bangabandhu National Stadium,31750,Lori Garcia,False
+BPL00104,2024-04-07,Abahani Limited,Bashundhara Kings,4,3,Sher-e-Bangla National Cricket Stadium,21592,Mary Greer,False
+BPL00105,2024-03-28,Abahani Limited,Dhaka Mohammedan,5,1,Bangabandhu National Stadium,4600,Katie Newton,False
+BPL00106,2024-03-04,Dhaka Mohammedan,Dhaka Mohammedan,5,0,Sher-e-Bangla National Cricket Stadium,27749,Timothy Harrell,False
+BPL00107,2024-04-17,Sheikh Russel KC,Bashundhara Kings,3,5,Bangabandhu National Stadium,44106,Kelly Brown,False
+BPL00108,2024-03-13,Padma United,,2,1,Bangabandhu National Stadium,9962,Krista Keller,False
+BPL00109,2024-03-31,Muktijoddha Sangsad KC,Dhaka Mohammedan,1,2,Gazirabad Stadium,32298,Dakota Jones,False
+BPL00110,2024-04-23,Sheikh Russel KC,Mohammedan SC,4,0,Bangabandhu National Stadium,29444,Paul Castillo,False
+BPL00111,2024-04-20,Muktijoddha Sangsad KC,Brothers Union,3,4,Bangabandhu National Stadium,23460,Kimberly Glenn,False
+BPL00112,2024-03-17,Brothers Union,Brothers Union,3,3,Bangabandhu National Stadium,40026,Deborah Hunter,False
+BPL00113,2024-04-08,Sheikh Russel KC,Dhaka Mohammedan,0,4,Gazirabad Stadium,25930,Sierra Clark,True
+BPL00114,2024-03-19,Muktijoddha Sangsad KC,Dhaka Mohammedan,5,5,Sher-e-Bangla National Cricket Stadium,10714,Cathy Lopez,False
+BPL00115,2024-04-06,Mohammedan SC,Padma United,4,1,Bangabandhu National Stadium,6388,Jeffrey Lopez,True
+BPL00116,2024-03-25,Sheikh Russel KC,Mohammedan SC,5,0,Bangabandhu National Stadium,7258,Dylan Montgomery,False
+BPL00117,2024-04-14,Bashundhara Kings,Padma United,5,0,Gazirabad Stadium,39686,Michael Martin,False
+BPL00118,2024-03-09,Dhaka Mohammedan,Brothers Union,5,5,Bangabandhu National Stadium,37062,Cynthia Howard,False
+BPL00119,2024-04-04,Sheikh Russel KC,Bashundhara Kings,0,4,Gazirabad Stadium,18537,Cory Torres,False
+BPL00120,2024-04-03,Brothers Union,Padma United,0,1,Gazirabad Stadium,22745,Tanya Mason,False

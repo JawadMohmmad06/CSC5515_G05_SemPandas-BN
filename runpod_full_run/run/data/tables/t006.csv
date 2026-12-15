@@ -1,0 +1,126 @@
+tx_id,date,vehicle_type,toll_amount_bdt,payment_method,entry_gate,operator_name,is_valid,region_jela
+PB00001,2024-04-29,Car,265.45,Cash,Gate 5,মিলন হুরাইরা,True,Narayanganj
+PB00002,2023-03-31,Car,884.84,Mobile Banking,Gate 3,আসাদ মৃধা,True,Gopalganj
+PB00003,2023-03-21,Car,1282.09,Cash,Gate 6,মনোজ চৌধুরী,True,Faridpur
+PB00004,2024-07-09,Bus,333.98,Toll Card,Gate 1,অঞ্জনা আওয়াল,True,Gopalganj
+PB00005,2023-02-05,Motorbike,1074.35,Cash,Gate 2,মাধু গাঙ্গুলি,True,Munshiganj
+PB00006,2025-12-31,Motorbike,1318.63,Cash,Gate 1,আরিয়া হাকিম,True,Gopalganj
+PB00007,2025-05-30,Truck,1468.79,Cash,Gate 6,দূর্গা মুখার্জি,False,Narayanganj
+PB00008,2023-07-16,Van,461.68,Cash,Gate 3,আশ্বিনী সিনহা,True,Dhaka
+PB00009,2025-09-05,,391.92,Cash,Gate 6,আরিয়া মৃধা,True,Faridpur
+PB00010,2023-10-13,Truck,664.57,Toll Card,Gate 1,প্রীতি কুমার,True,Narayanganj
+PB00011,2024-07-13,Truck,1188.96,Toll Card,Gate 5,শাহজাহান ইসলাম,True,Narayanganj
+PB00012,2024-09-05,Microbus,1092.28,Cash,Gate 2,শাওন মন্ডল,True,Faridpur
+PB00013,2023-11-21,Trailer,1106.6,Toll Card,Gate 3,চঞ্চল হুরাইরা,True,Faridpur
+PB00014,2024-10-03,Car,887.76,Card,Gate 2,চয়ন যাদব,True,Narayanganj
+PB00015,2024-09-18,Microbus,1123.5,Cash,Gate 1,খুশি শুক্লা,True,Gopalganj
+PB00016,2025-01-22,Motorbike,1003.04,Cash,Gate 1,আসাদ রহমান,True,Faridpur
+PB00017,2024-07-05,Truck,516.35,Cash,Gate 2,অমল মোড়ল,True,Munshiganj
+PB00018,2025-10-29,Motorbike,302.74,Card,Gate 6,বাসির হোসাইন,True,Faridpur
+PB00019,2024-01-27,Truck,656.33,Cash,Gate 6,অর্না শুক্লা,True,Faridpur
+PB00020,2023-06-26,Motorbike,130.86,Toll Card,Gate 2,আশা মৃধা,True,Faridpur
+PB00021,2025-04-19,Microbus,687.45,Toll Card,Gate 1,বিপাশা মন্ডল,True,Narayanganj
+PB00022,2025-06-24,Microbus,937.64,Toll Card,Gate 2,চয়ন আবদুল্লাহ,True,Gopalganj
+PB00023,2023-06-11,Microbus,365.36,Cash,Gate 5,অনন্যা দত্ত,True,Faridpur
+PB00024,2023-05-21,Microbus,69.7,Cash,Gate 1,অহনা কাদের,True,Gopalganj
+PB00025,2023-11-30,Motorbike,1165.11,Cash,Gate 3,আবু হাকিম,True,Narayanganj
+PB00026,2024-08-31,Truck,294.5,Card,Gate 3,তন্ময় মজুমদার,True,
+PB00027,2024-03-16,Truck,520.99,Cash,Gate 2,মিলা চ্যাটার্জি,True,
+PB00028,2023-01-18,Car,758.48,Mobile Banking,Gate 6,নিশিতা আলম,True,Gopalganj
+PB00029,2024-11-14,Car,923.33,Cash,Gate 6,বিরাট কান্ত,True,Narayanganj
+PB00030,2024-01-09,Truck,709.7,Toll Card,Gate 2,আদি চৌধুরী,True,Gopalganj
+PB00031,2025-02-05,Motorbike,187.25,Toll Card,Gate 2,বিনয় যাদব,True,Gopalganj
+PB00032,2025-08-08,Car,402.92,Cash,Gate 1,রায়হান সরকার,True,Gopalganj
+PB00033,2024-10-29,Bus,1191.99,Cash,Gate 5,অঞ্জনা মিশ্র,True,Narayanganj
+PB00034,2024-09-10,Microbus,769.09,Cash,Gate 6,কাফি সরকার,True,Narayanganj
+PB00035,2024-06-12,Truck,1483.09,Cash,Gate 2,কাবেরি কান্ত,True,Narayanganj
+PB00036,2024-05-24,Motorbike,1235.9,Cash,Gate 2,তামিম মোড়ল,True,Narayanganj
+PB00037,2024-03-20,Motorbike,610.63,Toll Card,Gate 5,প্রিয় সরকার,False,Gopalganj
+PB00038,2023-10-31,Microbus,724.03,Cash,Gate 5,আবির বিশ্বাস,True,Narayanganj
+PB00039,2024-10-31,Motorbike,1370.81,Toll Card,Gate 2,আয়ুশি মিত্র,True,Faridpur
+PB00040,2024-05-09,Motorbike,288.16,Toll Card,Gate 2,অঞ্জনা সিনহা,True,Dhaka
+PB00041,2025-04-02,Microbus,1320.64,Toll Card,Gate 2,ইশতিয়াক তালুকদার,True,Gopalganj
+PB00042,2025-02-25,Truck,1253.23,Cash,Gate 1,রায়হান হুরাইরা,True,Gopalganj
+PB00043,2023-04-09,Motorbike,1219.44,Cash,Gate 5,অশোক চৌধুরী,True,Narayanganj
+PB00044,2023-12-27,Motorbike,276.97,Cash,Gate 2,মিনা সেন,True,Gopalganj
+PB00045,2024-09-07,Car,199.97,Cash,Gate 5,আকাশ হক,False,
+PB00046,2025-09-14,Car,884.41,Toll Card,Gate 5,আতাহার মৃধা,True,Narayanganj
+PB00047,2023-09-25,Bus,473.96,Toll Card,Gate 3,তুষার মিঞা,True,Gopalganj
+PB00048,2023-09-05,Bus,416.34,Cash,Gate 3,সৌমিক চট্টোপাধ্যায়,True,Gopalganj
+PB00049,2024-09-14,Car,244.59,Toll Card,Gate 5,মনোজ সরকার,True,Munshiganj
+PB00050,2025-08-29,Microbus,1337.81,Toll Card,Gate 3,মুনতাসির আওয়াল,True,Narayanganj
+PB00051,2025-09-09,Truck,229.39,Cash,Gate 2,প্রিয়তি মন্ডল,True,Munshiganj
+PB00052,2023-02-17,Car,703.19,Cash,Gate 5,প্রিয়াঙ্কা বর্মন,True,Narayanganj
+PB00053,2023-12-12,Truck,1090.02,Cash,Gate 5,এনামুল রহমান,True,Faridpur
+PB00054,2025-11-02,Car,887.45,Cash,Gate 1,ইমতিয়াজ বিশ্বাস,True,Faridpur
+PB00055,2025-01-05,Car,192.13,Cash,Gate 6,শ্রাবনী মোড়ল,True,Narayanganj
+PB00056,2025-07-07,Truck,954.14,Toll Card,Gate 1,সাব্বির সরকার,True,Narayanganj
+PB00057,2023-01-23,Truck,1361.93,Cash,Gate 2,রাশেদ তাবাসসুম,True,Narayanganj
+PB00058,2024-04-29,Microbus,156.18,Cash,Gate 2,হৈমন্তী মৃধা,True,Munshiganj
+PB00059,2024-08-08,Bus,518.78,Cash,Gate 2,মাধুরী ঘোষ,False,Dhaka
+PB00060,2025-05-21,Motorbike,362.38,Cash,Gate 5,অদৃতা বিশ্বাস,True,Narayanganj
+PB00061,2024-11-15,Bus,284.68,Cash,Gate 3,বিনয় বাগচী,False,Faridpur
+PB00062,2025-02-07,Microbus,1456.96,Cash,Gate 2,প্রশান্ত তালুকদার,True,Faridpur
+PB00063,2024-09-29,Motorbike,939.87,Toll Card,Gate 1,বিনা ব্যানার্জি,True,Faridpur
+PB00064,2023-04-11,Motorbike,233.91,Cash,Gate 2,বিনা আওয়াল,True,Narayanganj
+PB00065,2023-12-28,Motorbike,987.76,Cash,Gate 5,আরুণি পোদ্দার,True,Narayanganj
+PB00066,2024-10-26,,70.19,Cash,Gate 2,আকাশ হক,True,Faridpur
+PB00067,2023-10-02,Truck,1193.18,Cash,Gate 5,কাজল আরা,True,
+PB00068,2025-06-30,Microbus,1370.97,Cash,Gate 2,আজম হুরাইরা,True,Faridpur
+PB00069,2023-04-02,Microbus,168.99,Cash,Gate 6,রাহুল আবদুল্লাহ,True,Faridpur
+PB00070,2024-03-31,Microbus,1338.72,Cash,Gate 6,রাজু সিনহা,True,Gopalganj
+PB00071,2025-05-19,Car,931.46,Cash,Gate 3,অন্তরা চ্যাটার্জি,True,Narayanganj
+PB00072,2025-01-07,Truck,274.56,Cash,Gate 3,জনা মজুমদার,True,Faridpur
+PB00073,2025-02-20,Bus,263.29,Card,Gate 2,রাশেদ রহমান,True,Gopalganj
+PB00074,2024-09-07,Motorbike,478.42,Cash,Gate 1,দূর্গা মোড়ল,True,Faridpur
+PB00075,2024-01-05,Truck,1217.64,Cash,Gate 2,সুরভি পাল,False,Gopalganj
+PB00076,2024-11-29,Bus,1093.93,Cash,Gate 6,মিথিলা তালুকদার,True,Faridpur
+PB00077,2025-11-02,Microbus,148.52,Cash,Gate 2,আলিয়া রায়,True,Faridpur
+PB00078,2024-08-24,Motorbike,499.83,Cash,Gate 3,কাফি মন্ডল,True,Gopalganj
+PB00079,2023-02-05,Truck,1476.07,Cash,Gate 5,অর্ণব সেন,True,Gopalganj
+PB00080,2025-06-16,Motorbike,544.19,Cash,Gate 2,বিরাট পাল,True,Faridpur
+PB00081,2025-01-04,Bus,1481.55,Cash,Gate 2,রাশেদ মোড়ল,True,
+PB00082,2025-01-16,Motorbike,1305.04,Toll Card,Gate 6,বাসির খাতুন,True,Faridpur
+PB00083,2023-03-23,Microbus,77.37,Card,Gate 5,আদি সেন,True,Narayanganj
+PB00084,2025-01-25,Motorbike,403.17,Toll Card,Gate 2,রাসেল আওয়াল,True,Faridpur
+PB00085,2024-05-15,Motorbike,1007.76,Cash,Gate 5,মুনতাকিম তালুকদার,True,Narayanganj
+PB00086,2023-03-05,Motorbike,736.86,Mobile Banking,Gate 2,মোস্তাফিজ সরকার,True,Gopalganj
+PB00087,2025-12-08,Truck,801.97,Cash,Gate 2,শ্রাবনী চট্টোপাধ্যায়,True,Faridpur
+PB00088,2024-07-04,Microbus,378.56,Cash,Gate 3,নয়ন প্রধান,True,Faridpur
+PB00089,2024-08-04,Microbus,773.15,Cash,Gate 5,বিনয় মজুমদার,True,Faridpur
+PB00090,2024-07-19,Car,1048.38,Cash,Gate 6,আনিস মন্ডল,True,Faridpur
+PB00091,2024-05-19,Motorbike,715.78,Toll Card,Gate 1,ইউসুফ খাতুন,False,Gopalganj
+PB00092,2025-01-20,Car,776.01,Card,Gate 5,মিথিলা আবদুল্লাহ,True,Dhaka
+PB00093,2025-07-03,Bus,1212.35,Cash,Gate 2,জনা চট্টোপাধ্যায়,True,Faridpur
+PB00094,2024-10-19,Microbus,710.37,Toll Card,Gate 2,মুনতাকিম মৃধা,True,Narayanganj
+PB00095,2024-01-03,Truck,122.25,Toll Card,Gate 2,শান্ত দে,True,Narayanganj
+PB00096,2024-12-14,Truck,788.94,Cash,Gate 1,শুভ চ্যাটার্জি,True,Gopalganj
+PB00097,2024-10-04,Motorbike,1379.6,Cash,Gate 2,আরিয়ান মজুমদার,True,Narayanganj
+PB00098,2023-04-12,Motorbike,217.3,Card,Gate 2,রায়হান তালুকদার,True,Munshiganj
+PB00099,2024-09-05,Bus,364.1,Toll Card,Gate 3,আশ্বিনী পাল,True,Narayanganj
+PB00100,2025-05-26,,1454.94,Toll Card,Gate 1,ইমতিয়াজ হোসাইন,True,Gopalganj
+PB00101,2023-09-26,Trailer,72.77,Cash,Gate 6,আনন্দ হাকিম,True,Faridpur
+PB00102,2023-02-10,Motorbike,693.86,Cash,Gate 1,মাধু মন্ডল,False,Faridpur
+PB00103,2024-11-20,Motorbike,976.55,Cash,Gate 2,নাদিম মজুমদার,True,
+PB00104,2025-11-27,Motorbike,1113.64,Mobile Banking,Gate 5,অর্ণব সিং,True,Faridpur
+PB00105,2023-07-14,Microbus,1211.56,Cash,Gate 5,অজিত বিশ্বাস,False,Gopalganj
+PB00106,2023-03-23,Microbus,1496.71,Cash,Gate 5,এনামুল বিশ্বাস,True,Narayanganj
+PB00107,2024-04-02,Microbus,280.38,Cash,Gate 2,ইশতিয়াক উদ্দিন,True,Faridpur
+PB00108,2024-01-01,Car,1276.47,Card,Gate 2,বাদল আবদুল্লাহ,True,Narayanganj
+PB00109,2025-10-06,Car,655.88,Cash,Gate 6,বিনয় মন্ডল,True,Gopalganj
+PB00110,2024-08-21,Microbus,1006.31,Card,Gate 1,শেখর দত্ত,False,Narayanganj
+PB00111,2024-06-25,Microbus,1362.13,Cash,Gate 3,আসাদ মৃধা,True,Dhaka
+PB00112,2023-05-17,Truck,213.79,Toll Card,Gate 6,আমায়া বাগচী,True,Gopalganj
+PB00113,2025-10-23,Motorbike,1308.29,Cash,Gate 2,আমায়া মজুমদার,True,Faridpur
+PB00114,2024-02-13,Truck,918.97,Toll Card,Gate 2,রাহুল আবদুল্লাহ,True,Gopalganj
+PB00115,2024-07-15,Car,466.83,Card,Gate 5,তন্ময় মন্ডল,True,Faridpur
+PB00116,2025-04-10,Motorbike,600.02,Cash,Gate 2,মনোজ বাগচী,True,Faridpur
+PB00117,2023-08-12,Car,1414.59,Mobile Banking,Gate 6,অনন্যা দাশগুপ্তা,True,Gopalganj
+PB00118,2024-07-18,Bus,322.97,Toll Card,Gate 3,অশোক মন্ডল,True,Gopalganj
+PB00119,2024-03-13,Motorbike,633.74,Cash,Gate 5,সৌমিক প্রামানিক,True,Gopalganj
+PB00120,2024-03-02,Bus,1108.08,Toll Card,Gate 5,কাফি মৃধা,True,Faridpur
+PB00121,2024-09-22,Microbus,269.19,Cash,Gate 5,শান্ত দাস,True,Dhaka
+PB00122,2023-01-08,Truck,587.48,Toll Card,Gate 3,রোহিত কাদের,True,Munshiganj
+PB00123,2024-10-25,Motorbike,1175.18,Toll Card,Gate 3,অর্ণব মোড়ল,True,Faridpur
+PB00124,2023-09-09,Microbus,1159.25,Toll Card,Gate 2,জগদীশ গঙ্গোপাধ্যায়,True,Faridpur
+PB00125,2025-06-22,Microbus,138.43,Cash,Gate 3,প্রিয় তালুকদার,True,Faridpur

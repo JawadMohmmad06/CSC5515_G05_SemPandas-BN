@@ -1,0 +1,151 @@
+loan_id,client_name,jela,mot_taka,interest_rate,loan_date,business_type,is_active
+BNG00001,প্রদ্যুম্ন গঙ্গোপাধ্যায়,Mymensingh,47761,0.17,2023-09-17,Transport,False
+BNG00002,আমায়া প্রধান,Rajshahi,12594,0.11,2023-12-07,Agriculture,False
+BNG00003,বিনা সিনহা,Rangpur,10185,0.16,2023-11-21,Transport,True
+BNG00004,বিদ্যা প্রধান,Rangpur,26025,0.2,2024-03-03,Transport,False
+BNG00005,অদৃতা সিনহা,Sylhet,49512,0.2,2025-04-29,Tailoring,False
+BNG00006,অজয় দত্ত,Rangpur,39841,0.14,2025-12-13,Agriculture,True
+BNG00007,সজীব হুরাইরা,Rangpur,45035,0.2,2023-04-10,Tailoring,False
+BNG00008,অহনা মন্ডল,Sylhet,8676,0.14,2023-05-22,Transport,False
+BNG00009,চয়ন হোসাইন,Barishal,39165,0.15,2023-11-10,Transport,False
+BNG00010,অর্ক মিশ্র,Sylhet,6393,0.14,2023-09-30,Food Processing,True
+BNG00011,আবির সরকার,Barishal,8790,0.19,2023-11-11,Tailoring,True
+BNG00012,বাদল সেন,Khulna,30809,0.13,2025-07-17,Transport,True
+BNG00013,শহিদুল আলম,Sylhet,5042,0.12,2024-04-17,Livestock,True
+BNG00014,ইশতিয়াক বিশ্বাস,Rajshahi,37414,0.13,2025-11-22,Transport,True
+BNG00015,আরাধ্যা সরকার,Rangpur,22783,0.12,2023-07-20,Tailoring,True
+BNG00016,কাবেরি ব্যানার্জি,Sylhet,26329,0.11,2024-05-06,Tailoring,False
+BNG00017,আরিয়া রাও,Rangpur,8888,0.16,2023-06-23,Livestock,False
+BNG00018,আসাদ সরকার,Barishal,12331,0.2,2023-12-15,Tailoring,True
+BNG00019,বাদল মোড়ল,Rangpur,20405,0.11,2023-06-14,Livestock,True
+BNG00020,কুনাল প্রামানিক,Sylhet,49696,0.12,2023-12-29,Retail Shop,True
+BNG00021,সাব্বির তালুকদার,Rangpur,49090,0.15,2024-01-30,Livestock,True
+BNG00022,মাধু মজুমদার,Khulna,38819,0.2,2025-10-18,Transport,True
+BNG00023,ডলি মৃধা,Rajshahi,31690,0.17,2024-11-14,Transport,True
+BNG00024,মিলন বর্মন,Sylhet,23103,0.22,2025-05-17,Transport,False
+BNG00025,রহিম চৌধুরী,Khulna,8432,0.16,2024-12-13,Food Processing,False
+BNG00026,অর্ঘ্য প্রধান,Khulna,42643,0.17,2023-08-01,Livestock,True
+BNG00027,কাফি আরা,Rangpur,37951,0.22,2025-02-17,Agriculture,True
+BNG00028,হৈমন্তী মৃধা,Khulna,18083,0.22,2023-03-25,Transport,True
+BNG00029,অজিত মন্ডল,Sylhet,45219,0.12,2023-01-13,Tailoring,False
+BNG00030,প্রিয়তি মজুমদার,Rangpur,8430,0.13,2024-10-24,Livestock,True
+BNG00031,ইকবাল আবদুল্লাহ,Chattogram,29426,0.2,2025-01-14,Tailoring,True
+BNG00032,কাফি আওয়াল,Chattogram,42137,0.16,2025-08-24,Transport,True
+BNG00033,আজাদ হাকিম,Rajshahi,31359,0.2,2023-08-26,Tailoring,True
+BNG00034,অদিতি গাঙ্গুলি,Khulna,48392,0.16,2024-03-03,Transport,True
+BNG00035,আরুণি শুক্লা,Chattogram,15771,0.22,2024-05-08,Tailoring,True
+BNG00036,প্রান্ত চ্যাটার্জি,Sylhet,7114,0.12,2023-12-25,Transport,True
+BNG00037,সুরভি মন্ডল,Sylhet,49703,0.11,2023-01-01,Transport,False
+BNG00038,কাফি চৌধুরী,Barishal,26718,0.12,2023-03-07,Transport,False
+BNG00039,বাদল সরকার,Sylhet,17682,0.11,2024-04-21,Transport,True
+BNG00040,প্রান্ত রহমান,Khulna,46178,0.19,2025-03-13,Transport,True
+BNG00041,প্রান্ত তালুকদার,Khulna,12418,0.15,2023-07-11,Transport,True
+BNG00042,ইকবাল উদ্দিন,Sylhet,46706,0.11,2024-12-24,Agriculture,True
+BNG00043,এনামুল মিঞা,Chattogram,31339,0.13,2025-05-20,Transport,False
+BNG00044,ইজাজ জাহান,,49896,0.12,2025-04-09,Tailoring,True
+BNG00045,কেয়া সেন,Sylhet,28752,0.12,2025-01-28,Transport,False
+BNG00046,আশীষ পোদ্দার,Khulna,9021,0.22,2023-10-25,Food Processing,True
+BNG00047,একরামুল তালুকদার,Barishal,7249,0.12,2023-08-09,Agriculture,True
+BNG00048,আমায়া চৌধুরী,Rangpur,47672,0.18,2023-03-20,Livestock,True
+BNG00049,নাদিম মজুমদার,Khulna,5236,,2024-05-17,Transport,True
+BNG00050,শাহজাহান আরা,Khulna,30371,0.14,2025-11-26,Transport,True
+BNG00051,রাজু আচার্য্য,Khulna,5006,0.13,2024-05-30,Transport,True
+BNG00052,একরামুল তালুকদার,Chattogram,36078,0.21,2024-05-06,Fishing,True
+BNG00053,তনয় আক্তার,Rangpur,26861,0.13,2024-03-27,Agriculture,True
+BNG00054,নন্দিতা তালুকদার,Rajshahi,7706,,2023-01-02,Agriculture,True
+BNG00055,কাজল দাস,Rangpur,41077,0.2,2025-03-29,Transport,False
+BNG00056,তনয় মোড়ল,Rangpur,37166,0.11,2025-01-04,Agriculture,True
+BNG00057,প্রিয়ম বোস,Rangpur,15018,0.18,2023-12-26,Tailoring,True
+BNG00058,রাসেল আলম,Khulna,24772,0.17,2023-01-14,Tailoring,False
+BNG00059,একরামুল বিশ্বাস,Khulna,18656,0.22,2024-07-05,Transport,True
+BNG00060,শ্রাবন্তী হোসাইন,Khulna,41030,0.12,2025-09-04,Food Processing,False
+BNG00061,আতাহার আলি,Mymensingh,47059,0.17,2024-08-22,Transport,False
+BNG00062,বাকের চৌধুরী,Chattogram,30998,0.21,2023-12-19,Tailoring,True
+BNG00063,রোহিত খান,Barishal,14546,0.12,2024-01-11,Food Processing,True
+BNG00064,অঞ্জনা সুলতানা,Sylhet,12043,0.18,2024-01-22,Tailoring,True
+BNG00065,আনিস আবদুল্লাহ,Khulna,27837,0.12,2023-10-20,Transport,True
+BNG00066,প্রত্যয় আলি,Chattogram,9486,0.15,2025-03-22,Tailoring,True
+BNG00067,মিম সুলতানা,Chattogram,30877,,2025-11-23,Food Processing,True
+BNG00068,কুনাল সরকার,Sylhet,35598,0.21,2025-12-14,Tailoring,True
+BNG00069,প্রত্যয় আলি,Sylhet,20857,0.19,2023-03-24,Food Processing,False
+BNG00070,বিদ্যা দেব,Barishal,11158,0.2,2023-12-15,Livestock,True
+BNG00071,আতাহার তালুকদার,Chattogram,18998,0.15,2025-07-29,Transport,True
+BNG00072,রাসেল তালুকদার,Mymensingh,16224,0.2,2024-01-14,Transport,False
+BNG00073,রায়হান হুরাইরা,Rangpur,18218,0.18,2023-05-04,Tailoring,True
+BNG00074,রুদ্র আক্তার,Sylhet,42795,0.16,2024-02-24,Retail Shop,True
+BNG00075,লতা তালুকদার,Mymensingh,48995,0.15,2025-01-01,Transport,True
+BNG00076,রাজু বিশ্বাস,Sylhet,24309,0.17,2024-04-01,Transport,True
+BNG00077,আজম মোড়ল,Khulna,28052,0.21,2025-02-27,Transport,True
+BNG00078,নন্দিতা তালুকদার,Chattogram,20625,0.17,2025-11-10,Transport,True
+BNG00079,মিম মোড়ল,Barishal,37801,0.21,2025-12-24,Tailoring,True
+BNG00080,বাদল চট্টোপাধ্যায়,Rajshahi,34766,0.18,2025-12-15,Tailoring,True
+BNG00081,সাব্বির প্রামানিক,Khulna,34401,0.13,2024-05-05,Fishing,True
+BNG00082,নিশিতা জামান,Sylhet,45791,0.19,2025-03-16,Tailoring,True
+BNG00083,আশ্বিনী দেব,Sylhet,32252,0.2,2023-09-09,Retail Shop,False
+BNG00084,বাকের আলি,Khulna,17607,0.21,2023-06-20,Transport,True
+BNG00085,কাফি চৌধুরী,Chattogram,35607,0.21,2024-10-24,Transport,False
+BNG00086,আশ্বিনী চৌধুরী,Rangpur,43113,0.13,2023-05-24,Agriculture,True
+BNG00087,শেখর মজুমদার,Sylhet,13880,0.15,2024-11-10,Transport,True
+BNG00088,বাদল সিং,Khulna,36325,0.12,2025-06-14,Livestock,True
+BNG00089,মুনতাসির মোড়ল,Khulna,37739,0.16,2023-06-03,Transport,True
+BNG00090,জয়দীপ বাগচী,Sylhet,10489,0.22,2025-08-19,Transport,True
+BNG00091,মাধু মৃধা,Chattogram,20134,0.2,2025-01-14,Tailoring,True
+BNG00092,মুনতাসির চৌধুরী,Chattogram,49446,0.12,2025-12-23,Livestock,False
+BNG00093,রাজ সিনহা,Chattogram,24649,0.15,2024-12-29,Agriculture,False
+BNG00094,আরুণি মন্ডল,Khulna,32873,0.18,2025-08-04,Transport,True
+BNG00095,নাইম সিনহা,Chattogram,22019,0.21,2024-03-08,Transport,True
+BNG00096,মাধু চৌধুরী,Sylhet,38461,0.11,2025-08-14,Transport,False
+BNG00097,সাব্বির আলি,Mymensingh,32600,0.12,2024-01-23,Tailoring,True
+BNG00098,রাশেদুল কাদের,Sylhet,8187,0.17,2024-06-23,Livestock,True
+BNG00099,অলোকা তালুকদার,Chattogram,47275,0.2,2024-07-10,Livestock,True
+BNG00100,আশা তালুকদার,Rangpur,8075,,2025-09-23,Livestock,True
+BNG00101,আয়ুষ গঙ্গোপাধ্যায়,Barishal,8665,0.22,2023-04-27,Transport,True
+BNG00102,অহনা মন্ডল,Sylhet,29300,0.17,2024-08-03,Transport,True
+BNG00103,ইমতিয়াজ মৃধা,Chattogram,21407,0.19,2023-02-17,Livestock,True
+BNG00104,ইজাজ উদ্দিন,Sylhet,13481,0.2,2024-08-14,Livestock,False
+BNG00105,শান্ত মোড়ল,Khulna,20383,0.14,2024-04-18,Food Processing,True
+BNG00106,প্রদীপ পোদ্দার,Mymensingh,48714,0.16,2023-11-27,Transport,True
+BNG00107,সাবের আবদুল্লাহ,Barishal,39754,0.21,2024-04-24,Transport,True
+BNG00108,প্রিয়া মৃধা,Chattogram,6335,0.21,2023-02-27,Agriculture,True
+BNG00109,অক্ষয় গঙ্গোপাধ্যায়,Barishal,8795,0.19,2024-12-13,Retail Shop,False
+BNG00110,বাকের রহমান,Sylhet,8625,0.15,2025-05-07,Tailoring,False
+BNG00111,আবির তালুকদার,Rangpur,18862,0.11,2025-04-28,Transport,True
+BNG00112,বিনা সিনহা,Chattogram,8417,0.12,2025-10-26,Transport,True
+BNG00113,শ্রাবনী চট্টোপাধ্যায়,Chattogram,45556,0.16,2024-07-12,Retail Shop,True
+BNG00114,খুশি আচার্য্য,Sylhet,5087,0.2,2025-05-02,Agriculture,True
+BNG00115,বিরাট প্রামানিক,Chattogram,48394,0.11,2024-04-04,Transport,True
+BNG00116,অলোকা দাস,Chattogram,10875,0.18,2025-02-28,Transport,True
+BNG00117,আশুতোষ তালুকদার,Khulna,45641,0.15,2023-12-15,Transport,True
+BNG00118,আবু হাকিম,Chattogram,43265,0.16,2023-01-16,Transport,True
+BNG00119,নয়ন আলম,Khulna,43160,0.19,2025-06-09,Livestock,False
+BNG00120,রিনা প্রামানিক,Sylhet,9566,0.13,2025-07-17,Transport,True
+BNG00121,শহিদুল চৌধুরী,Sylhet,18368,0.15,2024-02-08,Livestock,True
+BNG00122,শুভশ্রী তালুকদার,Sylhet,40219,0.17,2024-01-10,Livestock,True
+BNG00123,ইশতিয়াক তালুকদার,Khulna,40036,0.2,2025-01-12,Transport,False
+BNG00124,কাজল হাকিম,Sylhet,30767,0.13,2025-09-29,Transport,True
+BNG00125,অদৃতা মজুমদার,Sylhet,29906,0.15,2024-02-17,Transport,True
+BNG00126,মুনতাসির হোসাইন,Sylhet,9595,0.22,2023-05-05,Transport,True
+BNG00127,আমায়া সিং,Rajshahi,37730,0.21,2023-05-08,Transport,True
+BNG00128,আশীষ সিনহা,Barishal,31596,0.13,2025-12-29,Tailoring,True
+BNG00129,শাহজাহান তালুকদার,Chattogram,42468,0.15,2025-11-10,Transport,True
+BNG00130,আরুণি সিনহা,Rajshahi,39831,0.14,2025-08-27,Transport,False
+BNG00131,প্রিয় আলম,Chattogram,42777,0.2,2025-10-17,Fishing,True
+BNG00132,অনিন্দিতা মন্ডল,Rangpur,41913,0.2,2024-06-08,Tailoring,False
+BNG00133,নন্দিতা তাবাসসুম,Mymensingh,21634,0.16,2025-12-08,Tailoring,True
+BNG00134,আজাদ উদ্দিন,Barishal,46697,0.16,2024-01-22,Livestock,True
+BNG00135,একরামুল মজুমদার,Chattogram,46251,0.13,2024-08-11,Agriculture,True
+BNG00136,লিটন যাদব,Sylhet,19895,0.2,2024-04-27,Fishing,True
+BNG00137,চঞ্চল তালুকদার,Barishal,30811,0.2,2023-04-09,Tailoring,True
+BNG00138,তুষার সিনহা,Mymensingh,17053,0.15,2023-05-20,Retail Shop,True
+BNG00139,আবির রহমান,Khulna,44513,0.19,2025-11-25,Tailoring,True
+BNG00140,তুষার গঙ্গোপাধ্যায়,Khulna,46032,0.17,2023-03-06,Transport,True
+BNG00141,মাধুরী মোড়ল,Khulna,39316,0.14,2023-05-18,Livestock,False
+BNG00142,আলিয়া তালুকদার,Rangpur,42135,0.14,2024-05-12,Food Processing,True
+BNG00143,সাবের আওয়াল,Khulna,25869,0.11,2025-08-07,Livestock,True
+BNG00144,রাশেদুল মোড়ল,Khulna,29048,0.17,2025-10-23,Tailoring,True
+BNG00145,শাহাবাজ মন্ডল,Sylhet,16268,0.17,2025-05-19,Transport,True
+BNG00146,প্রদ্যুম্ন ঘোষ,Barishal,43646,0.21,2025-04-05,Tailoring,True
+BNG00147,আদি আক্তার,Khulna,19606,0.12,2023-03-29,Transport,True
+BNG00148,রাসেল সুলতানা,Sylhet,10993,0.16,2025-03-18,Tailoring,True
+BNG00149,প্রিয় সিনহা,Chattogram,8013,0.18,2024-01-28,Transport,True
+BNG00150,আয়ুষ গঙ্গোপাধ্যায়,Rangpur,44115,0.21,2023-08-07,Food Processing,False

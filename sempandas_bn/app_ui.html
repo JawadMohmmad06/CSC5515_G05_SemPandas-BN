@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SemPandas-BN · Ask your Excel in Bangla</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --ink: #1d2433; --muted: #667085; --line: #e4e7ec;
+    --accent: #0f766e; --accent-soft: #e6f4f2; --bad: #b42318; --bad-soft: #fef3f2; --good: #067647; --good-soft: #ecfdf3;
+    --code: #0f172a;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Bengali", "Hind Siliguri", sans-serif; }
+  header { background: var(--card); border-bottom: 1px solid var(--line); padding: 14px 28px; display: flex; align-items: center; gap: 14px; }
+  header h1 { font-size: 18px; margin: 0; }
+  header .sub { color: var(--muted); font-size: 13px; }
+  header .status { margin-left: auto; font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #98a2b3; }
+  .dot.on { background: #12b76a; }
+  main { max-width: 1280px; margin: 0 auto; padding: 22px 28px; display: grid; grid-template-columns: 420px 1fr; gap: 22px; }
+  @media (max-width: 960px) { main { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+  .card h2 { font-size: 14px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 0 0 12px; }
+  .drop { border: 2px dashed #cfd4dc; border-radius: 10px; padding: 26px 14px; text-align: center; cursor: pointer; transition: .15s; }
+  .drop:hover, .drop.over { border-color: var(--accent); background: var(--accent-soft); }
+  .drop b { color: var(--accent); }
+  .drop small { display: block; color: var(--muted); margin-top: 4px; }
+  input[type=file] { display: none; }
+  select, textarea { width: 100%; font: inherit; border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; background: #fff; color: var(--ink); }
+  textarea { resize: vertical; min-height: 74px; }
+  label.small { display: block; font-size: 13px; color: var(--muted); margin: 14px 0 6px; }
+  .meta { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .cols { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .col { font-size: 12px; border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; background: #fafbfc; }
+  .col i { color: var(--muted); font-style: normal; }
+  .tablewrap { overflow: auto; max-height: 320px; border: 1px solid var(--line); border-radius: 8px; margin-top: 10px; }
+  table { border-collapse: collapse; font-size: 13px; width: 100%; }
+  th, td { border-bottom: 1px solid var(--line); padding: 6px 9px; text-align: left; white-space: nowrap; }
+  th { background: #f9fafb; position: sticky; top: 0; font-weight: 600; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .row { display: flex; gap: 10px; align-items: center; margin-top: 10px; flex-wrap: wrap; }
+  button { font: inherit; border: 0; border-radius: 8px; padding: 9px 18px; background: var(--accent); color: #fff; cursor: pointer; font-weight: 600; }
+  button:disabled { opacity: .5; cursor: default; }
+  .toggle { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .chip { font-size: 13px; border: 1px solid var(--line); background: #fff; color: var(--ink); border-radius: 999px; padding: 4px 11px; cursor: pointer; font-weight: 400; }
+  .chip:hover { border-color: var(--accent); color: var(--accent); }
+  .answer { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 16px; }
+  .q { font-weight: 600; font-size: 16px; }
+  .badge { display: inline-block; font-size: 12px; border-radius: 999px; padding: 2px 9px; margin-left: 6px; font-weight: 600; }
+  .badge.good { background: var(--good-soft); color: var(--good); }
+  .badge.bad { background: var(--bad-soft); color: var(--bad); }
+  .badge.gray { background: #f2f4f7; color: var(--muted); }
+  .scalar { font-size: 30px; font-weight: 700; margin: 10px 0; font-variant-numeric: tabular-nums; }
+  pre { background: var(--code); color: #e2e8f0; border-radius: 8px; padding: 12px; overflow: auto; font: 13px/1.5 ui-monospace, Menlo, monospace; margin: 8px 0; white-space: pre-wrap; }
+  pre.err { background: var(--bad-soft); color: var(--bad); }
+  details { margin-top: 10px; }
+  summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+  .step { border-left: 3px solid var(--line); padding: 2px 0 2px 12px; margin: 10px 0; }
+  .step.ok { border-color: #12b76a; } .step.fail { border-color: #f04438; }
+  .step .h { font-size: 13px; font-weight: 600; }
+  .empty { color: var(--muted); text-align: center; padding: 50px 10px; }
+  .spinner { display: inline-block; width: 14px; height: 14px; border: 2px solid #fff; border-right-color: transparent; border-radius: 50%; animation: spin .7s linear infinite; vertical-align: -2px; margin-right: 6px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .history { margin-top: 22px; }
+  .hist-item { border-top: 1px solid var(--line); padding: 10px 0; }
+  .error-box { background: var(--bad-soft); color: var(--bad); border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>SemPandas-BN</h1>
+    <div class="sub">Ask questions about your Excel file in বাংলা, Banglish, or English. Answers are computed by running pandas code on your data.</div>
+  </div>
+  <div class="status"><span class="dot" id="dot"></span><span id="status">checking model…</span></div>
+</header>
+
+<main>
+  <section>
+    <div class="card">
+      <h2>1 · Your file</h2>
+      <div class="drop" id="drop">
+        <b>Click to choose</b> or drag an Excel / CSV file here
+        <small>.xlsx · .xls · .csv. The file stays on this computer.</small>
+      </div>
+      <input type="file" id="file" accept=".xlsx,.xls,.xlsm,.csv">
+      <div id="fileinfo"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="card">
+      <h2>2 · Ask a question</h2>
+      <textarea id="question" placeholder="যেমন: জেলা অনুযায়ী মোট বিক্রি কত?   /   jela onujayi mot bikri koto?   /   Dhaka te average salary koto?"></textarea>
+      <div class="chips" id="chips"></div>
+      <div class="row">
+        <button id="ask" disabled>Ask</button>
+        <label class="toggle"><input type="checkbox" id="adapter" checked> use fine-tuned model (uncheck to compare with the base model)</label>
+      </div>
+      <div id="answer"><div class="empty">Upload a file, then ask a question.</div></div>
+    </div>
+    <div class="card history" id="historyCard" style="display:none">
+      <h2>Earlier questions</h2>
+      <div id="history"></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+let session = null, sheets = [], busy = false;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const isNum = v => typeof v === "number";
+const fmt = v => v === null || v === undefined ? "" : isNum(v) ? (Number.isInteger(v) ? v.toLocaleString("en-US") : v.toLocaleString("en-US", {maximumFractionDigits: 4})) : v;
+
+async function health() {
+  try { const r = await fetch("/health"); const j = await r.json();
+        $("dot").classList.toggle("on", j.model); $("status").textContent = j.model ? "model ready (runs locally)" : "model not running"; }
+  catch { $("dot").classList.remove("on"); $("status").textContent = "app not reachable"; }
+}
+health(); setInterval(health, 15000);
+
+function table(columns, rows, max = 200) {
+  let h = "<div class='tablewrap'><table><thead><tr>" + columns.map(c => `<th>${esc(c)}</th>`).join("") + "</tr></thead><tbody>";
+  rows.slice(0, max).forEach(r => h += "<tr>" + r.map(v => `<td class="${isNum(v) ? "num" : ""}">${esc(fmt(v))}</td>`).join("") + "</tr>");
+  return h + "</tbody></table></div>";
+}
+
+// ---------- upload ----------
+$("drop").onclick = () => $("file").click();
+["dragover","dragenter"].forEach(e => $("drop").addEventListener(e, ev => { ev.preventDefault(); $("drop").classList.add("over"); }));
+["dragleave","drop"].forEach(e => $("drop").addEventListener(e, ev => { ev.preventDefault(); $("drop").classList.remove("over"); }));
+$("drop").addEventListener("drop", ev => ev.dataTransfer.files[0] && upload(ev.dataTransfer.files[0]));
+$("file").onchange = () => $("file").files[0] && upload($("file").files[0]);
+
+async function upload(f) {
+  $("fileinfo").innerHTML = `<div class="meta">Reading ${esc(f.name)}…</div>`;
+  const data = await new Promise(res => { const r = new FileReader(); r.onload = () => res(r.result.split(",")[1]); r.readAsDataURL(f); });
+  const r = await fetch("/upload", {method: "POST", body: JSON.stringify({filename: f.name, data})});
+  const j = await r.json();
+  if (j.error) { $("fileinfo").innerHTML = `<div class="error-box">${esc(j.error)}</div>`; return; }
+  session = j.session; sheets = j.sheets;
+  let h = `<label class="small">Sheet</label><select id="sheet">` +
+          sheets.map((s, i) => `<option value="${i}">${esc(s.name)} (${s.rows} rows × ${s.cols} cols)</option>`).join("") + `</select><div id="sheetview"></div>`;
+  $("fileinfo").innerHTML = h;
+  $("sheet").onchange = showSheet; showSheet();
+  $("ask").disabled = false;
+}
+
+function showSheet() {
+  const s = sheets[$("sheet").value];
+  $("sheetview").innerHTML =
+    `<div class="meta">${s.rows} rows · ${s.cols} columns</div>` +
+    `<div class="cols">` + s.columns.map(c => `<span class="col">${esc(c.name)} <i>${esc(c.dtype)}</i></span>`).join("") + `</div>` +
+    table(s.preview.columns, s.preview.data);
+  makeChips(s);
+}
+
+function makeChips(s) {
+  const num = s.columns.filter(c => /int|float/.test(c.dtype)).map(c => c.name);
+  const firstVal = name => { const i = s.preview.columns.indexOf(name); return s.preview.data.length ? String(s.preview.data[0][i]) : ""; };
+  const cat = s.columns.filter(c => /^(object|str|string)$/.test(c.dtype) && !/^\d{4}-\d{2}-\d{2}/.test(firstVal(c.name)))
+                       .map(c => c.name);
+  const ex = [];
+  if (num[0]) ex.push(`${num[0]} er total koto?`);
+  if (cat[0] && num[0]) ex.push(`প্রতিটি ${cat[0]} অনুযায়ী গড় ${num[0]} কত?`);
+  if (cat[0]) ex.push(`${cat[0]} column e koyta alada value ache?`);
+  if (num[0]) ex.push(`sobcheye beshi ${num[0]} wala 5 ta row dekhao`);
+  ex.push("মোট কতটি সারি আছে?");
+  $("chips").innerHTML = ex.map(e => `<button class="chip">${esc(e)}</button>`).join("");
+  [...$("chips").children].forEach(b => b.onclick = () => { $("question").value = b.textContent; $("question").focus(); });
+}
+
+// ---------- ask ----------
+$("ask").onclick = ask;
+$("question").addEventListener("keydown", e => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) ask(); });
+
+function renderResult(res) {
+  if (!res) return "";
+  if (res.kind === "scalar") return `<div class="scalar">${esc(fmt(res.value))}</div>`;
+  return `<div class="meta">${res.n_rows} row(s)</div>` + table(res.columns, res.rows);
+}
+
+function renderAnswer(j) {
+  const last = j.attempts[j.attempts.length - 1];
+  const isFallback = a => (a.model || "").includes("fallback");
+  const nrep = j.attempts.filter(a => !isFallback(a)).length - 1;
+  const usedFallback = j.attempts.some(isFallback);
+  let h = `<div class="answer"><div class="q">${esc(j.question)}
+    ${j.answered ? `<span class="badge good">answered</span>` : `<span class="badge bad">could not answer</span>`}
+    <span class="badge gray">${esc(j.model)}</span>
+    <span class="badge gray">${j.attempts.length} tool call(s) · ${j.seconds}s</span></div>`;
+  if (j.answered) h += renderResult(last.result) +
+     `<div class="meta">Computed by this code. Check it matches what you meant:</div><pre>${esc(last.code)}</pre>` +
+     (last.note ? `<div class="meta">⚙︎ ${esc(last.note)}</div>` : "");
+  else h += `<div class="error-box">No working code after ${nrep} repair(s)${usedFallback ? " and a base-model fallback" : ""}. Try rephrasing or naming the exact column.</div>`;
+  if (j.attempts.length === 1 && j.answered) return h + `</div>`;
+  h += `<details ${j.answered ? "" : "open"}><summary>Show all ${j.attempts.length} tool calls (${nrep} repair step(s)${usedFallback ? " + fallback" : ""})</summary>`;
+  j.attempts.forEach(a => {
+    h += `<div class="step ${a.good ? "ok" : "fail"}"><div class="h">${isFallback(a) ? "Fallback: base model" : a.attempt === 0 ? "First attempt" : "Repair " + a.attempt} · ${a.good ? "ran OK" : a.ok ? "empty result" : "error"}</div><pre>${esc(a.code)}</pre>`;
+    if (!a.ok) h += `<pre class="err">${esc(a.error.split("\n").filter(Boolean).slice(-2).join("\n"))}</pre>`;
+    h += `</div>`;
+  });
+  return h + `</details></div>`;
+}
+
+async function ask() {
+  const q = $("question").value.trim();
+  if (!q || !session || busy) return;
+  busy = true; $("ask").disabled = true; $("ask").innerHTML = `<span class="spinner"></span>Thinking…`;
+  const prev = $("answer").querySelector(".answer");
+  if (prev) { $("historyCard").style.display = ""; $("history").insertAdjacentHTML("afterbegin", `<div class="hist-item">${prev.outerHTML}</div>`); }
+  $("answer").innerHTML = `<div class="empty">Writing and running code…</div>`;
+  try {
+    const r = await fetch("/ask", {method: "POST", body: JSON.stringify({session, sheet: sheets[$("sheet").value].id, question: q, use_adapter: $("adapter").checked})});
+    const j = await r.json();
+    $("answer").innerHTML = j.error ? `<div class="error-box">${esc(j.error)}</div>` : renderAnswer(j);
+  } catch (e) { $("answer").innerHTML = `<div class="error-box">${esc(e)}</div>`; }
+  busy = false; $("ask").disabled = false; $("ask").textContent = "Ask";
+}
+</script>
+</body>
+</html>

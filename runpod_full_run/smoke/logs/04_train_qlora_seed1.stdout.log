@@ -1,0 +1,28 @@
+/usr/local/lib/python3.11/dist-packages/huggingface_hub/constants.py:303: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+2026-12-15 07:24:28 [04_train_qlora_seed1] INFO train examples 33 (skipped 0 too long), dev 13 (skipped 0)
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:   0%|          | 1/434 [00:00<01:19,  5.43it/s]Loading weights:   1%|          | 5/434 [00:00<00:21, 19.59it/s]Loading weights:   7%|▋         | 29/434 [00:00<00:04, 100.47it/s]Loading weights:  12%|█▏        | 53/434 [00:00<00:02, 146.74it/s]Loading weights:  18%|█▊        | 80/434 [00:00<00:01, 182.70it/s]Loading weights:  23%|██▎       | 101/434 [00:00<00:01, 187.99it/s]Loading weights:  29%|██▉       | 125/434 [00:00<00:01, 202.00it/s]Loading weights:  34%|███▍      | 149/434 [00:00<00:01, 206.43it/s]Loading weights:  40%|███▉      | 173/434 [00:01<00:01, 208.23it/s]Loading weights:  46%|████▋     | 201/434 [00:01<00:01, 228.04it/s]Loading weights:  52%|█████▏    | 225/434 [00:01<00:00, 231.24it/s]Loading weights:  57%|█████▋    | 249/434 [00:01<00:00, 233.62it/s]Loading weights:  63%|██████▎   | 275/434 [00:01<00:00, 239.41it/s]Loading weights:  69%|██████▉   | 300/434 [00:01<00:00, 240.65it/s]Loading weights:  75%|███████▍  | 325/434 [00:01<00:00, 238.67it/s]Loading weights:  80%|████████  | 349/434 [00:01<00:00, 237.38it/s]Loading weights:  86%|████████▋ | 375/434 [00:01<00:00, 236.02it/s]Loading weights:  92%|█████████▏| 399/434 [00:01<00:00, 230.29it/s]Loading weights:  97%|█████████▋| 423/434 [00:02<00:00, 226.32it/s]Loading weights: 100%|██████████| 434/434 [00:02<00:00, 203.12it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 933.88it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1014.83it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 758.86it/s]
+2026-12-15 07:24:50 [04_train_qlora_seed1] INFO trainable params 29933568 / 1728606208 (1.73%)
+INFO:04_train_qlora_seed1:trainable params 29933568 / 1728606208 (1.73%)
+/usr/local/lib/python3.11/dist-packages/transformers/training_args.py:1541: FutureWarning: `gradient_checkpointing` is deprecated and will be removed in v6. Use `activation_checkpointing` instead.
+  warnings.warn(f"`{old}` is deprecated and will be removed in v6. Use `{new}` instead.", FutureWarning)
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:03<00:00,  3.25s/it]
+  0%|          | 0/2 [00:00<?, ?it/s][A
+100%|██████████| 2/2 [00:00<00:00,  8.86it/s][A2026-12-15 07:24:54 [04_train_qlora_seed1] INFO train {"step": 1, "epoch": 0.4, "eval_loss": 0.30627748370170593, "eval_runtime": 0.5076, "eval_samples_per_second": 25.613, "eval_steps_per_second": 3.94}
+INFO:04_train_qlora_seed1:train {"step": 1, "epoch": 0.4, "eval_loss": 0.30627748370170593, "eval_runtime": 0.5076, "eval_samples_per_second": 25.613, "eval_steps_per_second": 3.94}
+                                             
+                                             [A100%|██████████| 1/1 [00:03<00:00,  3.25s/it]
+100%|██████████| 2/2 [00:00<00:00,  8.86it/s][A
+                                             [A{'eval_loss': '0.3063', 'eval_runtime': '0.5076', 'eval_samples_per_second': '25.61', 'eval_steps_per_second': '3.94', 'epoch': '0.4'}
+2026-12-15 07:24:54 [04_train_qlora_seed1] INFO train {"step": 1, "epoch": 0.4, "train_runtime": 3.767, "train_samples_per_second": 2.628, "train_steps_per_second": 0.265, "total_flos": 158050867347456.0, "train_loss": 0.3743884563446045}
+INFO:04_train_qlora_seed1:train {"step": 1, "epoch": 0.4, "train_runtime": 3.767, "train_samples_per_second": 2.628, "train_steps_per_second": 0.265, "total_flos": 158050867347456.0, "train_loss": 0.3743884563446045}
+                                             100%|██████████| 1/1 [00:03<00:00,  3.25s/it]100%|██████████| 1/1 [00:03<00:00,  3.77s/it]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{'train_runtime': '3.767', 'train_samples_per_second': '2.628', 'train_steps_per_second': '0.265', 'train_loss': '0.3744', 'epoch': '0.4'}
+2026-12-15 07:24:55 [04_train_qlora_seed1] INFO DONE training seed 1 in 0.1 min, adapter saved to /workspace/smoke/models/qlora_seed1
+INFO:04_train_qlora_seed1:DONE training seed 1 in 0.1 min, adapter saved to /workspace/smoke/models/qlora_seed1

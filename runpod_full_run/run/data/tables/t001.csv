@@ -1,0 +1,151 @@
+candidate_id,student_name,jela,gpa,exam_year,is_pass,board_name,subject_group
+HSC2400001,বিদ্যা প্রামানিক,Chattogram,2.54,2024-02-13,True,Mymensingh Board,Science
+HSC2400002,করিম তাবাসসুম,Dhaka,4.43,2024-05-20,True,Chittagong Board,Arts
+HSC2400003,অনন্যা রহমান,Dhaka,1.79,2024-03-03,True,Khulna Board,Arts
+HSC2400004,কাবেরি দেব,Chattogram,4.16,2024-03-29,True,Sylhet Board,Business Studies
+HSC2400005,বিপাশা উদ্দিন,Khulna,4.46,2024-05-04,True,Rangpur Board,Business Studies
+HSC2400006,আশালতা যাদব,,1.13,2024-06-03,True,Rangpur Board,Science
+HSC2400007,মিনা দত্ত,Chattogram,2.33,2024-04-11,True,Rangpur Board,Business Studies
+HSC2400008,খুশি আরা,Khulna,1.12,2024-04-11,True,Barishal Board,Business Studies
+HSC2400009,রাসেল মজুমদার,Chattogram,1.12,2024-02-06,True,Khulna Board,Science
+HSC2400010,বিনা রহমান,Chattogram,3.66,2024-06-02,True,Barishal Board,Science
+HSC2400011,অভিষেক সেন,Barishal,1.21,2024-05-29,False,Rangpur Board,Science
+HSC2400012,নাদিম মন্ডল,,3.89,2024-02-17,True,Rajshahi Board,Arts
+HSC2400013,রাজ প্রধান,Khulna,1.86,2024-05-23,True,Rangpur Board,Business Studies
+HSC2400014,কবিতা জামান,Chattogram,2.65,2024-05-28,False,Dhaka Board,
+HSC2400015,কেয়া হুরাইরা,Chattogram,4.25,2024-05-28,True,Barishal Board,Science
+HSC2400016,আশ্বিনী কান্ত,Chattogram,3.52,2024-03-17,False,Chittagong Board,Science
+HSC2400017,শুভ আলম,Sylhet,3.81,2024-03-11,False,Khulna Board,Science
+HSC2400018,আশীষ মৃধা,Chattogram,1.92,2024-06-20,True,Barishal Board,Humanities
+HSC2400019,মিম সাহা,Chattogram,2.47,2024-06-11,True,Rangpur Board,Humanities
+HSC2400020,শুভ বন্দোপাধ্যায়,Chattogram,1.64,2024-05-08,True,Khulna Board,Business Studies
+HSC2400021,বিনয় প্রামানিক,Khulna,3.66,2024-05-27,True,Khulna Board,Arts
+HSC2400022,এনামুল হোসাইন,Rangpur,1.68,2024-06-03,True,Rajshahi Board,Science
+HSC2400023,ইশতিয়াক হক,Mymensingh,2.13,2024-06-05,True,Rajshahi Board,Science
+HSC2400024,সজীব রহমান,Barishal,2.81,2024-05-11,True,Rangpur Board,Science
+HSC2400025,সৌমিক মজুমদার,Chattogram,1.09,2024-03-02,True,Rangpur Board,Business Studies
+HSC2400026,আসাদ আওয়াল,Barishal,4.68,2024-06-03,True,Rajshahi Board,
+HSC2400027,শাওন বাগচী,Khulna,2.91,2024-05-05,True,Rangpur Board,Science
+HSC2400028,আরাধ্যা প্রামানিক,Chattogram,3.83,2024-03-22,True,Khulna Board,Business Studies
+HSC2400029,রিনা আলম,Chattogram,2.83,2024-02-10,True,Mymensingh Board,
+HSC2400030,আনন্দ কুমার,Chattogram,4.27,2024-05-29,True,Dhaka Board,Science
+HSC2400031,আশীষ মোড়ল,Chattogram,3.76,2024-04-27,True,Barishal Board,Arts
+HSC2400032,রায়হান কাদের,Chattogram,2.03,2024-02-24,True,Rajshahi Board,Science
+HSC2400033,আবু হক,Chattogram,1.86,2024-05-25,True,Barishal Board,Business Studies
+HSC2400034,মুনতাসির হুরাইরা,Khulna,4.81,2024-03-24,True,Khulna Board,Science
+HSC2400035,রাহুল কান্ত,Khulna,3.31,2024-05-07,True,Chittagong Board,Arts
+HSC2400036,ইশতিয়াক আক্তার,Khulna,4.52,2024-04-08,True,Rajshahi Board,Arts
+HSC2400037,প্রিয়তি মন্ডল,Barishal,2.54,2024-06-09,True,Barishal Board,Arts
+HSC2400038,নন্দিতা ব্যানার্জি,Dhaka,3.47,2024-02-13,True,Rajshahi Board,Arts
+HSC2400039,মিলন সিনহা,Dhaka,3.32,2024-03-24,True,Barishal Board,Arts
+HSC2400040,মুনতাসির মোড়ল,Chattogram,3.37,2024-04-09,True,Barishal Board,Science
+HSC2400041,বিরাট প্রামানিক,Khulna,4.92,2024-03-05,True,Rajshahi Board,Science
+HSC2400042,অদৃতা মোড়ল,Barishal,2.04,2024-05-29,True,Rangpur Board,Arts
+HSC2400043,রাসেল জামান,Dhaka,1.43,2024-03-28,True,Mymensingh Board,Science
+HSC2400044,ইশতিয়াক হুরাইরা,Dhaka,3.86,2024-05-21,False,Chittagong Board,Science
+HSC2400045,বাকের হক,Mymensingh,3.76,2024-04-23,True,Rangpur Board,Business Studies
+HSC2400046,কাফি কাদের,Rangpur,1.09,2024-05-20,True,Chittagong Board,Science
+HSC2400047,জয়দীপ দত্ত,Mymensingh,2.71,2024-03-20,True,Barishal Board,Science
+HSC2400048,রুদ্র বসু,Khulna,2.9,2024-04-02,True,Barishal Board,Science
+HSC2400049,নাইম উদ্দিন,Sylhet,1.67,2024-05-08,True,Dhaka Board,Science
+HSC2400050,প্রিয়ম সিনহা,Chattogram,4.67,2024-02-08,True,Rajshahi Board,Science
+HSC2400051,আশীষ মিশ্র,Sylhet,2.76,2024-02-21,True,Barishal Board,Science
+HSC2400052,ইউসুফ মজুমদার,Dhaka,3.24,2024-05-02,False,Dhaka Board,
+HSC2400053,আরাধ্যা ঠাকুর,Khulna,2.92,2024-04-28,True,Barishal Board,Arts
+HSC2400054,প্রিয়তি মন্ডল,Dhaka,1.4,2024-05-06,True,Rangpur Board,Arts
+HSC2400055,ইমতিয়াজ মোড়ল,Chattogram,2.11,2024-04-25,True,Dhaka Board,Business Studies
+HSC2400056,আতাহার মোড়ল,Dhaka,2.65,2024-05-21,True,Rajshahi Board,
+HSC2400057,কাবেরি মৃধা,Dhaka,4.74,2024-05-10,True,Barishal Board,Business Studies
+HSC2400058,প্রিয়াঙ্কা মুখার্জি,Barishal,2.61,2024-05-04,True,Rangpur Board,Arts
+HSC2400059,শুভ মিঞা,Chattogram,2.52,2024-04-17,True,Barishal Board,Science
+HSC2400060,লিটন পোদ্দার,Dhaka,2.79,2024-04-07,True,Barishal Board,Science
+HSC2400061,অজয় রায়,Barishal,2.89,2024-02-23,True,Rangpur Board,Business Studies
+HSC2400062,জয়দীপ মজুমদার,Khulna,1.85,2024-03-06,True,Rajshahi Board,Humanities
+HSC2400063,প্রিয়ম সরকার,Chattogram,1.56,2024-02-07,True,Chittagong Board,Science
+HSC2400064,কুনাল সিনহা,Sylhet,3.03,2024-06-30,True,Barishal Board,Science
+HSC2400065,তুষার বাগচী,Chattogram,3.2,2024-06-21,True,Barishal Board,Arts
+HSC2400066,শাহজাহান চৌধুরী,Chattogram,2.24,2024-02-09,True,Khulna Board,Science
+HSC2400067,মুনতাকিম আওয়াল,Chattogram,1.99,2024-03-24,True,Rangpur Board,Humanities
+HSC2400068,শান্ত মন্ডল,Barishal,1.52,2024-05-06,True,Barishal Board,Humanities
+HSC2400069,অর্পিতা হাকিম,Dhaka,2.37,2024-04-03,True,Rangpur Board,Arts
+HSC2400070,ইকবাল হুরাইরা,Chattogram,1.57,2024-02-15,False,Sylhet Board,
+HSC2400071,রহিম মোড়ল,Dhaka,2.5,2024-04-28,True,Rajshahi Board,Arts
+HSC2400072,বিদ্যা বিশ্বাস,Rajshahi,2.68,2024-05-22,True,Barishal Board,Business Studies
+HSC2400073,রহিম আলম,Khulna,2.24,2024-02-05,True,Rangpur Board,Humanities
+HSC2400074,প্রশান্ত সিনহা,Chattogram,2.76,2024-04-09,True,Khulna Board,Science
+HSC2400075,দূর্গা দত্ত,,3.01,2024-05-19,True,Khulna Board,Science
+HSC2400076,জয়দীপ সিনহা,Chattogram,1.73,2024-03-23,True,Barishal Board,Arts
+HSC2400077,অশোক রাও,Mymensingh,3.38,2024-04-17,True,Dhaka Board,Science
+HSC2400078,অদিতি যাদব,Sylhet,2.37,2024-04-29,True,Barishal Board,Business Studies
+HSC2400079,শুভ প্রধান,Chattogram,1.06,2024-06-11,True,Rajshahi Board,Science
+HSC2400080,রাজু হাকিম,Khulna,2.27,2024-03-29,True,Chittagong Board,Science
+HSC2400081,ইশতিয়াক রহমান,Chattogram,2.41,2024-06-27,True,Barishal Board,Business Studies
+HSC2400082,শাওন সরকার,Chattogram,3.52,2024-02-16,True,Sylhet Board,Science
+HSC2400083,রুদ্র সিনহা,Chattogram,4.14,2024-05-25,True,Barishal Board,Science
+HSC2400084,অর্ণব সিনহা,Mymensingh,1.43,2024-04-13,True,Rangpur Board,Science
+HSC2400085,চঞ্চল বন্দোপাধ্যায়,Sylhet,3.56,2024-02-19,True,Rangpur Board,Science
+HSC2400086,বাঁধন মন্ডল,Chattogram,2.54,2024-02-19,True,Rajshahi Board,
+HSC2400087,অর্ক মজুমদার,Chattogram,2.56,2024-02-25,True,Rajshahi Board,Arts
+HSC2400088,বিনয় প্রামানিক,Chattogram,4.84,2024-04-14,True,Rangpur Board,Science
+HSC2400089,অলোকা মৃধা,Chattogram,4.51,2024-04-09,True,Barishal Board,Science
+HSC2400090,শাহাবাজ মিঞা,Khulna,1.2,2024-05-23,True,Mymensingh Board,Science
+HSC2400091,অন্তরা মন্ডল,Khulna,1.25,2024-06-16,True,Rajshahi Board,Business Studies
+HSC2400092,বৃষ্টি দাস,Khulna,1.24,2024-06-17,True,Dhaka Board,Humanities
+HSC2400093,রোহিত ব্যানার্জি,Khulna,1.52,2024-05-01,True,Chittagong Board,Arts
+HSC2400094,আমায়া দে,Khulna,4.88,2024-04-01,True,Chittagong Board,Arts
+HSC2400095,ইমন মিঞা,Chattogram,2.06,2024-06-06,True,Rangpur Board,Science
+HSC2400096,ইশিতা জাহান,Barishal,3.06,2024-04-10,True,Barishal Board,Business Studies
+HSC2400097,আজাদ মোড়ল,Sylhet,3.55,2024-06-14,False,Khulna Board,Science
+HSC2400098,সাব্বির তালুকদার,Barishal,2.53,2024-05-31,True,Mymensingh Board,Business Studies
+HSC2400099,ইউসুফ বিশ্বাস,Khulna,2.67,2024-02-20,True,Mymensingh Board,Business Studies
+HSC2400100,রহিম কাদের,Barishal,2.64,2024-04-25,True,Chittagong Board,Arts
+HSC2400101,কাবেরি চৌধুরী,Chattogram,3.89,2024-03-09,True,Rangpur Board,Arts
+HSC2400102,ইশিতা জাহান,Dhaka,2.16,2024-04-30,True,Chittagong Board,Science
+HSC2400103,সাবের হুরাইরা,Dhaka,1.8,2024-05-13,True,Chittagong Board,Science
+HSC2400104,অর্পিতা সাহা,Rangpur,4.32,2024-04-13,True,Mymensingh Board,Arts
+HSC2400105,প্রশান্ত কুমার,Khulna,3.43,2024-03-28,True,Chittagong Board,Science
+HSC2400106,অমল মোড়ল,Khulna,1.53,2024-04-02,True,Chittagong Board,Arts
+HSC2400107,সাব্বির ইসলাম,Dhaka,2.81,2024-02-14,True,Rajshahi Board,Arts
+HSC2400108,রহিম মন্ডল,Dhaka,2.25,2024-06-06,True,Rangpur Board,Arts
+HSC2400109,কাবেরি দেব,Chattogram,1.84,2024-05-06,True,Rajshahi Board,Humanities
+HSC2400110,জয়ন্ত গাঙ্গুলি,Barishal,3.09,2024-05-25,True,Chittagong Board,Science
+HSC2400111,তন্ময় তালুকদার,Chattogram,3.29,2024-03-17,True,Khulna Board,Arts
+HSC2400112,আরিয়ান হাকিম,Dhaka,4.19,2024-03-03,True,Chittagong Board,Arts
+HSC2400113,কাফি মোড়ল,Chattogram,4.53,2024-04-13,True,Khulna Board,Arts
+HSC2400114,রাজু রায়,Chattogram,2.6,2024-04-27,True,Barishal Board,Science
+HSC2400115,শাহজাহান ইসলাম,Khulna,4.09,2024-03-03,False,Chittagong Board,Science
+HSC2400116,ইজাজ প্রামানিক,Sylhet,2.55,2024-06-20,True,Khulna Board,Science
+HSC2400117,রাশেদুল বিশ্বাস,Chattogram,3.32,2024-03-14,True,Chittagong Board,Science
+HSC2400118,প্রিয়াঙ্কা মৃধা,Barishal,3.47,2024-03-18,True,Rajshahi Board,Arts
+HSC2400119,অনন্যা বোস,Chattogram,1.62,2024-06-29,True,Rangpur Board,Science
+HSC2400120,জয়দীপ তালুকদার,Khulna,4.9,2024-04-06,True,Chittagong Board,Science
+HSC2400121,প্রশান্ত চৌধুরী,Dhaka,1.25,2024-03-09,True,Rajshahi Board,Business Studies
+HSC2400122,রোহিত আওয়াল,Dhaka,1.77,2024-02-16,True,Barishal Board,Arts
+HSC2400123,লতা দত্ত,Khulna,2.92,2024-03-07,True,Rangpur Board,Arts
+HSC2400124,আকাশ ইসলাম,Dhaka,1.25,2024-04-01,True,Khulna Board,Arts
+HSC2400125,অহনা খান,Khulna,2.97,2024-03-04,False,Sylhet Board,Arts
+HSC2400126,বাকের প্রামানিক,,4.4,2024-04-27,True,Khulna Board,Science
+HSC2400127,আজম আবদুল্লাহ,Chattogram,1.5,2024-05-07,False,Mymensingh Board,Science
+HSC2400128,আমায়া মোড়ল,Chattogram,3.76,2024-06-09,True,Mymensingh Board,Humanities
+HSC2400129,ইকবাল মৃধা,Chattogram,1.34,2024-06-28,True,Rangpur Board,Arts
+HSC2400130,আশ্বিনী ঘোষ,Khulna,1.26,2024-05-25,True,Dhaka Board,Business Studies
+HSC2400131,অনিন্দিতা তালুকদার,Barishal,2.38,2024-04-08,True,Rajshahi Board,Arts
+HSC2400132,কাজল হোসাইন,Khulna,3.63,2024-02-14,True,Barishal Board,Business Studies
+HSC2400133,মিলন কান্ত,Dhaka,4.88,2024-04-26,True,Chittagong Board,Business Studies
+HSC2400134,শুভ উদ্দিন,Dhaka,4.84,2024-05-06,True,Dhaka Board,Science
+HSC2400135,রাহুল মন্ডল,Dhaka,2.1,2024-05-03,True,Rangpur Board,Humanities
+HSC2400136,অভি হোসাইন,Barishal,4.23,2024-06-20,False,Khulna Board,Science
+HSC2400137,জয়ন্ত মোড়ল,Mymensingh,3.93,2024-05-23,True,Rajshahi Board,Science
+HSC2400138,অজয় বর্মন,Khulna,2.95,2024-03-19,False,Barishal Board,Humanities
+HSC2400139,আশালতা সিনহা,Barishal,2.65,2024-05-09,True,Sylhet Board,Humanities
+HSC2400140,শহিদুল হোসাইন,Khulna,2.77,2024-05-12,True,Rangpur Board,Science
+HSC2400141,মুশফিক মজুমদার,Barishal,1.82,2024-03-25,True,Chittagong Board,Arts
+HSC2400142,রহিম বিশ্বাস,Khulna,2.0,2024-03-25,True,Chittagong Board,Science
+HSC2400143,বাসির আক্তার,Barishal,1.15,2024-06-29,True,Rangpur Board,Arts
+HSC2400144,ইমতিয়াজ উদ্দিন,Sylhet,2.07,2024-06-03,True,Rangpur Board,Humanities
+HSC2400145,রাজু ইসলাম,Khulna,1.95,2024-02-14,True,Khulna Board,Business Studies
+HSC2400146,বাঁধন তাবাসসুম,,2.48,2024-03-11,True,Rajshahi Board,Science
+HSC2400147,জগদীশ দে,Barishal,2.44,2024-04-27,False,Sylhet Board,Arts
+HSC2400148,তন্ময় সাহা,Chattogram,3.05,2024-05-28,False,Barishal Board,Arts
+HSC2400149,আরাধ্যা মোড়ল,,2.11,2024-05-20,True,Rangpur Board,Science
+HSC2400150,আলিয়া চৌধুরী,Dhaka,4.98,2024-02-03,True,Rajshahi Board,Arts

@@ -1,0 +1,12 @@
+2026-12-15 09:59:12 UTC | 7B PIPELINE START (epochs=2, 1 training seed)
+2026-12-15 09:59:12 UTC | STAGE START: 04_train_qlora_seed1
+2026-12-15 10:21:37 UTC | STAGE END:   04_train_qlora_seed1  (ok, 22 min)
+2026-12-15 10:21:37 UTC | STAGE START: 05_evaluate
+2026-12-15 10:29:01 UTC | STAGE END:   05_evaluate  (ok, 7 min)
+2026-12-15 10:29:01 UTC | STAGE START: 06_report
+2026-12-15 10:29:04 UTC | STAGE END:   06_report  (ok, 0 min)
+2026-12-15 10:29:04 UTC | STAGE START: 07_ds1000 (optional)
+2026-12-15 10:33:00 UTC | STAGE END:   07_ds1000  (ok)
+2026-12-15 10:33:00 UTC | STAGE START: 10_report_final
+2026-12-15 10:33:03 UTC | STAGE END:   10_report_final  (ok, 0 min)
+2026-12-15 10:33:03 UTC | 7B PIPELINE DONE

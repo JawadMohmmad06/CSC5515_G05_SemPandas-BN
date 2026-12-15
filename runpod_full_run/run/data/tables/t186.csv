@@ -1,0 +1,146 @@
+transaction_id,date,vehicle_type,toll_amount_bdt,payment_method,entry_plaza,jela,is_electronic
+PB00001,2024-04-29,Bus,1897.0,Card,Munshiganj North,মাগুরা,True
+PB00002,2024-06-16,Sedan,1527.0,Card,Munshiganj North,নারায়ণগঞ্জ,True
+PB00003,2024-11-26,Bus,856.0,Card,Magura East,মুন্সিগঞ্জ,True
+PB00004,2024-08-22,Bus,1225.0,Card,Munshiganj North,নারায়ণগঞ্জ,True
+PB00005,2024-09-25,Van,1361.0,Card,Magura East,মুন্সিগঞ্জ,True
+PB00006,2024-07-10,Bus,1720.0,Mobile Banking,Shariatpur West,নারায়ণগঞ্জ,True
+PB00007,2024-02-04,Bus,1740.0,Card,Munshiganj North,ঢাকা,False
+PB00008,2024-01-15,Van,,Toll Tag,Shariatpur West,মুন্সিগঞ্জ,False
+PB00009,2024-07-17,Bus,2019.0,Toll Tag,Munshiganj South,মুন্সিগঞ্জ,False
+PB00010,2024-03-22,Bus,2054.0,Mobile Banking,Munshiganj North,মুন্সিগঞ্জ,True
+PB00011,2024-07-20,Van,2085.0,Card,Munshiganj North,মুন্সিগঞ্জ,False
+PB00012,2024-11-30,Pickup,1711.0,Card,Shariatpur West,মুন্সিগঞ্জ,False
+PB00013,2024-08-07,Bus,2013.0,Toll Tag,Munshiganj South,মুন্সিগঞ্জ,False
+PB00014,2024-05-20,Bus,1131.0,Toll Tag,Munshiganj North,নারায়ণগঞ্জ,True
+PB00015,2024-04-10,Bus,571.0,Mobile Banking,Magura East,ঢাকা,True
+PB00016,2024-09-14,Truck,372.0,Cash,Magura East,মাগুরা,False
+PB00017,2024-08-10,Bus,2145.0,Card,Magura East,মুন্সিগঞ্জ,True
+PB00018,2024-07-16,Van,1959.0,Card,Munshiganj North,নারায়ণগঞ্জ,False
+PB00019,2024-09-10,Sedan,99.0,Toll Tag,Munshiganj North,নারায়ণগঞ্জ,True
+PB00020,2024-12-30,SUV,1082.0,Toll Tag,Magura East,ঢাকা,True
+PB00021,2024-07-30,Van,2352.0,Card,Munshiganj South,নারায়ণগঞ্জ,False
+PB00022,2024-02-04,Bus,2388.0,Cash,Munshiganj North,নারায়ণগঞ্জ,True
+PB00023,2024-06-27,Bus,,Card,Munshiganj North,নারায়ণগঞ্জ,True
+PB00024,2024-11-04,Van,488.0,Mobile Banking,Munshiganj South,ঢাকা,False
+PB00025,2024-08-20,SUV,1296.0,Cash,Shariatpur West,মুন্সিগঞ্জ,False
+PB00026,2024-05-11,Bus,1351.0,Cash,Munshiganj North,মুন্সিগঞ্জ,True
+PB00027,2024-09-02,Bus,,Card,Munshiganj South,মুন্সিগঞ্জ,True
+PB00028,2024-12-26,Bus,1253.0,Card,Munshiganj North,নারায়ণগঞ্জ,False
+PB00029,2024-02-17,Van,663.0,Toll Tag,Munshiganj North,মাগুরা,True
+PB00030,2024-06-01,Bus,1426.0,Card,Shariatpur West,নারায়ণগঞ্জ,True
+PB00031,2024-09-28,Van,1959.0,Card,Magura East,ঢাকা,True
+PB00032,2024-08-17,Truck,2354.0,Toll Tag,Munshiganj North,মুন্সিগঞ্জ,True
+PB00033,2024-01-08,Sedan,1782.0,Card,Munshiganj South,মুন্সিগঞ্জ,False
+PB00034,2024-05-27,Bus,1379.0,Toll Tag,Munshiganj North,নারায়ণগঞ্জ,False
+PB00035,2024-02-04,Sedan,1191.0,Toll Tag,Munshiganj South,ঢাকা,True
+PB00036,2024-02-07,Van,1498.0,Toll Tag,Munshiganj North,মুন্সিগঞ্জ,True
+PB00037,2024-08-26,Bus,727.0,Toll Tag,Magura East,শরীয়তপুর,True
+PB00038,2024-04-12,Van,1785.0,Card,Munshiganj North,মাগুরা,False
+PB00039,2024-04-01,Sedan,385.0,Card,Magura East,ঢাকা,True
+PB00040,2024-12-16,Bus,126.0,Cash,Shariatpur West,নারায়ণগঞ্জ,True
+PB00041,2024-11-08,Van,1973.0,Card,Munshiganj North,ঢাকা,False
+PB00042,2024-10-21,Bus,409.0,Card,Munshiganj South,নারায়ণগঞ্জ,True
+PB00043,2024-11-06,SUV,1129.0,Toll Tag,Munshiganj South,মুন্সিগঞ্জ,True
+PB00044,2024-12-15,Van,1324.0,Card,Shariatpur West,ঢাকা,False
+PB00045,2024-01-28,Van,2111.0,Toll Tag,Munshiganj North,ঢাকা,True
+PB00046,2024-01-21,SUV,295.0,Mobile Banking,Shariatpur West,মুন্সিগঞ্জ,True
+PB00047,2024-01-22,Van,1002.0,Cash,Munshiganj North,নারায়ণগঞ্জ,True
+PB00048,2024-10-02,Pickup,321.0,Cash,Munshiganj North,মুন্সিগঞ্জ,True
+PB00049,2024-07-26,SUV,1094.0,Toll Tag,Munshiganj North,শরীয়তপুর,False
+PB00050,2024-05-19,SUV,169.0,Toll Tag,Munshiganj North,নারায়ণগঞ্জ,True
+PB00051,2024-04-02,Truck,793.0,Mobile Banking,Munshiganj South,ঢাকা,True
+PB00052,2024-03-31,Bus,2105.0,Card,Munshiganj North,মুন্সিগঞ্জ,True
+PB00053,2024-03-27,Bus,,Card,Magura East,নারায়ণগঞ্জ,True
+PB00054,2024-10-01,Bus,516.0,Toll Tag,Shariatpur West,নারায়ণগঞ্জ,True
+PB00055,2024-11-01,SUV,1469.0,Card,Munshiganj North,ঢাকা,False
+PB00056,2024-07-08,Van,53.0,Card,Munshiganj North,ঢাকা,True
+PB00057,2024-10-26,Bus,1882.0,Card,Munshiganj North,মাগুরা,True
+PB00058,2024-07-30,Bus,1292.0,Card,Shariatpur West,মুন্সিগঞ্জ,True
+PB00059,2024-02-18,Bus,2053.0,Mobile Banking,Munshiganj North,মাগুরা,False
+PB00060,2024-09-27,Bus,1442.0,Cash,Magura East,নারায়ণগঞ্জ,False
+PB00061,2024-07-06,Bus,2040.0,Cash,Munshiganj South,নারায়ণগঞ্জ,True
+PB00062,2024-09-15,Van,1364.0,Cash,Munshiganj South,নারায়ণগঞ্জ,True
+PB00063,2024-04-17,Sedan,824.0,Toll Tag,Shariatpur West,নারায়ণগঞ্জ,False
+PB00064,2024-05-17,Truck,1193.0,Toll Tag,Munshiganj North,নারায়ণগঞ্জ,True
+PB00065,2024-11-22,SUV,1166.0,Cash,Shariatpur West,ঢাকা,True
+PB00066,2024-06-11,Van,2303.0,Card,Shariatpur West,নারায়ণগঞ্জ,True
+PB00067,2024-02-11,Bus,2214.0,Cash,Magura East,মুন্সিগঞ্জ,True
+PB00068,2024-08-25,Bus,1059.0,Card,Magura East,মাগুরা,True
+PB00069,2024-11-15,Bus,256.0,Cash,Shariatpur West,মাগুরা,True
+PB00070,2024-11-04,Bus,845.0,Card,Shariatpur West,মাগুরা,True
+PB00071,2024-02-03,Sedan,2244.0,Card,Munshiganj South,শরীয়তপুর,False
+PB00072,2024-12-15,Van,438.0,Mobile Banking,Munshiganj South,মুন্সিগঞ্জ,True
+PB00073,2024-04-30,Van,,Mobile Banking,Munshiganj South,মাগুরা,True
+PB00074,2024-09-08,Van,101.0,Toll Tag,Magura East,শরীয়তপুর,True
+PB00075,2024-06-13,Van,863.0,Cash,Munshiganj South,মুন্সিগঞ্জ,False
+PB00076,2024-12-18,Van,2211.0,Card,Shariatpur West,নারায়ণগঞ্জ,True
+PB00077,2024-07-16,Bus,2280.0,Cash,Munshiganj North,নারায়ণগঞ্জ,True
+PB00078,2024-07-10,SUV,1265.0,Card,Shariatpur West,নারায়ণগঞ্জ,True
+PB00079,2024-03-17,Bus,1190.0,Card,Magura East,মাগুরা,False
+PB00080,2024-10-06,Bus,1805.0,Mobile Banking,Shariatpur West,নারায়ণগঞ্জ,True
+PB00081,2024-12-12,Sedan,404.0,Card,Magura East,মুন্সিগঞ্জ,False
+PB00082,2024-09-05,Truck,1757.0,Card,Munshiganj North,নারায়ণগঞ্জ,True
+PB00083,2024-08-25,Sedan,,,Munshiganj North,মাগুরা,False
+PB00084,2024-10-10,Bus,405.0,,Shariatpur West,নারায়ণগঞ্জ,True
+PB00085,2024-04-24,SUV,2441.0,Card,Magura East,মুন্সিগঞ্জ,True
+PB00086,2024-03-15,Bus,1596.0,Card,Magura East,মুন্সিগঞ্জ,False
+PB00087,2024-11-12,Sedan,223.0,Cash,Magura East,ঢাকা,False
+PB00088,2024-08-05,Van,154.0,Toll Tag,Magura East,মাগুরা,True
+PB00089,2024-09-30,Bus,2127.0,Mobile Banking,Shariatpur West,মাগুরা,True
+PB00090,2024-04-11,Van,291.0,Mobile Banking,Munshiganj North,মুন্সিগঞ্জ,True
+PB00091,2024-12-07,Pickup,1477.0,Mobile Banking,Magura East,নারায়ণগঞ্জ,False
+PB00092,2024-02-05,Bus,2446.0,Cash,Shariatpur West,নারায়ণগঞ্জ,True
+PB00093,2024-08-08,Van,543.0,Card,Munshiganj North,মুন্সিগঞ্জ,False
+PB00094,2024-10-04,Van,1773.0,Mobile Banking,Magura East,ঢাকা,False
+PB00095,2024-12-14,Bus,1154.0,Mobile Banking,Shariatpur West,ঢাকা,False
+PB00096,2024-05-05,SUV,1893.0,Card,Munshiganj North,মুন্সিগঞ্জ,False
+PB00097,2024-06-11,Bus,122.0,Card,Magura East,ঢাকা,True
+PB00098,2024-01-07,SUV,1902.0,Card,Munshiganj South,শরীয়তপুর,True
+PB00099,2024-11-29,Bus,1076.0,Card,Shariatpur West,নারায়ণগঞ্জ,False
+PB00100,2024-07-24,Bus,2371.0,Mobile Banking,Munshiganj North,ঢাকা,True
+PB00101,2024-03-08,SUV,1858.0,Card,Munshiganj North,নারায়ণগঞ্জ,True
+PB00102,2024-06-30,Sedan,576.0,Card,Munshiganj South,নারায়ণগঞ্জ,True
+PB00103,2024-08-27,Sedan,1862.0,Card,Munshiganj North,শরীয়তপুর,True
+PB00104,2024-05-03,Sedan,1682.0,Card,Munshiganj South,মুন্সিগঞ্জ,True
+PB00105,2024-05-29,Bus,827.0,Toll Tag,Munshiganj North,মুন্সিগঞ্জ,True
+PB00106,2024-10-24,Van,1189.0,Mobile Banking,Shariatpur West,মুন্সিগঞ্জ,True
+PB00107,2024-12-23,Bus,1787.0,Toll Tag,Magura East,নারায়ণগঞ্জ,True
+PB00108,2024-07-28,Bus,1096.0,Card,Magura East,নারায়ণগঞ্জ,True
+PB00109,2024-09-18,Van,493.0,Mobile Banking,Munshiganj South,মুন্সিগঞ্জ,False
+PB00110,2024-03-22,Bus,298.0,Card,Munshiganj South,নারায়ণগঞ্জ,False
+PB00111,2024-09-03,Bus,1207.0,Mobile Banking,Munshiganj North,নারায়ণগঞ্জ,True
+PB00112,2024-03-18,Bus,2360.0,Toll Tag,Shariatpur West,মাগুরা,False
+PB00113,2024-09-17,SUV,1233.0,Mobile Banking,Munshiganj North,মুন্সিগঞ্জ,True
+PB00114,2024-05-20,Bus,,Card,Munshiganj North,ঢাকা,True
+PB00115,2024-04-24,Van,822.0,Card,Munshiganj North,ঢাকা,True
+PB00116,2024-06-22,Pickup,802.0,Card,Shariatpur West,মুন্সিগঞ্জ,True
+PB00117,2024-03-16,Bus,1893.0,Card,Magura East,মুন্সিগঞ্জ,True
+PB00118,2024-01-05,Bus,2017.0,,Munshiganj South,নারায়ণগঞ্জ,True
+PB00119,2024-07-25,SUV,2459.0,Card,Munshiganj North,মুন্সিগঞ্জ,True
+PB00120,2024-06-08,Sedan,1047.0,Toll Tag,Munshiganj North,ঢাকা,False
+PB00121,2024-03-25,Van,2403.0,Card,Munshiganj North,শরীয়তপুর,False
+PB00122,2024-11-20,Bus,1995.0,Toll Tag,Shariatpur West,নারায়ণগঞ্জ,False
+PB00123,2024-12-28,Sedan,1380.0,Mobile Banking,Munshiganj North,নারায়ণগঞ্জ,True
+PB00124,2024-12-02,SUV,536.0,Card,Shariatpur West,মাগুরা,False
+PB00125,2024-10-17,Bus,1978.0,Card,Munshiganj South,মুন্সিগঞ্জ,True
+PB00126,2024-02-28,Truck,1132.0,Toll Tag,Munshiganj North,ঢাকা,True
+PB00127,2024-12-29,Bus,1815.0,,Magura East,শরীয়তপুর,True
+PB00128,2024-03-13,Bus,2349.0,Cash,Shariatpur West,মুন্সিগঞ্জ,True
+PB00129,2024-07-08,Sedan,2144.0,Card,Shariatpur West,মাগুরা,True
+PB00130,2024-02-08,Truck,2445.0,Toll Tag,Munshiganj North,মাগুরা,True
+PB00131,2024-06-16,Bus,,Card,Munshiganj North,মুন্সিগঞ্জ,True
+PB00132,2024-03-11,Bus,940.0,Toll Tag,Magura East,মাগুরা,True
+PB00133,2024-09-15,Truck,1549.0,Toll Tag,Munshiganj North,মুন্সিগঞ্জ,False
+PB00134,2024-07-02,Van,1376.0,Card,Magura East,মাগুরা,False
+PB00135,2024-10-23,SUV,1882.0,Card,Munshiganj North,নারায়ণগঞ্জ,False
+PB00136,2024-10-02,SUV,2403.0,Mobile Banking,Munshiganj North,মাগুরা,False
+PB00137,2024-12-19,Van,272.0,Mobile Banking,Munshiganj South,মাগুরা,False
+PB00138,2024-03-27,Bus,1451.0,Card,Munshiganj North,মাগুরা,True
+PB00139,2024-07-20,Truck,1722.0,Card,Shariatpur West,নারায়ণগঞ্জ,False
+PB00140,2024-01-07,Bus,349.0,Toll Tag,Shariatpur West,নারায়ণগঞ্জ,True
+PB00141,2024-01-15,SUV,965.0,Card,Munshiganj South,ঢাকা,False
+PB00142,2024-10-15,Bus,2040.0,Toll Tag,Shariatpur West,শরীয়তপুর,True
+PB00143,2024-12-27,Sedan,1076.0,Card,Magura East,নারায়ণগঞ্জ,False
+PB00144,2024-05-10,Bus,998.0,Mobile Banking,Shariatpur West,নারায়ণগঞ্জ,True
+PB00145,2024-02-29,Pickup,176.0,Mobile Banking,Munshiganj North,ঢাকা,False

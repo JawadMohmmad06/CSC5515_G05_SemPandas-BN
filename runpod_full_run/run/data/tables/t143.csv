@@ -1,0 +1,121 @@
+mut_id,upazila_name,khatian_no,land_area_decimal,mutation_type,jot_dar,nibeddaar,submission_date,is_verified,status_remark
+MTN00001,Dhaka,12248.0,17.75,Inheritance,তামিম সিনহা,মিলা মন্ডল,2025-06-15,True,Rejected
+MTN00002,Khulna,62878.0,15.35,Sale,ঋষিতা মৃধা,মৃনাল সিং,2024-01-13,False,Cancelled
+MTN00003,Barishal,14021.0,2.53,Gift,আদি প্রামানিক,আনন্দ ঘোষ,2025-12-15,True,Rejected
+MTN00004,Sylhet,92065.0,17.98,Inheritance,কুনাল দত্ত,মিলন ঠাকুর,2023-04-27,True,Pending
+MTN00005,Barishal,61500.0,43.0,Exchange,ইউসুফ প্রামানিক,সুরভি দত্ত,2024-04-02,True,Pending
+MTN00006,Dhaka,93378.0,8.49,Inheritance,মিম চট্টোপাধ্যায়,আরুণি মজুমদার,2024-04-14,True,Rejected
+MTN00007,Barishal,14420.0,10.85,Inheritance,শাহজাহান প্রামানিক,বাঁধন বেগম,2023-02-25,True,Pending
+MTN00008,Dhaka,97891.0,23.92,,কাবেরি সরকার,অভি পোদ্দার,2023-04-06,True,Under Review
+MTN00009,Dhaka,61545.0,10.67,Sale,রাজু মন্ডল,আশীষ মৃধা,2024-07-15,True,Cancelled
+MTN00010,Rangpur,71143.0,26.93,Partition,বিরাট মন্ডল,ঋষিতা সিনহা,2024-01-24,True,Rejected
+MTN00011,Chattogram,94176.0,35.86,Sale,ইউসুফ আক্তার,নাইম কাদের,2025-09-28,True,Under Review
+MTN00012,Barishal,35636.0,29.05,Sale,জয়ন্ত মিশ্র,তুষার উদ্দিন,2025-09-23,True,Pending
+MTN00013,Chattogram,46943.0,20.85,Inheritance,আয়ুশি প্রামানিক,অদিতি মোড়ল,2024-01-27,True,Approved
+MTN00014,Khulna,82599.0,12.93,Partition,সৌম্য সিনহা,বাকের ইসলাম,2024-12-25,True,Pending
+MTN00015,Dhaka,56019.0,11.89,Partition,প্রিয়ম প্রামানিক,ঋষিতা সিং,2024-11-13,True,Cancelled
+MTN00016,Barishal,13116.0,14.72,Inheritance,তামিম মজুমদার,জয়ন্ত সিনহা,2023-04-24,True,Cancelled
+MTN00017,Barishal,46959.0,46.56,Exchange,আনিস মোড়ল,অজিত প্রামানিক,2024-02-10,True,Cancelled
+MTN00018,Barishal,83286.0,42.24,Inheritance,বাকের সরকার,আকাশ হক,2025-05-04,True,Pending
+MTN00019,Chattogram,5303.0,17.97,Gift,রহিম মৃধা,রাসেল আওয়াল,2025-07-04,True,Cancelled
+MTN00020,Barishal,16538.0,45.24,Gift,অজয় ঠাকুর,জগদীশ রায়,2025-01-09,False,Cancelled
+MTN00021,Barishal,75108.0,21.96,Inheritance,রাসেল মন্ডল,জয়দীপ দেব,2025-12-12,True,Approved
+MTN00022,Sylhet,5501.0,44.56,Gift,রাজু হোসাইন,ইজাজ মজুমদার,2025-08-08,False,Pending
+MTN00023,Mymensingh,83078.0,12.98,Gift,কাবেরি বসু,অর্ঘ্য দাস,2025-07-14,True,Cancelled
+MTN00024,Barishal,71050.0,40.11,Partition,সুশান্ত মিশ্র,প্রিয়াঙ্কা মোড়ল,2025-03-26,True,Cancelled
+MTN00025,Barishal,88218.0,45.64,Exchange,জগদীশ মিশ্র,রহিম আওয়াল,2025-10-10,True,Rejected
+MTN00026,Barishal,38871.0,33.72,Sale,আরিয়ান হাকিম,অক্ষয় মজুমদার,2025-12-01,False,Cancelled
+MTN00027,Sylhet,,18.63,Gift,শুভশ্রী মৃধা,অশোক বর্মন,2024-08-21,True,Rejected
+MTN00028,Barishal,76812.0,43.75,Inheritance,মিলা আওয়াল,করিম ইসলাম,2024-01-25,True,Cancelled
+MTN00029,Khulna,41152.0,20.55,Gift,লিটন বিশ্বাস,এনামুল হোসাইন,2025-11-21,True,Cancelled
+MTN00030,Barishal,34623.0,32.8,,নাইম আলি,ডলি মৃধা,2024-04-29,True,Pending
+MTN00031,Barishal,3161.0,45.23,Inheritance,করিম আবদুল্লাহ,প্রদ্যুম্ন মজুমদার,2023-07-25,True,Rejected
+MTN00032,Dhaka,79840.0,45.13,Court Order,ইমন চন্দ্র,আরাধ্যা মন্ডল,2024-10-25,True,Approved
+MTN00033,Barishal,27514.0,41.6,Exchange,প্রশান্ত মন্ডল,ইশতিয়াক মন্ডল,2024-05-21,True,Rejected
+MTN00034,Rajshahi,79693.0,43.2,Inheritance,প্রত্যয় মৃধা,আশ্বিনী সরকার,2023-05-20,True,Pending
+MTN00035,Dhaka,23227.0,39.87,Exchange,রিনা সিনহা,নয়ন মুখার্জি,2025-01-14,True,Approved
+MTN00036,Rajshahi,7858.0,41.18,Exchange,অনিন্দিতা চন্দ্র,বাসির মজুমদার,2024-10-26,True,Pending
+MTN00037,Khulna,8469.0,13.56,Partition,রায়হান চৌধুরী,অর্ণব তালুকদার,2023-06-10,True,Rejected
+MTN00038,Mymensingh,20064.0,10.19,Inheritance,আমায়া মিশ্র,আরিয়া পাণ্ডে,2025-01-01,True,Pending
+MTN00039,Barishal,57981.0,1.0,Gift,ইজাজ প্রামানিক,ইমতিয়াজ উদ্দিন,2023-01-04,True,Cancelled
+MTN00040,Sylhet,39603.0,23.74,Sale,প্রিয়ম প্রামানিক,মুনতাসির আবদুল্লাহ,2024-11-21,False,Pending
+MTN00041,Barishal,72814.0,25.19,Gift,ইমন তালুকদার,ডলি সরকার,2025-09-14,True,Approved
+MTN00042,Barishal,35325.0,46.28,Inheritance,শান্ত বোস,কুনাল প্রামানিক,2025-03-16,True,Rejected
+MTN00043,Chattogram,66774.0,7.23,Court Order,অর্ঘ্য সরকার,রায়হান আলম,2023-05-06,True,Rejected
+MTN00044,Rajshahi,11423.0,36.99,Sale,আবির সিনহা,মুনতাকিম চৌধুরী,2023-01-17,True,Cancelled
+MTN00045,Dhaka,37518.0,27.73,Inheritance,রাশেদ জামান,বিপাশা ঘোষ,2025-05-06,True,Rejected
+MTN00046,Dhaka,32395.0,13.13,Sale,বৃষ্টি খানম,আতাহার চৌধুরী,2025-09-10,True,Approved
+MTN00047,Dhaka,35026.0,19.38,,আশা বিশ্বাস,ইউসুফ চৌধুরী,2023-11-27,True,Cancelled
+MTN00048,Barishal,38182.0,20.64,Sale,প্রিয়াঙ্কা প্রামানিক,বাঁধন মুখার্জি,2023-06-07,True,Approved
+MTN00049,Sylhet,45531.0,40.8,Inheritance,লতা মন্ডল,করিম রহমান,2024-09-14,True,Approved
+MTN00050,Rajshahi,89007.0,42.96,Gift,কুনাল বর্মন,বিদ্যা গাঙ্গুলি,2023-04-03,False,Cancelled
+MTN00051,Mymensingh,56258.0,39.95,Exchange,রিনা মন্ডল,মিলা প্রামানিক,2025-11-25,False,Approved
+MTN00052,Sylhet,8216.0,1.63,Sale,ইশতিয়াক তালুকদার,আশুতোষ বসু,2025-10-19,True,Rejected
+MTN00053,Dhaka,17305.0,7.99,Gift,মাধু বর্মন,অভি প্রামানিক,2025-03-07,True,Under Review
+MTN00054,Chattogram,85228.0,13.58,Inheritance,প্রশান্ত ঘোষ,অঞ্জনা আরা,2024-11-04,True,Cancelled
+MTN00055,Khulna,19044.0,15.61,Inheritance,রাসেল তালুকদার,করিম মজুমদার,2023-03-20,True,Approved
+MTN00056,Chattogram,,10.52,Exchange,অন্তরা প্রামানিক,আবির প্রধান,2023-04-28,False,Cancelled
+MTN00057,Dhaka,5962.0,45.77,Partition,ইমন মুখার্জি,ইমতিয়াজ উদ্দিন,2024-03-21,True,Pending
+MTN00058,Sylhet,21406.0,41.74,Sale,শাহাবাজ মজুমদার,তুষার কুমার,2025-06-15,True,Cancelled
+MTN00059,Khulna,99584.0,37.24,Sale,মুশফিক চৌধুরী,মিলা খান,2024-05-31,True,Cancelled
+MTN00060,Chattogram,62864.0,2.3,,প্রিয়ম প্রামানিক,চঞ্চল মিঞা,2024-05-31,True,Cancelled
+MTN00061,Sylhet,78784.0,23.42,Exchange,মাধুরী ঘোষ,দূর্গা সিনহা,2025-05-30,True,Cancelled
+MTN00062,Chattogram,12930.0,39.18,Gift,অন্তরা শুক্লা,জয়দীপ যাদব,2023-03-02,True,Cancelled
+MTN00063,Chattogram,24947.0,12.51,Sale,অদিতি মোড়ল,আমায়া চ্যাটার্জি,2025-12-25,False,Rejected
+MTN00064,Barishal,74804.0,32.77,Gift,মাধু চট্টোপাধ্যায়,আশুতোষ মৃধা,2024-11-08,True,Rejected
+MTN00065,Chattogram,34642.0,41.86,Gift,সাব্বির চৌধুরী,আশা প্রামানিক,2024-10-19,True,Pending
+MTN00066,Sylhet,85758.0,37.43,Inheritance,দূর্গা শুক্লা,বিরাট চৌধুরী,2024-01-06,False,Pending
+MTN00067,Chattogram,34102.0,8.68,,নাদিম উদ্দিন,রহিম মোড়ল,2025-04-03,True,Approved
+MTN00068,Rangpur,68174.0,38.23,Gift,অঞ্জনা পাণ্ডে,শাহজাহান মজুমদার,2023-01-01,True,Cancelled
+MTN00069,Chattogram,63291.0,43.37,Inheritance,কাফি মন্ডল,জনা গাঙ্গুলি,2025-08-14,False,Cancelled
+MTN00070,Barishal,57931.0,36.57,Inheritance,তুষার কাদের,অর্না আলি,2024-02-26,False,Cancelled
+MTN00071,Dhaka,96551.0,38.74,Court Order,মুনতাকিম মৃধা,অলোকা চন্দ্র,2024-02-18,True,Rejected
+MTN00072,Barishal,42816.0,27.56,Sale,মিনা আবদুল্লাহ,নাইম মন্ডল,2024-01-28,True,Cancelled
+MTN00073,Chattogram,45227.0,43.72,Exchange,রাজু জামান,অর্ক ঘোষ,2025-01-31,False,Cancelled
+MTN00074,Sylhet,53356.0,46.44,Exchange,সুশান্ত ঘোষ,অজিত মন্ডল,2023-07-22,True,Cancelled
+MTN00075,Sylhet,57737.0,43.47,Court Order,আলিয়া চৌধুরী,অর্পিতা আরা,2024-10-30,True,Approved
+MTN00076,Barishal,29521.0,30.64,Exchange,নাইম মোড়ল,কাবেরি মন্ডল,2024-02-27,True,Rejected
+MTN00077,Sylhet,52323.0,36.76,,বিরাট রায়,অহনা মজুমদার,2024-09-10,True,Under Review
+MTN00078,Barishal,80348.0,30.42,Gift,অদৃতা দত্ত,মাধু ঘোষ,2024-03-23,True,Pending
+MTN00079,Dhaka,83154.0,46.64,Inheritance,শাহজাহান আলি,শাহাবাজ আক্তার,2023-09-12,True,Rejected
+MTN00080,Khulna,40859.0,32.65,Exchange,প্রিয়ম মন্ডল,জনা জামান,2025-10-24,False,Rejected
+MTN00081,Chattogram,78830.0,39.12,Inheritance,রাজু চট্টোপাধ্যায়,একরামুল সিনহা,2024-11-07,True,Pending
+MTN00082,Barishal,37785.0,8.15,Sale,শাহাবাজ আক্তার,আনন্দ দাস,2024-02-21,True,Cancelled
+MTN00083,Dhaka,37801.0,49.7,Exchange,নিশিতা হুরাইরা,সুশান্ত মৃধা,2025-05-19,True,Under Review
+MTN00084,Khulna,44237.0,1.58,Inheritance,রহিম সরকার,বৃষ্টি বিশ্বাস,2025-03-21,True,Pending
+MTN00085,Chattogram,50060.0,45.54,Inheritance,অর্ঘ্য দেব,নাদিম তালুকদার,2023-08-21,True,Rejected
+MTN00086,Rangpur,59193.0,17.97,Sale,নয়ন ঘোষ,শেখর চ্যাটার্জি,2025-09-06,False,Under Review
+MTN00087,Barishal,73350.0,11.74,Sale,করিম সরকার,অর্পিতা রহমান,2025-10-22,True,Rejected
+MTN00088,Khulna,44853.0,46.05,Gift,আজম খান,মাধু মন্ডল,2023-03-21,True,Pending
+MTN00089,Mymensingh,65451.0,1.8,Sale,রোহিত হুরাইরা,প্রীতি সরকার,2023-02-13,True,Rejected
+MTN00090,Khulna,80361.0,8.93,Gift,রাশেদ আওয়াল,আরুণি দাস,2025-09-11,True,Approved
+MTN00091,Khulna,12996.0,1.95,Inheritance,প্রত্যয় কান্ত,আনিস মোড়ল,2023-11-14,True,Rejected
+MTN00092,Barishal,778.0,29.13,Sale,করিম আলি,নাদিম মোড়ল,2025-08-28,True,Rejected
+MTN00093,Chattogram,49467.0,48.8,Sale,অশোক বর্মন,রাহুল মিঞা,2024-08-31,False,Pending
+MTN00094,Sylhet,52806.0,33.46,Exchange,আবির চট্টোপাধ্যায়,বিদ্যা পাণ্ডে,2024-08-10,True,Rejected
+MTN00095,Chattogram,89625.0,30.08,Court Order,মিম হাকিম,মুশফিক আলি,2025-07-25,True,Cancelled
+MTN00096,Mymensingh,,26.06,Sale,ঈশানি বসু,মিথিলা হক,2023-08-01,False,Pending
+MTN00097,Barishal,69944.0,27.57,Inheritance,আরাধ্যা মোড়ল,অমল গঙ্গোপাধ্যায়,2025-07-22,False,Under Review
+MTN00098,Rajshahi,5334.0,43.64,Inheritance,অর্ণব পাণ্ডে,অর্পিতা হোসাইন,2024-01-13,False,Approved
+MTN00099,Khulna,6056.0,16.92,Gift,আনিস মজুমদার,অজিত চন্দ্র,2024-04-17,True,Rejected
+MTN00100,Barishal,73450.0,37.43,Inheritance,বিপাশা বাগচী,আয়ুশি ঘোষ,2025-02-22,True,Under Review
+MTN00101,Dhaka,91628.0,23.57,Gift,মাধু বাগচী,নাইম মোড়ল,2023-10-10,True,Rejected
+MTN00102,Sylhet,81171.0,5.1,Gift,আব্বাস বিশ্বাস,ইমতিয়াজ হক,2025-04-10,False,Approved
+MTN00103,Barishal,902.0,30.32,Partition,প্রান্ত মজুমদার,শ্রাবনী মজুমদার,2023-09-22,True,Cancelled
+MTN00104,Sylhet,43207.0,34.67,Inheritance,ইশতিয়াক তালুকদার,আরাধ্যা মন্ডল,2024-10-29,True,Cancelled
+MTN00105,Rajshahi,89245.0,14.55,Partition,তামিম মোড়ল,বাদল রহমান,2023-07-21,True,Rejected
+MTN00106,Dhaka,71038.0,42.6,Inheritance,আদি রহমান,আকাশ আক্তার,2024-11-10,True,Rejected
+MTN00107,Sylhet,24467.0,9.02,Gift,ঈশানি সিনহা,মিলন রহমান,2023-08-09,False,Rejected
+MTN00108,Chattogram,91760.0,1.7,Exchange,মৃত্যুঞ্জয় বিশ্বাস,আবু মজুমদার,2025-06-14,True,Rejected
+MTN00109,Khulna,,33.07,Inheritance,তামিম আক্তার,রাসেল চৌধুরী,2024-08-27,True,Cancelled
+MTN00110,Dhaka,36626.0,14.48,Gift,অন্তরা মোড়ল,আয়ুষ মিশ্র,2023-01-16,True,Approved
+MTN00111,Khulna,4991.0,22.32,Sale,কাবেরি রায়,অর্ক বন্দোপাধ্যায়,2025-04-10,True,Pending
+MTN00112,Barishal,10593.0,35.51,Sale,প্রদ্যুম্ন বিশ্বাস,ইশতিয়াক আক্তার,2025-05-29,True,Cancelled
+MTN00113,Dhaka,81245.0,5.76,Sale,শাওন ব্যানার্জি,প্রিয়ম বিশ্বাস,2024-05-21,True,Rejected
+MTN00114,Sylhet,61806.0,25.05,,অঞ্জনা সিনহা,সাব্বির আবদুল্লাহ,2024-04-02,True,Pending
+MTN00115,Rajshahi,9618.0,8.94,Gift,আরাধ্যা চৌধুরী,আলিয়া চৌধুরী,2023-04-12,True,Rejected
+MTN00116,Mymensingh,,42.84,Inheritance,আয়ুশি বিশ্বাস,বৃষ্টি চট্টোপাধ্যায়,2023-03-05,True,Rejected
+MTN00117,Barishal,,27.0,Gift,নাইম জাহান,প্রীতি মন্ডল,2023-08-08,True,Approved
+MTN00118,Rajshahi,49255.0,21.26,Partition,প্রিয়ম গঙ্গোপাধ্যায়,মোস্তাফিজ আলম,2023-08-14,True,Pending
+MTN00119,Barishal,97234.0,14.66,Gift,শ্রাবনী মন্ডল,রাশেদুল খাতুন,2025-06-07,True,Cancelled
+MTN00120,Dhaka,53421.0,49.99,Court Order,অক্ষয় বসু,অমল মন্ডল,2024-02-07,True,Cancelled

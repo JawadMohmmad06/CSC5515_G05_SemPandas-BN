@@ -1,0 +1,151 @@
+txn_id,jela,upazila,date_of_receipt,amount_bdt,source_country,service_provider,is_recurring,beneficiary_name
+RM00001,Rajshahi,Jhenaidah,2024-03-14,351986.0,UAE,DBBL,False,সৌম্য ঠাকুর
+RM00002,Dhaka,Bagerhat,2025-12-12,119073.0,USA,Western Union,False,মাধু মৃধা
+RM00003,Chattogram,Gazipur,2023-07-21,375178.0,Qatar,bKash,False,মুনতাসির তাবাসসুম
+RM00004,Chattogram,Jhenaidah,2023-11-17,63625.0,Oman,bKash,False,রাজু মন্ডল
+RM00005,Rangpur,Gazipur,2025-11-07,240145.0,UAE,BRAC Bank,True,শেখর মোড়ল
+RM00006,Rajshahi,Kushtia,2024-11-13,433268.0,Kuwait,bKash,False,কাফি বিশ্বাস
+RM00007,Khulna,Dinajpur,2025-07-19,452818.0,Saudi Arabia,bKash,False,অভি খান
+RM00008,Chattogram,Jhenaidah,2024-09-15,165036.0,UAE,Western Union,False,কাজল বেগম
+RM00009,Sylhet,Gazipur,2025-03-11,338442.0,UAE,BRAC Bank,False,রাসেল মৃধা
+RM00010,Rajshahi,Dinajpur,2024-01-05,11081.0,Oman,Western Union,True,আজম আওয়াল
+RM00011,Barisal,Kushtia,2024-09-30,178523.0,Oman,Western Union,True,রাশেদুল আলম
+RM00012,Rangpur,Cox's Bazar,2024-01-02,429777.0,Oman,Nagad,False,মিলা চৌধুরী
+RM00013,Mymensingh,Dinajpur,2024-10-22,54596.0,Kuwait,DBBL,False,রাসেল কাদের
+RM00014,Sylhet,Cox's Bazar,2025-08-30,430697.0,Qatar,bKash,True,রহিম উদ্দিন
+RM00015,Dhaka,Mymensingh Sadar,2025-01-21,265020.0,UAE,BRAC Bank,False,অন্তরা কান্ত
+RM00016,Barisal,Jhenaidah,2024-09-13,22585.0,Kuwait,Western Union,True,আলিয়া হুরাইরা
+RM00017,Rangpur,Jhenaidah,2023-01-26,177737.0,Oman,BRAC Bank,False,মাধু দাস
+RM00018,Dhaka,Cox's Bazar,2024-09-06,169001.0,USA,Western Union,False,মোস্তাফিজ বিশ্বাস
+RM00019,Rangpur,Pabna,2023-09-23,276248.0,USA,Rupay,True,রাশেদ আওয়াল
+RM00020,Chattogram,Cox's Bazar,2023-06-10,397292.0,Kuwait,DBBL,False,শাওন হক
+RM00021,Chattogram,Dinajpur,2023-05-13,152962.0,UAE,Rupay,False,প্রিয়াঙ্কা সিং
+RM00022,Barisal,Jhenaidah,2023-05-30,170120.0,Kuwait,bKash,True,করিম প্রামানিক
+RM00023,Chattogram,Jhenaidah,2025-04-25,267687.0,Oman,BRAC Bank,False,নাইম কাদের
+RM00024,Rajshahi,Sylhet Sadar,2025-11-15,408281.0,UAE,DBBL,False,অমল গাঙ্গুলি
+RM00025,Chattogram,Dinajpur,2023-10-05,399156.0,Kuwait,Western Union,False,মোস্তাফিজ চৌধুরী
+RM00026,Sylhet,Jhenaidah,2023-03-28,33757.0,Oman,Rupay,True,রহিম উদ্দিন
+RM00027,Rajshahi,Sylhet Sadar,2025-11-21,228343.0,Oman,BRAC Bank,True,সজীব মন্ডল
+RM00028,Sylhet,Jhenaidah,2025-08-28,234322.0,Saudi Arabia,bKash,False,আব্বাস সরকার
+RM00029,Rangpur,Mymensingh Sadar,2023-10-05,328263.0,Kuwait,BRAC Bank,True,সৌমিক তালুকদার
+RM00030,Sylhet,Kushtia,2024-11-04,368619.0,UAE,Western Union,False,মোস্তাফিজ চৌধুরী
+RM00031,Sylhet,Mymensingh Sadar,2025-12-25,189128.0,UAE,Western Union,False,অমল প্রামানিক
+RM00032,Mymensingh,Dinajpur,2025-08-16,423819.0,UK,bKash,True,এনামুল মোড়ল
+RM00033,Rajshahi,Comilla,2024-07-02,14999.0,Saudi Arabia,DBBL,False,শুভ প্রামানিক
+RM00034,Mymensingh,Kushtia,2024-06-29,402741.0,USA,Western Union,False,অনন্যা তালুকদার
+RM00035,Sylhet,Kushtia,2025-03-03,436354.0,Saudi Arabia,BRAC Bank,False,রহিম মন্ডল
+RM00036,Rangpur,Kushtia,2023-09-27,13988.0,Kuwait,bKash,True,শুভশ্রী চৌধুরী
+RM00037,Chattogram,Jhenaidah,2025-02-24,391324.0,Oman,BRAC Bank,True,অভিষেক বর্মন
+RM00038,Barisal,Dinajpur,2025-04-04,133703.0,USA,Western Union,True,আরিয়া চৌধুরী
+RM00039,Rangpur,Bagerhat,2024-06-12,164398.0,UK,BRAC Bank,False,আরাধ্যা মোড়ল
+RM00040,Rangpur,Mymensingh Sadar,2024-03-04,211259.0,UK,BRAC Bank,True,মুনতাকিম মোড়ল
+RM00041,Sylhet,Gazipur,2023-08-27,14192.0,Oman,DBBL,True,অহনা আরা
+RM00042,Sylhet,Comilla,2024-12-07,48512.0,Qatar,Nagad,False,আনিস মোড়ল
+RM00043,Rangpur,Cox's Bazar,2024-02-20,493904.0,UK,BRAC Bank,True,মুনতাকিম তাবাসসুম
+RM00044,Sylhet,Bagerhat,2024-05-31,418585.0,USA,DBBL,True,আয়ুষ মন্ডল
+RM00045,Sylhet,Sylhet Sadar,2025-10-10,458674.0,Qatar,DBBL,False,অর্না আওয়াল
+RM00046,Khulna,Dinajpur,2024-08-17,134911.0,UAE,BRAC Bank,True,মোস্তাফিজ তালুকদার
+RM00047,Khulna,Pabna,2025-07-10,297491.0,Kuwait,Western Union,False,অনিন্দিতা চৌধুরী
+RM00048,Dhaka,Kushtia,2023-05-18,52185.0,,BRAC Bank,True,আবির আলম
+RM00049,Khulna,Gazipur,2023-08-13,245507.0,Kuwait,DBBL,False,মাধু বোস
+RM00050,Rajshahi,Jhenaidah,2023-02-16,366274.0,UAE,BRAC Bank,False,তামিম হক
+RM00051,Rajshahi,Comilla,2025-07-17,454470.0,,Western Union,True,রুদ্র প্রামানিক
+RM00052,Dhaka,Bagerhat,2024-02-27,322295.0,Oman,Nagad,False,সাবের মোড়ল
+RM00053,Rajshahi,Jhenaidah,2023-05-25,422348.0,Oman,Nagad,False,আবু বিশ্বাস
+RM00054,Chattogram,Jhenaidah,2023-07-05,323321.0,Saudi Arabia,Western Union,False,আবু মজুমদার
+RM00055,Rajshahi,Comilla,2024-02-21,175998.0,UAE,Western Union,False,আজাদ প্রামানিক
+RM00056,Rangpur,Dinajpur,2025-12-22,49540.0,UAE,DBBL,False,শাহাবাজ চৌধুরী
+RM00057,Barisal,Netrokona,2023-12-20,217192.0,USA,bKash,True,আজম সরকার
+RM00058,Sylhet,Dinajpur,2024-04-23,16349.0,Qatar,BRAC Bank,True,মিলন আলি
+RM00059,Khulna,Comilla,2023-07-19,176012.0,Oman,Western Union,False,চয়ন মোড়ল
+RM00060,Khulna,Netrokona,2023-11-20,470037.0,USA,bKash,False,রুদ্র উদ্দিন
+RM00061,Chattogram,Kushtia,2023-08-08,94950.0,UK,Western Union,False,চঞ্চল আওয়াল
+RM00062,Dhaka,Gazipur,2024-08-16,192294.0,Qatar,Western Union,True,প্রদীপ বিশ্বাস
+RM00063,Mymensingh,Kushtia,2025-12-25,463938.0,Kuwait,Rupay,True,কেয়া বিশ্বাস
+RM00064,Sylhet,Cox's Bazar,2025-07-18,57959.0,Kuwait,DBBL,False,নিশিতা বন্দোপাধ্যায়
+RM00065,Chattogram,Mymensingh Sadar,2023-09-26,495138.0,UAE,Western Union,False,তুষার পোদ্দার
+RM00066,Chattogram,Cox's Bazar,2024-01-08,326643.0,Saudi Arabia,bKash,False,প্রদ্যুম্ন যাদব
+RM00067,Chattogram,Gazipur,2024-03-31,117054.0,Kuwait,bKash,False,বাদল দাস
+RM00068,Rangpur,Sylhet Sadar,2025-09-18,448075.0,Qatar,BRAC Bank,True,অমল চ্যাটার্জি
+RM00069,Chattogram,Netrokona,2024-02-10,112978.0,Malaysia,BRAC Bank,True,শাহজাহান রহমান
+RM00070,Rangpur,Gazipur,2023-10-15,334476.0,Kuwait,Western Union,False,মিলা দত্ত
+RM00071,Mymensingh,Netrokona,2024-02-27,122307.0,Kuwait,bKash,False,মাধু চৌধুরী
+RM00072,Rajshahi,Jhenaidah,2025-12-12,389691.0,Qatar,BRAC Bank,False,তনয় বিশ্বাস
+RM00073,Chattogram,Jhenaidah,2025-12-19,111025.0,Saudi Arabia,Western Union,False,মুনতাকিম সিনহা
+RM00074,Sylhet,Gazipur,2024-04-27,481669.0,UAE,Western Union,False,জয়দীপ প্রামানিক
+RM00075,Chattogram,Gazipur,2023-11-14,252566.0,USA,Western Union,False,প্রিয়ম হুরাইরা
+RM00076,Sylhet,Comilla,2023-09-22,328115.0,Kuwait,bKash,True,প্রদ্যুম্ন রাও
+RM00077,Mymensingh,Jhenaidah,2024-11-22,214872.0,Kuwait,BRAC Bank,True,অহনা ঠাকুর
+RM00078,Rajshahi,Jhenaidah,2025-09-11,469775.0,Saudi Arabia,Rupay,True,মোস্তাফিজ সিনহা
+RM00079,Chattogram,Comilla,2025-06-20,307155.0,Qatar,BRAC Bank,False,মুনতাকিম তালুকদার
+RM00080,Sylhet,Pabna,2025-03-27,134991.0,UAE,Western Union,True,রাশেদ আওয়াল
+RM00081,Rajshahi,Pabna,2023-03-17,335565.0,Kuwait,Western Union,False,অদিতি সেন
+RM00082,Dhaka,Comilla,2023-08-09,243087.0,,Western Union,False,আশা মৃধা
+RM00083,Dhaka,Gazipur,2025-06-06,96565.0,Saudi Arabia,Western Union,False,শুভশ্রী বর্মন
+RM00084,Dhaka,Dinajpur,2024-06-01,197305.0,Malaysia,Western Union,True,হৈমন্তী গাঙ্গুলি
+RM00085,Sylhet,Bagerhat,2025-06-18,420648.0,Oman,BRAC Bank,True,আনন্দ তালুকদার
+RM00086,Chattogram,Pabna,2024-11-17,107361.0,Oman,Nagad,False,মিথিলা মিশ্র
+RM00087,Sylhet,Gazipur,2024-08-09,157305.0,Qatar,Rupay,False,বাঁধন আলম
+RM00088,Dhaka,Dinajpur,2025-11-25,107342.0,UK,DBBL,True,করিম সরকার
+RM00089,Chattogram,Dinajpur,2025-05-21,168760.0,USA,BRAC Bank,True,অঞ্জনা খানম
+RM00090,Rajshahi,Bagerhat,2023-07-12,490845.0,UK,Western Union,True,অমল কুমার
+RM00091,Chattogram,Sylhet Sadar,2025-02-22,327671.0,Kuwait,bKash,False,আয়ুষ চন্দ্র
+RM00092,Barisal,Sylhet Sadar,2025-01-03,483154.0,Saudi Arabia,bKash,False,অলোকা মোড়ল
+RM00093,Rajshahi,Dinajpur,2023-01-27,466510.0,UAE,BRAC Bank,True,অর্পিতা জামান
+RM00094,Mymensingh,Pabna,2023-12-25,165602.0,,BRAC Bank,True,আশালতা প্রামানিক
+RM00095,Dhaka,Jhenaidah,2025-11-21,219626.0,Oman,Rupay,True,শ্রাবন্তী যাদব
+RM00096,Mymensingh,Jhenaidah,2025-04-10,111915.0,Oman,bKash,False,আসাদ আওয়াল
+RM00097,Chattogram,Comilla,2025-02-14,397396.0,Oman,bKash,False,ঈশানি গাঙ্গুলি
+RM00098,Khulna,Cox's Bazar,2023-02-06,366430.0,Saudi Arabia,bKash,False,বৃষ্টি প্রামানিক
+RM00099,Chattogram,Jhenaidah,2023-12-15,25625.0,Malaysia,Western Union,True,বিনয় মৃধা
+RM00100,Sylhet,Dinajpur,2023-06-13,479494.0,Kuwait,bKash,False,নন্দিতা উদ্দিন
+RM00101,Dhaka,Kushtia,2024-01-08,66221.0,Saudi Arabia,Nagad,True,সৌম্য মজুমদার
+RM00102,Sylhet,Sylhet Sadar,2023-03-27,146771.0,UAE,BRAC Bank,True,সৌম্য গাঙ্গুলি
+RM00103,Chattogram,Sylhet Sadar,2023-12-04,268556.0,UAE,Western Union,True,আশা বাগচী
+RM00104,Sylhet,Comilla,2024-10-10,326681.0,Qatar,Western Union,False,চয়ন মজুমদার
+RM00105,Dhaka,Kushtia,2024-07-22,64977.0,UAE,Western Union,True,নাইম রহমান
+RM00106,Mymensingh,Pabna,2025-03-15,394122.0,Kuwait,Western Union,False,ইজাজ ইসলাম
+RM00107,Chattogram,Jhenaidah,2025-10-22,288786.0,UK,Western Union,False,প্রত্যয় আবদুল্লাহ
+RM00108,Dhaka,Gazipur,2023-10-28,276063.0,Kuwait,Western Union,True,মৃত্যুঞ্জয় গাঙ্গুলি
+RM00109,Chattogram,Jhenaidah,2023-10-28,216923.0,UK,BRAC Bank,False,অভি বসু
+RM00110,Chattogram,Cox's Bazar,2023-06-05,309028.0,UK,BRAC Bank,True,ইমন মন্ডল
+RM00111,Sylhet,Kushtia,2024-06-28,130099.0,Oman,Nagad,True,রুদ্র হাকিম
+RM00112,Barisal,Jhenaidah,2024-08-02,287655.0,Malaysia,DBBL,False,নাদিম হুরাইরা
+RM00113,Chattogram,Jhenaidah,2024-01-19,188512.0,Saudi Arabia,bKash,False,জগদীশ মজুমদার
+RM00114,Barisal,Sylhet Sadar,2025-06-09,50599.0,Saudi Arabia,DBBL,True,বাঁধন বোস
+RM00115,Dhaka,Sylhet Sadar,2024-01-26,351908.0,UAE,bKash,False,প্রিয় উদ্দিন
+RM00116,Rangpur,Comilla,2025-02-06,117568.0,UK,BRAC Bank,False,কেয়া সাহা
+RM00117,Chattogram,Pabna,2023-05-06,,UAE,DBBL,True,শাহজাহান আরা
+RM00118,Rajshahi,Sylhet Sadar,2023-10-18,461644.0,Oman,Western Union,True,মাধু বিশ্বাস
+RM00119,Dhaka,Comilla,2025-02-01,162688.0,Oman,bKash,True,অদিতি বসু
+RM00120,Khulna,Gazipur,2023-06-05,415913.0,Oman,BRAC Bank,False,প্রশান্ত শুক্লা
+RM00121,Sylhet,Gazipur,2025-09-07,413194.0,UAE,Western Union,True,কুনাল বোস
+RM00122,Sylhet,Comilla,2024-02-02,325321.0,UAE,bKash,False,মুনতাকিম সরকার
+RM00123,Dhaka,Pabna,2023-11-10,104671.0,UAE,Western Union,False,আলিয়া হক
+RM00124,Sylhet,Cox's Bazar,2025-03-03,343862.0,Oman,BRAC Bank,False,রহিম জামান
+RM00125,Sylhet,Pabna,2023-01-18,41617.0,USA,BRAC Bank,False,হৈমন্তী বিশ্বাস
+RM00126,Chattogram,Pabna,2023-12-09,471185.0,Kuwait,Western Union,True,প্রিতম রায়
+RM00127,Barisal,Sylhet Sadar,2023-01-10,302404.0,USA,Western Union,False,অন্তরা চৌধুরী
+RM00128,Mymensingh,Dinajpur,2025-06-02,126879.0,Qatar,BRAC Bank,True,অঞ্জনা ব্যানার্জি
+RM00129,Dhaka,Jhenaidah,2024-02-12,392863.0,UAE,bKash,False,প্রত্যয় মিত্র
+RM00130,Rajshahi,Netrokona,2025-12-02,187142.0,Oman,DBBL,False,অভি মিশ্র
+RM00131,Rangpur,Kushtia,2025-07-26,51198.0,,Western Union,False,মিলা তালুকদার
+RM00132,Dhaka,Sylhet Sadar,2024-01-03,165722.0,UAE,Nagad,False,শহিদুল মন্ডল
+RM00133,Dhaka,Jhenaidah,2024-03-11,222712.0,UAE,Western Union,True,রাসেল মৃধা
+RM00134,Dhaka,Dinajpur,2025-12-10,217208.0,Kuwait,BRAC Bank,True,অর্ক বোস
+RM00135,Rangpur,Comilla,2025-09-06,202776.0,UK,Western Union,False,আরিয়ান খান
+RM00136,Rajshahi,Cox's Bazar,2024-06-23,339722.0,Saudi Arabia,BRAC Bank,False,রাশেদুল আবদুল্লাহ
+RM00137,Rangpur,Mymensingh Sadar,2023-11-02,359808.0,Oman,bKash,True,অভিষেক রহমান
+RM00138,Barisal,Kushtia,2023-02-15,494935.0,UAE,Western Union,False,রায়হান সরকার
+RM00139,Barisal,Jhenaidah,2024-05-18,458484.0,Oman,Western Union,True,সুশান্ত মোড়ল
+RM00140,Chattogram,Comilla,2023-04-04,207453.0,Oman,Western Union,False,তুষার খান
+RM00141,Khulna,Gazipur,2024-12-04,215425.0,UAE,BRAC Bank,False,আশালতা প্রামানিক
+RM00142,Sylhet,Comilla,2024-05-15,227097.0,Kuwait,BRAC Bank,True,সৌম্য প্রামানিক
+RM00143,Rangpur,Kushtia,2025-11-08,28315.0,Saudi Arabia,bKash,False,মুশফিক প্রামানিক
+RM00144,Sylhet,Jhenaidah,2023-08-30,116742.0,Oman,BRAC Bank,False,রহিম প্রামানিক
+RM00145,Rajshahi,Pabna,2024-06-22,130231.0,Kuwait,DBBL,True,ইকবাল রহমান
+RM00146,Rajshahi,Pabna,2023-12-01,475086.0,Saudi Arabia,BRAC Bank,False,রাজ মৃধা
+RM00147,Barisal,Pabna,2023-11-24,,UK,bKash,False,আনিস চৌধুরী
+RM00148,Sylhet,Bagerhat,2025-05-04,301037.0,,DBBL,False,মিষ্টি মিশ্র
+RM00149,Khulna,Kushtia,2023-10-25,204868.0,Oman,DBBL,True,মনোজ তালুকদার
+RM00150,Barisal,Pabna,2024-08-09,82806.0,UAE,Western Union,False,হৈমন্তী চ্যাটার্জি

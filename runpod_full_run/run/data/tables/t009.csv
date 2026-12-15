@@ -1,0 +1,121 @@
+farm_id,pond_name,fish_type,area_katha,harvest_weight_kg,selling_price_bdt,harvest_date,is_organic,upazila
+KH-F00001,Hardy LLC,Mrigal,19.39,1127,686,2024-03-23,False,Kotchandpur
+KH-F00002,Wilson-Kelly,Mrigal,8.66,1785,871,2025-08-05,False,Dumuria
+KH-F00003,"Bryant, Jenkins and Johnson",Mrigal,11.35,3763,684,2025-03-29,True,Dumuria
+KH-F00004,Clarke-Avila,Mrigal,17.9,2300,606,2025-12-09,False,Koyra
+KH-F00005,Fischer PLC,Mrigal,15.15,4786,354,2023-11-03,False,Batiaghat
+KH-F00006,Oneal Inc,Channa,14.23,3533,482,2024-05-07,False,Koyra
+KH-F00007,Baker Group,Tilapia,18.75,670,185,2024-03-30,True,Koyra
+KH-F00008,Wilson Group,Channa,19.99,1348,851,2025-11-12,False,Dumuria
+KH-F00009,"Bailey, Blair and Ingram",Ghoreta,6.63,1887,379,2023-01-20,False,Batiaghat
+KH-F00010,Parker-Hernandez,Koi,4.33,1805,224,2025-11-11,False,Koyra
+KH-F00011,Jones-Adams,Tilapia,16.27,3176,883,2025-08-15,False,Dumuria
+KH-F00012,Alexander-Schneider,Channa,19.1,1332,578,2025-02-01,False,Kotchandpur
+KH-F00013,Gray LLC,Koi,15.78,4518,479,2025-05-02,False,Dumuria
+KH-F00014,"Horne, Jones and Gamble",Tilapia,8.09,4934,221,2023-11-16,False,Koyra
+KH-F00015,Burns-Downs,Koi,18.94,1780,848,2024-10-14,False,Dumuria
+KH-F00016,Banks-Costa,Pabda,14.73,112,416,2025-10-05,False,Koyra
+KH-F00017,"Rollins, Short and Rivera",Pabda,2.29,1640,272,2025-04-15,False,Batiaghat
+KH-F00018,Collier Group,Mrigal,17.6,4960,757,2023-05-26,True,Batiaghat
+KH-F00019,Anderson Inc,Tilapia,14.18,3073,445,2023-01-01,True,Dumuria
+KH-F00020,Long PLC,Ghoreta,15.76,3110,170,2024-04-27,False,Bholar Char
+KH-F00021,Clarke Ltd,Tilapia,2.32,3070,872,2024-01-04,True,Batiaghat
+KH-F00022,Davenport-Jones,Tilapia,11.46,797,635,2025-10-20,False,Koyra
+KH-F00023,"Diaz, Smith and Johnson",Mrigal,2.41,3155,899,2023-07-16,False,Dumuria
+KH-F00024,Lewis Group,Tilapia,16.18,391,507,2024-10-25,False,Koyra
+KH-F00025,Hernandez LLC,Channa,9.14,2871,701,2025-01-08,False,Batiaghat
+KH-F00026,Brown-Crawford,Mrigal,,2836,512,2025-07-30,False,Koyra
+KH-F00027,Jones-Jensen,Tilapia,5.76,2597,779,2025-03-11,False,Koyra
+KH-F00028,Hammond Ltd,Channa,16.46,1323,444,2023-03-24,True,Batiaghat
+KH-F00029,Villarreal LLC,Channa,10.54,2273,513,2025-05-22,False,Koyra
+KH-F00030,"Johnson, Burke and Webb",Ghoreta,4.57,3263,584,2025-06-14,False,Koyra
+KH-F00031,Green-Moore,Tilapia,4.56,4172,277,2024-10-04,False,Dumuria
+KH-F00032,"Goodman, Harper and Cuevas",Channa,2.97,3589,366,2024-10-20,False,Koyra
+KH-F00033,"Lopez, Morgan and Scott",Koi,3.14,3167,250,2024-10-14,True,Dumuria
+KH-F00034,"Powers, Richmond and Smith",Channa,10.5,4737,849,2023-12-19,False,Batiaghat
+KH-F00035,Jordan Group,Mrigal,5.26,925,472,2023-03-17,False,Dumuria
+KH-F00036,Davis-Wilson,Tilapia,9.08,466,750,2023-11-28,False,Dumuria
+KH-F00037,"Preston, Carpenter and Smith",Ghoreta,2.68,3255,286,2025-12-21,False,Koyra
+KH-F00038,Powell-Ryan,Mrigal,4.76,3588,713,2025-07-27,False,Dumuria
+KH-F00039,"Guerrero, Roth and Lee",Tilapia,7.7,640,480,2025-03-09,False,Koyra
+KH-F00040,Edwards-Mann,Tilapia,17.79,1069,430,2025-06-27,False,Batiaghat
+KH-F00041,Brennan-Martin,Mrigal,5.9,1367,157,2025-10-09,False,Dumuria
+KH-F00042,Taylor-Perez,Channa,7.38,1095,820,2023-03-15,False,Batiaghat
+KH-F00043,Rodriguez PLC,Tilapia,8.84,4037,616,2023-03-20,False,Dumuria
+KH-F00044,Boyd-Ray,Channa,7.12,3095,518,2024-10-21,False,Dumuria
+KH-F00045,Reid Ltd,Tilapia,5.7,643,402,2024-10-30,True,Dumuria
+KH-F00046,Guerrero PLC,Mrigal,4.34,1576,317,2024-04-20,False,Koyra
+KH-F00047,Jennings-Espinoza,Koi,1.78,281,417,2025-11-22,False,Dumuria
+KH-F00048,"Matthews, Levy and Jackson",Mrigal,17.04,1593,185,2024-11-09,False,Dumuria
+KH-F00049,"Zimmerman, Rangel and Howard",Channa,0.76,2565,812,2023-10-24,True,Dumuria
+KH-F00050,Hughes PLC,Koi,13.29,2267,713,2023-08-06,False,Batiaghat
+KH-F00051,Fernandez Group,Tilapia,9.13,1942,671,2023-12-26,False,Batiaghat
+KH-F00052,Torres-Wheeler,Mrigal,16.99,1651,452,2023-04-11,False,Dumuria
+KH-F00053,"Hunt, Thomas and Dixon",Channa,4.92,343,425,2023-07-13,False,Dumuria
+KH-F00054,Sanchez-Miller,Tilapia,16.63,210,679,2023-11-23,False,Koyra
+KH-F00055,"Lara, Johnson and Cruz",Ghoreta,13.43,1680,410,2024-08-04,False,Batiaghat
+KH-F00056,Cherry Group,Channa,4.87,3609,689,2025-07-24,True,Koyra
+KH-F00057,"Adams, Farmer and Trevino",Mrigal,6.86,3940,331,2023-10-05,False,Dumuria
+KH-F00058,Knight PLC,Tilapia,9.41,1720,337,2024-08-31,False,Koyra
+KH-F00059,Murray-Bridges,Mrigal,15.96,3816,326,2024-07-29,False,Koyra
+KH-F00060,Robinson Group,Mrigal,12.68,1131,707,2023-08-15,False,Bholar Char
+KH-F00061,Cooper Group,Tilapia,14.12,3903,268,2024-02-29,False,Dumuria
+KH-F00062,"Rodriguez, Grant and Mathews",Channa,11.55,4940,861,2024-05-09,True,Kotchandpur
+KH-F00063,"Heath, Wilson and Brown",Mrigal,1.51,3156,655,2024-09-21,False,Batiaghat
+KH-F00064,Brown Group,Catla,15.68,3944,376,2025-09-03,True,Batiaghat
+KH-F00065,"Wilson, Bird and Reed",Tilapia,4.07,4548,644,2024-08-12,False,Koyra
+KH-F00066,Blackburn-Dominguez,Mrigal,16.82,1927,516,2024-01-15,True,Dumuria
+KH-F00067,"Crawford, Bishop and Moore",Pabda,17.83,827,838,2025-12-06,False,Dumuria
+KH-F00068,"Berg, Anderson and Wolf",Koi,10.99,4195,222,2024-09-02,False,Dumuria
+KH-F00069,Woods-Flores,Tilapia,17.55,4526,832,2023-05-03,False,Batiaghat
+KH-F00070,"Sanford, Hansen and Chambers",Mrigal,15.76,2712,462,2023-12-02,False,Koyra
+KH-F00071,"Trujillo, Hamilton and Davis",Koi,6.86,1464,452,2025-04-21,False,Koyra
+KH-F00072,Carter-Tucker,Koi,12.86,2480,746,2024-10-22,False,Dumuria
+KH-F00073,"Brown, Martinez and Mitchell",Channa,14.8,2599,778,2023-05-10,False,Batiaghat
+KH-F00074,Brady-Fischer,Tilapia,8.53,4948,433,2023-10-14,False,Sonadanga
+KH-F00075,Shannon Ltd,Mrigal,18.1,1426,633,2023-12-30,False,Batiaghat
+KH-F00076,Walsh-Johnson,Koi,6.72,1503,283,2024-08-03,False,Dumuria
+KH-F00077,"Smith, Larsen and Thompson",Ghoreta,3.41,1300,423,2025-09-09,False,Koyra
+KH-F00078,Johnson-Mitchell,Channa,12.78,2702,308,2025-01-08,False,Batiaghat
+KH-F00079,Jenkins PLC,Channa,4.52,4957,365,2024-04-26,False,Batiaghat
+KH-F00080,Benjamin-Ryan,Mrigal,6.34,2078,469,2025-07-25,False,Koyra
+KH-F00081,"Morgan, Oneill and Barnes",Mrigal,8.18,2782,874,2024-04-03,False,Koyra
+KH-F00082,"Hall, Cooke and Thomas",Mrigal,1.7,3963,478,2024-01-05,True,Batiaghat
+KH-F00083,Garza-Silva,Mrigal,12.93,1127,413,2023-09-16,False,Dumuria
+KH-F00084,Walker-Brown,Mrigal,15.1,1247,214,2023-10-22,False,Batiaghat
+KH-F00085,"Decker, Savage and Bowman",Tilapia,16.91,3860,762,2024-12-09,False,Dumuria
+KH-F00086,Nelson and Sons,Mrigal,2.73,3073,611,2023-09-02,False,Dumuria
+KH-F00087,Lee Ltd,Mrigal,10.63,2873,871,2023-12-16,False,Dumuria
+KH-F00088,"Salazar, Allen and Davis",Pabda,14.55,2429,622,2025-02-17,False,Koyra
+KH-F00089,"Owens, Ramos and Carlson",Mrigal,1.62,3852,652,2023-02-22,False,Koyra
+KH-F00090,Smith Inc,Tilapia,7.81,1641,658,2024-11-30,False,Koyra
+KH-F00091,Rivera-Monroe,Channa,12.17,786,773,2024-12-31,False,Koyra
+KH-F00092,Miller-Morgan,Tilapia,12.08,2806,705,2023-07-13,True,Dumuria
+KH-F00093,Mitchell-Bradshaw,Mrigal,14.24,1076,563,2025-04-01,False,Koyra
+KH-F00094,Chaney-Williams,Mrigal,8.33,2919,259,2023-03-24,False,Kotchandpur
+KH-F00095,Norman Inc,Tilapia,14.26,622,364,2025-01-03,False,Batiaghat
+KH-F00096,Park LLC,Channa,17.88,4812,258,2024-11-10,False,Batiaghat
+KH-F00097,Reid and Sons,Channa,11.5,4461,585,2024-01-12,False,Batiaghat
+KH-F00098,Poole and Sons,Tilapia,12.09,4717,215,2023-08-06,False,Batiaghat
+KH-F00099,"Bowers, Mitchell and Webster",Ghoreta,15.53,173,769,2025-01-02,False,Dumuria
+KH-F00100,Cuevas Inc,Mrigal,,186,310,2025-12-12,False,Batiaghat
+KH-F00101,Davis and Sons,Channa,10.62,1987,272,2025-12-27,False,Dumuria
+KH-F00102,Kelly LLC,Channa,11.12,1388,152,2024-05-26,False,Koyra
+KH-F00103,Frey-Gonzalez,Tilapia,9.43,3492,162,2023-12-12,True,Dumuria
+KH-F00104,Allen LLC,Tilapia,13.2,4240,187,2023-01-22,False,Dumuria
+KH-F00105,Mccall-Heath,Tilapia,12.19,2729,394,2025-08-18,False,Koyra
+KH-F00106,"Thomas, Allen and Evans",Channa,13.26,146,240,2024-03-27,False,Koyra
+KH-F00107,"Richards, Young and Watts",Catla,9.3,871,884,2023-09-23,False,Koyra
+KH-F00108,Stout-Porter,Mrigal,17.52,651,435,2024-02-09,False,Koyra
+KH-F00109,"Ortiz, Flores and Andrade",Catla,10.55,3646,623,2023-06-25,False,Dumuria
+KH-F00110,"Hardy, Burgess and Rangel",Mrigal,4.06,4027,439,2024-12-14,False,Batiaghat
+KH-F00111,Montoya-Buchanan,Tilapia,18.56,4206,159,2023-10-04,False,Dumuria
+KH-F00112,Hudson and Sons,Tilapia,19.92,2984,187,2024-12-21,False,Dumuria
+KH-F00113,Campbell-Holmes,Channa,17.69,3385,232,2024-01-20,False,Dumuria
+KH-F00114,Mendez Inc,Channa,13.01,3909,167,2025-06-09,True,Koyra
+KH-F00115,Todd-Torres,Channa,16.75,3033,826,2023-07-19,False,Koyra
+KH-F00116,"Strong, Richards and Perry",Channa,17.39,1966,375,2023-03-10,False,Koyra
+KH-F00117,Willis-Carson,Koi,4.25,3010,523,2025-05-01,False,Batiaghat
+KH-F00118,Ochoa-Cisneros,Koi,14.95,4469,358,2023-01-19,False,Batiaghat
+KH-F00119,Sanchez Ltd,Channa,4.92,332,844,2024-06-17,False,Kotchandpur
+KH-F00120,"Gomez, Wiggins and Curtis",Pabda,7.67,2816,340,2024-07-07,True,Koyra

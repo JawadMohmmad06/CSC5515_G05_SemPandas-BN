@@ -1,0 +1,151 @@
+item_id,drug_name,category,supplier,stock_qty,unit_price_bdt,batch_expiry,warehouse_location,is_cold_chain,last_restock_date
+PH-BD00001,"Hunt, Williams and Ford",Antibiotics,Ruiz-Burns,1565.0,4490.71,2026-10-26,Rangpur-Store,False,2025-03-17
+PH-BD00002,Petersen LLC,Antibiotics,King PLC,2394.0,3352.44,2024-04-22,Sylhet-East,False,2025-07-26
+PH-BD00003,"Franco, Jackson and Park",Diabetes,Peterson Group,1180.0,3151.93,2027-05-02,Khulna-South,False,2024-07-09
+PH-BD00004,Jacobs-Doyle,Antibiotics,Dominguez-Velazquez,4900.0,501.28,2024-03-23,Mymensingh-Depot,False,2024-07-01
+PH-BD00005,Jones-Carr,,"Ray, Ramirez and Mitchell",,4234.13,2025-01-14,Barishal-North,False,2024-11-23
+PH-BD00006,"Kramer, Mcdonald and Pollard",Dermatology,"Gregory, Berg and Martinez",2747.0,3666.49,2025-12-11,Sylhet-East,False,2025-09-25
+PH-BD00007,Lewis-Blair,Antibiotics,Johnson Inc,,1918.77,2025-04-09,Barishal-North,True,2025-06-09
+PH-BD00008,Taylor-Delgado,,Peters-Williams,4552.0,110.96,2024-06-24,Rajshahi-West,False,2024-11-17
+PH-BD00009,Mcgrath-Miller,Antibiotics,"Gordon, Long and Patterson",576.0,2348.76,2024-01-24,Rangpur-Store,True,2023-12-24
+PH-BD00010,Hoffman-Lawrence,Antibiotics,White and Sons,449.0,553.34,2026-01-08,Sylhet-East,False,2024-12-07
+PH-BD00011,Gonzalez-Scott,Antibiotics,Payne Group,1091.0,2304.31,2024-12-07,Rajshahi-West,False,2023-11-07
+PH-BD00012,Moreno Inc,Antibiotics,"Garcia, Mcbride and Lozano",4217.0,672.23,2026-10-09,Barishal-North,True,2025-10-12
+PH-BD00013,Campbell LLC,Antibiotics,Thomas-Johnson,392.0,822.18,2025-08-03,Sylhet-East,False,2024-10-25
+PH-BD00014,Chang PLC,Dermatology,Hanson Ltd,633.0,1481.63,2026-10-11,Barishal-North,False,2023-08-10
+PH-BD00015,"Greer, Flores and Green",Respiratory,"Dixon, Scott and Martinez",4136.0,3007.21,2024-05-05,Rajshahi-West,False,2023-08-16
+PH-BD00016,Anderson Inc,Antibiotics,Fischer Ltd,2229.0,1197.89,2027-08-17,Sylhet-East,False,2024-04-07
+PH-BD00017,Mccoy LLC,Antibiotics,White and Sons,612.0,1947.96,2025-12-11,Mymensingh-Depot,False,2023-10-25
+PH-BD00018,Rosales Inc,Antibiotics,"Walton, Mclean and Key",918.0,3497.56,2024-01-31,Rangpur-Store,True,2024-07-24
+PH-BD00019,Lyons LLC,Cardiovascular,Jackson-Matthews,1126.0,420.52,2024-12-18,Barishal-North,False,2024-03-31
+PH-BD00020,Thompson-Rowland,Cardiovascular,Smith-Jones,617.0,398.26,2024-08-16,Chattogram-Harbour,False,2023-06-22
+PH-BD00021,Bates-Warner,Respiratory,"Herman, Oconnor and White",2120.0,3902.82,2027-05-25,Sylhet-East,False,2024-09-01
+PH-BD00022,"Stephens, Clark and Reid",Antibiotics,Andrews Inc,1498.0,2093.22,2027-01-19,Dhaka-Central,False,2024-12-30
+PH-BD00023,Mcdonald-Rodriguez,Antibiotics,Nunez Group,1492.0,759.91,2024-10-12,Rajshahi-West,False,2025-02-05
+PH-BD00024,"Higgins, Aguirre and Miller",Antibiotics,"Young, Lewis and Hill",1153.0,671.27,2027-12-25,Sylhet-East,False,2023-09-18
+PH-BD00025,"Nixon, Garcia and Lawrence",Diabetes,"Johnston, Brock and Wilson",378.0,1473.17,2026-06-08,Sylhet-East,False,2025-02-04
+PH-BD00026,Fleming-Mcintyre,Antibiotics,"Turner, Davis and Campbell",4251.0,3478.97,2024-07-01,Rajshahi-West,True,2023-12-14
+PH-BD00027,Brady LLC,Antibiotics,Ross and Sons,292.0,2573.1,2025-04-29,Rajshahi-West,True,2025-08-06
+PH-BD00028,Robbins Group,Respiratory,"Valenzuela, Lozano and Fritz",3200.0,2196.56,2026-08-22,Chattogram-Harbour,False,2024-06-18
+PH-BD00029,Williams-Patel,Antibiotics,Vazquez-Oneal,2589.0,4828.87,2026-03-05,Mymensingh-Depot,False,2023-11-07
+PH-BD00030,Ayala-Bautista,Antibiotics,Martin-Lyons,1331.0,3411.31,2024-10-07,Barishal-North,True,2024-08-08
+PH-BD00031,Vincent-Thornton,Cardiovascular,"Alexander, Stevenson and Brown",701.0,1702.83,2026-01-23,Rajshahi-West,False,2023-12-05
+PH-BD00032,Rangel-Robbins,Antibiotics,Booth Ltd,3452.0,2293.13,2025-11-15,Rajshahi-West,False,2025-04-12
+PH-BD00033,"Brown, Peters and Randolph",Antibiotics,"Tran, Wiley and Brown",1359.0,3152.22,2025-08-16,Rajshahi-West,False,2025-01-08
+PH-BD00034,Roberson-Harrison,Antibiotics,Smith-Fischer,4087.0,2546.57,2024-01-31,Rajshahi-West,False,2024-05-03
+PH-BD00035,Sanders-Gray,Dermatology,"Aguilar, Weiss and Cowan",4208.0,2282.76,2024-07-17,Sylhet-East,False,2024-10-24
+PH-BD00036,Martin-Tucker,Antibiotics,"Hall, Wilson and Parker",2701.0,4301.09,2027-01-28,Barishal-North,True,2025-10-06
+PH-BD00037,Jackson Inc,Cardiovascular,Rodriguez-Garrett,4127.0,2307.5,2025-01-13,Khulna-South,True,2024-10-17
+PH-BD00038,Taylor LLC,Pain Relievers,Ibarra Ltd,3248.0,2928.61,2024-06-23,Barishal-North,False,2025-03-25
+PH-BD00039,"Smith, Gonzalez and Aguilar",Antibiotics,Williams and Sons,3468.0,3840.48,2026-12-01,Sylhet-East,False,2025-01-16
+PH-BD00040,King-Taylor,Cardiovascular,Cox LLC,612.0,241.05,2025-11-16,Rangpur-Store,False,2024-02-07
+PH-BD00041,Ewing-Pittman,,Gross Inc,3482.0,1835.91,2027-08-22,Sylhet-East,False,2025-07-14
+PH-BD00042,Freeman LLC,Antibiotics,"Ortega, Price and Landry",1254.0,1722.72,2024-03-23,Rajshahi-West,True,2025-08-09
+PH-BD00043,"Brown, Johnson and Mccoy",Antibiotics,"Murphy, Davis and Thomas",3281.0,3950.98,2025-06-25,Rajshahi-West,False,2025-06-25
+PH-BD00044,"Singleton, Stewart and Brewer",Pain Relievers,"Montes, Garrett and Miller",642.0,2329.89,2026-10-08,Rajshahi-West,False,2025-05-06
+PH-BD00045,Cooper-Garcia,Antibiotics,"Mitchell, Jones and Cochran",143.0,1667.42,2024-08-27,Rangpur-Store,False,2023-11-22
+PH-BD00046,"Gibbs, Mann and Thompson",Cardiovascular,Vance-Davis,1161.0,2743.88,2027-09-18,Sylhet-East,False,2024-02-10
+PH-BD00047,"Collins, Jimenez and Sherman",Antibiotics,"Russell, Deleon and Henry",4034.0,1586.84,2025-09-10,Khulna-South,True,2024-01-22
+PH-BD00048,"Mason, Wilcox and Beck",Pain Relievers,Joseph Group,983.0,184.42,2026-04-03,Barishal-North,False,2025-03-24
+PH-BD00049,Norris-Bailey,Diabetes,Olsen Ltd,3670.0,2121.29,2025-09-29,Sylhet-East,True,2025-10-06
+PH-BD00050,Washington PLC,Antibiotics,Ross-Martinez,89.0,3244.69,2026-12-05,Barishal-North,False,2024-10-31
+PH-BD00051,Dickerson LLC,Dermatology,Thomas-Shaw,534.0,525.12,2025-02-19,Barishal-North,True,2024-06-17
+PH-BD00052,Wood Group,Vitamins,"Sheppard, Smith and Potter",1498.0,3690.83,2026-10-17,Barishal-North,False,2024-06-28
+PH-BD00053,"Solomon, Ruiz and Young",Antibiotics,"Estes, Knapp and Cuevas",3660.0,2756.11,2026-07-24,Mymensingh-Depot,False,2025-05-23
+PH-BD00054,"Burnett, Floyd and Mercer",Cardiovascular,Floyd Ltd,1728.0,4966.48,2026-04-05,Barishal-North,False,2023-08-11
+PH-BD00055,Schroeder PLC,Antibiotics,Pollard-Perez,2023.0,3019.25,2025-12-31,Dhaka-Central,False,2024-11-18
+PH-BD00056,"Roberts, Lewis and Houston",Antibiotics,Estrada-Valdez,2611.0,3594.21,2024-09-03,Barishal-North,False,2024-03-30
+PH-BD00057,"Herrera, Arnold and Walters",Vitamins,"Castro, Adkins and Gregory",1823.0,4064.89,2025-05-19,Khulna-South,False,2024-10-02
+PH-BD00058,Harris Ltd,Antibiotics,"Thompson, Johnson and Ward",2476.0,2633.76,2024-12-02,Khulna-South,False,2025-03-08
+PH-BD00059,Bryant-Wiley,Antibiotics,Nolan-Vargas,3966.0,4406.78,2025-10-03,Barishal-North,False,2023-12-15
+PH-BD00060,Alvarado-Richardson,Antibiotics,Newman Inc,2164.0,2916.47,2027-04-07,Sylhet-East,False,2024-09-20
+PH-BD00061,Mccoy-Leblanc,Antibiotics,"Richards, Buchanan and Murphy",4154.0,2719.39,2025-12-15,Rajshahi-West,False,2025-03-28
+PH-BD00062,Perez LLC,Antibiotics,Morales PLC,4633.0,921.69,2027-01-22,Sylhet-East,True,2023-08-20
+PH-BD00063,"Mitchell, Nguyen and Kane",Antibiotics,"Dean, Frye and Bailey",310.0,4907.34,2026-06-20,Barishal-North,False,2023-11-24
+PH-BD00064,"Robertson, Christensen and Johnson",Diabetes,Gomez-Lawrence,149.0,2938.69,2026-04-25,Barishal-North,False,2024-11-12
+PH-BD00065,Taylor-Carter,Antibiotics,Dillon-Walls,2251.0,328.41,2025-06-20,Barishal-North,True,2024-07-11
+PH-BD00066,"Weaver, Herrera and Williams",Vitamins,Flores-Parks,4347.0,2593.77,2024-12-28,Khulna-South,False,2024-04-15
+PH-BD00067,Benson-Oneal,Diabetes,Wells-Bailey,462.0,3385.5,2025-01-30,Rangpur-Store,False,2024-08-28
+PH-BD00068,Rocha-Doyle,Cardiovascular,Fields-White,1251.0,2945.65,2026-11-27,Chattogram-Harbour,False,2024-07-23
+PH-BD00069,Jones-Cole,Vitamins,Burgess-Lambert,4182.0,2507.05,2025-05-29,Khulna-South,False,2024-07-19
+PH-BD00070,"Wilson, Rogers and White",Cardiovascular,"Grimes, Ingram and Romero",3400.0,1177.55,2027-05-26,Sylhet-East,True,2023-08-27
+PH-BD00071,Davis-Bell,Antibiotics,Pena Ltd,4587.0,583.31,2025-05-25,Chattogram-Harbour,False,2024-11-19
+PH-BD00072,"Cohen, Cook and Cunningham",Antibiotics,Herrera Inc,4913.0,1363.22,2025-11-17,Sylhet-East,False,2023-10-08
+PH-BD00073,"Carpenter, Sutton and Garcia",Respiratory,Holmes-Blackburn,17.0,2679.68,2026-08-13,Mymensingh-Depot,False,2023-06-21
+PH-BD00074,"Love, Foster and Gibson",Antibiotics,Edwards Group,4520.0,1702.85,2027-07-19,Khulna-South,False,2024-01-21
+PH-BD00075,Holmes-Miller,Antibiotics,Haynes-Parrish,1513.0,1032.35,2026-11-01,Rajshahi-West,False,2024-10-11
+PH-BD00076,"Carter, Cox and Palmer",Antibiotics,"Orr, Burnett and Stevenson",2406.0,3806.13,2024-03-29,Barishal-North,False,2023-06-01
+PH-BD00077,Mitchell Ltd,Antibiotics,Hernandez-Vargas,3593.0,2243.07,2027-01-03,Chattogram-Harbour,False,2023-12-06
+PH-BD00078,Smith and Sons,Diabetes,Cochran-Jenkins,4028.0,4890.53,2025-07-15,Chattogram-Harbour,False,2025-09-02
+PH-BD00079,Ortiz-Cole,Respiratory,Santana Group,988.0,1576.86,2024-11-14,Chattogram-Harbour,True,2023-09-15
+PH-BD00080,Montgomery-Sullivan,Cardiovascular,Daugherty-Peck,1921.0,4308.3,2027-10-25,Khulna-South,True,2025-09-08
+PH-BD00081,Morris PLC,Cardiovascular,Burnett Group,264.0,3779.36,2027-02-19,Sylhet-East,False,2024-02-10
+PH-BD00082,"Chapman, Blanchard and Perez",Cardiovascular,Harvey LLC,4280.0,2586.6,2027-04-01,Sylhet-East,True,2025-03-20
+PH-BD00083,Dunn Inc,Diabetes,Torres Group,253.0,1305.94,2027-08-01,Barishal-North,False,2025-02-20
+PH-BD00084,"Conway, Adkins and Cortez",Respiratory,Webster PLC,4803.0,3030.1,2026-07-08,Barishal-North,False,2023-06-30
+PH-BD00085,Taylor Inc,Cardiovascular,"Gomez, Rhodes and Horn",2989.0,2858.16,2026-07-21,Rajshahi-West,False,2024-09-27
+PH-BD00086,"Mullins, Beck and Mora",Diabetes,Powell-Porter,2635.0,1326.5,2025-01-18,Sylhet-East,True,2023-10-19
+PH-BD00087,"Velez, Sharp and Simmons",Antibiotics,Rios-Brown,4643.0,3130.35,2025-07-18,Rajshahi-West,False,2025-08-31
+PH-BD00088,Gonzales-Morales,Antibiotics,Phillips-Buckley,2525.0,3164.39,2025-01-25,Chattogram-Harbour,False,2024-06-14
+PH-BD00089,Wilson PLC,Antibiotics,Sharp-Armstrong,3998.0,3690.61,2025-01-14,Chattogram-Harbour,False,2024-01-14
+PH-BD00090,"Reed, Bates and Novak",Diabetes,Brown LLC,3002.0,937.76,2024-07-04,Chattogram-Harbour,False,2023-11-02
+PH-BD00091,Hall and Sons,Diabetes,Scott Ltd,2063.0,4235.62,2025-11-22,Barishal-North,True,2024-04-19
+PH-BD00092,"Turner, Fuller and Werner",Antibiotics,Jackson-Becker,2781.0,2692.29,2027-01-11,Barishal-North,False,2023-10-10
+PH-BD00093,Flores Group,Diabetes,"Harvey, Trevino and Johnson",4310.0,2778.72,2024-09-13,Rajshahi-West,False,2023-07-25
+PH-BD00094,Hayes LLC,Antibiotics,Cox-Rogers,762.0,2199.56,2025-01-21,Rajshahi-West,False,2025-03-05
+PH-BD00095,Ford-Scott,Antibiotics,Robinson-Cohen,3295.0,1901.48,2025-06-26,Khulna-South,False,2024-12-12
+PH-BD00096,"Bullock, Warner and Mccullough",Diabetes,Richardson-Scott,1094.0,2363.75,2027-02-25,Rajshahi-West,False,2023-06-05
+PH-BD00097,Bailey Ltd,Diabetes,Alvarez Inc,1334.0,1526.98,2025-05-28,Dhaka-Central,False,2024-09-25
+PH-BD00098,King Group,Respiratory,Clark-Chapman,3886.0,2803.73,2025-06-01,Sylhet-East,False,2024-09-10
+PH-BD00099,"Johns, Nguyen and Ferguson",Diabetes,Moore Group,1593.0,4289.57,2027-01-25,Barishal-North,False,2024-03-05
+PH-BD00100,Anderson-King,Respiratory,Cole Inc,1817.0,487.12,2027-01-30,Barishal-North,False,2024-07-19
+PH-BD00101,Nunez LLC,Antibiotics,Bowen-Pierce,632.0,1259.12,2024-10-22,Khulna-South,False,2025-04-07
+PH-BD00102,Davidson Group,Ophthalmic,Hunter-Thomas,2938.0,4584.25,2026-01-31,Chattogram-Harbour,False,2023-06-08
+PH-BD00103,Walker-Marshall,Antibiotics,Foster and Sons,2450.0,4403.73,2027-03-15,Sylhet-East,True,2023-08-30
+PH-BD00104,"Phelps, Zimmerman and Francis",,"Daniels, Schmidt and Stout",4071.0,2755.53,2024-11-26,Rajshahi-West,True,2024-10-06
+PH-BD00105,Reeves Ltd,Antibiotics,Khan LLC,144.0,2251.44,2026-10-02,Barishal-North,False,2025-01-09
+PH-BD00106,Green PLC,Diabetes,Lawson and Sons,,3159.01,2027-09-25,Barishal-North,False,2024-10-14
+PH-BD00107,Sosa-Johnston,Respiratory,Ballard-Cruz,4488.0,563.14,2024-10-28,Mymensingh-Depot,False,2024-07-10
+PH-BD00108,King-Lee,Antibiotics,Beard Group,2522.0,2583.24,2025-12-27,Rajshahi-West,False,2025-06-21
+PH-BD00109,"Stevens, Martinez and Anderson",Antibiotics,Mccullough Group,2157.0,1684.09,2026-11-09,Barishal-North,False,2025-09-20
+PH-BD00110,Ramos-Meyer,Antibiotics,Short-Miller,4060.0,335.94,2027-04-26,Barishal-North,False,2024-03-31
+PH-BD00111,Moreno LLC,Vitamins,Reyes PLC,4040.0,1009.57,2027-08-19,Barishal-North,True,2023-09-18
+PH-BD00112,Thompson-Miranda,Cardiovascular,Wood-Robertson,2255.0,143.98,2027-12-06,Dhaka-Central,False,2023-07-16
+PH-BD00113,Beck and Sons,Antibiotics,May-Thomas,1296.0,4292.74,2025-11-07,Rajshahi-West,True,2023-07-28
+PH-BD00114,Cox-Clayton,Antibiotics,"Howell, Murphy and Rose",2553.0,2451.2,2025-01-01,Barishal-North,True,2024-10-07
+PH-BD00115,Delgado-Barnett,Vitamins,"Carr, Cameron and Hernandez",1360.0,1707.52,2026-10-07,Dhaka-Central,False,2025-05-05
+PH-BD00116,"Stuart, Mcmillan and Evans",Antibiotics,Mata Ltd,3079.0,2615.63,2024-10-18,Barishal-North,False,2024-02-16
+PH-BD00117,Oliver Group,Diabetes,"Kane, Henderson and Osborn",923.0,4955.78,2025-08-03,Khulna-South,False,2025-04-10
+PH-BD00118,"Edwards, Henderson and Robinson",Vitamins,Johnson Group,1690.0,2362.12,2026-01-22,Barishal-North,False,2024-04-12
+PH-BD00119,Gomez Inc,Antibiotics,"Graham, Mitchell and Ross",1812.0,1092.51,2025-10-29,Mymensingh-Depot,False,2023-07-31
+PH-BD00120,Farley PLC,Antibiotics,Hurst-Thomas,1111.0,677.89,2027-08-15,Sylhet-East,False,2025-01-08
+PH-BD00121,"Tyler, Harper and Flynn",Antibiotics,"Burnett, Moore and Fuller",3487.0,846.91,2025-06-03,Barishal-North,False,2024-12-23
+PH-BD00122,Walters-Liu,Antibiotics,"Cummings, Morris and Kemp",2403.0,1904.31,2026-04-26,Rajshahi-West,False,2025-09-01
+PH-BD00123,Owens-Sanchez,Ophthalmic,"Wilson, Nichols and Webb",2980.0,1060.13,2025-04-19,Khulna-South,False,2024-06-20
+PH-BD00124,"Miller, Brooks and Meyer",Ophthalmic,Nash-Clark,1752.0,2226.75,2025-02-03,Mymensingh-Depot,True,2023-12-29
+PH-BD00125,Hampton-Walters,Antibiotics,"Ruiz, Mcconnell and Hernandez",3482.0,4491.81,2024-10-14,Chattogram-Harbour,False,2025-09-09
+PH-BD00126,Reynolds-Sims,Cardiovascular,Morales-Powers,2066.0,2133.54,2024-02-05,Rajshahi-West,True,2024-05-13
+PH-BD00127,Jones-Johnson,Antibiotics,Lopez PLC,2836.0,4358.57,2024-01-17,Barishal-North,False,2024-08-16
+PH-BD00128,King LLC,Cardiovascular,Sandoval-Moyer,2969.0,2059.68,2025-10-16,Sylhet-East,False,2025-03-22
+PH-BD00129,Blake-Krause,Antibiotics,Lee Group,3493.0,1011.67,2025-02-24,Sylhet-East,False,2025-02-14
+PH-BD00130,Hamilton-Jackson,Antibiotics,Phillips-Turner,1523.0,4803.95,2027-10-05,Sylhet-East,False,2023-09-21
+PH-BD00131,Woods LLC,Cardiovascular,Smith-Schneider,2790.0,4701.76,2026-09-11,Rangpur-Store,False,2024-02-03
+PH-BD00132,Smith-Garcia,Antibiotics,"Gardner, Sawyer and Sanchez",2233.0,2337.93,2025-07-04,Rajshahi-West,False,2025-07-18
+PH-BD00133,"Zimmerman, Clements and Lawson",Cardiovascular,Davis Ltd,71.0,1078.34,2025-12-02,Barishal-North,True,2025-04-05
+PH-BD00134,Guerrero Inc,Antibiotics,Hart Inc,4710.0,2006.46,2025-02-14,Dhaka-Central,False,2023-11-25
+PH-BD00135,Fields PLC,Pain Relievers,Wall and Sons,94.0,502.88,2026-03-28,Dhaka-Central,True,2024-07-17
+PH-BD00136,"Chen, Floyd and Sharp",Respiratory,Martin-Stewart,1844.0,937.02,2027-12-07,Sylhet-East,False,2024-02-03
+PH-BD00137,Snyder-Baker,Antibiotics,"Robinson, Garcia and Preston",3086.0,3261.7,2027-09-05,Chattogram-Harbour,False,2024-12-06
+PH-BD00138,Anderson Inc,Respiratory,Jones-Wheeler,4119.0,2054.47,2025-05-16,Barishal-North,False,2023-12-10
+PH-BD00139,"Macias, Lee and Tucker",Diabetes,"Baxter, Nichols and Wilson",827.0,1184.05,2026-07-21,Barishal-North,True,2023-10-10
+PH-BD00140,"Henderson, Diaz and Mclean",Pain Relievers,"Castro, Duncan and Cox",1078.0,2550.08,2026-06-16,Sylhet-East,True,2025-09-06
+PH-BD00141,Morgan-Butler,Dermatology,"Ramirez, James and Ayers",4238.0,4627.01,2025-05-26,Rajshahi-West,False,2023-07-03
+PH-BD00142,"Beck, Moore and Hopkins",Antibiotics,"Mccall, Patterson and Collins",990.0,3146.97,2027-05-21,Rajshahi-West,False,2023-07-15
+PH-BD00143,"Huff, Vega and Cain",Antibiotics,"Hartman, White and Wood",2898.0,373.71,2025-11-19,Barishal-North,False,2023-09-15
+PH-BD00144,Ward LLC,Antibiotics,Salinas-Crawford,3413.0,190.9,2025-10-23,Rajshahi-West,True,2025-07-12
+PH-BD00145,Watkins PLC,Respiratory,Mccullough-Sutton,3750.0,3024.49,2027-07-06,Barishal-North,False,2024-11-16
+PH-BD00146,"Arias, Morrison and Howell",Cardiovascular,Miller-Alvarez,4285.0,373.92,2027-06-12,Barishal-North,False,2025-07-17
+PH-BD00147,Fuller LLC,Antibiotics,Rosario Group,2593.0,2668.45,2026-12-07,Dhaka-Central,True,2024-06-19
+PH-BD00148,Hoffman-Hull,Dermatology,Humphrey-Noble,121.0,2766.01,2025-09-05,Rajshahi-West,True,2024-09-19
+PH-BD00149,Suarez and Sons,Vitamins,Leach-Hampton,2.0,4139.93,2027-03-30,Sylhet-East,False,2023-10-29
+PH-BD00150,"Ward, Parker and Rodriguez",Vitamins,"Wood, Perry and Walsh",1016.0,385.88,2026-10-08,Mymensingh-Depot,False,2025-10-07

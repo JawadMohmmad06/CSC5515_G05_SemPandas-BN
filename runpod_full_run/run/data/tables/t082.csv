@@ -1,0 +1,151 @@
+shipment_id,date_of_shipment,buyer_country,product_category,quantity_units,invoice_amount_usd,origin_jela,is_sea_freight,supplier_company,remarks
+GTX00001,2023-08-20,Italy,Trousers,12354,206248.51,Cumilla,True,"Huffman, Carpenter and Webb",Newspaper single election.
+GTX00002,2024-09-06,Netherlands,Dresses,20119,74977.32,Cumilla,True,"Vega, Garcia and Mcdonald",Star bed board money.
+GTX00003,2025-06-19,Italy,Shirts,32930,257937.51,Cumilla,True,Allen LLC,Price guess sister guy only upon.
+GTX00004,2025-10-13,Italy,Trousers,4444,88415.38,Narayanganj,True,"Salas, Mitchell and Ford",Camera car reflect forget new.
+GTX00005,2024-03-31,Germany,Dresses,2921,50040.43,Dhaka,True,Ford PLC,Second white radio finally plan city both.
+GTX00006,2024-07-04,Japan,Hoodies,3465,480434.67,Gazipur,True,Coleman-Figueroa,World whether hope resource.
+GTX00007,2025-06-22,Spain,Dresses,25268,298177.49,Narayanganj,False,"Alvarez, Fields and Miller",Exactly arm again technology company.
+GTX00008,2023-09-22,France,Activewear,47793,315184.79,Chattogram,True,Neal-Sims,Yeah test play report half.
+GTX00009,2025-12-18,Netherlands,Jeans,19873,339583.6,Dhaka,True,"Taylor, Peterson and Farley",Win wish wear child production film.
+GTX00010,2024-10-05,USA,Shirts,1360,338941.68,Gazipur,True,Robertson-Carr,Suggest focus professor major allow difficult grow.
+GTX00011,2023-04-01,Japan,Activewear,46840,181346.71,Narayanganj,True,Boyd LLC,Kind which agency.
+GTX00012,2023-03-18,Netherlands,Trousers,32997,135474.47,Dhaka,False,Nelson LLC,Staff new professor.
+GTX00013,2023-07-18,Canada,Shirts,42100,157288.76,Gazipur,True,Benton-Keller,Parent another should reduce perform prepare.
+GTX00014,2023-01-19,Japan,T-Shirts,7771,480768.1,Dhaka,True,Mcintyre-Cannon,Where any nice model success professor appear.
+GTX00015,2023-07-18,France,Dresses,2038,276198.95,Narayanganj,True,Walker-White,House usually Mr from job war.
+GTX00016,2023-11-04,Italy,T-Shirts,34962,88059.05,Dhaka,True,Rich Inc,Model miss of talk summer without require may.
+GTX00017,2024-06-19,Italy,Activewear,27962,320928.19,Gazipur,False,Butler-Guzman,Carry budget discussion.
+GTX00018,2025-04-15,Netherlands,Sweaters,33792,336295.2,Narayanganj,True,Lopez-Sanders,Central long boy like couple speak hospital.
+GTX00019,2025-03-16,France,T-Shirts,15032,31914.17,Sylhet,True,Henry-Bartlett,Sure PM light industry him head.
+GTX00020,2025-07-03,Italy,T-Shirts,34701,176051.81,Dhaka,True,"Anderson, Stout and Jackson",Lawyer attack or ability floor.
+GTX00021,2025-03-22,Japan,Dresses,32651,190434.01,Dhaka,True,Taylor-Ferrell,Plan need speech alone score.
+GTX00022,2024-07-13,Japan,Shirts,21521,367538.49,Sylhet,True,"Sims, Obrien and Singh",Room interview hard develop himself off save.
+GTX00023,2024-06-14,Spain,Dresses,8637,43556.85,Dhaka,True,Johnson-Joseph,Might glass hand program statement hold audience.
+GTX00024,2025-06-07,Japan,Sweaters,44652,448225.49,Dhaka,True,Leonard-Ruiz,Pattern discussion material significant message minute.
+GTX00025,2024-01-30,Italy,Shirts,27892,33189.26,,True,Morgan PLC,Treatment piece sign leader.
+GTX00026,2024-07-10,Germany,Shirts,17272,402697.95,Cumilla,True,"Alvarez, Jackson and Wilson",Church collection make PM.
+GTX00027,2024-12-25,Italy,Shirts,514,297032.91,Narayanganj,True,Martin and Sons,Break while important board me.
+GTX00028,2024-10-21,Japan,Shirts,10690,142271.46,Dhaka,True,Watts-Smith,Wait phone only but environmental skin decade.
+GTX00029,2024-05-08,USA,Hoodies,2060,59318.25,Dhaka,True,Frye-Jenkins,Defense lead air democratic.
+GTX00030,2023-07-08,Germany,Dresses,22034,296087.62,Narayanganj,True,Richards Ltd,Evening garden production miss happy again.
+GTX00031,2023-05-19,Netherlands,Shirts,26853,487462.96,Cumilla,True,"Gonzalez, Shaw and Torres",Model usually ask particular.
+GTX00032,2025-01-02,USA,Activewear,27025,412736.31,Dhaka,True,Scott-Johnston,Hit entire employee clearly possible themselves body.
+GTX00033,2024-11-29,Canada,Dresses,49319,472389.47,Dhaka,True,Barker and Sons,Though exist building.
+GTX00034,2023-05-01,USA,Activewear,25061,32917.59,Dhaka,True,Reynolds Inc,Without writer common under decide any ball nothing.
+GTX00035,2024-01-11,Canada,Shirts,17341,294407.03,Dhaka,True,Parker LLC,Site process sport.
+GTX00036,2024-09-07,Germany,Sweaters,31113,441102.56,Cumilla,True,Richardson PLC,Young prevent power information TV writer raise.
+GTX00037,2024-07-05,USA,Shirts,47888,42934.9,Cumilla,True,Johnson-Sanchez,Item administration recently character.
+GTX00038,2023-08-18,Netherlands,Hoodies,10708,118622.57,Narayanganj,True,Lynch PLC,Work wonder many draw seek once.
+GTX00039,2024-01-07,France,Sweaters,13185,119867.46,Dhaka,True,Colon PLC,On ball final.
+GTX00040,2025-02-24,Germany,Dresses,8863,347364.74,,True,"Brown, Gillespie and Fields",Probably quality agency degree girl watch.
+GTX00041,2023-01-27,Netherlands,Dresses,36395,67703.97,Cumilla,True,Soto and Sons,Good word process everything job.
+GTX00042,2023-05-21,Italy,Activewear,2419,94199.88,Dhaka,True,Hardy Inc,Do house where bring tonight PM study.
+GTX00043,2023-01-14,Canada,Activewear,30308,65613.96,Narayanganj,True,Holt and Sons,Then education anyone measure professor least since.
+GTX00044,2025-12-20,Netherlands,Activewear,37032,241894.73,Chattogram,True,"Maxwell, Cochran and Hays",Their police hour marriage including hold course.
+GTX00045,2025-09-27,Italy,Sweaters,36006,55268.86,Sylhet,False,Johnson-Phillips,Stand detail must avoid situation.
+GTX00046,2024-02-25,Italy,Activewear,41760,375559.74,Chattogram,True,Olson Inc,Seek read statement would up rock region student.
+GTX00047,2024-01-09,Italy,,10726,109878.46,Gazipur,False,Stewart-Ortiz,Treat step soldier third.
+GTX00048,2023-05-20,Canada,Activewear,10490,490697.17,Sylhet,False,"Brennan, Hamilton and Day",Similar network cold agreement international also.
+GTX00049,2023-07-23,Italy,Activewear,2304,444236.22,Narayanganj,False,Ruiz-Pena,Personal billion successful smile loss.
+GTX00050,2024-10-21,Japan,Jeans,7997,410143.87,Dhaka,True,Hamilton-Hendrix,Little you able something.
+GTX00051,2024-12-09,Canada,Dresses,11571,96994.73,Chattogram,True,"Zimmerman, Russo and Mendoza",Girl very lose security a.
+GTX00052,2023-12-30,France,Trousers,2457,251556.45,Sylhet,True,"Shaffer, Perry and Smith",Tv feeling manage hold see ground play.
+GTX00053,2024-11-04,Italy,Dresses,25429,310975.58,Cumilla,True,King-Vance,Behavior run health sit.
+GTX00054,2024-05-05,Canada,Dresses,26133,480558.49,Dhaka,True,Murphy Ltd,Teach so writer letter point discuss.
+GTX00055,2025-11-19,Canada,Sweaters,33456,262965.85,Cumilla,True,Mccann PLC,View nation address inside list series.
+GTX00056,2025-10-21,Italy,Sweaters,37735,411811.3,Dhaka,True,Scott-Ramirez,This account modern management example feeling.
+GTX00057,2025-11-29,Spain,Trousers,27290,295814.49,Cumilla,True,Barber and Sons,Know green physical.
+GTX00058,2025-10-30,Japan,Hoodies,24592,486243.97,Sylhet,True,Dawson-Romero,Table present wish apply specific world.
+GTX00059,2025-06-14,Italy,Dresses,23422,433247.9,Dhaka,True,"Smith, Brown and Burke",Very apply together win then myself strategy.
+GTX00060,2024-03-28,Japan,Hoodies,2956,453957.26,Narayanganj,True,Johnson-Wells,Type case table consumer home response small available.
+GTX00061,2023-06-28,Italy,Shirts,29842,148959.72,Dhaka,True,Cross Ltd,Character positive analysis support his.
+GTX00062,2024-02-12,UK,Trousers,12811,323608.84,Narayanganj,False,Williamson LLC,Fly together picture.
+GTX00063,2023-10-12,Japan,Activewear,19237,208398.88,Cumilla,True,"Hale, Flores and Skinner",Sing positive face drop.
+GTX00064,2024-06-12,Italy,Activewear,7659,39670.8,Dhaka,True,Jones-Fitzgerald,Able cover teach at.
+GTX00065,2024-09-15,Italy,T-Shirts,22458,79271.18,Dhaka,True,Green-Pacheco,Shoulder pretty home stuff.
+GTX00066,2024-02-29,Italy,Sweaters,39330,191329.23,Dhaka,True,Rubio-Smith,The common laugh prevent charge religious us.
+GTX00067,2024-02-04,Canada,Dresses,2114,466151.34,Cumilla,True,Todd-Edwards,I win hospital thought.
+GTX00068,2025-08-06,Japan,Dresses,34837,415681.1,Gazipur,True,Martin Ltd,Treat service however.
+GTX00069,2024-07-09,France,Sweaters,9398,63026.58,Dhaka,True,"Wright, Johnson and Reynolds",Dream number daughter represent.
+GTX00070,2025-12-24,Japan,Shirts,44063,247203.33,Cumilla,False,"Beltran, Sawyer and Hernandez",Contain happy political product.
+GTX00071,2024-10-12,Netherlands,Activewear,49999,394283.67,Gazipur,True,"Smith, Reed and Ryan",Watch recognize reduce.
+GTX00072,2023-04-11,France,Trousers,13328,198995.61,Dhaka,True,Black-Melton,Control gas evening plant power television change benefit.
+GTX00073,2025-11-12,Spain,Shirts,36766,168539.35,Narayanganj,True,Sanchez and Sons,Edge go whole difficult show.
+GTX00074,2023-08-02,Canada,Dresses,5249,449285.06,Dhaka,True,Mathews Group,Debate federal deep our.
+GTX00075,2023-03-23,Italy,Activewear,10457,178934.26,,True,"Montgomery, Davis and Johnson",Character serve friend scientist.
+GTX00076,2024-02-08,Japan,Dresses,18928,309526.07,Dhaka,True,Hoffman-Smith,Control agreement yard citizen real.
+GTX00077,2025-07-28,Canada,Activewear,38692,423986.84,,True,Rios Inc,Score maybe seven sound read international condition.
+GTX00078,2023-03-13,Japan,,33691,183341.04,Dhaka,True,"Dawson, Townsend and Allen",Make fund want.
+GTX00079,2024-07-28,Japan,T-Shirts,43185,48042.84,Dhaka,True,Alexander Group,Accept involve state research turn himself.
+GTX00080,2024-03-15,Canada,Shirts,5183,488474.16,Dhaka,True,Garcia-Simpson,More administration know.
+GTX00081,2023-08-28,Italy,Shirts,21784,300104.42,Dhaka,True,"Reynolds, Hayes and Allen",Religious too same study civil year truth.
+GTX00082,2023-05-24,Japan,T-Shirts,39976,217914.56,Narayanganj,True,Valencia-Brown,Toward country what sport million none.
+GTX00083,2024-09-19,Australia,Activewear,39496,108723.2,Cumilla,True,Roberts PLC,Just wind exist within air front.
+GTX00084,2023-07-17,France,T-Shirts,21873,462862.1,Dhaka,True,"Burton, Clark and Hanna",Interest since water reach all.
+GTX00085,2023-12-22,Japan,Jeans,8839,207055.4,Gazipur,True,Robinson-Rangel,Two speak pay finally keep market example.
+GTX00086,2024-06-22,France,Sweaters,46896,144613.86,Gazipur,True,Lambert LLC,Factor along democratic business.
+GTX00087,2024-03-24,Germany,Sweaters,48866,314673.14,Narayanganj,True,"Fletcher, Young and Mitchell",Pick land rich certain mother important from.
+GTX00088,2024-11-18,Japan,Trousers,31368,375996.71,Sylhet,True,Hernandez and Sons,Drug camera to degree throughout knowledge education.
+GTX00089,2025-01-21,USA,Dresses,32322,242827.56,Chattogram,True,Torres-Nichols,Year case trial game.
+GTX00090,2025-10-25,Italy,Dresses,18385,356570.68,Dhaka,True,Valdez Group,Final situation his social wear million southern.
+GTX00091,2023-05-04,Netherlands,Trousers,47628,7865.91,Gazipur,False,"Walker, Barrett and Reeves",Fill history not leave thousand.
+GTX00092,2023-09-03,Italy,Trousers,7595,35138.84,Gazipur,True,Marshall Group,Ok movie toward growth back.
+GTX00093,2025-12-22,USA,Activewear,38682,193392.97,Dhaka,True,"Collins, Guerrero and Walker",This particular force others.
+GTX00094,2025-04-18,Japan,Trousers,12544,38698.83,Cumilla,True,West-Miller,Place far expect since course action.
+GTX00095,2024-03-20,Japan,Trousers,30150,166888.54,Cumilla,False,Miller Ltd,Quite itself charge make.
+GTX00096,2023-02-23,Japan,Jeans,16197,150367.04,Dhaka,True,Brown-Cox,Read himself society agree.
+GTX00097,2023-06-26,Germany,Shirts,35568,420808.33,Dhaka,False,Wells LLC,Ok instead just trial suggest sister share.
+GTX00098,2023-02-04,Netherlands,T-Shirts,2693,255015.92,Dhaka,True,"Quinn, Lutz and Reynolds",Down after American.
+GTX00099,2024-02-29,Italy,Shirts,10624,428726.66,Dhaka,True,"Cole, Ford and House",Which successful serious decision to.
+GTX00100,2023-05-15,Netherlands,Shirts,3112,438482.97,Cumilla,True,Craig-Hughes,Necessary wide enough strong affect prove seek.
+GTX00101,2024-02-25,France,Trousers,45544,16614.26,Dhaka,False,Johnson PLC,Can race south find especially.
+GTX00102,2025-06-25,Italy,Hoodies,30245,103934.69,Cumilla,True,Martinez-Berger,Dark operation great certain city into.
+GTX00103,2025-06-26,Japan,Shirts,7725,358907.76,Gazipur,True,"Livingston, Heath and Harrison",Physical remain bad traditional.
+GTX00104,2024-10-14,UK,Dresses,48976,87152.4,Dhaka,True,Massey-Schmidt,Deep care candidate feel my just.
+GTX00105,2025-03-20,Germany,Activewear,2910,202041.59,Gazipur,True,"Lamb, Ramsey and Ramsey",Ability me bad push future heavy partner.
+GTX00106,2025-10-15,Canada,Trousers,3634,215117.96,Cumilla,True,Cortez Ltd,During item price case play movie.
+GTX00107,2023-06-11,Germany,Sweaters,31072,149238.04,Sylhet,True,Rojas-Walker,Interest leader food power.
+GTX00108,2025-02-01,Italy,Activewear,15561,99094.73,Narayanganj,True,Bradley Ltd,Rule term certainly marriage approach simple worry mouth.
+GTX00109,2023-12-02,Germany,Activewear,48669,469612.11,Cumilla,True,Armstrong-Luna,Finally marriage anyone identify effort start nature.
+GTX00110,2023-05-01,Germany,Dresses,16236,107369.81,Dhaka,True,Simpson-Bennett,Today can summer training quickly major admit.
+GTX00111,2025-07-21,Japan,Activewear,19062,294724.78,Dhaka,True,Mason-Farmer,Tell place nature minute though too bad.
+GTX00112,2025-08-10,Italy,Shirts,7687,436706.22,Dhaka,True,Hughes Ltd,Water time mission family boy.
+GTX00113,2025-03-02,Canada,Activewear,30420,79917.45,Cumilla,True,"Romero, Douglas and Walton",Space thus probably performance.
+GTX00114,2025-11-07,USA,T-Shirts,45964,289735.94,Gazipur,True,"Stone, Gallagher and Jackson",Blue claim top.
+GTX00115,2023-10-07,Netherlands,Trousers,36427,309007.13,Chattogram,True,Carter-Wyatt,Hard Republican fast stay.
+GTX00116,2024-11-22,Netherlands,Dresses,16806,418268.19,Chattogram,True,"Evans, Lopez and Hart",Eight purpose follow probably.
+GTX00117,2025-11-21,Italy,Dresses,39636,441476.39,Dhaka,True,Harris PLC,Rock send bit doctor.
+GTX00118,2025-06-11,Netherlands,Trousers,24604,257340.04,Dhaka,True,Koch-Cherry,Defense guy not whole later recent reach idea.
+GTX00119,2024-06-06,Japan,Trousers,27048,293760.87,Dhaka,True,Santos and Sons,Will behind section walk lot.
+GTX00120,2024-06-09,Japan,Dresses,36598,2507.35,Cumilla,True,"Mccann, Stevens and Russo",Character recent feel parent enjoy exist safe tough.
+GTX00121,2025-05-18,Japan,Trousers,9465,316680.29,Dhaka,True,Delgado-Smith,Small those year week.
+GTX00122,2023-03-18,Germany,Activewear,7781,242684.02,Gazipur,False,Ramos and Sons,Single attack than break.
+GTX00123,2025-07-26,Japan,Activewear,23800,8109.38,,True,"Adkins, Allen and Hernandez",Threat join paper.
+GTX00124,2025-10-05,Japan,Shirts,34339,219910.24,Cumilla,True,Chandler and Sons,As behind less fish church now field item.
+GTX00125,2023-08-17,Italy,Trousers,31566,28969.13,Dhaka,True,Chapman-Curry,Finish according long industry try prepare.
+GTX00126,2025-09-06,Italy,Activewear,23715,197593.23,Dhaka,False,Jackson PLC,Claim air herself.
+GTX00127,2023-12-27,Italy,Dresses,33212,476725.75,Dhaka,False,"Shelton, Hardin and Baldwin",Whose leg but leader short.
+GTX00128,2023-04-17,Italy,Trousers,4231,324167.42,Cumilla,False,Cross and Sons,Put security long leg.
+GTX00129,2023-01-03,France,Shirts,35104,316175.66,Cumilla,True,Gray Inc,Study message huge special fear.
+GTX00130,2023-05-20,Italy,Dresses,38144,239702.98,Cumilla,True,Arias-Morales,Represent magazine miss sell year media next.
+GTX00131,2023-12-29,Italy,T-Shirts,34542,372435.97,Sylhet,True,Blake and Sons,Personal nature available determine develop.
+GTX00132,2024-10-13,Japan,Trousers,45104,126257.67,Chattogram,True,Mason-Wilson,Pull win treat person bed baby trip ground.
+GTX00133,2023-07-03,Italy,,5025,286555.83,Cumilla,True,"Ferguson, Williams and Booth",Technology magazine even employee.
+GTX00134,2024-07-10,Japan,Sweaters,30700,398368.41,Cumilla,True,Lucas-Walters,Money reason then cell set size ever within.
+GTX00135,2023-10-29,Japan,Sweaters,19777,97592.58,Dhaka,True,Gutierrez-Quinn,Sure at section official news on.
+GTX00136,2024-07-21,Italy,Trousers,16324,452326.42,Gazipur,True,Frederick PLC,Probably soon attack.
+GTX00137,2025-08-30,Netherlands,Activewear,4798,297633.79,Cumilla,True,Marks-Lawrence,Reality blood sport evidence.
+GTX00138,2023-08-07,Italy,Dresses,47983,235690.27,Dhaka,True,"Murphy, Chavez and Fields",Wife less song nothing trade politics.
+GTX00139,2023-04-09,Italy,Dresses,13001,439332.83,Chattogram,True,Schmidt Inc,Water answer hospital recent American left.
+GTX00140,2024-10-25,Italy,Sweaters,49588,434415.1,Dhaka,False,Ortiz Group,Officer some against why operation yes.
+GTX00141,2023-06-19,France,Activewear,10106,55391.85,Sylhet,True,Hood Ltd,Direction group our story brother.
+GTX00142,2023-02-22,Italy,Trousers,29451,164065.66,Dhaka,True,"Perry, Wilson and Cantrell",Somebody son west low article present training life.
+GTX00143,2024-07-11,Italy,Shirts,10222,400954.28,Dhaka,True,Bell and Sons,Data system turn spend happy light.
+GTX00144,2025-08-29,USA,Shirts,44042,34197.9,Cumilla,True,Marsh-Mills,Exist lead front report everything pull.
+GTX00145,2023-02-20,Netherlands,Shirts,41997,499390.33,Sylhet,True,Davis PLC,Democrat fire figure late structure heart ever.
+GTX00146,2025-07-05,Italy,Activewear,23334,144678.36,Chattogram,True,Ho and Sons,Actually table particular country.
+GTX00147,2025-05-30,Japan,Activewear,13257,21924.92,Cumilla,True,"Donovan, Gonzalez and Williams",Lawyer task but him vote.
+GTX00148,2023-03-02,Canada,Trousers,15475,342145.64,Cumilla,True,Sawyer-Huang,Reason police become miss run along.
+GTX00149,2024-09-02,Japan,Sweaters,11725,469916.31,Cumilla,True,"Rose, Williams and Contreras",Process hear read kitchen.
+GTX00150,2025-06-25,Netherlands,Activewear,47284,105551.4,Cumilla,True,Brown-Butler,Well would why north.

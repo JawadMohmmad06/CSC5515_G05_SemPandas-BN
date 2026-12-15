@@ -1,0 +1,121 @@
+tx_id,district,upazila_name,amount_bdt,currency_code,tx_date,is_prime_time,provider_id
+RM00001,Rajshahi,Cumilla,85009.85,USD,2024-09-12,True,bKash
+RM00002,Dhaka,Gazipur,390956.34,USD,2023-05-03,True,bKash
+RM00003,Dhaka,Cumilla,299958.53,KWD,2024-07-24,True,Western Union
+RM00004,Barishal,Mymensingh,371400.26,USD,2025-12-01,False,e-Bank
+RM00005,Mymensingh,Dhaka,348355.87,AED,2025-11-07,False,Nagad
+RM00006,Sylhet,Khulna,64712.24,USD,2023-06-23,False,Western Union
+RM00007,Dhaka,Barishal,185572.9,GBP,2025-08-12,True,Western Union
+RM00008,Mymensingh,Rajshahi,123577.92,AED,2025-03-22,True,bKash
+RM00009,Chattogram,Barishal,128458.92,USD,2023-11-21,False,Western Union
+RM00010,Barishal,Rangpur,204036.55,GBP,2024-06-17,False,Western Union
+RM00011,Sylhet,Khulna,354454.93,KWD,2023-09-18,True,e-Bank
+RM00012,Chattogram,Chattogram,291889.9,AED,2023-06-06,True,Nagad
+RM00013,Chattogram,Dhaka,341051.79,KWD,2025-02-13,True,Nagad
+RM00014,Mymensingh,Chattogram,77542.11,SAR,2023-07-20,False,bKash
+RM00015,Barishal,Cumilla,8355.11,EUR,2025-05-03,False,Western Union
+RM00016,Barishal,Dhaka,90202.15,KWD,2025-05-29,True,Western Union
+RM00017,Mymensingh,Gazipur,74894.9,AED,2024-05-15,True,Western Union
+RM00018,Mymensingh,Chattogram,444637.3,USD,2024-07-04,False,bKash
+RM00019,Mymensingh,Chattogram,169737.69,GBP,2024-08-12,True,Nagad
+RM00020,Chattogram,Chattogram,250701.94,USD,2023-12-05,False,bKash
+RM00021,Rangpur,Cumilla,305754.81,KWD,2024-05-25,False,e-Bank
+RM00022,Chattogram,Chattogram,109305.85,AED,2025-11-06,False,e-Bank
+RM00023,Chattogram,Cumilla,85114.31,SAR,2023-09-05,False,e-Bank
+RM00024,Chattogram,Sylhet,44768.31,USD,2025-05-16,False,e-Bank
+RM00025,Dhaka,Gazipur,193221.37,GBP,2025-10-08,True,Nagad
+RM00026,Mymensingh,Rajshahi,475239.46,GBP,2024-04-27,True,bKash
+RM00027,Mymensingh,Sylhet,476319.28,AED,2024-06-07,True,Nagad
+RM00028,Chattogram,Chattogram,,AED,2023-12-19,True,Western Union
+RM00029,Chattogram,Rajshahi,398348.31,EUR,2023-12-06,True,Western Union
+RM00030,Khulna,Chattogram,316842.0,KWD,2025-08-01,True,Nagad
+RM00031,Mymensingh,Sylhet,251547.25,AED,2025-08-13,True,Western Union
+RM00032,Barishal,Khulna,77129.35,AED,2025-05-16,True,Nagad
+RM00033,Khulna,Dhaka,94305.43,SAR,2024-01-29,True,e-Bank
+RM00034,Barishal,Sylhet,428250.93,,2024-07-18,True,Nagad
+RM00035,Dhaka,Sylhet,240804.51,EUR,2025-10-23,False,MoneyGram
+RM00036,Mymensingh,Barishal,163824.58,SAR,2023-02-13,False,bKash
+RM00037,Khulna,Sylhet,49873.77,AED,2025-12-25,False,e-Bank
+RM00038,Dhaka,Rangpur,279009.53,USD,2023-12-08,True,Western Union
+RM00039,Mymensingh,Rangpur,413590.32,EUR,2023-05-21,True,Western Union
+RM00040,Rangpur,Sylhet,213985.03,USD,2025-02-24,False,e-Bank
+RM00041,Dhaka,Rangpur,46049.25,AED,2024-10-08,False,Western Union
+RM00042,Rangpur,Chattogram,447256.5,,2025-02-25,True,bKash
+RM00043,Rangpur,Barishal,180171.56,KWD,2025-02-10,False,Western Union
+RM00044,Dhaka,Barishal,492948.61,AED,2024-04-27,True,Western Union
+RM00045,Barishal,Gazipur,325052.51,USD,2025-07-30,False,bKash
+RM00046,Chattogram,Cumilla,381981.98,USD,2024-05-24,False,Nagad
+RM00047,Sylhet,Sylhet,187266.0,USD,2024-12-31,False,Western Union
+RM00048,Dhaka,Barishal,200164.54,USD,2024-11-25,True,e-Bank
+RM00049,Chattogram,Barishal,475737.94,AED,2023-10-06,True,e-Bank
+RM00050,Khulna,Barishal,113546.72,EUR,2025-07-05,False,Nagad
+RM00051,Rangpur,Barishal,22436.21,GBP,2025-10-07,False,Western Union
+RM00052,Mymensingh,Dhaka,83699.62,AED,2024-09-13,False,MoneyGram
+RM00053,Barishal,Khulna,406016.22,USD,2024-05-05,False,Nagad
+RM00054,Mymensingh,Rangpur,485157.24,USD,2024-10-26,False,bKash
+RM00055,Rangpur,Chattogram,207177.13,AED,2024-05-31,False,e-Bank
+RM00056,Chattogram,Mymensingh,151112.91,AED,2023-09-27,True,Nagad
+RM00057,Chattogram,Rajshahi,337362.85,AED,2023-12-02,True,Western Union
+RM00058,Dhaka,Sylhet,167924.77,AED,2024-02-25,False,bKash
+RM00059,Sylhet,Rajshahi,37548.29,AED,2023-03-04,False,Western Union
+RM00060,Chattogram,Rangpur,255948.33,USD,2024-03-04,True,bKash
+RM00061,Dhaka,Dhaka,494067.26,AED,2025-08-23,True,Nagad
+RM00062,Sylhet,Rangpur,493663.93,USD,2025-02-21,False,Western Union
+RM00063,Rangpur,Dhaka,,GBP,2024-11-13,True,Western Union
+RM00064,Chattogram,Rangpur,98272.0,AED,2023-01-10,True,Nagad
+RM00065,Barishal,Khulna,408121.53,AED,2024-01-29,False,Western Union
+RM00066,Dhaka,Rajshahi,42887.61,USD,2025-06-09,False,Western Union
+RM00067,Rajshahi,Barishal,319392.73,USD,2024-06-24,False,e-Bank
+RM00068,Sylhet,Rajshahi,367253.74,USD,2024-06-27,False,Nagad
+RM00069,Chattogram,Gazipur,293761.83,AED,2024-11-19,True,e-Bank
+RM00070,Barishal,Khulna,186340.76,AED,2023-03-12,True,Western Union
+RM00071,Dhaka,Barishal,143702.22,SAR,2025-06-24,False,e-Bank
+RM00072,Dhaka,Rajshahi,335537.27,AED,2025-02-14,False,bKash
+RM00073,Khulna,Dhaka,281566.13,GBP,2023-10-21,False,e-Bank
+RM00074,Chattogram,Barishal,167815.76,AED,2024-01-12,False,Western Union
+RM00075,Rajshahi,Rangpur,396888.43,GBP,2024-11-23,False,Western Union
+RM00076,Rajshahi,Mymensingh,134370.78,EUR,2024-10-25,True,Western Union
+RM00077,Dhaka,Cumilla,327414.4,GBP,2024-01-30,True,Nagad
+RM00078,Chattogram,Khulna,43965.02,KWD,2024-02-18,False,MoneyGram
+RM00079,Dhaka,Barishal,156749.53,USD,2024-11-18,True,Nagad
+RM00080,Rajshahi,Sylhet,424343.82,SAR,2024-04-17,True,Western Union
+RM00081,Khulna,Rangpur,138493.52,AED,2025-11-08,True,e-Bank
+RM00082,Barishal,Chattogram,257849.22,AED,2025-06-01,False,Nagad
+RM00083,Chattogram,Dhaka,120675.04,AED,2025-06-04,True,e-Bank
+RM00084,Mymensingh,Chattogram,,EUR,2023-01-24,False,Nagad
+RM00085,Barishal,Gazipur,89939.9,AED,2025-02-09,False,bKash
+RM00086,Dhaka,Barishal,231569.08,GBP,2023-05-12,False,Western Union
+RM00087,Dhaka,Rangpur,43538.73,AED,2025-10-09,True,e-Bank
+RM00088,Barishal,Dhaka,10149.65,AED,2024-07-21,True,Nagad
+RM00089,Chattogram,Khulna,393881.59,GBP,2023-08-24,True,MoneyGram
+RM00090,Rajshahi,Mymensingh,399433.17,EUR,2024-01-06,False,bKash
+RM00091,Mymensingh,Dhaka,249269.22,AED,2025-01-06,True,Western Union
+RM00092,Dhaka,Chattogram,239871.53,AED,2024-05-03,False,Western Union
+RM00093,Mymensingh,Rangpur,157803.49,KWD,2023-11-22,True,Western Union
+RM00094,Mymensingh,Rajshahi,132948.5,,2024-03-25,True,Western Union
+RM00095,Sylhet,Barishal,186830.48,USD,2025-11-02,False,Western Union
+RM00096,Dhaka,Barishal,374989.76,AED,2025-08-19,False,e-Bank
+RM00097,Dhaka,Chattogram,222718.71,USD,2023-05-29,True,Western Union
+RM00098,Mymensingh,Gazipur,30059.09,USD,2025-04-12,False,e-Bank
+RM00099,Dhaka,Chattogram,244097.19,,2023-06-23,False,Nagad
+RM00100,Mymensingh,Chattogram,185097.31,AED,2024-04-21,True,Western Union
+RM00101,Mymensingh,Rangpur,150947.4,USD,2025-01-04,False,bKash
+RM00102,Khulna,Chattogram,20560.02,USD,2024-09-03,True,e-Bank
+RM00103,Dhaka,Cumilla,175637.41,GBP,2025-07-12,True,Western Union
+RM00104,Dhaka,Dhaka,333872.37,USD,2024-10-14,True,bKash
+RM00105,Dhaka,Khulna,451800.78,AED,2023-01-18,False,e-Bank
+RM00106,Dhaka,Rajshahi,,AED,2024-05-05,False,e-Bank
+RM00107,Mymensingh,Khulna,,AED,2025-12-13,True,bKash
+RM00108,Dhaka,Mymensingh,317124.2,AED,2024-03-23,False,bKash
+RM00109,Chattogram,Rajshahi,339507.33,GBP,2025-11-27,True,e-Bank
+RM00110,Chattogram,Rajshahi,263002.44,AED,2025-07-07,True,e-Bank
+RM00111,Dhaka,Cumilla,190736.38,USD,2023-02-12,False,Nagad
+RM00112,Dhaka,Khulna,166331.58,USD,2023-10-17,False,Nagad
+RM00113,Sylhet,Cumilla,79229.12,SAR,2025-04-03,False,Nagad
+RM00114,Chattogram,Rajshahi,207954.0,USD,2024-06-09,True,Western Union
+RM00115,Rajshahi,Chattogram,381266.75,GBP,2024-12-31,False,Western Union
+RM00116,Chattogram,Dhaka,314042.57,AED,2024-10-16,False,Western Union
+RM00117,Rangpur,Mymensingh,289554.7,EUR,2024-04-07,False,Nagad
+RM00118,Dhaka,Sylhet,208411.33,AED,2023-08-23,True,Western Union
+RM00119,Dhaka,Dhaka,338176.31,SAR,2023-11-02,False,Western Union
+RM00120,Mymensingh,Mymensingh,78928.92,AED,2024-06-11,True,bKash

@@ -1,0 +1,22 @@
+2026-12-15 07:37:10 [01_teacher_generate] INFO loading teacher Qwen/Qwen3.8-27B @ 1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0
+2026-12-15 07:38:09 [01_teacher_generate] INFO teacher loaded in 59.1s
+2026-12-15 07:38:09 [01_teacher_generate] INFO STAGE 1a: designing 200 table schemas over 30 domains
+2026-12-15 07:39:56 [01_teacher_generate] INFO   generated 200 responses, 94352 tokens in 107.0s (882 tok/s)
+2026-12-15 07:39:56 [01_teacher_generate] INFO schemas ok: 200 / 200
+2026-12-15 07:39:59 [01_teacher_generate] INFO STAGE 1b: wrote 200 CSV tables to /workspace/run/data/tables
+2026-12-15 07:39:59 [01_teacher_generate] INFO STAGE 1c: teacher writes 20 (question, code) pairs per table
+2026-12-15 07:55:49 [01_teacher_generate] INFO   generated 200 responses, 521266 tokens in 949.4s (549 tok/s)
+2026-12-15 07:55:49 [01_teacher_generate] WARNING   QA parse failed for t029: Unterminated string starting at: line 567 column 13 (char 17808)
+2026-12-15 07:55:49 [01_teacher_generate] WARNING   QA parse failed for t093: Unterminated string starting at: line 497 column 13 (char 19585)
+2026-12-15 07:55:49 [01_teacher_generate] WARNING   QA parse failed for t109: Unterminated string starting at: line 476 column 13 (char 17864)
+2026-12-15 07:55:49 [01_teacher_generate] WARNING   QA parse failed for t142: Expecting ',' delimiter: line 46 column 5 (char 1447)
+2026-12-15 07:55:49 [01_teacher_generate] WARNING   QA parse failed for t155: Unterminated string starting at: line 231 column 13 (char 7735)
+2026-12-15 07:55:49 [01_teacher_generate] WARNING   QA parse failed for t156: Unterminated string starting at: line 259 column 13 (char 10723)
+2026-12-15 07:55:49 [01_teacher_generate] WARNING   QA parse failed for t160: Unterminated string starting at: line 665 column 13 (char 25373)
+2026-12-15 07:55:49 [01_teacher_generate] WARNING   QA parse failed for t190: Unterminated string starting at: line 189 column 13 (char 7885)
+2026-12-15 07:55:49 [01_teacher_generate] INFO raw generations: 4779 items
+2026-12-15 07:55:49 [01_teacher_generate] INFO STAGE 1d: independent second code generation for agreement check
+2026-12-15 08:06:56 [01_teacher_generate] INFO   generated 4779 responses, 230792 tokens in 667.2s (346 tok/s)
+2026-12-15 08:06:56 [01_teacher_generate] INFO STAGE 1e: executing 4779 x 2 snippets in the sandbox
+2026-12-15 08:11:29 [01_teacher_generate] INFO filter results: {"tables": 200, "raw_items": 4779, "kept": 3597, "discard_rate": 0.247, "reasons": {"kept": 3597, "two_generations_disagree": 931, "gold_trivial_result": 132, "second_generation_failed": 80, "gold_code_error": 39}, "kept_by_form": {"banglish": 1823, "bangla": 1254, "mixed": 520}, "kept_by_category": {"filter": 834, "groupby": 749, "date": 553, "string": 512, "multi-step": 478, "join": 213, "pivot": 258}, "minutes": 34.3}
+2026-12-15 08:11:29 [01_teacher_generate] INFO DONE step 1 in 34.3 min

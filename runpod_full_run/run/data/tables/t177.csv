@@ -1,0 +1,151 @@
+household_id,জেলা,total_monthly_expense,food_spend_pct,survey_date,has_internet,primary_occupation
+BD00001,Rangpur,42316.0,0.59,2024-12-24,True,Salaried
+BD00002,Rajshahi,48106.0,0.43,2024-08-08,False,Unskilled Labor
+BD00003,Mymensingh,45214.0,0.79,2023-10-10,True,Unskilled Labor
+BD00004,Mymensingh,37237.0,0.75,2024-09-10,True,Unskilled Labor
+BD00005,Rangpur,31375.0,0.74,2023-09-07,True,Skilled Labor
+BD00006,Dhaka,6841.0,0.7,2024-12-19,True,Unskilled Labor
+BD00007,Sylhet,31809.0,0.47,2023-05-18,True,Unskilled Labor
+BD00008,Mymensingh,42195.0,0.72,2024-06-29,True,Unskilled Labor
+BD00009,Mymensingh,35219.0,0.77,2024-08-26,True,Retired
+BD00010,Barisal,37170.0,0.39,2024-09-21,False,Unskilled Labor
+BD00011,Rajshahi,20579.0,0.7,2023-06-12,True,Retired
+BD00012,Mymensingh,44096.0,0.54,2024-04-29,True,Skilled Labor
+BD00013,Dhaka,26669.0,0.57,2024-09-23,False,Salaried
+BD00014,Mymensingh,15406.0,0.79,2024-10-05,False,Agriculture
+BD00015,Khulna,19806.0,0.71,2024-08-11,True,Salaried
+BD00016,Dhaka,5061.0,0.36,2023-07-03,True,Agriculture
+BD00017,Rangpur,22850.0,0.33,2023-06-10,False,Unskilled Labor
+BD00018,Rajshahi,36959.0,0.59,2024-04-01,False,Unskilled Labor
+BD00019,Rajshahi,16071.0,0.44,2024-01-04,True,Unskilled Labor
+BD00020,Barisal,32953.0,0.57,2023-09-16,False,Retired
+BD00021,Barisal,38676.0,0.64,2023-04-03,False,Unskilled Labor
+BD00022,Dhaka,28451.0,0.63,2023-01-08,True,Skilled Labor
+BD00023,Barisal,42809.0,0.56,2024-05-14,True,Retired
+BD00024,Sylhet,27790.0,0.61,2024-02-09,True,Agriculture
+BD00025,Rangpur,24762.0,0.73,2024-03-23,True,Agriculture
+BD00026,Mymensingh,7048.0,0.62,2023-05-28,False,Retired
+BD00027,Barisal,42026.0,0.39,2024-04-04,True,Retired
+BD00028,Mymensingh,,0.66,2023-03-28,True,Salaried
+BD00029,Rajshahi,36765.0,0.52,2023-03-22,True,Retired
+BD00030,Mymensingh,26605.0,0.36,2023-04-04,False,Skilled Labor
+BD00031,Rajshahi,18383.0,0.78,2023-06-18,True,Agriculture
+BD00032,Mymensingh,6884.0,0.76,2023-11-07,False,Unskilled Labor
+BD00033,Chattogram,23205.0,0.54,2024-08-13,False,Student
+BD00034,Rajshahi,41102.0,0.49,2024-02-18,True,Salaried
+BD00035,Mymensingh,8017.0,0.78,2024-08-03,False,Unskilled Labor
+BD00036,Rajshahi,6750.0,0.45,2023-03-06,True,Self-Employed
+BD00037,Rajshahi,6673.0,0.47,2023-08-03,False,Salaried
+BD00038,Mymensingh,7420.0,0.49,2023-10-15,True,Unskilled Labor
+BD00039,Mymensingh,7384.0,0.45,2024-04-02,False,Skilled Labor
+BD00040,Mymensingh,23380.0,0.33,2024-01-03,True,Retired
+BD00041,Rajshahi,16674.0,0.57,2023-02-27,True,Agriculture
+BD00042,Chattogram,8540.0,0.49,2024-02-19,True,Skilled Labor
+BD00043,Mymensingh,11533.0,0.69,2023-10-13,False,Unskilled Labor
+BD00044,Barisal,49426.0,0.6,2023-08-01,False,Retired
+BD00045,Rajshahi,43089.0,0.64,2023-12-01,True,Retired
+BD00046,Rajshahi,5772.0,0.75,2023-04-29,True,Unskilled Labor
+BD00047,Chattogram,11823.0,0.64,2023-07-14,True,Salaried
+BD00048,Barisal,42434.0,0.59,2023-03-27,True,Student
+BD00049,Sylhet,6233.0,0.34,2023-01-21,True,Unskilled Labor
+BD00050,Mymensingh,27609.0,0.79,2024-05-06,True,Unskilled Labor
+BD00051,Mymensingh,20409.0,0.53,2024-02-20,True,Self-Employed
+BD00052,Barisal,,0.37,2023-12-10,True,Retired
+BD00053,Mymensingh,10355.0,0.46,2023-09-07,True,Retired
+BD00054,Mymensingh,23146.0,0.71,2024-09-04,False,Salaried
+BD00055,Rajshahi,26033.0,0.47,2024-11-04,False,Agriculture
+BD00056,Rajshahi,48787.0,0.62,2024-09-01,True,Unskilled Labor
+BD00057,Mymensingh,48403.0,0.37,2023-02-07,False,Unskilled Labor
+BD00058,Khulna,41666.0,0.53,2024-06-05,True,Retired
+BD00059,Barisal,27735.0,0.45,2024-02-23,False,Unskilled Labor
+BD00060,Rajshahi,47922.0,0.43,2023-01-30,True,Unskilled Labor
+BD00061,Sylhet,49849.0,0.71,2023-01-24,False,Agriculture
+BD00062,Barisal,47598.0,0.73,2023-04-12,False,Unskilled Labor
+BD00063,Barisal,27049.0,0.76,2024-09-15,False,Self-Employed
+BD00064,Rajshahi,25326.0,0.62,2023-02-09,True,Unskilled Labor
+BD00065,Mymensingh,12968.0,0.59,2023-01-04,True,Student
+BD00066,Rajshahi,13133.0,0.63,2023-12-20,True,Salaried
+BD00067,Barisal,8059.0,0.36,2024-09-11,False,Agriculture
+BD00068,Khulna,24849.0,0.52,2024-01-28,True,Retired
+BD00069,Chattogram,11337.0,0.51,2023-09-09,False,Salaried
+BD00070,Sylhet,32287.0,0.35,2023-08-28,False,Unskilled Labor
+BD00071,Khulna,34410.0,0.67,2024-02-06,False,Student
+BD00072,Rangpur,23742.0,0.73,2023-01-03,True,Agriculture
+BD00073,Chattogram,7500.0,0.78,2023-08-17,True,Agriculture
+BD00074,Mymensingh,25326.0,0.48,2023-05-18,False,Unskilled Labor
+BD00075,Dhaka,46056.0,0.34,2023-08-02,True,Salaried
+BD00076,Rajshahi,43621.0,0.66,2024-09-18,False,Retired
+BD00077,Dhaka,46685.0,0.31,2023-10-03,False,Agriculture
+BD00078,Rangpur,5111.0,0.66,2023-06-07,False,Agriculture
+BD00079,Mymensingh,28668.0,0.53,2024-05-14,False,Retired
+BD00080,Rajshahi,24041.0,0.54,2024-12-03,False,Retired
+BD00081,Sylhet,5997.0,0.66,2023-08-05,True,Agriculture
+BD00082,Khulna,11132.0,0.78,2024-12-13,False,Unskilled Labor
+BD00083,Rangpur,28441.0,0.4,2024-11-07,True,Skilled Labor
+BD00084,Mymensingh,45016.0,0.47,2023-05-28,False,Skilled Labor
+BD00085,Rangpur,46373.0,0.44,2023-01-17,False,Retired
+BD00086,Rangpur,26335.0,0.48,2023-01-06,True,Unskilled Labor
+BD00087,Mymensingh,13708.0,0.69,2024-06-08,True,Unskilled Labor
+BD00088,Rangpur,43232.0,0.32,2024-04-10,False,Self-Employed
+BD00089,Khulna,33560.0,0.67,2024-05-17,False,Agriculture
+BD00090,Rajshahi,31377.0,0.77,2023-06-27,True,Retired
+BD00091,Barisal,46173.0,0.79,2023-08-03,False,Unskilled Labor
+BD00092,Rajshahi,16299.0,0.36,2024-02-03,True,Retired
+BD00093,Barisal,43772.0,0.61,2023-12-25,False,Agriculture
+BD00094,Rajshahi,38034.0,0.44,2023-08-31,True,Unskilled Labor
+BD00095,Barisal,28912.0,0.46,2023-01-14,True,Unskilled Labor
+BD00096,Rajshahi,29782.0,0.6,2023-04-23,True,Unskilled Labor
+BD00097,Rangpur,42921.0,0.48,2024-06-03,False,Agriculture
+BD00098,Mymensingh,45506.0,0.35,2024-02-19,True,Retired
+BD00099,Khulna,,0.75,2024-01-01,True,Self-Employed
+BD00100,Khulna,7313.0,0.38,2024-02-04,True,Student
+BD00101,Sylhet,27621.0,0.74,2024-09-21,False,Unskilled Labor
+BD00102,Barisal,11915.0,0.58,2023-11-20,False,Unskilled Labor
+BD00103,Khulna,18896.0,0.49,2024-01-06,False,Agriculture
+BD00104,Barisal,45575.0,0.32,2023-06-27,True,Student
+BD00105,Dhaka,26289.0,0.76,2024-04-22,True,Agriculture
+BD00106,Khulna,33577.0,0.41,2023-05-10,True,Unskilled Labor
+BD00107,Sylhet,40210.0,0.65,2023-04-30,True,Agriculture
+BD00108,Mymensingh,32666.0,0.54,2024-01-10,True,Retired
+BD00109,Khulna,15519.0,0.3,2024-09-26,True,Unskilled Labor
+BD00110,Rajshahi,17336.0,0.64,2024-10-29,False,Unskilled Labor
+BD00111,Mymensingh,43383.0,0.73,2023-11-04,True,Salaried
+BD00112,Rangpur,49041.0,0.51,2024-09-30,False,Unskilled Labor
+BD00113,Mymensingh,30450.0,0.34,2023-11-25,True,Salaried
+BD00114,Mymensingh,29090.0,0.74,2024-09-25,True,Agriculture
+BD00115,Mymensingh,17528.0,0.62,2024-09-01,True,Retired
+BD00116,Mymensingh,24527.0,0.66,2023-12-17,True,Agriculture
+BD00117,Rajshahi,22363.0,,2024-12-13,True,Unskilled Labor
+BD00118,Rajshahi,33453.0,0.67,2024-12-18,False,Salaried
+BD00119,Barisal,28146.0,0.53,2024-01-29,True,Salaried
+BD00120,Barisal,38139.0,0.33,2023-02-21,True,Salaried
+BD00121,Khulna,8651.0,0.72,2023-08-02,True,Salaried
+BD00122,Dhaka,49685.0,0.41,2024-09-17,False,Unskilled Labor
+BD00123,Chattogram,38011.0,0.72,2023-04-26,False,Skilled Labor
+BD00124,Mymensingh,24103.0,,2023-03-05,True,Student
+BD00125,Rangpur,20497.0,0.41,2023-09-23,True,Unskilled Labor
+BD00126,Rajshahi,14459.0,0.62,2024-07-30,False,Unskilled Labor
+BD00127,Rangpur,8767.0,,2024-05-26,False,Unskilled Labor
+BD00128,Mymensingh,37689.0,0.33,2024-09-19,True,Agriculture
+BD00129,Mymensingh,34221.0,0.75,2024-12-11,True,Skilled Labor
+BD00130,Khulna,19719.0,0.54,2023-01-04,True,Unskilled Labor
+BD00131,Rangpur,5557.0,0.48,2023-04-22,True,Retired
+BD00132,Rajshahi,38843.0,0.68,2023-01-31,True,Unskilled Labor
+BD00133,Dhaka,15016.0,0.77,2024-12-23,True,Unskilled Labor
+BD00134,Mymensingh,38488.0,0.49,2024-08-23,True,Agriculture
+BD00135,Barisal,21442.0,0.57,2024-04-08,True,Retired
+BD00136,Sylhet,15212.0,0.73,2023-04-29,False,Student
+BD00137,Rajshahi,37539.0,0.66,2023-03-12,True,Unskilled Labor
+BD00138,Khulna,48925.0,0.33,2024-04-13,False,Unskilled Labor
+BD00139,Mymensingh,39867.0,0.79,2023-10-24,True,Unskilled Labor
+BD00140,Barisal,23911.0,0.41,2024-12-11,True,Salaried
+BD00141,Rajshahi,39765.0,0.65,2024-04-24,True,Salaried
+BD00142,Rajshahi,46421.0,0.7,2023-10-18,True,Self-Employed
+BD00143,Rajshahi,,0.52,2023-02-03,False,Salaried
+BD00144,Rajshahi,7365.0,0.58,2024-05-21,True,Salaried
+BD00145,Rangpur,15451.0,0.7,2023-09-03,True,Skilled Labor
+BD00146,Mymensingh,17817.0,0.32,2023-09-19,True,Retired
+BD00147,Mymensingh,11822.0,0.53,2023-03-19,True,Agriculture
+BD00148,Barisal,48089.0,0.38,2023-05-10,True,Self-Employed
+BD00149,Mymensingh,13572.0,0.76,2024-09-16,True,Agriculture
+BD00150,Khulna,19579.0,0.76,2023-09-17,False,Salaried

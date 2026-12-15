@@ -1,0 +1,151 @@
+txn_id,transaction_date,vehicle_type,toll_amount_bdt,payment_method,jela_origin,lane_number,is_fraud_detected
+PB00001,2024-08-05,Bus,4299,Cash,Narayanganj,3,False
+PB00002,2024-08-26,Bus,2507,Mobile Banking,Dhaka,3,True
+PB00003,2024-08-09,Private Car,3738,Card,Narayanganj,4,False
+PB00004,2024-08-17,Truck,572,Card,Narayanganj,6,False
+PB00005,2024-05-08,Private Car,3900,e-Chalan,Narayanganj,2,False
+PB00006,2024-03-14,Bus,1108,Cash,Narayanganj,8,False
+PB00007,2024-11-26,Bus,947,Mobile Banking,Narayanganj,8,False
+PB00008,2024-02-02,Truck,360,Mobile Banking,Manikganj,6,False
+PB00009,2024-01-15,Bus,216,Mobile Banking,Narayanganj,1,False
+PB00010,2024-01-24,Truck,4883,Mobile Banking,Gopalganj,7,False
+PB00011,2024-07-02,Motorcycle,1060,Mobile Banking,Narayanganj,3,False
+PB00012,2024-06-08,Bus,2241,e-Chalan,Narayanganj,2,False
+PB00013,2024-03-04,Motorcycle,3110,Mobile Banking,Narayanganj,8,False
+PB00014,2024-08-31,Bus,4320,Mobile Banking,Narayanganj,4,False
+PB00015,2024-01-20,Bus,3726,Mobile Banking,Narayanganj,7,False
+PB00016,2024-01-29,Truck,1291,Cash,Gopalganj,6,False
+PB00017,2024-11-30,Bus,2624,Mobile Banking,Narayanganj,8,False
+PB00018,2024-10-01,Bus,1604,Mobile Banking,Munshiganj,1,False
+PB00019,2024-12-07,Private Car,2315,e-Chalan,Narayanganj,2,False
+PB00020,2024-10-12,Bus,4657,Mobile Banking,Dhaka,4,False
+PB00021,2024-05-10,Truck,1706,Mobile Banking,Narayanganj,1,False
+PB00022,2024-11-30,Truck,4442,e-Chalan,Narayanganj,5,False
+PB00023,2024-03-27,Private Car,55,Cash,Gopalganj,7,False
+PB00024,2024-06-24,Bus,2585,Cash,Narayanganj,5,False
+PB00025,2024-05-28,Private Car,302,e-Chalan,Manikganj,5,False
+PB00026,2024-11-29,Bus,1899,e-Chalan,Gopalganj,3,False
+PB00027,2024-11-21,Bus,4388,e-Chalan,Munshiganj,7,False
+PB00028,2024-06-14,Motorcycle,1531,Mobile Banking,Narayanganj,5,False
+PB00029,2024-11-16,Motorcycle,3644,Mobile Banking,Narayanganj,3,False
+PB00030,2024-05-13,Bus,3824,Cash,Narayanganj,6,False
+PB00031,2024-10-22,Truck,2396,e-Chalan,Narayanganj,3,False
+PB00032,2024-07-20,Bus,4605,e-Chalan,Munshiganj,3,False
+PB00033,2024-02-29,Private Car,52,Card,Narayanganj,7,False
+PB00034,2024-11-29,Bus,4273,Mobile Banking,Dhaka,2,False
+PB00035,2024-07-06,Private Car,2439,e-Chalan,,4,False
+PB00036,2024-09-03,Private Car,1249,e-Chalan,Narayanganj,2,False
+PB00037,2024-05-17,Motorcycle,3142,e-Chalan,Narayanganj,8,False
+PB00038,2024-04-06,Bus,1930,Card,Manikganj,5,False
+PB00039,2024-02-01,Bus,1829,Cash,Manikganj,2,False
+PB00040,2024-07-26,Truck,4912,e-Chalan,Narayanganj,1,False
+PB00041,2024-11-06,Truck,1830,Card,Munshiganj,1,False
+PB00042,2024-04-07,Private Car,2514,Cash,Narayanganj,7,False
+PB00043,2024-10-03,Motorcycle,2188,Cash,Narayanganj,2,False
+PB00044,2024-02-02,Bus,3151,Mobile Banking,Narayanganj,7,False
+PB00045,2024-10-04,Pickup,597,e-Chalan,Narayanganj,7,False
+PB00046,2024-08-09,Truck,3625,Card,Narayanganj,2,False
+PB00047,2024-04-17,Bus,577,e-Chalan,Dhaka,1,False
+PB00048,2024-05-05,Bus,1554,Cash,Narayanganj,1,False
+PB00049,2024-12-07,Private Car,3148,Card,Narayanganj,7,False
+PB00050,2024-07-21,Truck,2809,Cash,Gopalganj,4,False
+PB00051,2024-08-17,Truck,4520,Cash,Munshiganj,1,False
+PB00052,2024-11-07,Truck,4177,e-Chalan,Narayanganj,7,False
+PB00053,2024-09-07,Private Car,68,e-Chalan,Manikganj,4,False
+PB00054,2024-06-06,,2646,Mobile Banking,Narayanganj,7,False
+PB00055,2024-07-21,Bus,4031,Mobile Banking,Narayanganj,8,False
+PB00056,2024-10-19,Pickup,2365,Mobile Banking,Narayanganj,8,False
+PB00057,2024-02-12,Motorcycle,2559,Mobile Banking,Narayanganj,4,False
+PB00058,2024-02-14,Motorcycle,1077,Card,Manikganj,8,False
+PB00059,2024-07-19,Bus,1313,Mobile Banking,Narayanganj,8,False
+PB00060,2024-07-02,Bus,369,Cash,Gopalganj,8,False
+PB00061,2024-08-04,Bus,887,e-Chalan,Narayanganj,4,False
+PB00062,2024-08-22,Bus,873,e-Chalan,Narayanganj,3,False
+PB00063,2024-04-16,Bus,4250,Cash,Manikganj,2,False
+PB00064,2024-08-19,Motorcycle,108,Mobile Banking,,5,False
+PB00065,2024-06-18,Bus,2333,Card,Narayanganj,6,False
+PB00066,2024-03-06,Bus,460,Mobile Banking,Narayanganj,4,True
+PB00067,2024-03-06,Truck,4552,Card,Munshiganj,1,False
+PB00068,2024-02-13,Private Car,4498,e-Chalan,Manikganj,2,False
+PB00069,2024-01-02,Bus,1706,Cash,Dhaka,4,False
+PB00070,2024-10-22,Private Car,3244,Mobile Banking,Narayanganj,8,False
+PB00071,2024-03-30,Bus,816,e-Chalan,Manikganj,1,False
+PB00072,2024-05-26,Private Car,2026,Card,Dhaka,4,False
+PB00073,2024-07-25,Bus,2684,Mobile Banking,Manikganj,3,False
+PB00074,2024-05-20,Bus,4957,e-Chalan,Narayanganj,4,False
+PB00075,2024-07-12,Bus,1391,Mobile Banking,Narayanganj,2,True
+PB00076,2024-08-12,Bus,1445,e-Chalan,Narayanganj,6,False
+PB00077,2024-05-09,Motorcycle,2172,Cash,Narayanganj,4,False
+PB00078,2024-03-11,Bus,2869,e-Chalan,Narayanganj,4,False
+PB00079,2024-03-17,Bus,2755,Card,Narayanganj,4,False
+PB00080,2024-02-28,Private Car,1290,e-Chalan,Gopalganj,2,False
+PB00081,2024-04-25,Truck,4849,e-Chalan,Narayanganj,5,False
+PB00082,2024-08-12,Bus,1310,Mobile Banking,Munshiganj,8,False
+PB00083,2024-01-28,Motorcycle,2709,Card,,7,False
+PB00084,2024-11-07,Bus,2424,e-Chalan,,5,False
+PB00085,2024-04-21,Bus,259,Cash,Narayanganj,3,False
+PB00086,2024-12-13,Bus,3297,Cash,Dhaka,5,False
+PB00087,2024-06-17,Bus,1692,e-Chalan,Narayanganj,8,True
+PB00088,2024-01-17,Bus,2498,Cash,Narayanganj,3,False
+PB00089,2024-02-01,Private Car,3573,Mobile Banking,Narayanganj,6,False
+PB00090,2024-10-13,Motorcycle,3819,e-Chalan,Narayanganj,2,False
+PB00091,2024-08-23,Motorcycle,1659,Cash,Narayanganj,7,False
+PB00092,2024-07-08,Bus,2719,Mobile Banking,Narayanganj,2,False
+PB00093,2024-12-03,Bus,4203,Card,Narayanganj,7,False
+PB00094,2024-06-17,Pickup,68,Card,Narayanganj,6,False
+PB00095,2024-04-11,,798,Cash,Dhaka,2,False
+PB00096,2024-05-26,Truck,568,Cash,Narayanganj,8,False
+PB00097,2024-10-01,Private Car,2639,e-Chalan,Narayanganj,7,False
+PB00098,2024-12-25,Bus,1732,Mobile Banking,Munshiganj,1,False
+PB00099,2024-07-05,Motorcycle,1938,Card,Gopalganj,2,False
+PB00100,2024-12-13,Private Car,4719,Card,Narayanganj,8,False
+PB00101,2024-10-06,Pickup,2708,e-Chalan,Manikganj,2,False
+PB00102,2024-10-10,Private Car,1433,Cash,Manikganj,8,False
+PB00103,2024-07-16,,2723,Card,,5,False
+PB00104,2024-07-04,Bus,1325,e-Chalan,Narayanganj,7,False
+PB00105,2024-10-26,Private Car,582,e-Chalan,Narayanganj,6,False
+PB00106,2024-07-01,Motorcycle,3442,Cash,Narayanganj,3,False
+PB00107,2024-02-15,Bus,1077,Mobile Banking,Narayanganj,2,False
+PB00108,2024-02-22,Pickup,1856,Card,Narayanganj,1,False
+PB00109,2024-08-01,Bus,4060,Card,Manikganj,1,False
+PB00110,2024-09-13,Private Car,488,Mobile Banking,Narayanganj,5,False
+PB00111,2024-12-27,Bus,3113,Mobile Banking,Narayanganj,3,False
+PB00112,2024-05-11,Motorcycle,1217,Mobile Banking,Narayanganj,4,False
+PB00113,2024-10-12,Private Car,3359,e-Chalan,Manikganj,8,False
+PB00114,2024-01-10,Private Car,4766,Mobile Banking,Munshiganj,3,False
+PB00115,2024-04-01,Private Car,2828,Cash,Gopalganj,1,False
+PB00116,2024-06-26,Bus,4793,Card,Narayanganj,7,False
+PB00117,2024-04-23,Private Car,1180,Card,Narayanganj,7,False
+PB00118,2024-08-22,Bus,748,e-Chalan,Narayanganj,3,False
+PB00119,2024-12-21,Motorcycle,1571,Mobile Banking,Narayanganj,3,False
+PB00120,2024-09-25,Motorcycle,339,e-Chalan,Dhaka,7,False
+PB00121,2024-05-16,Bus,1254,Mobile Banking,Narayanganj,8,True
+PB00122,2024-11-29,Private Car,439,Mobile Banking,Narayanganj,2,False
+PB00123,2024-12-04,Truck,4528,Card,Narayanganj,3,False
+PB00124,2024-10-11,Private Car,1930,Cash,Manikganj,1,False
+PB00125,2024-11-19,Bus,265,e-Chalan,Narayanganj,4,False
+PB00126,2024-07-31,Bus,3842,Mobile Banking,Manikganj,2,True
+PB00127,2024-06-21,,431,Card,Narayanganj,5,False
+PB00128,2024-08-29,Truck,1996,Card,Narayanganj,7,False
+PB00129,2024-12-04,Bus,2144,e-Chalan,Munshiganj,1,False
+PB00130,2024-05-03,Bus,1970,e-Chalan,Manikganj,2,False
+PB00131,2024-03-18,Motorcycle,2893,Cash,Narayanganj,2,False
+PB00132,2024-08-20,Truck,4261,e-Chalan,Narayanganj,3,False
+PB00133,2024-02-07,Bus,4838,Cash,Gopalganj,5,False
+PB00134,2024-05-15,Bus,3404,Mobile Banking,Manikganj,5,False
+PB00135,2024-12-26,Truck,1014,Mobile Banking,Narayanganj,4,False
+PB00136,2024-05-20,Bus,1985,e-Chalan,Narayanganj,3,False
+PB00137,2024-06-08,Motorcycle,2332,e-Chalan,Narayanganj,2,False
+PB00138,2024-06-14,Bus,3011,Mobile Banking,Munshiganj,4,False
+PB00139,2024-10-15,Bus,4240,Card,Manikganj,5,False
+PB00140,2024-01-10,Truck,3774,Cash,Gopalganj,5,False
+PB00141,2024-11-13,Bus,843,Cash,Narayanganj,6,False
+PB00142,2024-02-26,Bus,3054,Cash,Gopalganj,1,False
+PB00143,2024-12-03,Bus,1732,e-Chalan,Gopalganj,2,False
+PB00144,2024-08-07,Bus,3225,Card,Narayanganj,4,False
+PB00145,2024-06-21,Bus,3076,e-Chalan,Manikganj,4,False
+PB00146,2024-05-08,Bus,3598,Cash,Narayanganj,2,False
+PB00147,2024-08-13,Bus,2063,Mobile Banking,Dhaka,3,False
+PB00148,2024-03-22,Private Car,3952,Cash,Gopalganj,7,False
+PB00149,2024-10-25,Truck,3467,Cash,,2,False
+PB00150,2024-05-15,Truck,4518,Cash,,4,False

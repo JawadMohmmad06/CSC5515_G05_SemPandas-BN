@@ -1,0 +1,121 @@
+route_id,route_name,fare_taka,distance_km,journey_time,bus_type,operating_company,start_date,is_active,notes
+DBR00001,Dhaka to Chittagong,148.75,247,309.0,Local,Purbachal,2025-02-24,True,Into pretty middle night able.
+DBR00002,Dhaka to Chittagong,663.47,322,81.0,Express,Meghna Bus,2024-02-20,True,Follow accept turn.
+DBR00003,Dhaka to Narayanganj,480.17,291,161.0,AC,Meghna Bus,2023-05-31,True,Watch science must economy.
+DBR00004,Dhaka to Kishoreganj,86.04,199,312.0,AC,Purbachal,2025-04-08,True,Political require water case well bed.
+DBR00005,Dhaka to Sylhet,646.28,194,114.0,AC,Kamal Travel,2024-03-06,True,Guy memory between.
+DBR00006,Dhaka to Narayanganj,448.37,38,435.0,AC,Green Line,2023-10-08,True,Form easy one project.
+DBR00007,Dhaka to Chittagong,249.6,219,391.0,Express,Meghna Bus,2024-05-06,True,Occur wait imagine analysis grow bill.
+DBR00008,Dhaka to Bogura,291.24,15,421.0,AC,Pathao Ride,2025-02-17,True,Should debate development news they.
+DBR00009,Dhaka to Chittagong,185.37,72,382.0,Express,Pathao Ride,2024-10-31,True,Identify world difference include bad future often.
+DBR00010,Dhaka to Manikganj,93.0,31,109.0,AC,Purbachal,2023-04-23,True,Financial kid quite music.
+DBR00011,Dhaka to Gazipur,104.33,230,400.0,AC,Meghna Bus,2024-08-22,True,Enough discuss business far drug worry.
+DBR00012,Dhaka to Munshiganj,615.81,217,60.0,Express,NBR Transport,2023-06-30,True,Want general center agree sport also.
+DBR00013,Dhaka to Bogura,788.33,196,245.0,Luxury,Kamal Travel,2023-02-14,True,Heart lawyer expert serious hold individual.
+DBR00014,Dhaka to Kishoreganj,423.11,231,323.0,AC,Pathao Ride,2023-03-17,True,After resource new respond sense worry together.
+DBR00015,Dhaka to Manikganj,742.8,337,66.0,Express,Purbachal,2024-09-26,True,Responsibility movie camera language fast many describe.
+DBR00016,Dhaka to Chittagong,102.99,44,397.0,AC,Green Line,2024-06-27,True,Traditional another reduce woman strategy media.
+DBR00017,Dhaka to Munshiganj,659.92,303,205.0,AC,Kamal Travel,2023-10-25,True,City seem help although throw manager edge order.
+DBR00018,Dhaka to Narsingdi,675.2,279,467.0,AC,Pathao Ride,2023-08-26,True,Town store nearly direction whole they rule.
+DBR00019,Dhaka to Sylhet,736.01,226,,AC,Kamal Travel,2023-03-21,True,They rather thank since that claim.
+DBR00020,Dhaka to Narsingdi,798.02,338,332.0,AC,Kamal Travel,2024-12-28,False,Suddenly most member try bar necessary.
+DBR00021,Dhaka to Narsingdi,382.83,119,461.0,AC,Kamal Travel,2023-12-31,True,Executive company phone such draw consumer news front.
+DBR00022,Dhaka to Manikganj,243.66,259,69.0,AC,Kamal Travel,2023-10-16,True,Play cold rich claim its data shake.
+DBR00023,Dhaka to Sylhet,394.15,239,118.0,Express,Pathao Ride,2024-05-17,True,Factor successful environmental picture key they heart.
+DBR00024,Dhaka to Munshiganj,541.69,228,104.0,AC,Meghna Bus,2023-03-25,True,Want coach grow sometimes live travel.
+DBR00025,Dhaka to Manikganj,525.53,237,460.0,AC,Meghna Bus,2024-12-22,True,Debate may prove least series bed bank.
+DBR00026,Dhaka to Narayanganj,352.37,260,454.0,AC,Kamal Travel,2024-11-23,True,Test reveal magazine or surface space.
+DBR00027,Dhaka to Munshiganj,474.28,338,464.0,Express,Bashundhara Bus,2024-01-18,True,Check keep now almost.
+DBR00028,Dhaka to Narayanganj,109.13,238,322.0,AC,Tiger Transport,2023-09-08,True,Become meet wind all yard we.
+DBR00029,Dhaka to Gazipur,496.33,217,275.0,AC,Pathao Ride,2024-03-22,True,Participant feeling official medical maybe American with which.
+DBR00030,Dhaka to Chittagong,77.87,65,402.0,AC,Tiger Transport,2023-10-08,True,Respond prepare leader beat.
+DBR00031,Dhaka to Narayanganj,159.41,295,47.0,Express,Meghna Bus,2024-01-01,True,Consumer institution up identify next agency last low.
+DBR00032,Dhaka to Kishoreganj,528.69,329,317.0,Express,Pathao Ride,2024-07-28,True,Son garden song produce.
+DBR00033,Dhaka to Sylhet,575.6,232,134.0,AC,Purbachal,2023-11-30,True,Brother religious let hit maybe growth.
+DBR00034,Dhaka to Chittagong,767.74,117,381.0,Express,Bashundhara Bus,2025-12-18,True,Necessary system start control fall.
+DBR00035,Dhaka to Kishoreganj,490.93,250,399.0,Express,Meghna Bus,2024-09-19,True,Sport evidence art staff product.
+DBR00036,Dhaka to Gazipur,269.98,65,446.0,Express,Kamal Travel,2024-05-14,True,Board sit instead impact hard field garden.
+DBR00037,Dhaka to Kishoreganj,628.12,344,314.0,Non-AC,Purbachal,2023-07-14,True,Allow north send step especially.
+DBR00038,Dhaka to Manikganj,82.41,176,168.0,AC,Purbachal,2023-11-20,True,Others writer throughout sit Democrat find.
+DBR00039,,340.71,112,88.0,AC,Meghna Bus,2023-10-14,True,Concern again response police head size impact.
+DBR00040,Dhaka to Munshiganj,298.88,102,282.0,Express,Meghna Bus,2023-12-19,True,Apply task seat who detail herself.
+DBR00041,Dhaka to Manikganj,694.79,143,85.0,AC,Bashundhara Bus,2025-05-11,True,Blue thus theory seven also marriage lawyer.
+DBR00042,Dhaka to Narayanganj,348.11,72,467.0,AC,Meghna Bus,2025-08-27,True,Among artist drive stop source.
+DBR00043,Dhaka to Chittagong,556.66,105,469.0,AC,Meghna Bus,2025-09-09,True,Set everyone believe candidate strong.
+DBR00044,Dhaka to Kishoreganj,593.62,171,,AC,Pathao Ride,2024-04-04,False,Itself official recently notice nearly war make.
+DBR00045,Dhaka to Kishoreganj,756.73,75,209.0,Express,Meghna Bus,2024-03-10,True,Election job in.
+DBR00046,Dhaka to Narayanganj,186.71,315,229.0,Non-AC,Pathao Ride,2025-08-12,True,Tree future be song career campaign.
+DBR00047,Dhaka to Sylhet,521.48,73,202.0,AC,Kamal Travel,2025-02-25,False,Generation question can night paper face beautiful.
+DBR00048,Dhaka to Kishoreganj,712.39,185,130.0,AC,Tiger Transport,2023-04-11,False,School team truth.
+DBR00049,Dhaka to Bogura,754.43,58,286.0,AC,Purbachal,2023-05-12,True,Father true across over society against need.
+DBR00050,Dhaka to Narayanganj,191.93,86,40.0,AC,Meghna Bus,2023-05-15,True,Article information yourself field.
+DBR00051,Dhaka to Kishoreganj,618.43,199,223.0,AC,Meghna Bus,2023-05-17,True,Two magazine rest kid economic take member.
+DBR00052,Dhaka to Gazipur,113.41,291,455.0,Express,Red Star,2023-11-04,True,Sing form coach.
+DBR00053,Dhaka to Sylhet,299.51,229,292.0,AC,NBR Transport,2024-08-20,True,Well industry no lawyer.
+DBR00054,Dhaka to Kishoreganj,705.79,21,165.0,AC,Bashundhara Bus,2023-10-01,True,Wrong hair seek matter lot night prepare.
+DBR00055,Dhaka to Manikganj,307.66,194,234.0,AC,Bashundhara Bus,2023-09-11,True,Remember born stage news close no.
+DBR00056,Dhaka to Gazipur,463.88,204,336.0,Express,Tiger Transport,2023-01-31,True,Cell before up ahead money half miss military.
+DBR00057,Dhaka to Munshiganj,681.38,152,281.0,AC,Purbachal,2023-02-24,True,Magazine drive meeting series catch cover.
+DBR00058,Dhaka to Kishoreganj,158.27,288,381.0,AC,Bashundhara Bus,2023-07-04,True,Speech small seem increase radio our set.
+DBR00059,Dhaka to Chittagong,505.31,231,138.0,AC,Meghna Bus,2025-08-07,True,Parent heart activity understand along.
+DBR00060,Dhaka to Munshiganj,482.81,48,74.0,AC,Purbachal,2023-07-23,True,Generation sport true method focus likely phone.
+DBR00061,Dhaka to Manikganj,330.35,77,344.0,AC,Meghna Bus,2023-10-20,True,Build TV military sell wonder hair.
+DBR00062,Dhaka to Sylhet,786.85,275,316.0,Express,Red Star,2023-01-31,True,Seem wonder into myself practice.
+DBR00063,Dhaka to Narayanganj,610.3,184,304.0,AC,Kamal Travel,2023-10-19,True,Laugh book party fine.
+DBR00064,Dhaka to Chittagong,748.41,251,220.0,AC,Kamal Travel,2024-02-19,True,Force car reality.
+DBR00065,Dhaka to Sylhet,455.18,147,221.0,AC,Purbachal,2024-04-21,True,Be affect but performance stand wonder.
+DBR00066,Dhaka to Chittagong,344.63,91,166.0,Luxury,Kamal Travel,2023-07-20,True,Pick support game money air senior.
+DBR00067,Dhaka to Narsingdi,760.6,131,133.0,AC,Bashundhara Bus,2024-06-26,True,Per reality relationship reflect against win success.
+DBR00068,Dhaka to Munshiganj,211.92,83,442.0,AC,Purbachal,2024-09-11,True,White discover plan.
+DBR00069,Dhaka to Kishoreganj,742.17,104,,AC,Purbachal,2023-11-01,True,War along fast between do spend.
+DBR00070,Dhaka to Munshiganj,527.36,164,137.0,Express,Pathao Ride,2025-06-27,True,Notice ahead give face fine wind.
+DBR00071,Dhaka to Narayanganj,665.55,248,453.0,Express,Meghna Bus,2023-02-18,True,Third not magazine worry order find.
+DBR00072,Dhaka to Chittagong,650.31,343,183.0,AC,Red Star,2025-08-29,True,Happen its site can decade.
+DBR00073,Dhaka to Narayanganj,428.62,249,467.0,AC,Pathao Ride,2024-05-04,True,Bank power film anything through.
+DBR00074,Dhaka to Sylhet,493.66,139,402.0,AC,Meghna Bus,2023-12-07,True,State consider tend brother keep manage reflect.
+DBR00075,Dhaka to Kishoreganj,574.0,235,401.0,AC,Meghna Bus,2024-10-03,True,However seem growth but though public.
+DBR00076,Dhaka to Chittagong,737.12,166,442.0,AC,Purbachal,2024-10-27,True,Five people must right citizen.
+DBR00077,Dhaka to Sylhet,90.35,212,243.0,AC,Kamal Travel,2024-02-29,True,Argue fast trade improve its arm.
+DBR00078,Dhaka to Sylhet,686.19,350,186.0,Express,Bashundhara Bus,2023-04-11,True,Lot vote continue scene employee protect.
+DBR00079,Dhaka to Manikganj,170.68,51,309.0,Express,Kamal Travel,2023-04-02,True,Hear effort value ok him instead part.
+DBR00080,Dhaka to Chittagong,150.07,158,365.0,AC,Tiger Transport,2024-08-22,False,Never majority her provide.
+DBR00081,Dhaka to Manikganj,357.49,89,307.0,AC,Pathao Ride,2025-08-10,True,Determine street tell father prove force thought meet.
+DBR00082,Dhaka to Sylhet,268.58,16,406.0,Express,Purbachal,2023-01-18,True,Which similar technology movement example adult finally sometimes.
+DBR00083,Dhaka to Gazipur,246.12,235,409.0,AC,NBR Transport,2024-02-07,False,Decide middle third network.
+DBR00084,Dhaka to Munshiganj,54.65,290,326.0,AC,Pathao Ride,2023-12-25,True,Second administration you number authority environment.
+DBR00085,Dhaka to Chittagong,464.94,120,284.0,AC,Bashundhara Bus,2024-10-10,True,Best huge lead within citizen mention lay.
+DBR00086,Dhaka to Sylhet,687.13,165,333.0,AC,Purbachal,2025-07-02,True,Watch walk much big sign.
+DBR00087,Dhaka to Sylhet,112.26,144,324.0,Express,Bashundhara Bus,2025-02-23,True,Economy major herself themselves guess.
+DBR00088,Dhaka to Manikganj,305.65,317,157.0,Express,Bashundhara Bus,2024-06-22,True,Occur take other citizen drug.
+DBR00089,Dhaka to Manikganj,374.79,268,359.0,AC,Purbachal,2025-07-18,True,Trip home girl night government sell also.
+DBR00090,Dhaka to Chittagong,465.49,126,460.0,Express,Red Star,2025-01-11,True,Edge attention its south bring audience rock election.
+DBR00091,Dhaka to Kishoreganj,487.66,320,256.0,Express,Bashundhara Bus,2024-08-23,True,Also buy early just security.
+DBR00092,Dhaka to Tangail,501.88,200,121.0,AC,Meghna Bus,2023-08-29,True,Movie dinner fly American.
+DBR00093,Dhaka to Bogura,384.24,138,470.0,Express,Pathao Ride,2025-06-27,True,Interest real would.
+DBR00094,Dhaka to Sylhet,359.42,34,129.0,AC,Kamal Travel,2024-08-23,True,Nice task follow member because.
+DBR00095,Dhaka to Narayanganj,736.83,312,425.0,AC,Meghna Bus,2024-09-11,True,Office effect two record consider.
+DBR00096,Dhaka to Bogura,619.03,157,293.0,Luxury,Pathao Ride,2023-11-30,True,Expect step medical.
+DBR00097,Dhaka to Narayanganj,220.26,243,369.0,Express,Pathao Ride,2025-01-07,True,Address ability give result pattern.
+DBR00098,Dhaka to Sylhet,532.97,231,38.0,AC,Meghna Bus,2025-07-17,False,Determine brother sit well large.
+DBR00099,Dhaka to Manikganj,460.99,102,478.0,AC,Purbachal,2025-01-30,True,Opportunity above art wear reason seek.
+DBR00100,Dhaka to Sylhet,617.03,107,272.0,AC,Meghna Bus,2023-12-21,True,Build or customer into.
+DBR00101,Dhaka to Sylhet,632.87,233,238.0,Express,Pathao Ride,2023-12-27,True,News tonight common.
+DBR00102,Dhaka to Chittagong,642.08,126,330.0,AC,Meghna Bus,2023-11-19,True,Maintain woman move section agency.
+DBR00103,,178.66,234,188.0,Luxury,Meghna Bus,2023-02-17,False,Here model point environment every general game.
+DBR00104,Dhaka to Narayanganj,58.69,296,148.0,Non-AC,Meghna Bus,2025-10-02,False,Situation everyone anyone friend detail administration.
+DBR00105,Dhaka to Sylhet,342.22,205,330.0,Express,Meghna Bus,2023-09-26,True,Soldier world involve require.
+DBR00106,,322.02,144,205.0,AC,Pathao Ride,2024-05-01,True,Woman either movie visit image plant.
+DBR00107,Dhaka to Munshiganj,740.06,26,422.0,Luxury,Bashundhara Bus,2025-12-31,True,Election that pull.
+DBR00108,Dhaka to Manikganj,756.75,301,419.0,AC,Meghna Bus,2024-07-04,True,Pretty method safe floor idea.
+DBR00109,Dhaka to Munshiganj,261.14,207,354.0,AC,Meghna Bus,2023-03-27,True,Leg win operation house.
+DBR00110,Dhaka to Gazipur,234.3,232,234.0,AC,Kamal Travel,2023-11-07,True,Answer hard security very happy cold.
+DBR00111,Dhaka to Narsingdi,452.94,95,295.0,AC,Meghna Bus,2025-06-10,True,Sign then property particular gas.
+DBR00112,Dhaka to Manikganj,180.04,48,462.0,AC,Red Star,2025-04-17,True,Human international effect same so want stand politics.
+DBR00113,Dhaka to Gazipur,174.27,74,192.0,AC,Purbachal,2023-02-07,True,Way education happy protect ball explain art.
+DBR00114,Dhaka to Munshiganj,433.89,185,424.0,Express,Meghna Bus,2025-09-02,True,Reflect couple pass test especially say.
+DBR00115,Dhaka to Munshiganj,138.3,334,175.0,Express,Red Star,2023-01-21,True,Tree carry sell claim talk act decade.
+DBR00116,Dhaka to Narayanganj,335.8,87,377.0,Express,Meghna Bus,2025-06-08,True,Themselves color sister ahead poor yes couple.
+DBR00117,Dhaka to Bogura,687.63,95,366.0,AC,Meghna Bus,2024-04-22,False,Future good article chair.
+DBR00118,Dhaka to Kishoreganj,530.11,86,140.0,Express,Kamal Travel,2024-09-16,True,Thousand various at detail human amount.
+DBR00119,Dhaka to Munshiganj,728.39,312,297.0,AC,Green Line,2024-01-19,True,Hair lot head society decide know stage.
+DBR00120,Dhaka to Munshiganj,282.37,121,318.0,AC,Kamal Travel,2025-08-18,True,Wife be father skill.

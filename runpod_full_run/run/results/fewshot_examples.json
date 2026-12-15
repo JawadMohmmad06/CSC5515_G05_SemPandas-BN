@@ -1,0 +1,23 @@
+[
+  {
+    "table_desc": "Columns (name: dtype):\n- tx_id: str\n- sender_mobile: int64\n- receiver_mobile: int64\n- amount_bdt: float64\n- fee_amount: float64\n- tx_type: str\n- jela: str\n- is_international: bool\n- created_at: str\n- status: str\nNumber of rows: 150\nSample rows:\ntx_id,sender_mobile,receiver_mobile,amount_bdt,fee_amount,tx_type,jela,is_international,created_at,status\nBK00001,1838159251,1111618118,25045.36,44.05,Utility Bill,Dhaka,False,2025-11-30,Failed\nBK00002,1594591476,1808888152,48269.59,4.08,Send Money,Mymensingh,False,2023-07-22,\nBK00003,1540278791,1367310346,33202.49,19.96,Cash Out,Rangpur,False,2024-03-07,Pending",
+    "question": "Jela onujayi average fee_amount ki?",
+    "code": "result = df.groupby('jela')['fee_amount'].mean().sort_values(ascending=False)",
+    "csv_id": "t000",
+    "id": "t000_q01"
+  },
+  {
+    "table_desc": "Columns (name: dtype):\n- candidate_id: str\n- student_name: str\n- jela: str\n- gpa: float64\n- exam_year: str\n- is_pass: bool\n- board_name: str\n- subject_group: str\nNumber of rows: 150\nSample rows:\ncandidate_id,student_name,jela,gpa,exam_year,is_pass,board_name,subject_group\nHSC2400001,বিদ্যা প্রামানিক,Chattogram,2.54,2024-02-13,True,Mymensingh Board,Science\nHSC2400002,করিম তাবাসসুম,Dhaka,4.43,2024-05-20,True,Chittagong Board,Arts\nHSC2400003,অনন্যা রহমান,Dhaka,1.79,2024-03-03,True,Khulna Board,Arts",
+    "question": "Chattogram jela er total student koto jon?",
+    "code": "result = df[df['jela'] == 'Chattogram'].shape[0]",
+    "csv_id": "t001",
+    "id": "t001_q00"
+  },
+  {
+    "table_desc": "Columns (name: dtype):\n- record_id: str\n- district: str\n- crop_type: str\n- yield_tons: float64\n- area_hectares: int64\n- harvest_date: str\n- is_irrigated: bool\n- farmer_name: str\nNumber of rows: 120\nSample rows:\nrecord_id,district,crop_type,yield_tons,area_hectares,harvest_date,is_irrigated,farmer_name\nAG00001,Sylhet,Boro Rice,6.24,441,2025-04-05,True,ইউসুফ বিশ্বাস\nAG00002,Rangpur,Boro Rice,4.44,433,2023-03-04,True,ইকবাল মজুমদার\nAG00003,Sylhet,White Jute,1.79,419,2024-08-05,False,শাহাবাজ ইসলাম",
+    "question": "Sylhet district er total yield_tons vs Barisal er total yield_tons comparison koro (Sylhet - Barisal).",
+    "code": "sylhet_yield = df[df['district'] == 'Sylhet']['yield_tons'].sum()\nbarisal_yield = df[df['district'] == 'Barisal']['yield_tons'].sum()\nresult = sylhet_yield - barisal_yield",
+    "csv_id": "t003",
+    "id": "t003_q16"
+  }
+]

@@ -1,0 +1,146 @@
+batch_id,date,factory_name,line_no,style_code,pieces_produced,defect_rate,jela,mot_taka,qc_passed
+GP00001,2023-01-28,Padma Fashion House,6,Cabrera and Sons,1013.0,0.0,Dhaka,7885.0,True
+GP00002,2023-08-08,Chittagong Mills,8,"Tyler, Hansen and Beltran",869.0,0.04,Rajshahi,27192.0,False
+GP00003,2023-12-28,Grameen Garments,2,"Smith, Lozano and Levy",,0.01,Rajshahi,26820.0,True
+GP00004,2024-10-07,Chittagong Mills,12,Jenkins Group,1166.0,0.03,Khulna,15720.0,True
+GP00005,2023-07-24,Grameen Garments,5,"Bauer, Sanchez and Williams",1374.0,0.04,Dhaka,38380.0,True
+GP00006,2023-02-02,Jamuna Apparel,3,Duran Ltd,1116.0,0.02,Rajshahi,15888.0,True
+GP00007,2024-09-11,Grameen Garments,12,Houston PLC,1683.0,0.01,Khulna,5344.0,True
+GP00008,2023-05-21,Chittagong Mills,8,Flynn-White,,0.03,Chattogram,49800.0,True
+GP00009,2023-06-03,Jamuna Apparel,5,Bailey Group,1075.0,0.04,Rajshahi,30895.0,True
+GP00010,2024-03-23,Jamuna Apparel,12,"Riley, Dunn and Patterson",1088.0,0.01,Chattogram,35933.0,True
+GP00011,2023-05-11,Jamuna Apparel,2,Wright Group,2230.0,0.03,Rajshahi,36896.0,True
+GP00012,2024-09-09,Jamuna Apparel,11,Hansen and Sons,1805.0,0.04,Rajshahi,35772.0,True
+GP00013,2023-06-30,Chittagong Mills,2,Grant-Ray,1998.0,0.02,Khulna,5248.0,True
+GP00014,2023-08-30,Jamuna Apparel,10,Evans-Ward,1983.0,0.03,Rajshahi,13996.0,True
+GP00015,2023-05-20,Chittagong Mills,3,Garrett-Hall,,0.04,Rajshahi,40840.0,True
+GP00016,2023-09-24,Padma Fashion House,2,Murray-Kent,1876.0,0.02,Rajshahi,42573.0,True
+GP00017,2023-06-24,Chittagong Mills,4,"Scott, Reese and Snyder",2036.0,0.01,Chattogram,48021.0,True
+GP00018,2024-03-07,Jamuna Apparel,9,"Shelton, Lopez and Thomas",1719.0,0.03,Chattogram,13143.0,True
+GP00019,2023-10-26,Chittagong Mills,9,Heath-Hall,1872.0,0.04,Dhaka,45725.0,True
+GP00020,2023-10-29,Chittagong Mills,9,"Meyer, Howard and Herrera",687.0,0.04,Khulna,43817.0,True
+GP00021,2023-01-17,Jamuna Apparel,6,Anderson-Bennett,2113.0,0.04,Rajshahi,47975.0,False
+GP00022,2023-12-28,Chittagong Mills,5,"Carter, Edwards and Cook",654.0,0.05,Dhaka,,True
+GP00023,2023-02-21,Grameen Garments,6,Leach PLC,626.0,0.01,Chattogram,17383.0,True
+GP00024,2023-09-03,Chittagong Mills,12,Mayer-Lamb,2465.0,0.05,Dhaka,13077.0,True
+GP00025,2024-01-24,Chittagong Mills,10,Perez LLC,907.0,0.04,Rajshahi,,False
+GP00026,2024-11-08,Dhaka Textiles,8,Hamilton-Shields,1446.0,0.02,Chattogram,36719.0,True
+GP00027,2023-01-02,Chittagong Mills,5,Moore-Allen,1924.0,0.03,Sylhet,47559.0,False
+GP00028,2023-07-16,Jamuna Apparel,8,Howard PLC,2179.0,0.02,Dhaka,36295.0,True
+GP00029,2024-08-20,Jamuna Apparel,12,"Hoffman, Blankenship and Baker",571.0,0.01,Rajshahi,38424.0,True
+GP00030,2023-06-28,Chittagong Mills,6,Ramirez LLC,818.0,0.02,Khulna,41366.0,True
+GP00031,2024-02-11,Chittagong Mills,6,"Murphy, Wall and Johnson",2467.0,0.03,Rajshahi,29343.0,False
+GP00032,2023-11-06,Jamuna Apparel,7,Murray Ltd,2348.0,0.03,Rajshahi,29593.0,True
+GP00033,2024-05-07,Chittagong Mills,4,Moore-Williams,,0.03,Rajshahi,39895.0,True
+GP00034,2024-09-20,Jamuna Apparel,11,Fisher-Leblanc,1078.0,0.03,Sylhet,19546.0,True
+GP00035,2024-01-22,Jamuna Apparel,3,"Miller, Zhang and Gomez",2353.0,0.05,Dhaka,14717.0,True
+GP00036,2023-08-30,Grameen Garments,3,Evans Group,825.0,0.03,Dhaka,31103.0,True
+GP00037,2023-12-04,Chittagong Mills,9,Ramirez-Adams,1278.0,0.04,Dhaka,16801.0,True
+GP00038,2023-12-18,Jamuna Apparel,6,Medina-Rodriguez,1595.0,0.01,Dhaka,31200.0,False
+GP00039,2023-04-19,Chittagong Mills,9,Stein-Soto,1123.0,0.0,Chattogram,8355.0,True
+GP00040,2023-01-21,Grameen Garments,7,Wolf-Lee,894.0,0.04,Khulna,25516.0,True
+GP00041,2024-05-17,Grameen Garments,9,Schwartz LLC,1787.0,0.02,Rajshahi,30790.0,True
+GP00042,2023-01-27,Grameen Garments,9,Davis-Thomas,1519.0,0.03,Rajshahi,30103.0,True
+GP00043,2024-10-15,Padma Fashion House,9,"Lopez, Santos and Clark",1897.0,0.05,Rajshahi,24966.0,False
+GP00044,2023-09-15,Padma Fashion House,3,"Patel, Thompson and Ferguson",732.0,0.0,Chattogram,34665.0,True
+GP00045,2024-11-04,Chittagong Mills,10,Marshall-Wilson,2189.0,0.04,Rajshahi,29825.0,True
+GP00046,2024-02-21,Chittagong Mills,2,Wilson Group,1724.0,0.0,Chattogram,18466.0,False
+GP00047,2024-02-05,Chittagong Mills,12,Cortez and Sons,1388.0,0.05,Chattogram,41738.0,True
+GP00048,2024-02-28,Chittagong Mills,12,Parker-Bruce,751.0,0.04,Dhaka,21282.0,False
+GP00049,2024-02-19,Grameen Garments,11,Johnson-Blevins,567.0,0.03,Rajshahi,48741.0,True
+GP00050,2023-07-11,Grameen Garments,2,"Washington, Anderson and Miller",2443.0,0.05,Khulna,46346.0,True
+GP00051,2024-04-22,Jamuna Apparel,6,"Jarvis, Cohen and Sharp",1679.0,0.01,Rajshahi,33603.0,False
+GP00052,2023-12-16,Chittagong Mills,10,Smith PLC,983.0,0.04,Rajshahi,36024.0,True
+GP00053,2023-10-13,Chittagong Mills,5,Hamilton PLC,2336.0,0.03,Rajshahi,35426.0,True
+GP00054,2023-09-12,Grameen Garments,11,Miller Group,1643.0,0.01,Dhaka,10588.0,True
+GP00055,2024-12-25,Grameen Garments,1,Rangel Ltd,625.0,0.04,Rajshahi,48616.0,True
+GP00056,2023-08-02,Chittagong Mills,7,Dawson PLC,588.0,0.02,Rajshahi,18501.0,True
+GP00057,2024-11-09,Jamuna Apparel,4,Mcpherson-Stanley,1100.0,0.04,Chattogram,24134.0,True
+GP00058,2023-07-06,Jamuna Apparel,9,"Miller, Johnson and Perez",1959.0,0.01,Sylhet,28137.0,True
+GP00059,2023-07-30,Chittagong Mills,3,Riddle PLC,665.0,0.01,Dhaka,8211.0,True
+GP00060,2024-12-17,Chittagong Mills,12,Christensen Inc,1016.0,0.02,Rajshahi,25827.0,True
+GP00061,2024-02-06,Grameen Garments,2,Armstrong and Sons,698.0,0.0,Rajshahi,16140.0,True
+GP00062,2024-08-03,Chittagong Mills,2,Waters Inc,2200.0,0.0,Chattogram,46863.0,True
+GP00063,2023-03-27,Chittagong Mills,8,"Smith, Harris and Martinez",1141.0,0.05,Chattogram,43882.0,True
+GP00064,2024-11-10,Jamuna Apparel,1,"Stephens, Hendrix and Kelley",2421.0,0.03,Khulna,42039.0,True
+GP00065,2024-08-14,Padma Fashion House,8,Robinson-Holland,1731.0,0.03,Rajshahi,49362.0,True
+GP00066,2023-09-23,Padma Fashion House,4,"Bond, Henderson and Kim",809.0,0.04,Rajshahi,21103.0,False
+GP00067,2023-11-19,Grameen Garments,1,"Goodwin, Hinton and Johnson",2444.0,0.01,Rajshahi,17767.0,True
+GP00068,2023-02-07,Chittagong Mills,11,Cook-Johnson,843.0,0.03,Rajshahi,23042.0,True
+GP00069,2023-05-03,Chittagong Mills,11,"Johnson, Luna and Higgins",822.0,0.02,Rajshahi,32253.0,False
+GP00070,2023-09-27,Grameen Garments,9,Moreno Ltd,2445.0,0.02,Dhaka,8485.0,True
+GP00071,2023-05-27,Chittagong Mills,9,"Murray, Moody and Benjamin",,0.03,Rajshahi,26469.0,True
+GP00072,2023-04-16,Chittagong Mills,3,Wilkins-Brown,2216.0,0.03,Chattogram,6488.0,True
+GP00073,2023-05-06,Grameen Garments,10,"Brown, Knapp and Anderson",1596.0,0.05,Khulna,9867.0,True
+GP00074,2024-03-18,Jamuna Apparel,1,"Ward, Nichols and Jones",2017.0,0.04,Khulna,30497.0,True
+GP00075,2023-07-10,Grameen Garments,6,"Richardson, James and Caldwell",2481.0,0.01,Dhaka,44359.0,True
+GP00076,2023-08-16,Jamuna Apparel,4,Velazquez Ltd,1367.0,0.01,Chattogram,20250.0,True
+GP00077,2023-01-06,Chittagong Mills,5,"Mccarthy, Brown and Williams",1442.0,0.05,Chattogram,16979.0,True
+GP00078,2024-04-01,Grameen Garments,1,"Robertson, Norris and Moon",1157.0,0.01,Khulna,30375.0,True
+GP00079,2023-01-05,Jamuna Apparel,1,"Alexander, Johns and Johnson",2011.0,0.02,Rajshahi,38092.0,False
+GP00080,2024-06-04,Chittagong Mills,9,Williams-Hall,2086.0,0.05,Chattogram,28083.0,True
+GP00081,2024-11-01,Grameen Garments,2,Acosta-Rodriguez,1543.0,0.02,Dhaka,,True
+GP00082,2023-01-25,Chittagong Mills,3,King Inc,650.0,0.02,Rajshahi,8988.0,True
+GP00083,2023-01-23,Chittagong Mills,4,Cook-Cain,2398.0,0.0,Rajshahi,48785.0,True
+GP00084,2024-01-04,Padma Fashion House,6,Davis-Gonzalez,2031.0,0.0,Khulna,13133.0,True
+GP00085,2024-11-13,Chittagong Mills,8,Nelson-Mcconnell,1273.0,0.04,Khulna,22597.0,True
+GP00086,2024-08-01,Jamuna Apparel,12,Smith-Jones,2382.0,0.04,Dhaka,47075.0,True
+GP00087,2024-05-20,Grameen Garments,4,"Wheeler, Bowman and Wood",681.0,0.03,Rajshahi,27315.0,False
+GP00088,2023-10-07,Chittagong Mills,3,Williams PLC,1159.0,0.04,Rajshahi,16334.0,False
+GP00089,2024-12-17,Grameen Garments,1,Ferguson LLC,2240.0,0.04,Dhaka,11560.0,False
+GP00090,2023-06-20,Dhaka Textiles,1,Smith Ltd,673.0,0.02,Khulna,23184.0,True
+GP00091,2023-01-26,Grameen Garments,9,"Kirby, Burch and Bowman",1015.0,0.05,Rajshahi,28533.0,False
+GP00092,2023-06-21,Chittagong Mills,9,Holland-Martinez,1341.0,0.04,Rajshahi,26212.0,True
+GP00093,2023-10-10,Chittagong Mills,3,Avila Group,2073.0,0.04,Sylhet,38729.0,True
+GP00094,2023-07-09,Chittagong Mills,4,Cooper Ltd,791.0,0.03,Dhaka,49457.0,False
+GP00095,2023-12-19,Jamuna Apparel,8,Mckinney-Evans,2381.0,0.04,Sylhet,7858.0,True
+GP00096,2023-06-19,Jamuna Apparel,12,Black Group,1522.0,0.02,Rajshahi,37530.0,True
+GP00097,2023-12-06,Grameen Garments,10,Lucas PLC,1135.0,0.03,Khulna,24653.0,False
+GP00098,2023-04-23,Dhaka Textiles,7,Zimmerman and Sons,1701.0,0.03,Dhaka,46758.0,True
+GP00099,2023-09-30,Jamuna Apparel,11,Wheeler PLC,1549.0,0.03,Sylhet,32396.0,True
+GP00100,2024-06-19,Chittagong Mills,3,Chen PLC,997.0,0.02,Rajshahi,17034.0,True
+GP00101,2024-10-17,Chittagong Mills,7,Vasquez Inc,2083.0,0.04,Khulna,36845.0,True
+GP00102,2023-12-24,Grameen Garments,5,Jordan LLC,1876.0,0.05,Khulna,12311.0,True
+GP00103,2024-02-16,Chittagong Mills,9,Gibbs and Sons,850.0,0.0,Rajshahi,13473.0,True
+GP00104,2024-12-19,Chittagong Mills,10,Black-Lopez,791.0,0.01,Rajshahi,30376.0,True
+GP00105,2024-11-05,Jamuna Apparel,11,Wolfe Group,2232.0,0.01,Chattogram,13584.0,True
+GP00106,2024-02-13,Chittagong Mills,10,Lynch LLC,1163.0,0.02,Rajshahi,24067.0,True
+GP00107,2024-08-24,Grameen Garments,10,"Barker, Valentine and Moore",1380.0,0.04,Rajshahi,29956.0,True
+GP00108,2023-11-26,Chittagong Mills,7,Jordan-Prince,663.0,0.04,Sylhet,42763.0,False
+GP00109,2024-09-14,Grameen Garments,5,"Hernandez, Cox and Thompson",1004.0,0.01,Khulna,14003.0,True
+GP00110,2023-01-01,Chittagong Mills,9,Wood-Oliver,877.0,0.03,Rajshahi,35907.0,True
+GP00111,2024-09-02,Dhaka Textiles,5,"Anthony, Mann and Anderson",1600.0,0.03,Rajshahi,18028.0,True
+GP00112,2024-09-15,Chittagong Mills,1,Middleton LLC,1588.0,0.05,Dhaka,27089.0,True
+GP00113,2024-05-06,Grameen Garments,1,"Mccann, Ramsey and Martinez",908.0,0.0,Dhaka,31071.0,True
+GP00114,2024-08-25,Jamuna Apparel,9,Martin Ltd,955.0,0.01,Dhaka,40663.0,True
+GP00115,2024-09-08,Chittagong Mills,5,Delgado Group,2467.0,0.0,Rajshahi,33732.0,True
+GP00116,2023-08-09,Chittagong Mills,6,Wilson-Goodman,787.0,0.0,Rajshahi,47406.0,True
+GP00117,2023-01-08,Padma Fashion House,2,Lewis-Richards,1525.0,0.01,Khulna,8379.0,True
+GP00118,2023-07-30,Jamuna Apparel,2,"Hawkins, Torres and Wade",1038.0,0.02,Dhaka,37969.0,True
+GP00119,2023-05-23,Jamuna Apparel,3,"Sullivan, Smith and Thomas",1808.0,0.02,Dhaka,10016.0,True
+GP00120,2024-08-15,Jamuna Apparel,3,"Floyd, Smith and Castaneda",1809.0,0.01,Sylhet,25223.0,False
+GP00121,2023-05-17,Grameen Garments,10,"Martin, Kennedy and Sheppard",1361.0,0.05,Rajshahi,14772.0,True
+GP00122,2024-03-29,Dhaka Textiles,7,Andrews and Sons,1923.0,0.01,Chattogram,10941.0,True
+GP00123,2023-01-21,Grameen Garments,12,Barton and Sons,1908.0,0.02,Dhaka,42308.0,True
+GP00124,2024-03-18,Chittagong Mills,5,"Wilson, Taylor and White",1114.0,0.04,Rajshahi,44758.0,True
+GP00125,2024-08-10,Grameen Garments,12,King Group,1819.0,0.03,Khulna,6947.0,True
+GP00126,2023-10-07,Chittagong Mills,3,"Gibbs, Jefferson and Williams",2399.0,0.03,Rajshahi,28454.0,True
+GP00127,2023-10-11,Chittagong Mills,3,"Gonzalez, Morgan and Robinson",2271.0,0.05,Rajshahi,30632.0,True
+GP00128,2023-03-13,Chittagong Mills,1,"White, Weber and Cook",546.0,0.04,Dhaka,14649.0,True
+GP00129,2024-09-24,Jamuna Apparel,4,Rojas-Strong,547.0,0.01,Dhaka,39651.0,True
+GP00130,2023-02-11,Grameen Garments,9,"Smith, Garcia and Green",1014.0,0.03,Rajshahi,,True
+GP00131,2024-09-03,Jamuna Apparel,6,Steele-Merritt,616.0,0.03,Dhaka,,True
+GP00132,2024-06-01,Chittagong Mills,6,Madden-Harrison,2001.0,0.0,Chattogram,32365.0,True
+GP00133,2023-09-27,Grameen Garments,8,"Mcfarland, Meyer and Coleman",1192.0,0.01,Khulna,13371.0,True
+GP00134,2023-01-28,Jamuna Apparel,1,Gibson Inc,741.0,0.0,Rajshahi,30047.0,True
+GP00135,2024-11-14,Grameen Garments,6,Duffy-Cobb,1863.0,0.04,Chattogram,19587.0,True
+GP00136,2023-06-07,Grameen Garments,4,Contreras-Beasley,1883.0,0.04,Khulna,39324.0,True
+GP00137,2023-08-09,Grameen Garments,2,"Howard, Beltran and Murray",2082.0,0.03,Rajshahi,21572.0,False
+GP00138,2024-11-27,Grameen Garments,5,Edwards Group,1364.0,0.02,Rajshahi,41845.0,True
+GP00139,2024-01-01,Grameen Garments,9,Williams-Fox,2178.0,0.02,Dhaka,9678.0,True
+GP00140,2023-08-05,Padma Fashion House,2,"Richardson, Figueroa and Key",996.0,0.03,Rajshahi,16850.0,True
+GP00141,2023-07-28,Chittagong Mills,8,"Ray, Howard and Eaton",1696.0,0.01,Khulna,14066.0,True
+GP00142,2023-06-26,Chittagong Mills,12,"Cook, Burnett and Gonzalez",2302.0,0.04,Dhaka,25660.0,True
+GP00143,2024-09-15,Jamuna Apparel,6,Benitez-Lee,610.0,0.03,Khulna,46751.0,True
+GP00144,2024-03-09,Grameen Garments,5,"Hernandez, Tate and Quinn",1220.0,0.0,Khulna,48583.0,True
+GP00145,2023-12-11,Jamuna Apparel,4,Mitchell-Hall,954.0,0.01,Chattogram,19253.0,True

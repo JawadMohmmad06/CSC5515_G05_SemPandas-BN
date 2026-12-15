@@ -1,0 +1,40 @@
+2026-12-15 07:37:01 UTC | environment recorded -> logs/00_environment.txt
+2026-12-15 07:37:01 UTC | PIPELINE START (N_CSV=200, Q_PER_CSV=20, seeds=1 2 3)
+2026-12-15 07:37:01 UTC | STAGE START: 01_teacher_generate
+2026-12-15 08:11:35 UTC | STAGE END:   01_teacher_generate  (ok, 34 min)
+2026-12-15 08:11:35 UTC | STAGE START: 02_split_dedup
+2026-12-15 08:11:40 UTC | STAGE END:   02_split_dedup  (ok, 0 min)
+2026-12-15 08:11:40 UTC | STAGE START: 03_pack_human
+2026-12-15 08:13:30 UTC | STAGE END:   03_pack_human  (ok, 1 min)
+2026-12-15 08:13:30 UTC | STAGE START: 04_train_qlora_seed1
+2026-12-15 08:27:45 UTC | STAGE END:   04_train_qlora_seed1  (ok, 14 min)
+2026-12-15 08:27:45 UTC | STAGE START: 04_train_qlora_seed2
+2026-12-15 08:41:51 UTC | STAGE END:   04_train_qlora_seed2  (ok, 14 min)
+2026-12-15 08:41:51 UTC | STAGE START: 04_train_qlora_seed3
+2026-12-15 08:55:58 UTC | STAGE END:   04_train_qlora_seed3  (ok, 14 min)
+2026-12-15 08:55:58 UTC | STAGE START: 05_evaluate
+2026-12-15 09:02:32 UTC | STAGE END:   05_evaluate  (ok, 6 min)
+2026-12-15 09:02:32 UTC | STAGE START: 05b_evaluate_teacher
+2026-12-15 09:07:52 UTC | STAGE END:   05b_evaluate_teacher  (ok, 5 min)
+2026-12-15 09:07:52 UTC | STAGE START: 06_report
+2026-12-15 09:07:56 UTC | STAGE END:   06_report  (ok, 0 min)
+2026-12-15 09:07:56 UTC | background downloads finished (see logs/00_background_download.log)
+2026-12-15 09:07:56 UTC | STAGE START: 07_ds1000 (optional)
+2026-12-15 09:12:47 UTC | STAGE END:   07_ds1000  (ok, 4 min)
+2026-12-15 09:12:47 UTC | STAGE START: 08_vote_ft3b (optional)
+2026-12-15 09:17:27 UTC | STAGE END:   08_vote_ft3b  (ok, 4 min)
+2026-12-15 09:17:27 UTC | STAGE START: 08_vote_base3b (optional)
+2026-12-15 09:22:11 UTC | STAGE END:   08_vote_base3b  (ok, 4 min)
+2026-12-15 09:22:11 UTC | STAGE START: 08_vote_coder7b (optional)
+2026-12-15 09:27:51 UTC | STAGE END:   08_vote_coder7b  (ok, 5 min)
+2026-12-15 09:27:51 UTC | STAGE START: 08_vote_qwen3_4b (optional)
+2026-12-15 09:33:19 UTC | STAGE END:   08_vote_qwen3_4b  (ok, 5 min)
+2026-12-15 09:33:19 UTC | STAGE START: 08_vote_phi4mini (optional)
+2026-12-15 09:41:37 UTC | STAGE END:   08_vote_phi4mini  (ok, 8 min)
+2026-12-15 09:41:37 UTC | STAGE START: 08_vote_granite8b (optional)
+2026-12-15 09:50:53 UTC | STAGE END:   08_vote_granite8b  (ok, 9 min)
+2026-12-15 09:50:53 UTC | STAGE START: 09_vote_analyze (optional)
+2026-12-15 09:51:21 UTC | STAGE END:   09_vote_analyze  (ok, 0 min)
+2026-12-15 09:51:21 UTC | STAGE START: 10_report_final
+2026-12-15 09:51:26 UTC | STAGE END:   10_report_final  (ok, 0 min)
+2026-12-15 09:51:26 UTC | PIPELINE DONE

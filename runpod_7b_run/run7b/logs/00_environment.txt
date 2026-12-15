@@ -1,0 +1,48 @@
+student: Qwen/Qwen2.5-Coder-7B-Instruct @ c03e6d358207e414f1eca0bb1891e29f1db0e242
+data: symlink to /workspace/run/data
+code sha256:
+6b7cd909408b2f6133632f0300f3326b7566ace8cffcd330656e0571eeb6fc90  /workspace/code/sempandas_bn/baseline_retrieval.py
+1acabbec573af7d73f5ec093f9ef1e44bc3308ef2ac4b818544ca021ef9d7f53  /workspace/code/sempandas_bn/common.py
+7645194036ce3dd17d16a67fe5a7a56a52dd4d6dfd37ef99a6dafed2faf8defa  /workspace/code/sempandas_bn/ds1000_check.py
+291fe3a0a9fe3cac40e3a4a682877d5c19afb7685ca6ea3588139b99656cf839  /workspace/code/sempandas_bn/evaluate.py
+d90bb56a4d77a5db909e8d819c6be19c20c172c19a925de14cfcd5b29b124288  /workspace/code/sempandas_bn/pack_human.py
+9407b2087f6c424cf1a2449b0f3dbff7cd9890736607a31ecce732a49344484e  /workspace/code/sempandas_bn/prepare_human.py
+be142a3808f644450219fa4d20da6ee65ad9719e5ff52a6389bbdb724c407ec3  /workspace/code/sempandas_bn/prompts.py
+4479b3698957cb20482458d98e61da4a5f1423b1b5193ac3fadf787ca3735cb9  /workspace/code/sempandas_bn/report.py
+88530f25b86e744d57773ec45717527c22a32a13ce475ce58c3d3ccdb698de1a  /workspace/code/sempandas_bn/sandbox.py
+fefec7e848d2b95e2b91a2b87e223e48d9f7d7e7d6639b9b875f0d868c4676ab  /workspace/code/sempandas_bn/split_dedup.py
+9766381501d53690bf760d551ee3dcb1436c7972499151bb0ef55c8b9c383f9f  /workspace/code/sempandas_bn/tables.py
+52deda5ce35db4af0042e27202be5871e3ff19222b36f7550348ee5477c2a0b1  /workspace/code/sempandas_bn/teacher_generate.py
+11df11225a0ac582bd50d961e64acc961f86a6a9ca692417aeef8eea55c0720b  /workspace/code/sempandas_bn/train_qlora.py
+e79d4c982909fb5a999dad8f1eb802bf681101f74609182ad613efa8051fa9af  /workspace/code/sempandas_bn/vote_analyze.py
+25b3a95bbf3f7bc532f644487c25d46bbed67d7f90be22c3d15f5e155247e63a  /workspace/code/sempandas_bn/vote_generate.py
+9a6ae6ecc99e199bacf7f3f4bd736d899c78069094a27a9f05b10c0569ba4c6e  /workspace/code/sempandas_bn/run_7b.sh
+485590d1047cf182a185c1dcab8657151e9035d2abd5019bef6084530cf01b95  /workspace/code/sempandas_bn/run_full.sh
+99d2ea143871bde1e7228a76507a2732783c3210bbc196f683e8f6551579ba56  /workspace/code/sempandas_bn/run_pilot.sh
+45c8489253c0d6d63211b10411e3cd4798d91bb04319712a9abda34b4160c64f  /workspace/code/sempandas_bn/run_vote.sh
+Tue Dec 15 09:59:11 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.112.07             Driver Version: 595.112.07     CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          On  |   00000000:4E:00.0 Off |                    0 |
+| N/A   35C    P0             61W /  400W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+bitsandbytes==0.51.0
+pandas==3.1.2
+peft==0.22.0
+torch==2.14.0
+transformers==5.25.1
+vllm==0.35.0

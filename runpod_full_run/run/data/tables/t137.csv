@@ -1,0 +1,121 @@
+loan_id,borrower_name,jela,upazila,loan_amount_bdt,interest_rate_pct,disbursement_date,is_active,purpose_code
+MFL00001,সাব্বির রহমান,Dhaka,Moulvibazar,28304,10.68,2025-01-05,True,Food Processing
+MFL00002,ঋষিতা মোড়ল,Rajshahi,Moulvibazar,29896,6.16,2023-01-14,True,Retail
+MFL00003,আবু হক,Sylhet,Jashore,49396,8.03,2024-12-01,False,Retail
+MFL00004,প্রিয়াঙ্কা খানম,Dhaka,Moulvibazar,32174,,2024-10-17,False,Transport
+MFL00005,ইশিতা মজুমদার,Mymensingh,Jashore,39202,10.96,2023-05-30,True,Retail
+MFL00006,মৃত্যুঞ্জয় মজুমদার,Sylhet,Moulvibazar,19025,7.55,2025-05-13,False,Food Processing
+MFL00007,তনয় মোড়ল,Dhaka,Savar,31823,9.66,2025-06-12,True,Food Processing
+MFL00008,বাঁধন মজুমদার,Sylhet,Feni,45475,10.47,2025-08-14,False,Transport
+MFL00009,রাজ রহমান,Sylhet,Jashore,14517,10.35,2024-11-04,True,Food Processing
+MFL00010,খুশি আলি,Mymensingh,Jashore,22080,11.2,2023-04-18,True,Retail
+MFL00011,আরিয়ান সরকার,Khulna,Jashore,46849,7.41,2023-03-04,True,Retail
+MFL00012,আরিয়ান মোড়ল,Mymensingh,Savar,8826,9.41,2023-07-05,False,Agriculture
+MFL00013,খুশি খাতুন,Dhaka,Gazipur,25035,11.62,2024-02-06,False,Food Processing
+MFL00014,সাব্বির বিশ্বাস,Sylhet,Moulvibazar,45207,9.26,2025-09-19,True,Retail
+MFL00015,রাশেদুল ইসলাম,Dhaka,Moulvibazar,49998,8.1,2023-04-15,True,Agriculture
+MFL00016,প্রত্যয় মিত্র,Dhaka,Savar,48862,11.53,2023-07-17,True,Food Processing
+MFL00017,রাশেদ বিশ্বাস,Sylhet,Moulvibazar,45943,9.8,2025-01-13,True,Food Processing
+MFL00018,প্রীতি খান,Mymensingh,Cox's Bazar,20547,9.4,2025-01-02,True,Food Processing
+MFL00019,আব্বাস সরকার,Chattogram,Feni,36986,5.75,2025-09-09,True,Agriculture
+MFL00020,জনা মিঞা,Sylhet,Jashore,41932,8.29,2024-05-06,False,Food Processing
+MFL00021,দূর্গা পাণ্ডে,Sylhet,Gazipur,30208,6.76,2023-03-18,False,Food Processing
+MFL00022,মাধু মোড়ল,Dhaka,Feni,26919,5.19,2025-06-29,True,Agriculture
+MFL00023,তন্ময় বসু,Rangpur,Savar,30162,6.79,2024-02-08,False,Food Processing
+MFL00024,শ্রাবন্তী ব্যানার্জি,Khulna,Moulvibazar,27901,6.72,2025-10-11,False,Food Processing
+MFL00025,জগদীশ প্রামানিক,Dhaka,Gazipur,14662,8.82,2024-03-20,False,Retail
+MFL00026,মৃনাল মিশ্র,Dhaka,Gazipur,39943,5.07,2025-05-28,False,Agriculture
+MFL00027,শ্রাবন্তী ঘোষ,Khulna,Jashore,16654,5.32,2024-02-10,True,Food Processing
+MFL00028,আব্বাস সিনহা,Mymensingh,Feni,6291,8.35,2023-02-03,True,Retail
+MFL00029,নিশিতা হাকিম,Rajshahi,Savar,19103,7.35,2024-02-15,False,Food Processing
+MFL00030,আশ্বিনী বিশ্বাস,Mymensingh,Moulvibazar,38625,5.98,2025-12-02,True,Retail
+MFL00031,আমায়া মন্ডল,Mymensingh,Cox's Bazar,19396,5.3,2023-12-23,True,Food Processing
+MFL00032,প্রত্যয় তালুকদার,Dhaka,Moulvibazar,17340,9.78,2023-10-05,True,Retail
+MFL00033,মৃনাল চট্টোপাধ্যায়,Dhaka,Bagerhat,20089,7.19,2023-11-16,True,Food Processing
+MFL00034,সৌম্য বর্মন,Chattogram,Cox's Bazar,19937,6.59,2023-08-06,True,Retail
+MFL00035,আনিস সুলতানা,Sylhet,Narayanganj,44093,10.47,2023-09-25,True,Retail
+MFL00036,অভিষেক দেব,Dhaka,Cox's Bazar,29580,10.85,2024-04-15,True,Retail
+MFL00037,প্রিয়া সিং,Sylhet,Moulvibazar,21066,9.73,2024-11-25,True,Tailoring
+MFL00038,লিটন আলি,Khulna,Moulvibazar,10448,5.31,2025-06-11,True,Food Processing
+MFL00039,রাশেদুল রহমান,Sylhet,Jashore,43277,11.75,2024-01-24,True,Agriculture
+MFL00040,তামিম সরকার,Sylhet,Savar,6681,6.12,2023-11-03,True,Agriculture
+MFL00041,একরামুল আলম,Dhaka,Bagerhat,5662,6.74,2024-05-02,False,Food Processing
+MFL00042,অদিতি মৃধা,Rajshahi,Jashore,18420,10.15,2023-07-02,False,Livestock
+MFL00043,কেয়া বিশ্বাস,Sylhet,Bagerhat,25240,7.64,2025-01-30,True,Retail
+MFL00044,জয়ন্ত তালুকদার,Mymensingh,Jashore,31059,5.72,2024-02-17,True,Food Processing
+MFL00045,আদি ইসলাম,Sylhet,Feni,14951,5.4,2025-06-06,True,Food Processing
+MFL00046,অন্তরা কাদের,Rajshahi,Jashore,46978,6.76,2025-04-24,True,Retail
+MFL00047,ইমন মুখার্জি,Rajshahi,Moulvibazar,34345,5.32,2024-06-16,True,Retail
+MFL00048,ইশতিয়াক কাদের,Mymensingh,Moulvibazar,22304,7.65,2025-07-04,False,Food Processing
+MFL00049,অভি রহমান,Mymensingh,Savar,18953,10.27,2024-04-11,False,
+MFL00050,আনন্দ খান,Dhaka,Moulvibazar,44061,9.95,2024-09-01,True,Agriculture
+MFL00051,প্রদ্যুম্ন চৌধুরী,Dhaka,Jashore,30965,6.87,2024-12-19,False,Food Processing
+MFL00052,রাহুল ব্যানার্জি,Rangpur,Moulvibazar,6216,7.09,2024-05-10,True,Retail
+MFL00053,সুশান্ত মজুমদার,Sylhet,Moulvibazar,8771,8.81,2023-08-25,False,Food Processing
+MFL00054,শ্রাবন্তী হক,Dhaka,Jashore,19890,6.23,2023-11-27,True,Agriculture
+MFL00055,আতাহার প্রামানিক,Sylhet,Cox's Bazar,37771,6.54,2023-05-27,True,Retail
+MFL00056,বাসির সিনহা,Mymensingh,Feni,36840,11.77,2023-08-21,False,Food Processing
+MFL00057,প্রিয়া পোদ্দার,Chattogram,Moulvibazar,35943,7.47,2025-01-13,False,Retail
+MFL00058,আজম মন্ডল,Dhaka,Moulvibazar,44115,5.18,2023-12-08,False,Livestock
+MFL00059,নিশিতা সুলতানা,Mymensingh,Bagerhat,14187,6.29,2024-06-05,True,Food Processing
+MFL00060,প্রদীপ বিশ্বাস,Dhaka,Savar,49410,6.36,2025-10-07,False,Retail
+MFL00061,নাইম হাকিম,Dhaka,Savar,5317,5.27,2025-12-10,False,Retail
+MFL00062,অঞ্জনা সিনহা,Chattogram,Bagerhat,8948,8.89,2024-06-13,False,Food Processing
+MFL00063,আজাদ সিনহা,Khulna,Feni,13138,7.31,2025-10-30,False,Retail
+MFL00064,অজয় শুক্লা,Sylhet,Cox's Bazar,10069,10.5,2023-05-21,True,
+MFL00065,মাধুরী সেন,Sylhet,Feni,33535,8.59,2024-08-25,True,Retail
+MFL00066,তামিম আলি,Rajshahi,Moulvibazar,24771,7.8,2025-10-01,True,Food Processing
+MFL00067,চঞ্চল আক্তার,Dhaka,Moulvibazar,13712,8.39,2025-08-06,True,Food Processing
+MFL00068,প্রিয়া প্রামানিক,Sylhet,Bagerhat,5570,10.94,2025-01-18,True,Transport
+MFL00069,আবু প্রামানিক,Rajshahi,Moulvibazar,49875,7.15,2025-11-27,False,Food Processing
+MFL00070,মুনতাকিম তালুকদার,Sylhet,Jashore,8258,7.78,2023-07-26,True,Retail
+MFL00071,লতা সরকার,Sylhet,Cox's Bazar,35021,5.41,2025-02-23,True,Food Processing
+MFL00072,কুনাল দে,Dhaka,Jashore,31727,7.75,2023-06-22,True,Retail
+MFL00073,ঈশানি মজুমদার,Sylhet,Moulvibazar,15731,7.59,2023-08-02,False,Retail
+MFL00074,আমায়া ঘোষ,Sylhet,Bagerhat,46972,7.42,2024-11-22,True,Retail
+MFL00075,এনামুল হাকিম,Rajshahi,Gazipur,17060,5.94,2023-10-31,False,Food Processing
+MFL00076,ইকবাল চৌধুরী,Mymensingh,Jashore,34909,9.07,2023-12-05,False,Agriculture
+MFL00077,লিটন মোড়ল,Khulna,Moulvibazar,36011,9.61,2024-03-13,True,Retail
+MFL00078,মিলা বর্মন,Dhaka,Feni,24137,8.81,2023-04-03,True,Retail
+MFL00079,কাফি হুরাইরা,Sylhet,Feni,16541,6.18,2024-06-17,True,Retail
+MFL00080,কুনাল তালুকদার,Dhaka,Cox's Bazar,25099,9.0,2025-08-21,True,Retail
+MFL00081,সাব্বির মন্ডল,Dhaka,Jashore,49506,10.89,2025-09-19,True,Food Processing
+MFL00082,রিনা কুমার,Chattogram,Moulvibazar,35454,9.09,2023-12-30,True,Retail
+MFL00083,আকাশ সরকার,Rangpur,Bagerhat,24589,11.1,2024-01-23,True,Retail
+MFL00084,অর্না বন্দোপাধ্যায়,Rajshahi,Feni,46641,9.25,2025-06-01,True,Transport
+MFL00085,শহিদুল মোড়ল,Dhaka,Moulvibazar,11016,11.81,2023-09-30,True,Food Processing
+MFL00086,রহিম মন্ডল,Dhaka,Savar,11389,10.73,2024-01-25,True,Food Processing
+MFL00087,অর্না বিশ্বাস,Mymensingh,Savar,46859,8.42,2025-10-16,False,Retail
+MFL00088,শুভশ্রী বিশ্বাস,Barishal,Jashore,30387,9.87,2025-12-19,True,Tailoring
+MFL00089,বাসির বেগম,Sylhet,Moulvibazar,17626,6.42,2024-05-08,True,Agriculture
+MFL00090,আশ্বিনী ব্যানার্জি,Sylhet,Moulvibazar,43778,7.74,2025-11-08,True,Retail
+MFL00091,লিটন সরকার,Rajshahi,Moulvibazar,40804,7.57,2023-05-29,True,Food Processing
+MFL00092,করিম তালুকদার,Sylhet,Jashore,9862,7.33,2023-03-23,False,Agriculture
+MFL00093,অর্ঘ্য চৌধুরী,Mymensingh,Jashore,10698,11.23,2024-04-13,True,Food Processing
+MFL00094,সুশান্ত সরকার,Chattogram,Bagerhat,6204,8.1,2024-05-21,False,Transport
+MFL00095,শাহজাহান সরকার,Mymensingh,Bagerhat,5908,7.71,2023-05-27,False,Transport
+MFL00096,প্রিয়াঙ্কা আচার্য্য,Rajshahi,Moulvibazar,45451,9.14,2024-06-21,False,Food Processing
+MFL00097,আমায়া চৌধুরী,Rajshahi,Bagerhat,32979,8.23,2024-10-18,True,Food Processing
+MFL00098,ইজাজ তালুকদার,Chattogram,Moulvibazar,9266,11.3,2024-08-16,True,Retail
+MFL00099,প্রিয় গাঙ্গুলি,Chattogram,Jashore,37969,9.43,2023-08-23,True,Livestock
+MFL00100,অভি গঙ্গোপাধ্যায়,Rangpur,Savar,35017,6.75,2025-10-11,True,Agriculture
+MFL00101,লতা মিশ্র,Mymensingh,Moulvibazar,28567,7.3,2024-01-20,True,Food Processing
+MFL00102,বাঁধন খাতুন,Sylhet,Moulvibazar,25708,,2024-09-04,False,Food Processing
+MFL00103,রুদ্র সিনহা,Mymensingh,Jashore,43620,9.63,2025-02-05,False,Food Processing
+MFL00104,খুশি চৌধুরী,Khulna,Jashore,40308,8.02,2023-06-21,True,Retail
+MFL00105,অজিত বসু,Dhaka,Jashore,18006,10.19,2025-03-16,False,Retail
+MFL00106,ইশিতা সেন,Rangpur,Bagerhat,44848,9.81,2023-02-12,False,Food Processing
+MFL00107,আলিয়া মৃধা,Rajshahi,Gazipur,24269,10.12,2023-04-12,True,Food Processing
+MFL00108,শ্রাবন্তী তালুকদার,Dhaka,Narayanganj,10285,7.87,2025-11-21,True,Food Processing
+MFL00109,অনিন্দিতা মোড়ল,Dhaka,Narayanganj,25952,7.55,2025-06-05,True,Food Processing
+MFL00110,রাশেদুল খাতুন,Mymensingh,Jashore,18514,5.24,2024-02-27,True,Food Processing
+MFL00111,বিনা হাকিম,Dhaka,Bagerhat,28590,5.09,2024-08-10,True,Retail
+MFL00112,আমায়া দাস,Chattogram,Bagerhat,44254,7.37,2025-05-19,True,Transport
+MFL00113,মাধুরী সিনহা,Mymensingh,Cox's Bazar,16991,6.6,2023-07-06,True,Retail
+MFL00114,শ্রাবনী মৃধা,Mymensingh,Feni,39705,10.33,2023-07-14,True,Tailoring
+MFL00115,অর্ঘ্য সিং,Mymensingh,Moulvibazar,20476,7.59,2023-09-28,True,Retail
+MFL00116,নিশিতা প্রামানিক,Mymensingh,Moulvibazar,40158,8.05,2023-09-06,True,Retail
+MFL00117,প্রশান্ত দে,Khulna,Savar,8662,7.88,2023-03-18,False,Retail
+MFL00118,প্রীতি বেগম,Dhaka,Jashore,6093,8.91,2023-11-03,True,Retail
+MFL00119,শ্রাবন্তী রায়,Mymensingh,Jashore,48073,8.79,2023-04-13,True,Retail
+MFL00120,কাবেরি ঠাকুর,Sylhet,Bagerhat,21071,9.46,2023-04-28,True,Retail

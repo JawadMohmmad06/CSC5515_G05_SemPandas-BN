@@ -1,0 +1,143 @@
+shipment_id,buyer_company,garment_type,quantity_units,unit_price_usd,total_amount,jela,shipping_port,ship_date,is_customs_cleared
+BX00001,Rivera-Wright,T-Shirts,21068,22.22,190768.8,Dhaka,Mongla,2024-05-02,True
+BX00002,Phillips-Frey,,6566,4.65,345002.18,Gazipur,Chattogram,2024-11-24,True
+BX00003,"Russell, Mullen and Allen",Shorts,46670,5.78,41574.65,Chattogram,Chattogram,2024-06-17,True
+BX00004,Fox PLC,T-Shirts,933,5.32,191249.97,Narayanganj,Mongla,2024-04-08,True
+BX00005,Gross Group,Sweatshirts,39188,6.39,352708.8,Gazipur,Chattogram,2024-05-14,True
+BX00006,"Frank, Martinez and Green",Sweatshirts,5378,19.25,269972.68,Dhaka,Chattogram,2024-07-09,True
+BX00007,Blair PLC,Shorts,4339,14.17,202801.3,Kushtia,Chattogram,2024-07-22,True
+BX00008,"Massey, Cain and Shaw",Shorts,32226,7.84,144483.73,Chattogram,Chattogram,2024-04-07,True
+BX00009,Jones Inc,T-Shirts,16697,15.01,317186.79,Gazipur,Chattogram,2024-08-25,True
+BX00010,"Nichols, Santana and Mayer",Sweatshirts,37476,18.43,361500.25,Chattogram,Chattogram,2024-06-13,True
+BX00011,Young Ltd,T-Shirts,22409,2.54,94616.15,Kushtia,Mongla,2024-05-06,True
+BX00012,Faulkner-Wolfe,Sweatshirts,47878,24.09,257256.08,Gazipur,Mongla,2024-08-27,True
+BX00013,Goodwin-Douglas,T-Shirts,7499,22.82,125271.58,Chattogram,Chattogram,2024-02-20,True
+BX00014,Smith-Hudson,T-Shirts,8721,16.87,278799.24,Gazipur,Mongla,2024-08-30,False
+BX00015,Wood-Rivers,T-Shirts,46478,20.12,23082.49,Gazipur,Chattogram,2024-12-13,True
+BX00016,Moon-Davis,T-Shirts,26743,5.03,279005.18,Gazipur,Mongla,2024-11-29,True
+BX00017,Collins-Horne,T-Shirts,41047,14.45,491689.38,Narayanganj,Chattogram,2024-04-29,True
+BX00018,Lee-Payne,Sweatshirts,12393,7.11,388911.25,Narayanganj,Chattogram,2024-07-04,True
+BX00019,Pratt Inc,T-Shirts,44451,10.31,298956.13,Narayanganj,Chattogram,2024-10-24,True
+BX00020,Campbell-Little,Shorts,43981,10.6,40469.83,Kushtia,Chattogram,2024-07-15,True
+BX00021,Murray PLC,Sweatshirts,37494,15.92,282114.36,Gazipur,Mongla,2024-01-17,True
+BX00022,Palmer-Boyd,Sweatshirts,26950,5.68,328680.45,Dhaka,Chattogram,2024-08-29,True
+BX00023,Hansen-Bell,T-Shirts,47442,17.01,255880.78,Chattogram,Chattogram,2024-05-15,True
+BX00024,"Martinez, Cox and Boyd",T-Shirts,34314,22.15,331534.13,Gazipur,Chattogram,2024-10-21,True
+BX00025,Gonzalez-Brown,Sweatshirts,21289,8.44,301919.07,Gazipur,Chattogram,2024-12-15,False
+BX00026,"Shah, Johnson and Holland",T-Shirts,25518,21.72,199353.93,Gazipur,Chattogram,2024-04-20,False
+BX00027,Pittman Inc,Shorts,41458,15.08,64883.54,Dhaka,Chattogram,2024-04-16,True
+BX00028,"Newman, Long and Leach",Shorts,31278,20.14,468127.77,Gazipur,Chattogram,2024-11-21,True
+BX00029,Garcia LLC,Sweatshirts,33937,11.06,186925.81,Chattogram,Chattogram,2024-01-13,True
+BX00030,Wilson-Brown,T-Shirts,4037,15.75,186956.0,Narayanganj,Chattogram,2024-10-31,True
+BX00031,"Mclean, Black and Simon",T-Shirts,36866,11.28,126285.26,Chattogram,Chattogram,2024-05-19,True
+BX00032,"Randolph, Cox and Flores",Shorts,13337,23.84,72603.29,Gazipur,Chattogram,2024-04-06,True
+BX00033,Lopez Inc,Sweatshirts,17284,24.67,102527.52,Chattogram,Chattogram,2024-06-15,True
+BX00034,"Rogers, Melendez and Smith",T-Shirts,25641,20.26,169071.63,Chattogram,Mongla,2024-06-14,False
+BX00035,"Brooks, Mahoney and Jacobs",T-Shirts,22709,10.39,291846.82,Chattogram,Mongla,2024-11-26,True
+BX00036,Howard-Smith,Dresses,2678,15.77,9137.5,Gazipur,Chattogram,2024-10-31,False
+BX00037,"Ferguson, Reyes and Stevens",Sweatshirts,35973,12.98,130875.77,Chattogram,Mongla,2024-08-08,True
+BX00038,Schmidt and Sons,T-Shirts,25775,18.66,395771.34,Gazipur,Chattogram,2024-02-16,True
+BX00039,Murphy-Sanders,T-Shirts,42764,,27825.32,Narayanganj,Mongla,2024-08-10,True
+BX00040,Crane-Martinez,T-Shirts,8775,17.03,9519.04,Dhaka,Mongla,2024-11-02,True
+BX00041,Ingram-Wilson,T-Shirts,23639,15.03,151034.18,Narayanganj,Mongla,2024-02-25,True
+BX00042,"Moore, Garner and Taylor",Sweatshirts,16670,10.04,291473.5,Chattogram,Chattogram,2024-12-17,True
+BX00043,Davis-Martinez,,41546,8.21,378377.65,Narayanganj,Mongla,2024-03-23,False
+BX00044,"Smith, Price and Beck",Shorts,14803,12.66,229075.82,Gazipur,Mongla,2024-11-30,True
+BX00045,Bradley-Hancock,Jeans,1409,4.33,246558.5,Narayanganj,Mongla,2024-03-18,True
+BX00046,Carter PLC,Shorts,1360,7.18,226337.82,Chattogram,Mongla,2024-09-01,True
+BX00047,Martin PLC,T-Shirts,13753,20.36,110001.05,Gazipur,Chattogram,2024-06-22,True
+BX00048,Price and Sons,Sweatshirts,21723,6.36,64846.24,Narayanganj,Chattogram,2024-10-10,True
+BX00049,White-Hernandez,T-Shirts,25810,24.26,236011.71,Gazipur,Chattogram,2024-02-14,True
+BX00050,Diaz-Dennis,T-Shirts,28090,17.35,176954.57,Narayanganj,Chattogram,2024-01-14,False
+BX00051,Robinson-Watts,Shorts,34859,19.07,229459.11,Gazipur,Mongla,2024-04-08,True
+BX00052,"Smith, Johnson and Kane",Shorts,5366,8.75,243641.47,Chattogram,Chattogram,2024-09-06,True
+BX00053,"George, Christensen and Christian",Sweatshirts,32861,11.29,420424.21,Kushtia,Chattogram,2024-11-09,True
+BX00054,Decker and Sons,Sweatshirts,39229,6.01,368528.28,Dhaka,Chattogram,2024-03-10,True
+BX00055,Taylor-Burgess,Sweatshirts,12649,9.91,74744.13,Narayanganj,Mongla,2024-08-12,True
+BX00056,Brown Inc,Jeans,49751,9.97,267751.43,Gazipur,Mongla,2024-10-06,True
+BX00057,"Schmidt, Meyers and Phillips",T-Shirts,37498,16.14,407687.67,Narayanganj,Chattogram,2024-09-04,False
+BX00058,Goodman-Hunter,T-Shirts,34590,10.72,208266.45,Chattogram,Mongla,2024-02-11,True
+BX00059,"Ortiz, Tyler and Carpenter",T-Shirts,2060,11.88,34033.7,Kushtia,Mongla,2024-02-25,True
+BX00060,Mitchell-Petersen,T-Shirts,32110,10.95,360336.54,Gazipur,Mongla,2024-10-17,True
+BX00061,"Gomez, Berry and Owens",T-Shirts,46777,12.56,12227.46,Dhaka,Chattogram,2024-02-15,True
+BX00062,Riley LLC,Shorts,41525,21.31,250794.51,Narayanganj,Chattogram,2024-02-04,True
+BX00063,Parker-Oconnell,Sweatshirts,13012,16.41,349796.07,Dhaka,Chattogram,2024-11-09,True
+BX00064,"Wright, Charles and Brown",Sweatshirts,23731,16.92,308963.32,Chattogram,Chattogram,2024-03-29,False
+BX00065,Oliver LLC,T-Shirts,10225,18.07,282970.21,Gazipur,Chattogram,2024-01-19,True
+BX00066,"White, Robinson and Ford",Jeans,8802,17.7,98925.7,Narayanganj,Chattogram,2024-02-25,True
+BX00067,Williams Group,T-Shirts,23384,17.54,253802.39,Narayanganj,Mongla,2024-10-02,True
+BX00068,Mendoza Inc,T-Shirts,37544,7.42,441132.54,Gazipur,Chattogram,2024-12-22,True
+BX00069,Jarvis Ltd,T-Shirts,1272,4.94,169202.37,Gazipur,Mongla,2024-09-29,True
+BX00070,Flowers and Sons,Dresses,47545,22.67,162027.02,Gazipur,Chattogram,2024-11-16,True
+BX00071,Gill LLC,Sweatshirts,28064,10.69,41530.75,Gazipur,Mongla,2024-03-30,True
+BX00072,"Keith, Smith and Shields",T-Shirts,42769,6.73,219336.03,Chattogram,Mongla,2024-10-22,True
+BX00073,"Lee, Mccall and Ellison",T-Shirts,35345,,312548.46,Chattogram,Mongla,2024-04-23,True
+BX00074,"Williams, Cowan and Bennett",T-Shirts,20579,12.33,64016.09,Chattogram,Chattogram,2024-10-25,True
+BX00075,"Waters, Howard and Parker",T-Shirts,16021,13.05,203415.83,Chattogram,Chattogram,2024-07-19,True
+BX00076,"Sims, Johnson and Alvarez",T-Shirts,10307,3.35,11740.35,Chattogram,Chattogram,2024-10-24,True
+BX00077,Campbell-Hurst,Sweatshirts,33874,8.09,108279.49,Gazipur,Chattogram,2024-03-20,True
+BX00078,Norman-Peters,T-Shirts,9528,21.61,213936.45,Gazipur,Chattogram,2024-12-30,True
+BX00079,Nolan PLC,T-Shirts,19444,16.02,35254.72,Narayanganj,Chattogram,2024-01-21,True
+BX00080,Miller Ltd,Sweatshirts,45430,6.37,340258.47,Narayanganj,Chattogram,2024-03-03,True
+BX00081,"Hardy, Young and Moreno",T-Shirts,9372,17.87,26696.79,Narayanganj,Chattogram,2024-09-27,True
+BX00082,Hart Group,Sweatshirts,29976,3.06,74638.66,Narayanganj,Mongla,2024-03-15,True
+BX00083,"Shelton, Mack and Garrett",Sweatshirts,16962,16.73,103649.03,Narayanganj,Chattogram,2024-04-04,True
+BX00084,Mccann Inc,Sweatshirts,8108,7.61,348338.75,Chattogram,Chattogram,2024-04-02,True
+BX00085,"Reynolds, Franco and Mills",Sweatshirts,15972,19.1,197852.99,Dhaka,Chattogram,2024-06-11,False
+BX00086,Davis-Horne,,40608,22.48,407623.39,Gazipur,Mongla,2024-02-07,True
+BX00087,Davis-Carrillo,Shorts,41260,21.0,234150.44,Chattogram,Chattogram,2024-02-24,True
+BX00088,"Hull, Morales and Butler",Sweatshirts,15928,22.98,489394.02,Gazipur,Chattogram,2024-10-05,True
+BX00089,Brewer and Sons,Shorts,31064,9.08,238188.84,Chattogram,Chattogram,2024-05-04,True
+BX00090,"Mccormick, Owens and Smith",Shorts,36678,12.69,341224.66,Chattogram,Chattogram,2024-08-09,False
+BX00091,"Solis, Boone and Meadows",Dresses,18208,18.53,426502.75,Narayanganj,Chattogram,2024-02-01,True
+BX00092,"Gill, Cox and Shaw",Shorts,18250,11.7,150031.82,Chattogram,Chattogram,2024-06-19,True
+BX00093,Kim Ltd,Shorts,11032,23.63,453330.07,Dhaka,Chattogram,2024-06-04,True
+BX00094,Freeman-Macias,T-Shirts,34367,7.62,442185.82,Gazipur,Chattogram,2024-09-23,False
+BX00095,Murphy-Martinez,Shorts,25699,24.08,386337.96,Dhaka,Chattogram,2024-04-02,True
+BX00096,"Page, Johnson and Kelly",Sweatshirts,4799,16.42,287094.52,Narayanganj,Chattogram,2024-05-29,True
+BX00097,"Smith, Cervantes and Hicks",T-Shirts,22741,11.11,47987.71,Kushtia,Chattogram,2024-03-10,True
+BX00098,"Moreno, Thomas and Mendez",Sweatshirts,17892,8.12,252721.46,Kushtia,Chattogram,2024-03-04,True
+BX00099,Greene and Sons,T-Shirts,21705,24.33,259141.87,Narayanganj,Chattogram,2024-05-27,True
+BX00100,"Aguirre, Rivera and Davis",,8312,19.86,35367.76,Chattogram,Mongla,2024-08-01,True
+BX00101,Harmon-Jackson,T-Shirts,18792,23.61,407589.66,Chattogram,Chattogram,2024-05-31,False
+BX00102,Williams-Ramirez,Shorts,17888,9.67,457002.34,Chattogram,Chattogram,2024-10-29,True
+BX00103,Wright Ltd,Sweatshirts,45209,7.77,316741.66,Gazipur,Mongla,2024-06-15,True
+BX00104,Mclean-Wright,Jeans,24606,10.96,211975.58,Dhaka,Chattogram,2024-05-22,True
+BX00105,"Jones, Chase and Calderon",Shorts,7389,19.33,1864.08,Kushtia,Mongla,2024-10-12,True
+BX00106,Jenkins-Lane,Sweatshirts,20584,4.7,143235.76,Gazipur,Chattogram,2024-04-20,True
+BX00107,Nelson Inc,Shorts,30322,,152538.57,Chattogram,Mongla,2024-12-21,True
+BX00108,"Hart, Ayala and Tucker",Sweatshirts,39205,23.52,337829.64,Narayanganj,Mongla,2024-07-07,True
+BX00109,"Thomas, Martinez and Frey",T-Shirts,19677,17.29,438548.01,Chattogram,Chattogram,2024-11-25,True
+BX00110,Moran Group,Jeans,41756,19.57,444816.57,Dhaka,Chattogram,2024-06-14,False
+BX00111,Rodriguez Ltd,T-Shirts,28722,22.29,2217.39,Chattogram,Chattogram,2024-08-19,True
+BX00112,"Peters, Hill and Vaughn",Hoodies,19140,,376015.03,Gazipur,Mongla,2024-05-18,True
+BX00113,"Lee, West and Hurley",Shorts,10036,5.52,321751.27,Narayanganj,Mongla,2024-02-25,True
+BX00114,"Campbell, Sheppard and Palmer",T-Shirts,41118,10.57,267254.49,Chattogram,Chattogram,2024-07-10,False
+BX00115,Johnson-Martin,Shorts,21742,13.85,151781.74,Dhaka,Chattogram,2024-11-03,True
+BX00116,Lopez Inc,Sweatshirts,24396,8.23,225851.68,Narayanganj,Mongla,2024-04-19,True
+BX00117,Martinez-Moore,Sweatshirts,47018,13.5,317905.26,Dhaka,Chattogram,2024-12-13,True
+BX00118,Hughes and Sons,T-Shirts,28960,5.54,77790.75,Gazipur,Mongla,2024-03-31,True
+BX00119,"Wilson, Garcia and Perry",Sweatshirts,26454,15.75,221001.54,Dhaka,Mongla,2024-12-25,True
+BX00120,Mann PLC,Shorts,16276,7.87,476131.08,Gazipur,Chattogram,2024-04-07,True
+BX00121,"Brown, Krueger and Edwards",Sweatshirts,28589,10.68,118817.55,Gazipur,Chattogram,2024-09-25,True
+BX00122,Clark-Andrews,Shorts,11732,4.66,258335.67,Chattogram,Chattogram,2024-01-15,True
+BX00123,Johnson-Merritt,T-Shirts,21508,14.22,296860.74,Gazipur,Chattogram,2024-02-17,True
+BX00124,Johnson-Spencer,T-Shirts,28532,8.37,150252.67,Gazipur,Chattogram,2024-09-12,True
+BX00125,Wang Ltd,T-Shirts,40065,3.05,420497.76,Chattogram,Chattogram,2024-03-30,True
+BX00126,"Gillespie, English and May",T-Shirts,4607,20.38,346464.74,Gazipur,Chattogram,2024-05-24,True
+BX00127,"Schmidt, Williams and Anderson",T-Shirts,46740,21.79,30145.2,Chattogram,Chattogram,2024-04-22,False
+BX00128,"Johnson, Osborne and Garcia",T-Shirts,4634,21.74,255352.62,Dhaka,Chattogram,2024-01-29,True
+BX00129,Lyons and Sons,T-Shirts,41839,24.55,96784.53,Gazipur,Mongla,2024-02-15,False
+BX00130,"Espinoza, Black and Woodard",Shorts,28369,18.41,374394.13,Narayanganj,Mongla,2024-10-04,True
+BX00131,Hill and Sons,T-Shirts,19729,13.84,273581.36,Chattogram,Mongla,2024-09-06,True
+BX00132,Copeland PLC,T-Shirts,25474,14.72,169196.4,Gazipur,Mongla,2024-12-08,True
+BX00133,"Fletcher, Taylor and Eaton",Sweatshirts,6229,14.81,345729.34,Dhaka,Mongla,2024-05-11,True
+BX00134,"Casey, Hickman and Martinez",Shorts,11441,3.79,451400.38,Chattogram,Chattogram,2024-07-01,True
+BX00135,Watson Group,Shorts,7661,14.52,122344.41,Narayanganj,Chattogram,2024-04-29,False
+BX00136,Holt Ltd,Sweatshirts,10837,4.93,161679.09,Narayanganj,Chattogram,2024-10-11,True
+BX00137,"Miller, Ramirez and Whitaker",T-Shirts,45065,8.15,129562.39,Chattogram,Mongla,2024-04-19,True
+BX00138,"Mendoza, Nelson and Williams",Shorts,33397,16.63,61661.51,Chattogram,Mongla,2024-07-25,True
+BX00139,Lopez Group,Dresses,14915,10.75,296713.86,Dhaka,Chattogram,2024-12-31,True
+BX00140,Henderson Group,,19572,22.22,454629.72,Kushtia,Chattogram,2024-09-23,True
+BX00141,Norman LLC,Sweatshirts,40929,10.33,499339.92,Narayanganj,Mongla,2024-09-24,True
+BX00142,Marshall-King,T-Shirts,48067,4.62,263365.4,Kushtia,Chattogram,2024-08-31,True

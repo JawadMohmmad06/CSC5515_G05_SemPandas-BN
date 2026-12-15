@@ -1,0 +1,24 @@
+2026-12-15 09:41:38 [vote_granite8b] INFO MEMBER granite8b: ibm-granite/granite-3.3-8b-instruct @ 51dd4bc2ade4059a6bd87649d68aa11e4fb2529b | Granite-3.3-8B-instruct, 3-shot (Apache-2.0)
+2026-12-15 09:41:40 [vote_granite8b] INFO few-shot: ['t000_q01', 't001_q00', 't003_q16']
+2026-12-15 09:43:05 [vote_granite8b] INFO model loaded in 1.5 min
+2026-12-15 09:44:56 [vote_granite8b] INFO   dev attempt 0: 1722 calls, 139 need repair
+2026-12-15 09:45:07 [vote_granite8b] INFO   dev attempt 1: 139 calls, 45 need repair
+2026-12-15 09:45:13 [vote_granite8b] INFO   dev attempt 2: 45 calls, 28 need repair
+2026-12-15 09:45:18 [vote_granite8b] INFO   dev attempt 3: 28 calls, 0 need repair
+2026-12-15 09:45:18 [vote_granite8b] INFO RESULT granite8b dev: sample-0 acc 0.774 | mean acc over 6 samples 0.757 | executable 0.985
+2026-12-15 09:46:46 [vote_granite8b] INFO   test_unseen attempt 0: 1488 calls, 208 need repair
+2026-12-15 09:47:02 [vote_granite8b] INFO   test_unseen attempt 1: 208 calls, 100 need repair
+2026-12-15 09:47:15 [vote_granite8b] INFO   test_unseen attempt 2: 100 calls, 61 need repair
+2026-12-15 09:47:22 [vote_granite8b] INFO   test_unseen attempt 3: 61 calls, 0 need repair
+2026-12-15 09:47:22 [vote_granite8b] INFO RESULT granite8b test_unseen: sample-0 acc 0.661 | mean acc over 6 samples 0.653 | executable 0.966
+2026-12-15 09:47:50 [vote_granite8b] INFO   test_seen attempt 0: 486 calls, 50 need repair
+2026-12-15 09:47:55 [vote_granite8b] INFO   test_seen attempt 1: 50 calls, 22 need repair
+2026-12-15 09:48:01 [vote_granite8b] INFO   test_seen attempt 2: 22 calls, 15 need repair
+2026-12-15 09:48:04 [vote_granite8b] INFO   test_seen attempt 3: 15 calls, 0 need repair
+2026-12-15 09:48:04 [vote_granite8b] INFO RESULT granite8b test_seen: sample-0 acc 0.605 | mean acc over 6 samples 0.605 | executable 0.977
+2026-12-15 09:50:02 [vote_granite8b] INFO   human attempt 0: 1842 calls, 225 need repair
+2026-12-15 09:50:20 [vote_granite8b] INFO   human attempt 1: 225 calls, 142 need repair
+2026-12-15 09:50:33 [vote_granite8b] INFO   human attempt 2: 142 calls, 120 need repair
+2026-12-15 09:50:50 [vote_granite8b] INFO   human attempt 3: 120 calls, 0 need repair
+2026-12-15 09:50:50 [vote_granite8b] INFO RESULT granite8b human: sample-0 acc 0.427 | mean acc over 6 samples 0.404 | executable 0.941
+2026-12-15 09:50:50 [vote_granite8b] INFO DONE granite8b: 5538 rows in 9.2 min

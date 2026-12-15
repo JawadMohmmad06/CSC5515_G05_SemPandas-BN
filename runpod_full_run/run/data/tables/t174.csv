@@ -1,0 +1,151 @@
+match_id,date,home_team,away_team,stadium,home_goals,away_goals,attendance,referee,is_derby
+BNPL00001,2024-03-07,Bashundhara Kings,,Fosun Jung Basha Stadium,3.0,3,10028,James Buck,False
+BNPL00002,2024-10-31,Bijoy Santhal SC,Bijoy Santhal SC,Fosun Jung Basha Stadium,3.0,0,7393,Joseph Stone,False
+BNPL00003,2024-08-17,Bashundhara Kings,,Zindabazar Stadium,5.0,1,1539,Karen Mcguire,False
+BNPL00004,2024-12-21,Abahani Limited,Abahani Limited,Zindabazar Stadium,2.0,3,23105,Danny Freeman,False
+BNPL00005,2024-12-27,Mohammedan SC,Bijoy Santhal SC,Mirpur Stadium,2.0,5,16440,Dustin Padilla,False
+BNPL00006,2024-07-03,Abahani Limited,Bijoy Santhal SC,Zindabazar Stadium,2.0,5,24295,Steven Novak,False
+BNPL00007,2024-02-28,Bashundhara Kings,Bashundhara Kings,Fosun Jung Basha Stadium,0.0,1,7128,Tyler Velasquez,False
+BNPL00008,2024-07-27,Mohammedan SC,Shekh Russel KC,Zindabazar Stadium,4.0,2,2344,Mrs. Karen Green,False
+BNPL00009,2024-03-08,Bijoy Santhal SC,Shekh Russel KC,Fosun Jung Basha Stadium,3.0,5,15960,Suzanne Reyes,True
+BNPL00010,2024-03-16,Bashundhara Kings,Moulvibazar SC,Sher-e-Bangla National Stadium,3.0,3,14510,Clifford Alvarado,False
+BNPL00011,2024-02-03,Mohammedan SC,Bijoy Santhal SC,Zindabazar Stadium,,3,16570,Elizabeth Armstrong,True
+BNPL00012,2024-03-15,Abahani Limited,Shekh Russel KC,Mirpur Stadium,0.0,5,8412,Joshua Myers,False
+BNPL00013,2024-10-12,Bashundhara Kings,Bijoy Santhal SC,Mirpur Stadium,0.0,4,20807,Catherine Gonzalez,False
+BNPL00014,2024-05-02,Mohammedan SC,Abahani Limited,Mirpur Stadium,1.0,5,16777,Alice Calhoun,False
+BNPL00015,2024-07-23,Bashundhara Kings,Bijoy Santhal SC,Mirpur Stadium,3.0,1,14375,Jennifer Murphy PhD,False
+BNPL00016,2024-03-08,Mohammedan SC,,Mirpur Stadium,0.0,2,20920,Evan Robinson,True
+BNPL00017,2024-03-06,Bashundhara Kings,Bijoy Santhal SC,Zindabazar Stadium,3.0,2,9828,Andrea Walter,False
+BNPL00018,2024-04-27,Bijoy Santhal SC,Mohammedan SC,Mirpur Stadium,4.0,1,22283,William Pennington,False
+BNPL00019,2024-06-02,Bashundhara Kings,Bijoy Santhal SC,Fosun Jung Basha Stadium,4.0,5,10188,Kenneth Green,False
+BNPL00020,2024-03-23,Bashundhara Kings,Abahani Limited,Zindabazar Stadium,2.0,4,14552,Kim Nelson,False
+BNPL00021,2024-12-07,Mohammedan SC,Bashundhara Kings,Zindabazar Stadium,3.0,1,4090,Chelsea Miller,False
+BNPL00022,2024-06-18,Mohammedan SC,Mohammedan SC,Zindabazar Stadium,,5,1261,Terry Tucker,False
+BNPL00023,2024-06-12,Mohammedan SC,Bijoy Santhal SC,Mirpur Stadium,3.0,4,24902,Victoria Bennett,False
+BNPL00024,2024-08-17,Bashundhara Kings,Shekh Russel KC,Zindabazar Stadium,1.0,5,1762,Brittany Lin,False
+BNPL00025,2024-05-18,Bashundhara Kings,Bijoy Santhal SC,Sher-e-Bangla National Stadium,1.0,4,16687,Dana Perez,False
+BNPL00026,2024-01-06,Bijoy Santhal SC,Mohammedan SC,Mirpur Stadium,3.0,4,7746,Sarah Smith,False
+BNPL00027,2024-03-12,Bashundhara Kings,Shekh Russel KC,Sher-e-Bangla National Stadium,4.0,2,19757,Lance Richardson,False
+BNPL00028,2024-07-16,Bijoy Santhal SC,Shekh Russel KC,Zindabazar Stadium,1.0,5,608,Beth Jones,False
+BNPL00029,2024-09-29,Bashundhara Kings,Bashundhara Kings,Sher-e-Bangla National Stadium,3.0,1,20893,Adam Key,False
+BNPL00030,2024-04-25,Bijoy Santhal SC,Bashundhara Kings,Zindabazar Stadium,5.0,3,19323,Margaret Schaefer,False
+BNPL00031,2024-01-09,Moulvibazar SC,Shekh Russel KC,Zindabazar Stadium,1.0,3,22094,Toni West,False
+BNPL00032,2024-06-06,Bijoy Santhal SC,Bashundhara Kings,Zindabazar Stadium,0.0,5,24730,Dr. Jennifer Tanner,False
+BNPL00033,2024-01-17,Abahani Limited,Shekh Russel KC,Fosun Jung Basha Stadium,2.0,4,23256,Robert Dawson,False
+BNPL00034,2024-08-28,Mohammedan SC,Moulvibazar SC,Zindabazar Stadium,0.0,1,13737,Angela Williams,False
+BNPL00035,2024-07-24,Bashundhara Kings,Abahani Limited,Zindabazar Stadium,2.0,4,12646,Brian Randolph,False
+BNPL00036,2024-10-24,Abahani Limited,Bijoy Santhal SC,Mirpur Stadium,,3,8125,Donald Moss,False
+BNPL00037,2024-10-05,Moulvibazar SC,Shekh Russel KC,Mirpur Stadium,5.0,5,11137,Tracy Mclean,False
+BNPL00038,2024-08-14,Mohammedan SC,Bashundhara Kings,Zindabazar Stadium,3.0,0,10533,David Sanchez,False
+BNPL00039,2024-04-15,Bashundhara Kings,Shekh Russel KC,Zindabazar Stadium,5.0,2,7512,Sara Farrell,False
+BNPL00040,2024-05-28,Bijoy Santhal SC,Mohammedan SC,Mirpur Stadium,2.0,2,17795,Patrick Perez,False
+BNPL00041,2024-08-27,Shekh Russel KC,,Mirpur Stadium,1.0,5,16691,Linda Ramirez,True
+BNPL00042,2024-11-02,Bashundhara Kings,Bijoy Santhal SC,Zindabazar Stadium,,4,2846,Ashley Solis,True
+BNPL00043,2024-10-01,Bashundhara Kings,Shekh Russel KC,Zindabazar Stadium,2.0,5,14342,Derrick Smith,False
+BNPL00044,2024-01-31,Bijoy Santhal SC,Shekh Russel KC,Mirpur Stadium,3.0,1,7256,Lisa Casey,False
+BNPL00045,2024-07-06,Bijoy Santhal SC,Shekh Russel KC,Sher-e-Bangla National Stadium,0.0,2,23412,Anna Greer,False
+BNPL00046,2024-12-18,Bashundhara Kings,Shekh Russel KC,Fosun Jung Basha Stadium,0.0,1,24282,William Mora,False
+BNPL00047,2024-10-29,Bijoy Santhal SC,Mohammedan SC,Zindabazar Stadium,2.0,3,17999,Gregory Rogers,False
+BNPL00048,2024-01-24,Bashundhara Kings,Bijoy Santhal SC,Zindabazar Stadium,5.0,4,2597,Heather Stewart,False
+BNPL00049,2024-02-15,Bashundhara Kings,Shekh Russel KC,Sher-e-Bangla National Stadium,2.0,5,6824,Emily Sweeney,True
+BNPL00050,2024-06-10,Abahani Limited,Bashundhara Kings,Zindabazar Stadium,2.0,0,22602,John Ramos,False
+BNPL00051,2024-05-21,Bijoy Santhal SC,Mohammedan SC,Zindabazar Stadium,3.0,5,13910,Sarah Moyer,False
+BNPL00052,2024-10-17,Bijoy Santhal SC,Abahani Limited,Zindabazar Stadium,5.0,1,24449,Ashley Hernandez,False
+BNPL00053,2024-07-02,Bashundhara Kings,Bashundhara Kings,Mirpur Stadium,5.0,2,1349,Jeffrey Johnson,False
+BNPL00054,2024-11-04,Bijoy Santhal SC,Shekh Russel KC,Zindabazar Stadium,5.0,3,15917,Jessica Torres,False
+BNPL00055,2024-08-17,Bashundhara Kings,Bashundhara Kings,Mirpur Stadium,4.0,5,18294,Nancy Johnson,False
+BNPL00056,2024-07-18,Abahani Limited,Bijoy Santhal SC,Fosun Jung Basha Stadium,1.0,4,16044,Katherine Travis,False
+BNPL00057,2024-10-22,Shekh Russel KC,Bijoy Santhal SC,Mirpur Stadium,0.0,0,24586,Mark Smith,False
+BNPL00058,2024-03-29,Abahani Limited,Moulvibazar SC,Mirpur Stadium,4.0,3,14725,Stephen Brown,False
+BNPL00059,2024-12-22,Bijoy Santhal SC,Moulvibazar SC,Zindabazar Stadium,2.0,4,16445,Angela Odonnell,False
+BNPL00060,2024-12-27,Bashundhara Kings,Bijoy Santhal SC,Zindabazar Stadium,4.0,2,11313,Christina Rodriguez,False
+BNPL00061,2024-11-01,Bijoy Santhal SC,Bashundhara Kings,Zindabazar Stadium,0.0,5,7503,Duane Smith,False
+BNPL00062,2024-09-15,Bijoy Santhal SC,Shekh Russel KC,Zindabazar Stadium,1.0,4,22931,Troy Branch,False
+BNPL00063,2024-12-25,Mohammedan SC,Moulvibazar SC,Zindabazar Stadium,1.0,3,15933,Kimberly Cooper,False
+BNPL00064,2024-06-09,Bashundhara Kings,Bashundhara Kings,Zindabazar Stadium,3.0,1,15390,Andrea James,False
+BNPL00065,2024-01-08,Abahani Limited,Shekh Russel KC,Mirpur Stadium,3.0,4,13500,Juan Thompson,False
+BNPL00066,2024-04-06,Bijoy Santhal SC,Bijoy Santhal SC,Mirpur Stadium,4.0,0,20667,Gwendolyn Larson,False
+BNPL00067,2024-07-31,Bashundhara Kings,Bijoy Santhal SC,Mirpur Stadium,1.0,4,20306,Emily Sullivan,False
+BNPL00068,2024-02-05,Abahani Limited,Moulvibazar SC,Fosun Jung Basha Stadium,1.0,2,2670,Debra Bennett,False
+BNPL00069,2024-06-07,Mohammedan SC,Bijoy Santhal SC,Sher-e-Bangla National Stadium,1.0,2,20158,Ashley Gonzales,False
+BNPL00070,2024-09-21,Abahani Limited,Abahani Limited,Zindabazar Stadium,3.0,4,9540,Joann Lloyd,False
+BNPL00071,2024-09-07,Mohammedan SC,Bijoy Santhal SC,Mirpur Stadium,0.0,5,15135,Hunter Williams,False
+BNPL00072,2024-11-11,Bijoy Santhal SC,Moulvibazar SC,Fosun Jung Basha Stadium,5.0,5,19439,Mark Hill,True
+BNPL00073,2024-03-08,Abahani Limited,Moulvibazar SC,Mirpur Stadium,4.0,1,9389,John Hancock,False
+BNPL00074,2024-07-02,Bijoy Santhal SC,Bashundhara Kings,Mirpur Stadium,4.0,5,23402,James Daniel,False
+BNPL00075,2024-01-21,Abahani Limited,Mohammedan SC,Mirpur Stadium,4.0,1,22135,Christopher Gray,True
+BNPL00076,2024-07-17,Bashundhara Kings,Shekh Russel KC,Fosun Jung Basha Stadium,2.0,5,18563,Steven Edwards,False
+BNPL00077,2024-06-27,Mohammedan SC,Abahani Limited,Mirpur Stadium,,5,3298,Joseph Jenkins,False
+BNPL00078,2024-10-19,Shekh Russel KC,Moulvibazar SC,Mirpur Stadium,0.0,3,10752,Tammy Keller,False
+BNPL00079,2024-10-17,Abahani Limited,Shekh Russel KC,Zindabazar Stadium,5.0,5,21271,Robyn Ramirez,False
+BNPL00080,2024-09-16,Moulvibazar SC,Bijoy Santhal SC,Mirpur Stadium,5.0,5,15178,Steven Allen,True
+BNPL00081,2024-09-01,Mohammedan SC,Abahani Limited,Fosun Jung Basha Stadium,3.0,0,14107,Tim Taylor,False
+BNPL00082,2024-05-16,Shekh Russel KC,Shekh Russel KC,Zindabazar Stadium,0.0,5,4457,Donna Jacobs,False
+BNPL00083,2024-11-15,Bashundhara Kings,Mohammedan SC,Sher-e-Bangla National Stadium,4.0,0,15108,Kaitlin Miles,False
+BNPL00084,2024-07-29,Bijoy Santhal SC,Bijoy Santhal SC,Fosun Jung Basha Stadium,2.0,4,19871,Steven Davis,True
+BNPL00085,2024-10-18,Bijoy Santhal SC,Bashundhara Kings,Mirpur Stadium,3.0,3,10558,Shirley Lee,False
+BNPL00086,2024-12-31,Bashundhara Kings,Bijoy Santhal SC,Zindabazar Stadium,0.0,0,10471,Jessica Smith,False
+BNPL00087,2024-12-08,Abahani Limited,Shekh Russel KC,Zindabazar Stadium,4.0,0,12576,Bradley King,False
+BNPL00088,2024-09-20,Bashundhara Kings,Bashundhara Kings,Zindabazar Stadium,5.0,1,14728,John Hayes,False
+BNPL00089,2024-08-07,Bijoy Santhal SC,Moulvibazar SC,Zindabazar Stadium,0.0,0,9590,Victoria Lyons,False
+BNPL00090,2024-02-06,Abahani Limited,Bijoy Santhal SC,Mirpur Stadium,4.0,3,24519,Brian Holt,False
+BNPL00091,2024-10-07,Bashundhara Kings,Shekh Russel KC,Mirpur Stadium,1.0,0,18654,Jeff Williams,False
+BNPL00092,2024-05-05,Mohammedan SC,Abahani Limited,Zindabazar Stadium,2.0,3,21254,Robert Smith,False
+BNPL00093,2024-11-29,Mohammedan SC,Mohammedan SC,Sher-e-Bangla National Stadium,1.0,4,17581,Willie Herrera,False
+BNPL00094,2024-03-13,Bijoy Santhal SC,Bijoy Santhal SC,Zindabazar Stadium,4.0,5,10671,David Boyd,False
+BNPL00095,2024-05-22,Bashundhara Kings,Mohammedan SC,Zindabazar Stadium,5.0,3,23291,Leslie Lee,False
+BNPL00096,2024-08-07,Bijoy Santhal SC,Shekh Russel KC,Zindabazar Stadium,4.0,3,16341,Brenda Jackson,False
+BNPL00097,2024-08-25,Mohammedan SC,Abahani Limited,Mirpur Stadium,2.0,4,5363,Katie Bell,False
+BNPL00098,2024-10-26,Bijoy Santhal SC,Moulvibazar SC,Mirpur Stadium,0.0,0,4662,Diane Griffith,False
+BNPL00099,2024-05-23,Abahani Limited,Abahani Limited,Zindabazar Stadium,1.0,5,13278,John Lawrence,False
+BNPL00100,2024-09-12,Bijoy Santhal SC,Mohammedan SC,Zindabazar Stadium,4.0,0,8832,Nicholas Wilson,False
+BNPL00101,2024-02-03,Bijoy Santhal SC,Bijoy Santhal SC,Fosun Jung Basha Stadium,0.0,0,24206,Thomas Dodson,False
+BNPL00102,2024-06-16,Mohammedan SC,Bijoy Santhal SC,Mirpur Stadium,4.0,0,24204,Diana Jackson,True
+BNPL00103,2024-06-21,Mohammedan SC,Bijoy Santhal SC,Mirpur Stadium,1.0,5,22495,Cory Chapman,False
+BNPL00104,2024-05-07,Abahani Limited,Shekh Russel KC,Mirpur Stadium,3.0,0,5009,Ethan Johnson,False
+BNPL00105,2024-02-18,Bashundhara Kings,Mohammedan SC,Fosun Jung Basha Stadium,3.0,4,3935,Jason Henry,False
+BNPL00106,2024-03-09,Bashundhara Kings,Bijoy Santhal SC,Mirpur Stadium,4.0,4,12907,Lisa Thompson,False
+BNPL00107,2024-06-26,Bashundhara Kings,Bijoy Santhal SC,Fosun Jung Basha Stadium,0.0,5,16434,Joshua Schneider,False
+BNPL00108,2024-11-26,Moulvibazar SC,Moulvibazar SC,Zindabazar Stadium,2.0,5,803,Billy Dickson,False
+BNPL00109,2024-12-15,Bashundhara Kings,Moulvibazar SC,Mirpur Stadium,2.0,2,14727,Brad Shelton,False
+BNPL00110,2024-10-09,Bashundhara Kings,Bijoy Santhal SC,Zindabazar Stadium,2.0,2,12685,Anthony Calderon,False
+BNPL00111,2024-01-27,Bashundhara Kings,Bijoy Santhal SC,Fosun Jung Basha Stadium,3.0,3,22622,Melissa Miller,True
+BNPL00112,2024-12-12,Bashundhara Kings,Bijoy Santhal SC,Mirpur Stadium,4.0,4,8062,Kathryn Smith,False
+BNPL00113,2024-10-09,Bijoy Santhal SC,Shekh Russel KC,Fosun Jung Basha Stadium,4.0,1,10941,Raymond Guerra,False
+BNPL00114,2024-01-24,Mohammedan SC,Mohammedan SC,Mirpur Stadium,3.0,4,23272,Daniel Robinson,True
+BNPL00115,2024-02-29,Bashundhara Kings,Bijoy Santhal SC,Mirpur Stadium,2.0,1,16970,Lisa Douglas,False
+BNPL00116,2024-02-09,Abahani Limited,Bashundhara Kings,Zindabazar Stadium,5.0,5,7346,Ruben Johnson,True
+BNPL00117,2024-06-08,Bijoy Santhal SC,Mohammedan SC,Zindabazar Stadium,0.0,5,16597,Mr. Derek Cooley,True
+BNPL00118,2024-01-25,Mohammedan SC,Shekh Russel KC,Zindabazar Stadium,,4,9733,Rebecca Williams,False
+BNPL00119,2024-03-19,Bijoy Santhal SC,Shekh Russel KC,Mirpur Stadium,0.0,1,9983,Charles Adams,False
+BNPL00120,2024-08-26,Mohammedan SC,Bijoy Santhal SC,Zindabazar Stadium,0.0,4,24475,Chad Sullivan,True
+BNPL00121,2024-08-09,Abahani Limited,Bashundhara Kings,Zindabazar Stadium,2.0,2,10921,Jason Sweeney,False
+BNPL00122,2024-07-16,Bashundhara Kings,Abahani Limited,Mirpur Stadium,0.0,4,15909,Jamie Heath,True
+BNPL00123,2024-02-27,Abahani Limited,Bijoy Santhal SC,Zindabazar Stadium,4.0,1,17794,Michael Davenport,False
+BNPL00124,2024-06-18,Bijoy Santhal SC,Bashundhara Kings,Mirpur Stadium,4.0,4,10033,Jennifer Hayes,False
+BNPL00125,2024-07-23,Bashundhara Kings,Shekh Russel KC,Fosun Jung Basha Stadium,4.0,5,22721,Christopher Holmes MD,False
+BNPL00126,2024-07-01,Mohammedan SC,Bashundhara Kings,Sher-e-Bangla National Stadium,1.0,4,23881,Derrick Nielsen,False
+BNPL00127,2024-01-31,Bashundhara Kings,Bijoy Santhal SC,Mirpur Stadium,0.0,1,22299,Martha French,False
+BNPL00128,2024-04-08,Bashundhara Kings,Abahani Limited,Mirpur Stadium,4.0,0,11169,Christy Tran,False
+BNPL00129,2024-01-31,Bijoy Santhal SC,Shekh Russel KC,Sher-e-Bangla National Stadium,,5,21318,Cody Walker,False
+BNPL00130,2024-01-08,Moulvibazar SC,Bashundhara Kings,Zindabazar Stadium,,4,17339,David Carter,True
+BNPL00131,2024-02-20,Bijoy Santhal SC,Mohammedan SC,Zindabazar Stadium,5.0,3,9183,Mary Lucero,True
+BNPL00132,2024-08-20,Bashundhara Kings,Shekh Russel KC,Zindabazar Stadium,3.0,3,16474,Ms. Barbara Golden,False
+BNPL00133,2024-02-03,Mohammedan SC,Moulvibazar SC,Mirpur Stadium,1.0,0,11350,Tracy Johnson,False
+BNPL00134,2024-09-13,Bashundhara Kings,Moulvibazar SC,Mirpur Stadium,1.0,3,16840,Harold Lopez,False
+BNPL00135,2024-12-09,Bashundhara Kings,Shekh Russel KC,Sher-e-Bangla National Stadium,1.0,1,7309,Emma Dyer,False
+BNPL00136,2024-04-05,Abahani Limited,Bashundhara Kings,Zindabazar Stadium,0.0,0,22570,Nancy Kirk,False
+BNPL00137,2024-03-22,Bashundhara Kings,Moulvibazar SC,Zindabazar Stadium,1.0,0,23224,Angela Keller,True
+BNPL00138,2024-11-29,Bashundhara Kings,Bijoy Santhal SC,Zindabazar Stadium,2.0,3,12294,Nathaniel Ortega,False
+BNPL00139,2024-08-23,Shekh Russel KC,Abahani Limited,Mirpur Stadium,5.0,0,12366,Michael Lewis,False
+BNPL00140,2024-11-04,Bashundhara Kings,Shekh Russel KC,Mirpur Stadium,2.0,3,7929,Julie Smith,False
+BNPL00141,2024-10-03,Bashundhara Kings,Bijoy Santhal SC,Fosun Jung Basha Stadium,,2,4481,Christina Knox,False
+BNPL00142,2024-01-11,Abahani Limited,Abahani Limited,Fosun Jung Basha Stadium,4.0,3,587,Danny Mathis,False
+BNPL00143,2024-07-02,Bashundhara Kings,Bijoy Santhal SC,Mirpur Stadium,4.0,4,21154,Michael Morgan,True
+BNPL00144,2024-10-09,Bijoy Santhal SC,Moulvibazar SC,Zindabazar Stadium,2.0,4,24625,David Johnson,False
+BNPL00145,2024-03-01,Bijoy Santhal SC,Bijoy Santhal SC,Fosun Jung Basha Stadium,4.0,4,18451,Jessica White,False
+BNPL00146,2024-12-18,Bashundhara Kings,Bashundhara Kings,Zindabazar Stadium,,5,11678,David Dunlap,False
+BNPL00147,2024-07-14,Mohammedan SC,Bijoy Santhal SC,Mirpur Stadium,5.0,2,24440,Scott Dunn,False
+BNPL00148,2024-06-14,Bashundhara Kings,Abahani Limited,Mirpur Stadium,0.0,4,559,Deborah Lindsey,False
+BNPL00149,2024-01-16,Abahani Limited,Abahani Limited,Zindabazar Stadium,5.0,1,917,Clayton Meyers,False
+BNPL00150,2024-02-17,Bashundhara Kings,Bijoy Santhal SC,Zindabazar Stadium,0.0,2,1122,Stanley Frazier,False

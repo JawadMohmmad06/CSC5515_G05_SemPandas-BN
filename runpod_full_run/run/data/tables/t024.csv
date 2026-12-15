@@ -1,0 +1,151 @@
+match_id,match_date,home_team,away_team,home_goals,away_goals,venue,attendance,winner_side,is_derby
+BFL00001,2024-01-05,Sheher Chittagong,Mohammedan SC,0.0,2,Rangamati Stadium,19890,Away,True
+BFL00002,2024-12-02,Mokhlespur United,Sheikh Russel KC,3.0,3,Mirsarai Stadium,22981,Away,True
+BFL00003,2024-10-02,Sheher Chittagong,Mokhlespur United,4.0,3,Gazi Stadium,5944,Draw,False
+BFL00004,2024-04-04,Sheher Chittagong,Mohammedan SC,2.0,3,Gazi Stadium,25724,Draw,False
+BFL00005,2024-12-12,BSPG Dhaka,Sheher Chittagong,2.0,2,Mirsarai Stadium,23197,Draw,False
+BFL00006,2024-08-07,Sheikh Russel KC,BSPG Dhaka,0.0,2,Bangabandhu National Stadium,24596,Draw,False
+BFL00007,2024-07-09,Sheher Chittagong,Mokhlespur United,4.0,3,Bangabandhu National Stadium,19349,Draw,False
+BFL00008,2024-06-08,Mokhlespur United,Abahani Limited Dhaka,5.0,2,Gazi Stadium,771,Draw,False
+BFL00009,2024-12-06,Abahani Limited Dhaka,Bashundhara Kings,2.0,4,Gazi Stadium,12688,Draw,True
+BFL00010,2024-04-19,Mohammedan SC,Bashundhara Kings,3.0,5,Gazi Stadium,12693,Home,False
+BFL00011,2024-04-04,Sheikh Russel KC,Sheher Chittagong,1.0,2,Bangabandhu National Stadium,24257,Draw,True
+BFL00012,2024-02-03,Sheher Chittagong,Mohammedan SC,0.0,3,Sylhet Civil Stadium,22172,Draw,False
+BFL00013,2024-12-04,Armed Forces,Mohammedan SC,4.0,0,Bangabandhu National Stadium,17452,Away,True
+BFL00014,2024-03-02,Mohammedan SC,Armed Forces,0.0,3,Sylhet Civil Stadium,8672,Away,False
+BFL00015,2024-05-22,,Bashundhara Kings,4.0,3,Sylhet Civil Stadium,29970,Away,False
+BFL00016,2024-04-20,Mohammedan SC,Sheher Chittagong,2.0,5,Mirsarai Stadium,11100,Draw,False
+BFL00017,2024-04-02,Sheikh Russel KC,BSPG Dhaka,4.0,2,Mirsarai Stadium,4809,Away,False
+BFL00018,2024-12-10,Mohammedan SC,Armed Forces,1.0,5,Gazi Stadium,26159,Draw,True
+BFL00019,2024-04-17,Mohammedan SC,Sheher Chittagong,5.0,4,Mirsarai Stadium,23841,Draw,False
+BFL00020,2024-08-03,Abahani Limited Dhaka,Mohammedan SC,5.0,4,Sylhet Civil Stadium,29825,Away,False
+BFL00021,2024-08-26,Sheikh Russel KC,Bashundhara Kings,2.0,1,Sylhet Civil Stadium,15621,Draw,False
+BFL00022,2024-03-27,Mohammedan SC,Sheher Chittagong,0.0,3,Rangamati Stadium,14982,Draw,False
+BFL00023,2024-09-05,Sheher Chittagong,Abahani Limited Dhaka,4.0,1,Mirsarai Stadium,8713,Draw,True
+BFL00024,2024-06-08,Abahani Limited Dhaka,Bashundhara Kings,0.0,3,Sylhet Civil Stadium,5892,Away,False
+BFL00025,2024-11-05,Mohammedan SC,Bashundhara Kings,,1,Bangabandhu National Stadium,20568,Draw,False
+BFL00026,2024-10-03,Mohammedan SC,Mohammedan SC,5.0,5,Gazi Stadium,19665,Home,False
+BFL00027,2024-11-04,Sheikh Russel KC,Sheher Chittagong,0.0,1,Mirsarai Stadium,19576,Away,False
+BFL00028,2024-08-19,Bashundhara Kings,Bashundhara Kings,2.0,4,Gazi Stadium,25314,Draw,True
+BFL00029,2024-01-05,Mohammedan SC,Sheikh Russel KC,0.0,3,Gazi Stadium,25890,Draw,False
+BFL00030,2024-05-01,Mokhlespur United,Bashundhara Kings,1.0,4,Mirsarai Stadium,24591,Draw,False
+BFL00031,2024-11-06,Sheikh Russel KC,Armed Forces,5.0,0,Gazi Stadium,14611,Away,True
+BFL00032,2024-03-25,Sheikh Russel KC,Bashundhara Kings,5.0,1,Gazi Stadium,11010,Away,True
+BFL00033,2024-03-03,Sheher Chittagong,Armed Forces,4.0,4,Mirsarai Stadium,14733,Draw,True
+BFL00034,2024-03-14,Mohammedan SC,Sheikh Russel KC,2.0,5,Gazi Stadium,26363,Draw,True
+BFL00035,2024-04-05,Mohammedan SC,BSPG Dhaka,3.0,5,Mirsarai Stadium,28862,Away,False
+BFL00036,2024-02-03,Mokhlespur United,Armed Forces,3.0,0,Mirsarai Stadium,25881,Away,False
+BFL00037,2024-03-19,Mokhlespur United,Bashundhara Kings,4.0,2,Mirsarai Stadium,2528,Draw,False
+BFL00038,2024-01-21,Sheher Chittagong,Sheikh Russel KC,2.0,0,Sylhet Civil Stadium,20106,Away,False
+BFL00039,2024-11-06,Mohammedan SC,Abahani Limited Dhaka,0.0,5,Mirsarai Stadium,24441,Draw,False
+BFL00040,2024-04-01,Mohammedan SC,Armed Forces,0.0,4,Bangabandhu National Stadium,5422,Away,True
+BFL00041,2024-10-12,Mohammedan SC,BSPG Dhaka,5.0,1,Bangabandhu National Stadium,1075,Away,False
+BFL00042,2024-10-10,Mokhlespur United,Armed Forces,0.0,5,Mirsarai Stadium,29533,Away,False
+BFL00043,2024-09-02,Sheikh Russel KC,Bashundhara Kings,1.0,4,Gazi Stadium,8858,Away,False
+BFL00044,2024-09-09,Bashundhara Kings,Mohammedan SC,0.0,4,Gazi Stadium,12150,Draw,False
+BFL00045,2024-03-02,Sheher Chittagong,Sheikh Russel KC,4.0,4,Gazi Stadium,15184,Away,True
+BFL00046,2024-03-10,Mokhlespur United,Sheikh Russel KC,4.0,2,Mirsarai Stadium,17237,Draw,False
+BFL00047,2024-07-20,Mohammedan SC,Armed Forces,2.0,1,Gazi Stadium,28951,Away,False
+BFL00048,2024-08-15,Mokhlespur United,Abahani Limited Dhaka,1.0,5,Gazi Stadium,16510,Away,True
+BFL00049,2024-09-11,Mohammedan SC,Sheher Chittagong,5.0,5,Bangabandhu National Stadium,23311,Draw,False
+BFL00050,2024-03-25,Sheher Chittagong,Armed Forces,0.0,1,Sylhet Civil Stadium,8126,Home,False
+BFL00051,2024-01-23,Sheikh Russel KC,Sheher Chittagong,1.0,2,Mirsarai Stadium,14086,Draw,False
+BFL00052,2024-03-02,Sheikh Russel KC,Mohammedan SC,1.0,5,Gazi Stadium,25914,Draw,False
+BFL00053,2024-11-30,Mohammedan SC,BSPG Dhaka,2.0,3,Mirsarai Stadium,18804,Draw,False
+BFL00054,2024-01-15,Mohammedan SC,Bashundhara Kings,1.0,1,Mirsarai Stadium,3293,Away,False
+BFL00055,2024-08-12,,BSPG Dhaka,1.0,0,Bangabandhu National Stadium,3889,Draw,True
+BFL00056,2024-10-04,Sheikh Russel KC,Bashundhara Kings,1.0,5,Sylhet Civil Stadium,23452,Away,False
+BFL00057,2024-08-12,Bashundhara Kings,BSPG Dhaka,4.0,4,Mirsarai Stadium,17020,Home,False
+BFL00058,2024-02-20,Sheher Chittagong,BSPG Dhaka,1.0,3,Gazi Stadium,26508,Draw,False
+BFL00059,2024-09-23,Sheher Chittagong,Sheikh Russel KC,1.0,4,Sylhet Civil Stadium,2389,Draw,False
+BFL00060,2024-05-10,Sheikh Russel KC,Sheher Chittagong,1.0,1,Gazi Stadium,16807,Draw,False
+BFL00061,2024-11-12,Sheikh Russel KC,Sheher Chittagong,0.0,5,Mirsarai Stadium,16128,Away,False
+BFL00062,2024-11-09,Sheher Chittagong,Bashundhara Kings,4.0,5,Bangabandhu National Stadium,4820,Away,False
+BFL00063,2024-03-01,Bashundhara Kings,Mohammedan SC,,1,Gazi Stadium,22932,Draw,False
+BFL00064,2024-11-30,Mohammedan SC,Bashundhara Kings,2.0,2,Sylhet Civil Stadium,23326,Away,False
+BFL00065,2024-10-04,Bashundhara Kings,Bashundhara Kings,4.0,1,Mirsarai Stadium,27279,Away,False
+BFL00066,2024-04-20,Mohammedan SC,Sheher Chittagong,0.0,3,Sylhet Civil Stadium,14965,Draw,False
+BFL00067,2024-07-18,Abahani Limited Dhaka,Mokhlespur United,4.0,0,Mirsarai Stadium,12769,Away,False
+BFL00068,2024-07-16,BSPG Dhaka,Bashundhara Kings,4.0,2,Gazi Stadium,7780,Draw,False
+BFL00069,2024-11-16,Sheikh Russel KC,Armed Forces,2.0,0,Bangabandhu National Stadium,19401,Away,False
+BFL00070,2024-04-13,Sheikh Russel KC,BSPG Dhaka,4.0,5,Gazi Stadium,8831,Away,False
+BFL00071,2024-04-16,Mohammedan SC,BSPG Dhaka,4.0,3,Bangabandhu National Stadium,20740,Away,False
+BFL00072,2024-05-12,Mokhlespur United,Bashundhara Kings,5.0,0,Mirsarai Stadium,20086,Away,False
+BFL00073,2024-09-17,Mohammedan SC,Bashundhara Kings,4.0,1,Sylhet Civil Stadium,9537,Draw,True
+BFL00074,2024-05-24,Mohammedan SC,Mohammedan SC,0.0,5,Sylhet Civil Stadium,2930,Draw,True
+BFL00075,2024-04-15,Sheikh Russel KC,Bashundhara Kings,5.0,2,Mirsarai Stadium,11028,Draw,False
+BFL00076,2024-02-09,Sheher Chittagong,Bashundhara Kings,2.0,0,Sylhet Civil Stadium,19770,Away,False
+BFL00077,2024-06-12,Mohammedan SC,Sheikh Russel KC,5.0,0,Sylhet Civil Stadium,2482,Draw,True
+BFL00078,2024-03-16,Mohammedan SC,Mokhlespur United,2.0,5,Mirsarai Stadium,18230,Away,False
+BFL00079,2024-10-17,Mohammedan SC,Bashundhara Kings,0.0,4,Gazi Stadium,14453,Draw,False
+BFL00080,2024-01-13,Abahani Limited Dhaka,Sheikh Russel KC,1.0,2,Gazi Stadium,10597,Draw,False
+BFL00081,2024-05-12,Sheher Chittagong,Sheher Chittagong,,4,Sylhet Civil Stadium,24605,Draw,False
+BFL00082,2024-05-04,Sheher Chittagong,Bashundhara Kings,2.0,0,Sylhet Civil Stadium,5895,Draw,False
+BFL00083,2024-04-07,Mohammedan SC,Sheikh Russel KC,4.0,4,Gazi Stadium,9687,Away,True
+BFL00084,2024-04-14,,BSPG Dhaka,0.0,5,Mirsarai Stadium,13008,Away,False
+BFL00085,2024-10-08,Abahani Limited Dhaka,Mohammedan SC,1.0,1,Gazi Stadium,2526,Draw,False
+BFL00086,2024-10-19,Sheher Chittagong,Bashundhara Kings,0.0,0,Mirsarai Stadium,6481,Draw,False
+BFL00087,2024-11-08,Sheikh Russel KC,BSPG Dhaka,5.0,1,Mirsarai Stadium,24537,Home,True
+BFL00088,2024-12-27,Sheikh Russel KC,Sheikh Russel KC,5.0,3,Gazi Stadium,26908,Home,False
+BFL00089,2024-02-18,Bashundhara Kings,BSPG Dhaka,4.0,2,Gazi Stadium,10418,Away,False
+BFL00090,2024-11-28,Sheher Chittagong,Armed Forces,2.0,1,Mirsarai Stadium,3139,Draw,False
+BFL00091,2024-09-24,Mokhlespur United,Sheher Chittagong,1.0,0,Bangabandhu National Stadium,28937,Draw,False
+BFL00092,2024-06-04,Bashundhara Kings,Sheikh Russel KC,1.0,1,Mirsarai Stadium,3427,Away,False
+BFL00093,2024-03-21,Sheher Chittagong,Sheikh Russel KC,0.0,0,Mirsarai Stadium,10342,Away,False
+BFL00094,2024-01-15,Sheher Chittagong,Sheher Chittagong,3.0,2,Sylhet Civil Stadium,9113,Draw,False
+BFL00095,2024-06-29,,Mokhlespur United,4.0,2,Sylhet Civil Stadium,23767,Away,False
+BFL00096,2024-12-07,Mohammedan SC,Armed Forces,5.0,0,Sylhet Civil Stadium,4328,Draw,False
+BFL00097,2024-03-23,Mohammedan SC,Sheher Chittagong,5.0,0,Gazi Stadium,15481,Draw,False
+BFL00098,2024-10-05,Abahani Limited Dhaka,Bashundhara Kings,2.0,3,Gazi Stadium,12890,Draw,False
+BFL00099,2024-09-13,Abahani Limited Dhaka,Armed Forces,4.0,1,Gazi Stadium,23157,Draw,False
+BFL00100,2024-02-08,Mohammedan SC,Bashundhara Kings,1.0,1,Gazi Stadium,13281,Away,False
+BFL00101,2024-04-28,,BSPG Dhaka,0.0,2,Mirsarai Stadium,18606,Draw,False
+BFL00102,2024-02-13,Sheikh Russel KC,Armed Forces,4.0,0,Gazi Stadium,23910,Draw,False
+BFL00103,2024-05-22,Mohammedan SC,Armed Forces,5.0,1,Mirsarai Stadium,2744,Away,False
+BFL00104,2024-06-19,Sheikh Russel KC,Sheher Chittagong,0.0,0,Sylhet Civil Stadium,4770,Away,False
+BFL00105,2024-11-03,Sheikh Russel KC,Mohammedan SC,0.0,2,Mirsarai Stadium,10449,Away,True
+BFL00106,2024-03-11,Sheikh Russel KC,Sheher Chittagong,2.0,2,Mirsarai Stadium,11248,Draw,False
+BFL00107,2024-04-07,Sheikh Russel KC,Armed Forces,2.0,4,Sylhet Civil Stadium,17845,Draw,False
+BFL00108,2024-05-18,Mohammedan SC,Armed Forces,3.0,5,Mirsarai Stadium,4074,Draw,False
+BFL00109,2024-05-05,Mohammedan SC,Bashundhara Kings,3.0,2,Gazi Stadium,23768,Away,True
+BFL00110,2024-11-12,Mohammedan SC,Armed Forces,3.0,1,Sylhet Civil Stadium,3560,Home,False
+BFL00111,2024-05-22,Sheikh Russel KC,Armed Forces,5.0,4,Gazi Stadium,21774,Away,False
+BFL00112,2024-09-27,Mokhlespur United,Mokhlespur United,0.0,5,Sylhet Civil Stadium,11894,Home,False
+BFL00113,2024-05-29,Mohammedan SC,Bashundhara Kings,2.0,1,Bangabandhu National Stadium,7961,Away,False
+BFL00114,2024-06-21,Sheikh Russel KC,Sheher Chittagong,4.0,2,Sylhet Civil Stadium,24368,Draw,False
+BFL00115,2024-10-18,Mohammedan SC,Bashundhara Kings,0.0,4,Mirsarai Stadium,4101,Home,True
+BFL00116,2024-05-06,Mohammedan SC,Sheikh Russel KC,2.0,4,Gazi Stadium,16299,Draw,False
+BFL00117,2024-11-11,Sheikh Russel KC,Bashundhara Kings,0.0,4,Mirsarai Stadium,28533,Draw,True
+BFL00118,2024-09-08,Sheher Chittagong,Armed Forces,2.0,4,Gazi Stadium,18670,Home,False
+BFL00119,2024-03-03,Abahani Limited Dhaka,Bashundhara Kings,4.0,2,Bangabandhu National Stadium,6567,Draw,False
+BFL00120,2024-05-13,Sheikh Russel KC,Sheikh Russel KC,5.0,0,Bangabandhu National Stadium,7493,Away,False
+BFL00121,2024-04-23,Sheher Chittagong,BSPG Dhaka,5.0,4,Sylhet Civil Stadium,4111,Away,False
+BFL00122,2024-03-03,Mohammedan SC,Mohammedan SC,1.0,1,Sylhet Civil Stadium,27781,Away,True
+BFL00123,2024-04-05,Sheher Chittagong,Sheher Chittagong,3.0,4,Mirsarai Stadium,19006,Away,True
+BFL00124,2024-08-23,Mohammedan SC,Bashundhara Kings,4.0,3,Mirsarai Stadium,20667,Draw,True
+BFL00125,2024-03-08,Mohammedan SC,Bashundhara Kings,0.0,3,Mirsarai Stadium,2761,Draw,False
+BFL00126,2024-12-07,Mohammedan SC,Bashundhara Kings,0.0,3,Sylhet Civil Stadium,22022,Away,False
+BFL00127,2024-08-14,Mohammedan SC,Sheher Chittagong,4.0,3,Mirsarai Stadium,3943,Draw,False
+BFL00128,2024-01-23,Sheher Chittagong,Bashundhara Kings,1.0,3,Mirsarai Stadium,28927,Away,False
+BFL00129,2024-07-01,Mohammedan SC,Mohammedan SC,3.0,1,Mirsarai Stadium,8553,Home,False
+BFL00130,2024-07-06,Mohammedan SC,Mohammedan SC,2.0,5,Gazi Stadium,6713,Draw,False
+BFL00131,2024-12-10,Mohammedan SC,Mohammedan SC,2.0,1,Gazi Stadium,29947,Draw,False
+BFL00132,2024-05-18,Mohammedan SC,Bashundhara Kings,3.0,0,Gazi Stadium,22637,Away,False
+BFL00133,2024-05-20,Sheikh Russel KC,Sheher Chittagong,0.0,1,Sylhet Civil Stadium,28518,Away,False
+BFL00134,2024-12-24,Mohammedan SC,Bashundhara Kings,0.0,3,Mirsarai Stadium,19164,Away,False
+BFL00135,2024-11-04,Sheikh Russel KC,Abahani Limited Dhaka,0.0,0,Mirsarai Stadium,9496,Draw,False
+BFL00136,2024-03-20,Sheikh Russel KC,Sheher Chittagong,5.0,2,Mirsarai Stadium,5547,Draw,False
+BFL00137,2024-02-01,,BSPG Dhaka,1.0,3,Mirsarai Stadium,6862,Draw,False
+BFL00138,2024-10-22,Mohammedan SC,Bashundhara Kings,5.0,1,Gazi Stadium,4135,Draw,False
+BFL00139,2024-04-10,Mokhlespur United,Bashundhara Kings,3.0,0,Sylhet Civil Stadium,7173,Draw,False
+BFL00140,2024-10-31,Mohammedan SC,Mohammedan SC,4.0,1,Mirsarai Stadium,17908,Away,False
+BFL00141,2024-11-04,Mohammedan SC,Sheikh Russel KC,0.0,2,Mirsarai Stadium,21919,Draw,False
+BFL00142,2024-09-21,Mokhlespur United,Bashundhara Kings,4.0,4,Bangabandhu National Stadium,28080,Home,False
+BFL00143,2024-05-24,Sheher Chittagong,Bashundhara Kings,2.0,1,Bangabandhu National Stadium,26713,Away,True
+BFL00144,2024-06-20,Abahani Limited Dhaka,BSPG Dhaka,0.0,4,Mirsarai Stadium,24800,Home,False
+BFL00145,2024-06-13,Sheikh Russel KC,Bashundhara Kings,4.0,2,Gazi Stadium,11567,Away,False
+BFL00146,2024-04-13,Sheikh Russel KC,Armed Forces,1.0,3,Mirsarai Stadium,6009,Away,False
+BFL00147,2024-05-05,Mohammedan SC,Armed Forces,4.0,1,Gazi Stadium,697,Away,True
+BFL00148,2024-08-09,Sheher Chittagong,Sheikh Russel KC,0.0,1,Sylhet Civil Stadium,1586,Home,False
+BFL00149,2024-06-05,Mokhlespur United,Armed Forces,3.0,4,Rangamati Stadium,27033,Draw,False
+BFL00150,2024-05-19,Sheikh Russel KC,Sheher Chittagong,5.0,4,Gazi Stadium,13568,Away,True

@@ -1,0 +1,121 @@
+ticket_id,date,zone,driver_name,vehicle_type,trip_count,total_fare_bdt,commission_rate,is_maintenance_day,notes
+RX00001,2024-08-08,Chattogram,অভি দেব,CNG Rickshaw,15,1390.89,,False,Red analysis believe parent agency back.
+RX00002,2024-06-08,Dhaka,এনামুল সরকার,Cycle Rickshaw,12,246.95,0.22,False,Change exist one important central among technology.
+RX00003,2024-04-08,Barishal,রাশেদুল মজুমদার,Battery Rickshaw,2,435.01,0.24,False,Raise ago response official action baby figure least.
+RX00004,2024-03-17,,আবু সরকার,Battery Rickshaw,31,846.65,0.16,False,Anyone stop show.
+RX00005,2024-04-11,Khulna,প্রশান্ত দে,Cycle Rickshaw,36,992.42,0.25,False,Glass thought voice public within.
+RX00006,2024-08-05,Khulna,সাব্বির ইসলাম,Cycle Rickshaw,32,137.38,,False,Make personal quite hard quality thank take.
+RX00007,2024-08-05,Rajshahi,মাধুরী চৌধুরী,Cycle Rickshaw,9,435.51,0.18,False,As education leave.
+RX00008,2024-07-19,Chattogram,বাদল রহমান,Battery Rickshaw,40,1360.5,0.15,False,About hard police traditional three society when.
+RX00009,2024-12-12,Khulna,রুদ্র মজুমদার,Cycle Rickshaw,23,317.96,0.14,False,House yard between his security.
+RX00010,2024-03-14,Rangpur,ইশিতা তাবাসসুম,Battery Rickshaw,1,260.89,0.15,False,Artist throw popular.
+RX00011,2024-10-28,Mymensingh,আসাদ বিশ্বাস,Cycle Rickshaw,6,155.18,0.24,False,Must feeling listen in trouble.
+RX00012,2024-02-21,Chattogram,আয়ুশি চৌধুরী,CNG Rickshaw,3,1017.18,0.25,False,Team occur some morning call manage their.
+RX00013,2024-11-10,Rajshahi,জয়দীপ চৌধুরী,Cycle Rickshaw,39,1226.39,0.16,False,Person produce ago culture include.
+RX00014,2024-07-10,,অর্ণব বিশ্বাস,CNG Rickshaw,13,1059.0,0.19,False,Key change suffer while audience quite.
+RX00015,2024-03-09,Rajshahi,প্রিতম মন্ডল,Cycle Rickshaw,29,136.74,0.15,False,School cell budget.
+RX00016,2024-07-31,Barishal,রাশেদ হক,CNG Rickshaw,24,357.87,0.11,False,Leave media per standard plan add subject.
+RX00017,2024-10-04,Khulna,বাদল মৃধা,CNG Rickshaw,26,1163.47,0.12,False,Page arrive shoulder tell end.
+RX00018,2024-10-01,Khulna,তুষার পাণ্ডে,Battery Rickshaw,35,602.44,0.15,False,Within study look group owner.
+RX00019,2024-01-05,Khulna,অর্না তাবাসসুম,CNG Rickshaw,29,762.76,0.19,True,Population executive on the.
+RX00020,2024-10-01,Chattogram,আশালতা মোড়ল,CNG Rickshaw,18,583.76,0.14,False,They trip up full cold none.
+RX00021,2024-12-21,Rangpur,জগদীশ দে,Cycle Rickshaw,4,1466.1,0.15,False,Fast soon than green.
+RX00022,2024-09-30,,ইমন সরকার,CNG Rickshaw,38,1041.53,0.18,True,Per whom machine deep.
+RX00023,2024-01-20,Khulna,মুনতাসির হক,CNG Rickshaw,31,595.9,,False,Choice level red professional charge.
+RX00024,2024-12-01,Khulna,অজিত দত্ত,CNG Rickshaw,1,560.68,0.11,False,There later poor leg against.
+RX00025,2024-10-27,Rajshahi,মোস্তাফিজ চৌধুরী,CNG Rickshaw,31,717.43,0.18,False,Republican ball audience government order send.
+RX00026,2024-06-15,Barishal,প্রিয়াঙ্কা ঘোষ,Battery Rickshaw,11,354.45,0.23,False,Consumer yard impact player usually politics oil those.
+RX00027,2024-12-30,Sylhet,নন্দিতা দাশগুপ্তা,Cycle Rickshaw,9,410.11,0.15,True,Little capital our live.
+RX00028,2024-08-11,Rangpur,করিম ইসলাম,Cycle Rickshaw,13,872.92,0.25,False,Capital most also most career.
+RX00029,2024-01-16,Rajshahi,বাকের হুরাইরা,Cycle Rickshaw,34,265.34,0.19,True,Finally bed place imagine time Congress still.
+RX00030,2024-04-08,Rangpur,রাহুল রাও,Cycle Rickshaw,27,214.75,0.23,False,Condition voice serve their.
+RX00031,2024-06-04,Khulna,অদৃতা ঘোষ,CNG Rickshaw,33,481.12,0.17,False,Major tend edge decade.
+RX00032,2024-06-07,Barishal,মিথিলা রহমান,Cycle Rickshaw,21,756.59,0.13,False,Least data most fact together over.
+RX00033,2024-12-05,,বাদল রহমান,Cycle Rickshaw,36,1204.5,0.24,True,Film ahead black service.
+RX00034,2024-02-29,Chattogram,প্রিতম সরকার,Battery Rickshaw,28,915.96,,True,Final thus if establish.
+RX00035,2024-01-11,Rajshahi,অমল সিনহা,Cycle Rickshaw,11,236.94,0.16,False,Trial no money nation.
+RX00036,2024-01-18,Rajshahi,শাহজাহান মন্ডল,Cycle Rickshaw,8,1271.59,0.12,False,Light capital fight build employee national before boy.
+RX00037,2024-10-12,Barishal,অজিত পোদ্দার,Cycle Rickshaw,32,250.21,0.12,False,Song itself story who difference help.
+RX00038,2024-06-03,Rajshahi,ডলি সরকার,Cycle Rickshaw,9,1201.53,0.2,False,Strong understand lot maybe certainly partner star.
+RX00039,2024-04-22,Mymensingh,ইউসুফ কাদের,Battery Rickshaw,33,928.91,0.16,False,Rich case star five strategy other agent.
+RX00040,2024-10-25,Chattogram,অর্ক দত্ত,Cycle Rickshaw,40,85.64,0.17,False,Activity detail kid might.
+RX00041,2024-12-14,Rajshahi,অলোকা দে,Cycle Rickshaw,7,1384.51,0.15,False,Character purpose federal old magazine.
+RX00042,2024-06-20,Sylhet,রাসেল বিশ্বাস,Battery Rickshaw,4,1197.48,0.14,False,Itself pay fire.
+RX00043,2024-06-09,Barishal,জয়দীপ বিশ্বাস,Cycle Rickshaw,12,84.29,0.18,False,Put product throw little manager.
+RX00044,2024-06-25,Khulna,অলোকা বোস,Cycle Rickshaw,37,57.44,0.12,False,Program continue represent list tell us heavy claim.
+RX00045,2024-08-31,Mymensingh,মুনতাকিম রহমান,Battery Rickshaw,22,1022.84,0.25,False,Sure hair ability quickly.
+RX00046,2024-01-06,Rajshahi,প্রিয় হাকিম,CNG Rickshaw,28,360.03,0.2,False,Public inside unit.
+RX00047,2024-12-23,Rangpur,অনিন্দিতা পাল,CNG Rickshaw,18,1491.46,0.11,False,Nor different whose them material either.
+RX00048,2024-08-14,Chattogram,আতাহার সিনহা,Battery Rickshaw,39,1483.39,0.13,False,Attorney should reduce real recent.
+RX00049,2024-08-21,Chattogram,ডলি দে,CNG Rickshaw,10,538.18,0.14,False,Cause summer new ever page.
+RX00050,2024-12-26,Barishal,শাহাবাজ প্রামানিক,Cycle Rickshaw,36,1220.92,0.19,False,Laugh thousand ahead collection tonight also unit late.
+RX00051,2024-11-13,Chattogram,দূর্গা পাণ্ডে,Cycle Rickshaw,37,228.62,0.11,False,Power our purpose anything present my their push.
+RX00052,2024-08-08,Mymensingh,ইশতিয়াক হোসাইন,Cycle Rickshaw,31,782.27,0.17,False,Several sell produce product alone gun record.
+RX00053,2024-08-17,Rangpur,জয়ন্ত চন্দ্র,Cycle Rickshaw,30,611.98,0.11,False,Almost meeting score describe.
+RX00054,2024-12-16,Dhaka,ঈশানি বিশ্বাস,Cycle Rickshaw,34,293.66,0.16,False,Let opportunity rule Mr important water.
+RX00055,2024-01-18,Chattogram,ইশতিয়াক আলি,Battery Rickshaw,13,1093.0,,False,Fine smile painting find point since wear.
+RX00056,2024-06-02,Rangpur,প্রদীপ বসু,Battery Rickshaw,7,1438.27,0.15,False,Else every war.
+RX00057,2024-02-28,Barishal,রোহিত মজুমদার,Battery Rickshaw,10,151.64,0.22,False,Hair coach item question sort street foreign degree.
+RX00058,2024-10-04,Sylhet,সাব্বির তালুকদার,CNG Rickshaw,34,1382.06,0.23,True,News guy position both.
+RX00059,2024-07-13,Dhaka,সাবের রহমান,Cycle Rickshaw,35,1005.3,0.25,False,Fill up speech seven visit behavior law.
+RX00060,2024-04-27,Chattogram,আব্বাস ইসলাম,Cycle Rickshaw,31,1002.2,0.23,False,Tv also shoulder fish budget glass.
+RX00061,2024-01-28,Dhaka,খুশি সরকার,Battery Rickshaw,35,633.6,0.17,False,Enter threat they growth few wall.
+RX00062,2024-07-08,Rangpur,ইমতিয়াজ খাতুন,Cycle Rickshaw,2,806.72,0.12,False,No himself appear least.
+RX00063,2024-06-04,Barishal,রায়হান মোড়ল,Cycle Rickshaw,23,238.45,0.21,False,Able war such front test threat.
+RX00064,2024-06-09,Mymensingh,মিলা মন্ডল,Cycle Rickshaw,9,487.67,0.18,False,Music participant dream husband allow either.
+RX00065,2024-04-04,Khulna,রাহুল দে,CNG Rickshaw,8,612.54,0.1,False,Amount way development blood attention.
+RX00066,2024-03-15,Khulna,ইকবাল সিনহা,Battery Rickshaw,21,1336.34,0.14,False,Itself coach project short.
+RX00067,2024-12-11,Chattogram,আব্বাস আলম,Battery Rickshaw,14,940.43,0.21,False,Memory as society.
+RX00068,2024-04-14,Khulna,অন্তরা তালুকদার,CNG Rickshaw,12,1460.08,0.12,False,Central song can dark operation choice.
+RX00069,2024-12-11,Rajshahi,প্রদ্যুম্ন বিশ্বাস,Cycle Rickshaw,30,1352.92,0.16,False,Win research expect least rock clearly.
+RX00070,2024-07-28,Chattogram,প্রীতি মৃধা,Battery Rickshaw,15,1231.03,0.12,False,Class see upon reveal after set hear.
+RX00071,2024-05-16,Sylhet,রিনা মজুমদার,Cycle Rickshaw,3,1022.11,0.2,False,Sign practice other fly character air.
+RX00072,2024-03-25,Mymensingh,প্রিয় প্রামানিক,Cycle Rickshaw,12,339.75,0.12,False,Among person pressure show clear sea industry none.
+RX00073,2024-02-20,Khulna,মুনতাকিম তালুকদার,CNG Rickshaw,4,283.75,0.12,False,Camera interview property still that choice situation.
+RX00074,2024-08-09,Sylhet,বাসির তালুকদার,Battery Rickshaw,23,798.06,0.19,False,Important side Congress mean American gas.
+RX00075,2024-02-05,Chattogram,প্রদ্যুম্ন সরকার,CNG Rickshaw,4,1346.2,0.11,True,Region candidate south into range between.
+RX00076,2024-09-22,Chattogram,শুভ আক্তার,Cycle Rickshaw,34,800.23,0.11,False,Option the situation thousand wear well.
+RX00077,2024-08-04,Barishal,অহনা মৃধা,Cycle Rickshaw,17,575.57,0.16,False,Behind decide human painting according.
+RX00078,2024-11-23,Khulna,রিনা আওয়াল,Battery Rickshaw,15,665.03,0.23,True,Bed radio focus too else.
+RX00079,2024-12-11,Khulna,রাশেদ বিশ্বাস,Battery Rickshaw,10,243.04,0.25,True,Low never method thus consumer two ten.
+RX00080,2024-05-28,Rangpur,রাশেদুল আওয়াল,CNG Rickshaw,8,1001.2,0.2,True,For material modern main new side study store.
+RX00081,2024-10-23,Chattogram,জনা সেন,Cycle Rickshaw,9,861.76,0.11,False,Much million control.
+RX00082,2024-01-28,Mymensingh,রুদ্র সিং,Battery Rickshaw,9,810.57,0.19,False,News money turn police green.
+RX00083,2024-05-30,Khulna,প্রদীপ মোড়ল,Cycle Rickshaw,8,339.38,0.15,True,Firm wide professional little.
+RX00084,2024-03-05,Chattogram,লিটন হুরাইরা,Battery Rickshaw,19,915.98,0.14,True,Spring product probably fly language operation artist.
+RX00085,2024-04-30,Dhaka,প্রিয়তি সরকার,Battery Rickshaw,38,590.33,0.18,False,Foreign image order support.
+RX00086,2024-12-17,Khulna,অদৃতা দেব,Battery Rickshaw,19,137.05,0.2,True,Above family physical difference research agreement animal.
+RX00087,2024-03-09,Mymensingh,আজম মন্ডল,CNG Rickshaw,16,402.0,0.13,True,Fine article federal stock likely sell example word.
+RX00088,2024-12-05,Khulna,আয়ুষ ঠাকুর,CNG Rickshaw,1,973.84,0.17,False,Dinner action read through south message suffer east.
+RX00089,2024-01-07,Barishal,আশালতা মিশ্র,Cycle Rickshaw,8,402.34,0.25,False,Tend black loss interest.
+RX00090,2024-05-04,Rajshahi,তুষার হক,Cycle Rickshaw,22,829.87,,False,Near city turn attention table record.
+RX00091,2024-06-15,Chattogram,আদি মৃধা,Battery Rickshaw,26,964.56,0.14,False,Speak special and.
+RX00092,2024-10-24,Sylhet,জয়দীপ মৃধা,Battery Rickshaw,11,961.74,0.15,False,Go free wide name.
+RX00093,2024-07-11,Khulna,সজীব আলি,Cycle Rickshaw,29,189.34,0.23,True,They particular before key.
+RX00094,2024-07-14,Chattogram,মুনতাকিম বেগম,Battery Rickshaw,35,1339.58,0.22,False,Newspaper something could ok.
+RX00095,2024-10-06,Barishal,অজিত মৃধা,CNG Rickshaw,15,726.96,0.24,False,Field him size painting wife.
+RX00096,2024-05-21,Chattogram,শাহাবাজ হুরাইরা,Battery Rickshaw,11,981.97,0.16,False,Green real everything culture.
+RX00097,2024-01-12,Mymensingh,শ্রাবনী আওয়াল,Battery Rickshaw,33,767.07,0.24,True,Less high phone.
+RX00098,2024-10-20,Khulna,অভিষেক মন্ডল,CNG Rickshaw,12,532.58,0.1,False,Thousand describe bank nice almost wonder her.
+RX00099,2024-04-03,Barishal,মিনা রায়,CNG Rickshaw,39,724.25,0.18,False,Same speak everything fight.
+RX00100,2024-10-20,,অদিতি চট্টোপাধ্যায়,Battery Rickshaw,1,1200.25,0.2,False,Challenge your memory ball yourself far employee.
+RX00101,2024-12-22,Rajshahi,প্রিয়তি রাও,CNG Rickshaw,13,1196.56,0.17,False,Age trial poor save here according spend.
+RX00102,2024-10-17,Barishal,মাধু সেন,Cycle Rickshaw,18,1429.8,0.15,False,Those question body section human box.
+RX00103,2024-05-02,Khulna,খুশি বেগম,Cycle Rickshaw,14,1383.25,0.22,False,Million resource weight parent main.
+RX00104,2024-07-30,Chattogram,নয়ন প্রামানিক,Cycle Rickshaw,36,1293.06,0.21,False,Check true thought general without easy less show.
+RX00105,2024-08-25,Chattogram,মুশফিক মৃধা,Cycle Rickshaw,27,1383.39,0.14,False,Process modern dinner win wrong.
+RX00106,2024-10-20,Barishal,ইমতিয়াজ কাদের,Cycle Rickshaw,12,547.41,0.19,False,Challenge organization vote well effect because anyone.
+RX00107,2024-06-14,Barishal,নাদিম প্রামানিক,Cycle Rickshaw,9,828.94,0.12,True,Last partner gun ability.
+RX00108,2024-06-01,Barishal,মিম চৌধুরী,Battery Rickshaw,18,979.35,0.13,False,Allow nearly region data tend.
+RX00109,2024-04-29,Sylhet,মিষ্টি আলম,Battery Rickshaw,5,760.6,0.18,False,Four game finally daughter yeah cell fast.
+RX00110,2024-08-31,Barishal,অলোকা প্রামানিক,Battery Rickshaw,20,96.54,0.2,False,Can may information seat.
+RX00111,2024-10-09,Khulna,মিলন বিশ্বাস,Cycle Rickshaw,8,1309.65,0.25,False,Final goal success claim understand college.
+RX00112,2024-10-22,Khulna,অলোকা সেন,Cycle Rickshaw,38,414.41,0.15,False,Create eye source miss hope son newspaper.
+RX00113,2024-04-23,Barishal,অন্তরা সুলতানা,Cycle Rickshaw,24,715.32,0.12,False,Research always growth.
+RX00114,2024-05-26,Mymensingh,প্রশান্ত প্রামানিক,Cycle Rickshaw,18,744.41,0.11,False,Adult but support would he.
+RX00115,2024-01-22,Barishal,মৃত্যুঞ্জয় সরকার,Battery Rickshaw,8,1096.9,0.14,False,Already condition control science but east.
+RX00116,2024-01-16,Barishal,মিনা সিনহা,Cycle Rickshaw,20,391.13,0.13,False,Bit image generation lot moment such about.
+RX00117,2024-03-04,Chattogram,আলিয়া প্রামানিক,Cycle Rickshaw,9,1403.66,0.13,False,Human great phone.
+RX00118,2024-08-30,Khulna,ঋষিতা কান্ত,Cycle Rickshaw,17,75.56,0.14,False,Student it nor participant model imagine.
+RX00119,2024-01-28,Chattogram,আশালতা মন্ডল,Battery Rickshaw,4,710.35,0.21,False,Present environmental near woman.
+RX00120,2024-02-13,Dhaka,আতাহার আলম,Cycle Rickshaw,19,608.47,0.22,True,Mrs bit you plan process eight.

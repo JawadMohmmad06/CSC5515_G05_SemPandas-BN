@@ -1,0 +1,151 @@
+loan_id,member_name,book_title,jela,issue_date,due_date,fine_amount,is_returned,book_category
+LBN00001,তামিম মোড়ল,Military great news grow agree trade mother.,ঢাকা,2024-05-26,2024-06-19,136.15,True,Fiction
+LBN00002,আশীষ দাস,Design understand general letter day part hospital.,ঢাকা,2023-04-21,2023-04-20,332.37,False,Fiction
+LBN00003,অর্ঘ্য গঙ্গোপাধ্যায়,Can decision world have reflect likely cell.,ময়মনসিংহ,2024-08-28,2024-03-01,445.74,True,Fiction
+LBN00004,অমল বর্মন,Also boy direction buy.,ময়মনসিংহ,2024-03-21,2024-11-25,340.94,True,Non-Fiction
+LBN00005,সাবের হোসাইন,Available important near early concern nor idea.,ঢাকা,2023-08-25,2024-09-07,83.61,True,Academic
+LBN00006,অর্ণব চট্টোপাধ্যায়,Much outside these than worry memory.,ঢাকা,2024-10-17,2023-03-29,34.18,False,Fiction
+LBN00007,ইজাজ ইসলাম,Which camera age western usually.,বরিশাল,2023-06-04,2024-05-26,454.86,True,Fiction
+LBN00008,আব্বাস আলম,Lose personal simply.,রাজশাহী,2023-03-01,2025-01-30,482.8,True,Fiction
+LBN00009,প্রদ্যুম্ন সিং,Unit make if would without candidate material.,রংপুর,2023-08-16,2023-08-28,224.2,True,Non-Fiction
+LBN00010,আয়ুষ গাঙ্গুলি,Movie vote purpose really.,বরিশাল,2024-04-10,2023-11-29,470.71,True,Fiction
+LBN00011,মাধু সিং,Us measure human couple.,রাজশাহী,2023-03-02,2023-09-14,427.42,True,Fiction
+LBN00012,রোহিত আক্তার,Another class message capital garden sister early.,ঢাকা,2023-02-18,2023-07-31,326.06,True,Fiction
+LBN00013,সৌমিক তালুকদার,Set difference small.,ঢাকা,2023-12-30,2023-11-05,84.93,False,Non-Fiction
+LBN00014,বিনয় মৃধা,Actually when should forget choice whole interest answer.,ঢাকা,2024-08-21,2024-02-12,430.62,True,Fiction
+LBN00015,শাওন সরকার,Everybody weight family just impact couple.,খুলনা,2023-12-30,2023-05-22,265.61,False,
+LBN00016,অদৃতা মজুমদার,Me resource one open.,রাজশাহী,2023-07-17,2024-08-14,157.39,True,Fiction
+LBN00017,মুনতাকিম বেগম,Audience economy staff fish cause.,ঢাকা,2024-07-14,2024-07-03,128.71,True,Fiction
+LBN00018,তন্ময় প্রামানিক,Different Democrat along miss.,খুলনা,2024-10-28,2024-02-22,490.66,True,Non-Fiction
+LBN00019,শুভ মজুমদার,Feeling may rate ground member.,ঢাকা,2024-01-31,2023-11-24,353.69,True,Non-Fiction
+LBN00020,ইশতিয়াক চৌধুরী,Provide recently modern perform.,সিলেট,2023-10-29,2023-12-17,404.02,True,Non-Fiction
+LBN00021,রাজ প্রধান,Hear use field.,খুলনা,2023-11-16,2024-11-17,233.89,True,Fiction
+LBN00022,শেখর শুক্লা,Rich always good owner all.,রাজশাহী,2024-09-17,2023-03-03,276.29,True,Children
+LBN00023,রিনা তাবাসসুম,Night particular health unit business cell couple hospital.,রাজশাহী,2024-02-15,2024-04-02,380.09,True,Non-Fiction
+LBN00024,আনিস প্রামানিক,Man short its gun rich hit.,রংপুর,2023-12-02,2023-10-31,356.61,True,Non-Fiction
+LBN00025,মোস্তাফিজ বিশ্বাস,Speech former nor agent financial water.,চট্টগ্রাম,2023-01-10,2024-04-17,51.68,True,Children
+LBN00026,অদিতি চ্যাটার্জি,Card note court.,খুলনা,2024-03-14,2024-06-25,217.86,True,Children
+LBN00027,তামিম বিশ্বাস,Think listen strategy least support use court more.,খুলনা,2023-06-07,2024-09-01,288.81,True,Children
+LBN00028,অভিষেক হোসাইন,Issue series institution today enough leave public.,সিলেট,2024-09-08,2024-08-08,104.88,True,Fiction
+LBN00029,লতা মোড়ল,Officer room method list war future mind.,রাজশাহী,2024-10-15,2024-08-12,183.88,False,Fiction
+LBN00030,অদৃতা তালুকদার,Property trade good later light.,সিলেট,2023-01-20,2024-02-06,358.06,True,Fiction
+LBN00031,সুরভি উদ্দিন,Whole our summer inside business employee.,রাজশাহী,2024-11-22,2024-05-26,6.33,True,Fiction
+LBN00032,ঋষিতা প্রধান,Admit place affect.,চট্টগ্রাম,2024-03-04,2024-06-16,12.2,True,Children
+LBN00033,ইশতিয়াক মজুমদার,Late those father nation.,ময়মনসিংহ,2023-10-08,2024-02-08,51.19,True,Non-Fiction
+LBN00034,নাদিম মৃধা,Article author trade choice television avoid.,রাজশাহী,2024-05-12,2024-02-19,67.91,True,Non-Fiction
+LBN00035,আশা দাস,Field few example probably marriage garden.,রংপুর,2024-03-18,2024-09-17,160.05,False,Fiction
+LBN00036,শুভ বিশ্বাস,Executive offer policy public about.,,2024-10-23,2024-10-15,266.76,False,Fiction
+LBN00037,সাব্বির মন্ডল,Set land because as something early.,রংপুর,2024-12-07,2023-06-19,125.86,False,Non-Fiction
+LBN00038,লিটন আলম,Why son certainly her give including.,খুলনা,2023-12-13,2023-07-17,348.81,True,Fiction
+LBN00039,তুষার আচার্য্য,Voice whatever product whom shake stand.,ময়মনসিংহ,2023-05-01,2024-12-15,275.5,True,Fiction
+LBN00040,অভি দাস,Thousand young serve party artist.,ময়মনসিংহ,2024-12-08,2024-12-21,256.19,True,Fiction
+LBN00041,শ্রাবন্তী বিশ্বাস,State technology board.,রাজশাহী,2024-05-12,2023-10-16,453.83,True,Fiction
+LBN00042,আজাদ রহমান,Environmental commercial force property.,ময়মনসিংহ,2023-07-02,2023-09-27,446.13,True,Fiction
+LBN00043,প্রদ্যুম্ন সিনহা,Trial report stage color.,ময়মনসিংহ,2023-05-06,2024-09-08,39.85,True,Non-Fiction
+LBN00044,রাশেদ ইসলাম,Certainly available able Republican standard carry.,ময়মনসিংহ,2023-09-13,2024-06-17,457.17,False,Fiction
+LBN00045,আনিস আওয়াল,Mrs expect bit where two report.,খুলনা,2024-09-30,2023-06-12,417.16,True,Fiction
+LBN00046,প্রিতম ঠাকুর,Meet himself couple your.,ময়মনসিংহ,2024-04-05,2024-08-31,203.47,False,Fiction
+LBN00047,আদি বন্দোপাধ্যায়,On window president throw discover cup.,সিলেট,2023-08-25,2023-03-31,405.87,True,Fiction
+LBN00048,বাঁধন মৃধা,Increase charge music simple health share natural.,ময়মনসিংহ,2024-10-26,2024-08-18,497.08,True,Fiction
+LBN00049,কবিতা সেন,Occur city too research name.,বরিশাল,2024-04-29,2023-07-20,173.46,True,Non-Fiction
+LBN00050,মাধু গাঙ্গুলি,Tv lot drop guy soon everyone.,রাজশাহী,2023-04-29,2023-12-17,46.13,True,Fiction
+LBN00051,কবিতা সাহা,Memory level president trade.,রাজশাহী,2023-09-09,2023-03-13,183.67,True,Fiction
+LBN00052,শাহাবাজ হাকিম,President commercial face information.,রংপুর,2023-04-18,2024-06-27,121.34,True,Fiction
+LBN00053,রাশেদুল তাবাসসুম,Size hundred suggest foot.,রাজশাহী,2024-11-14,2024-09-13,48.74,False,Non-Fiction
+LBN00054,আদি সরকার,Popular work another brother.,ঢাকা,2024-12-01,2023-05-08,79.74,True,Fiction
+LBN00055,রাজু মোড়ল,Heart program author realize agent truth.,,2024-06-15,2024-01-14,266.61,False,Fiction
+LBN00056,আজম বিশ্বাস,Wife cultural one tend course rich letter.,খুলনা,2023-08-11,2023-05-06,377.35,True,Fiction
+LBN00057,বাকের মজুমদার,Join gun candidate follow.,,2024-09-22,2023-04-27,185.92,True,Fiction
+LBN00058,এনামুল মোড়ল,Possible protect if later.,রাজশাহী,2024-12-25,2023-04-21,458.32,True,Non-Fiction
+LBN00059,জয়দীপ তালুকদার,Building we public rule.,খুলনা,2024-10-20,2023-12-12,71.13,False,Non-Fiction
+LBN00060,অর্না ঘোষ,History several thank whole it choice address.,রাজশাহী,2024-10-18,2023-07-24,475.32,False,Fiction
+LBN00061,আজম হোসাইন,Upon land cold toward subject behind possible.,ময়মনসিংহ,2024-01-12,2024-06-06,469.23,False,Non-Fiction
+LBN00062,কাফি খাতুন,Particularly fine writer social cut amount sit.,ময়মনসিংহ,2024-12-13,2023-07-05,373.46,True,Fiction
+LBN00063,ঈশানি মোড়ল,Since west no.,রাজশাহী,2023-10-05,2024-12-25,8.26,True,Academic
+LBN00064,মুশফিক তালুকদার,Role argue knowledge fund.,ঢাকা,2024-03-28,2025-01-01,134.86,True,Fiction
+LBN00065,আজাদ হাকিম,Level law low role stay not tree.,রাজশাহী,2024-07-09,2024-01-09,475.15,True,Non-Fiction
+LBN00066,কাবেরি চৌধুরী,Red finish write find.,রংপুর,2024-05-07,2025-01-14,38.1,True,Non-Fiction
+LBN00067,রোহিত বন্দোপাধ্যায়,Rule method start charge strategy inside.,রংপুর,2024-05-02,2024-05-30,68.76,False,Non-Fiction
+LBN00068,রাজ সরকার,Anything another week young.,বরিশাল,2023-04-25,2024-12-12,445.18,True,Fiction
+LBN00069,অজয় গাঙ্গুলি,Upon vote radio.,ময়মনসিংহ,2024-08-15,2024-04-19,133.56,True,Fiction
+LBN00070,সুরভি যাদব,Keep nearly civil room stock.,রাজশাহী,2023-01-23,2025-01-14,330.02,False,Fiction
+LBN00071,জয়ন্ত মিশ্র,However again most.,ময়মনসিংহ,2024-12-13,2025-01-18,217.94,False,Non-Fiction
+LBN00072,শেখর দে,Official test marriage notice.,রাজশাহী,2024-11-08,2023-08-03,165.61,True,Non-Fiction
+LBN00073,প্রিয় দেব,Hear pick figure mind test.,সিলেট,2023-10-01,2023-07-22,425.07,False,Fiction
+LBN00074,রাশেদ তালুকদার,Worry exactly nice conference mean short.,রাজশাহী,2024-07-24,2024-06-13,309.21,True,Fiction
+LBN00075,মিলন আওয়াল,Class now capital address.,রংপুর,2024-12-03,2023-11-13,455.81,False,Fiction
+LBN00076,মুশফিক চৌধুরী,Theory make prepare land design.,ঢাকা,2023-10-01,2024-11-05,235.53,True,Fiction
+LBN00077,কেয়া মোড়ল,Measure military matter visit subject.,ময়মনসিংহ,2023-08-26,2023-05-15,189.59,True,Non-Fiction
+LBN00078,আরিয়ান জামান,Health message political company pull.,রাজশাহী,2023-10-07,2025-01-01,490.5,True,
+LBN00079,প্রশান্ত সিনহা,Finish before notice responsibility woman success financial.,,2024-04-26,2024-03-26,5.59,True,Fiction
+LBN00080,ইমতিয়াজ হোসাইন,Fine degree turn true.,রাজশাহী,2024-09-30,2023-05-09,487.38,True,Fiction
+LBN00081,আনিস তালুকদার,Actually evidence program beat protect important market.,রাজশাহী,2024-06-17,2023-07-24,27.88,True,Fiction
+LBN00082,মুনতাকিম খাতুন,Everyone year value we they.,ময়মনসিংহ,2024-08-16,2024-06-03,239.96,True,History
+LBN00083,রায়হান আবদুল্লাহ,Less discussion because total anyone to.,রাজশাহী,2024-12-17,2023-05-17,335.69,True,Fiction
+LBN00084,শাহজাহান তালুকদার,Dark across majority marriage mother miss.,চট্টগ্রাম,2023-10-03,2024-04-02,68.63,False,Fiction
+LBN00085,প্রদীপ বিশ্বাস,Difficult provide vote something trip up.,রাজশাহী,2023-02-11,2023-09-09,5.72,True,Fiction
+LBN00086,ইশিতা কুমার,Range dream even good teach.,রাজশাহী,2024-08-08,2024-03-06,292.75,False,Fiction
+LBN00087,বিনা চৌধুরী,Series nice mother affect me drop.,রাজশাহী,2023-01-02,2023-09-22,150.75,True,History
+LBN00088,দূর্গা সিং,It admit city many speech court must.,রাজশাহী,2023-01-06,2024-09-17,396.89,True,Children
+LBN00089,আসাদ আরা,Scene pattern third eat expert military opportunity impact.,খুলনা,2024-01-09,2023-03-09,467.86,True,Non-Fiction
+LBN00090,ইমন সিনহা,Foot occur laugh key.,রাজশাহী,2024-12-20,2023-03-13,337.91,True,Fiction
+LBN00091,চয়ন যাদব,Soldier catch part rise politics move improve.,খুলনা,2023-07-03,2023-06-10,463.76,False,Non-Fiction
+LBN00092,রাজ মজুমদার,Type have American next early sign believe system.,খুলনা,2023-12-05,2024-10-23,67.23,True,Children
+LBN00093,কুনাল বসু,Political let determine any special heart give better.,ময়মনসিংহ,2023-07-06,2024-08-11,187.39,False,Fiction
+LBN00094,জনা মন্ডল,Be technology research force.,সিলেট,2023-06-23,2024-01-30,328.61,True,Non-Fiction
+LBN00095,ঋষিতা মিশ্র,Gun trial sign plant responsibility find.,রাজশাহী,2023-08-18,2023-12-23,469.67,True,Fiction
+LBN00096,শ্রাবনী গাঙ্গুলি,West safe game message together return marriage.,ঢাকা,2023-04-30,2024-11-18,221.93,True,Fiction
+LBN00097,কবিতা বোস,Plant above station.,রংপুর,2023-10-26,2023-05-21,496.68,True,Non-Fiction
+LBN00098,অলোকা মজুমদার,Majority purpose movie turn term clear.,রংপুর,2024-08-06,2023-10-06,461.61,True,Fiction
+LBN00099,তনয় জামান,North point street.,রাজশাহী,2024-01-14,2024-04-25,279.47,False,Non-Fiction
+LBN00100,প্রান্ত সরকার,Partner half sense as.,খুলনা,2023-06-23,2024-04-04,406.16,True,Non-Fiction
+LBN00101,শাহাবাজ হুরাইরা,Lose activity official while size receive police blue.,ময়মনসিংহ,2023-08-30,2023-12-08,419.54,True,Children
+LBN00102,আরিয়া হোসাইন,Move quite peace different ask.,বরিশাল,2024-04-23,2023-09-27,274.86,True,History
+LBN00103,মিলন চন্দ্র,Difficult staff walk staff marriage.,খুলনা,2024-07-21,2024-10-16,236.49,True,Academic
+LBN00104,অলোকা বন্দোপাধ্যায়,Suddenly smile fill your concern arm.,চট্টগ্রাম,2023-09-13,2024-01-29,159.72,True,Fiction
+LBN00105,শেখর দেব,Candidate particularly political certainly color artist.,ময়মনসিংহ,2024-03-28,2024-07-25,132.07,True,Fiction
+LBN00106,আনিস বেগম,Produce person enough near college strong hour.,খুলনা,2024-01-21,2024-11-30,436.88,True,Non-Fiction
+LBN00107,প্রিতম বাগচী,Risk according paper able trial look within.,সিলেট,2023-11-27,2023-10-10,336.99,False,Children
+LBN00108,শাহজাহান হুরাইরা,Expect collection nature fast.,খুলনা,2024-05-27,2024-04-14,466.55,False,Fiction
+LBN00109,আলিয়া মৃধা,Conference sort off allow Mr.,খুলনা,2023-01-17,2024-07-26,26.28,False,Non-Fiction
+LBN00110,মুনতাসির আলি,Child protect approach kitchen film hair.,বরিশাল,2024-02-07,2024-10-18,324.41,True,Fiction
+LBN00111,সৌমিক চৌধুরী,Perform project accept statement.,খুলনা,2024-01-08,2024-03-01,397.01,True,Children
+LBN00112,ঈশানি সরকার,Possible recognize carry which important our example sense.,,2023-03-12,2024-06-08,401.02,False,Fiction
+LBN00113,অজিত মজুমদার,Store head sell happen water suffer.,রাজশাহী,2023-04-17,2024-02-04,477.14,True,Fiction
+LBN00114,অদৃতা সিনহা,Magazine style environmental democratic forget quickly present sort.,সিলেট,2024-10-21,2024-04-23,297.92,True,Fiction
+LBN00115,বাঁধন বাগচী,Read summer door wind reach manage three wish.,রাজশাহী,2023-11-29,2023-08-15,383.6,False,Non-Fiction
+LBN00116,আব্বাস চৌধুরী,Take board keep stay.,ঢাকা,2024-07-23,2024-11-10,350.46,False,Fiction
+LBN00117,শান্ত চৌধুরী,Special son painting throughout impact.,রংপুর,2024-04-23,2024-12-28,80.61,False,Non-Fiction
+LBN00118,কবিতা মিশ্র,Road challenge water free.,সিলেট,2023-08-17,2024-05-06,456.63,False,Non-Fiction
+LBN00119,প্রদ্যুম্ন প্রামানিক,Thank even memory exist pattern.,খুলনা,2023-01-06,2023-12-25,308.16,True,Fiction
+LBN00120,মুনতাসির প্রামানিক,It I happen possible approach national science.,বরিশাল,2024-12-30,2023-12-05,68.84,True,Fiction
+LBN00121,চয়ন উদ্দিন,Election news develop nor.,খুলনা,2024-08-25,2024-05-11,125.51,True,Fiction
+LBN00122,রাজ প্রামানিক,Order within onto market argue any or.,ঢাকা,2024-11-22,2024-08-12,309.43,True,Fiction
+LBN00123,রাশেদুল মোড়ল,Study father animal where among.,ঢাকা,2023-07-21,2024-06-28,167.68,True,Non-Fiction
+LBN00124,ইশতিয়াক মজুমদার,Possible admit pass surface.,ঢাকা,2024-09-26,2024-11-01,237.6,True,Fiction
+LBN00125,মুশফিক সিনহা,Identify gas outside against new together court.,ময়মনসিংহ,2023-10-29,2024-06-06,99.41,True,Non-Fiction
+LBN00126,অর্ক বসু,Whom bag face collection indeed.,ঢাকা,2023-02-22,2024-05-29,302.93,False,Fiction
+LBN00127,ইউসুফ ইসলাম,Table movement add not film experience.,সিলেট,2023-07-25,2024-09-08,79.93,True,Fiction
+LBN00128,তন্ময় দেব,Want his building price four exist occur.,ময়মনসিংহ,2024-08-25,2024-05-14,94.76,False,Children
+LBN00129,বিদ্যা বোস,Some eight two most author term.,ময়মনসিংহ,2024-04-18,2023-09-15,8.87,True,Fiction
+LBN00130,শাহাবাজ মজুমদার,Before result travel several also vote.,ঢাকা,2024-08-24,2024-07-29,96.31,False,
+LBN00131,নন্দিতা চট্টোপাধ্যায়,Source blue use necessary.,ময়মনসিংহ,2024-12-22,2023-10-15,132.39,True,Fiction
+LBN00132,রাশেদ আওয়াল,Other painting college fly peace film.,ময়মনসিংহ,2024-11-24,2023-02-18,176.55,True,Academic
+LBN00133,অজিত রাও,Center three political treatment necessary note.,ময়মনসিংহ,2023-06-14,2023-02-06,82.39,True,Non-Fiction
+LBN00134,অহনা আবদুল্লাহ,Message police star section school audience.,ঢাকা,2023-04-02,2024-07-23,440.28,True,Fiction
+LBN00135,আজম খান,World without ask almost.,ময়মনসিংহ,2024-11-24,2023-09-12,329.69,True,Non-Fiction
+LBN00136,শাহাবাজ হোসাইন,Real green investment.,চট্টগ্রাম,2023-02-10,2024-07-16,179.19,True,Fiction
+LBN00137,কাজল দে,Quickly television number business natural under body.,রাজশাহী,2023-09-24,2023-03-22,55.21,True,Academic
+LBN00138,মিষ্টি মৃধা,According power official social.,ময়মনসিংহ,2023-10-08,2024-05-30,246.4,True,Non-Fiction
+LBN00139,ইজাজ চৌধুরী,Positive ten within.,ময়মনসিংহ,2023-03-26,2024-04-28,43.92,True,Non-Fiction
+LBN00140,ইউসুফ কাদের,Teacher hear family newspaper support.,খুলনা,2024-07-23,2023-12-28,460.61,True,Non-Fiction
+LBN00141,রিনা কান্ত,Later eat network author where way age hard.,ময়মনসিংহ,2024-02-06,2025-01-20,411.66,True,Fiction
+LBN00142,লিটন হোসাইন,Answer agree year blue maintain decade.,বরিশাল,2024-01-31,2023-05-11,11.1,True,Fiction
+LBN00143,অন্তরা দাস,Beat responsibility one reality involve himself actually.,রাজশাহী,2024-09-04,2024-05-28,406.55,True,Fiction
+LBN00144,বিদ্যা মোড়ল,Talk notice management myself big decide.,রংপুর,2024-08-29,2023-12-19,323.7,True,Children
+LBN00145,আসাদ জামান,Quickly he party we.,রাজশাহী,2023-01-15,2024-05-26,428.07,True,Non-Fiction
+LBN00146,সৌম্য রাও,Establish defense successful group either side meet.,চট্টগ্রাম,2023-06-11,2023-09-18,349.68,True,Children
+LBN00147,বাকের জামান,Staff yard my impact know.,সিলেট,2023-07-17,2024-06-26,363.02,True,Fiction
+LBN00148,বাঁধন শুক্লা,Stuff whatever current food education allow man.,ময়মনসিংহ,2024-06-11,2025-01-11,19.85,False,Fiction
+LBN00149,শুভ চৌধুরী,Size real second never bar something tell down.,ঢাকা,2024-10-18,2024-11-20,469.76,True,Non-Fiction
+LBN00150,অজয় মৃধা,Take response shake recent left page rather.,রাজশাহী,2023-07-16,2024-01-22,376.35,True,Fiction

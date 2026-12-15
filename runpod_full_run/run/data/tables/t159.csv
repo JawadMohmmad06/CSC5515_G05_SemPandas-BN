@@ -1,0 +1,151 @@
+fish_id,farm_name,jela,fish_type,harvest_date,quantity_kg,selling_price_bdt,is_organic,owner_phone
+KF00001,"Arellano, Matthews and Gilbert",Bagerhat,Pakhi,2025-03-16,1452.43,1012.95,False,01110774664
+KF00002,Sanchez PLC,Satkhira,Mrigel,2023-12-20,4511.24,292.78,True,01436813955
+KF00003,Rivas Ltd,Narail,Pakhi,2023-06-11,1495.25,897.06,False,01102853092
+KF00004,Mack PLC,Narail,Gurda,2023-01-22,1135.65,1088.28,False,01738242289
+KF00005,Terrell-Jordan,Narail,Gurda,2024-09-27,3713.4,1331.24,False,01188295745
+KF00006,Branch Group,Narail,Gurda,2025-08-31,2134.15,365.8,True,01000067901
+KF00007,Nelson Inc,Chuadanga,Tilapia,2023-03-15,480.74,353.24,False,01903869148
+KF00008,Smith PLC,Khulna,Gurda,2023-01-17,1294.43,1291.9,False,01739299913
+KF00009,Hughes PLC,Chuadanga,Pakhi,2025-08-08,3879.63,239.64,False,01970289268
+KF00010,"Lucas, Snyder and Ellis",Satkhira,Mrigel,2025-01-26,317.03,414.85,False,01401819088
+KF00011,Ingram Inc,Jashore,Pakhi,2024-04-25,4697.61,583.05,False,01775684138
+KF00012,"Smith, Hunter and Kelley",Satkhira,Gurda,2024-05-23,2808.15,1378.07,False,01644764711
+KF00013,White-Lee,Chuadanga,Pakhi,2023-12-09,2037.47,387.66,False,01663931823
+KF00014,Ellis LLC,Khulna,Mrigel,2023-02-06,1239.13,386.79,True,01690486212
+KF00015,Gomez-Warren,Narail,Gurda,2023-01-08,1645.35,1295.15,False,01975279905
+KF00016,Jones-Mitchell,Jashore,Pakhi,2023-06-07,3061.0,1487.41,True,01886793608
+KF00017,"Reed, Oneal and Ramos",Chuadanga,Gurda,2023-05-03,1023.62,,True,01921935000
+KF00018,Greene-Hawkins,Chuadanga,Gurda,2025-05-20,4068.55,1426.94,True,01313677338
+KF00019,Cook LLC,Khulna,Katla,2025-10-11,1940.77,1272.16,False,01901639079
+KF00020,Foley Group,Chuadanga,Gurda,2024-01-04,3569.95,,False,01812268320
+KF00021,Jackson-Lopez,Jashore,Mrigel,2025-01-15,3575.58,866.67,False,01452360392
+KF00022,"Obrien, Jones and Underwood",Jashore,Mrigel,2023-01-26,3419.62,1441.38,False,01226671412
+KF00023,"Herring, Mahoney and Cook",Narail,Tilapia,2024-07-02,4872.99,738.53,False,01030493023
+KF00024,"Thomas, Parker and Miller",Khulna,Katla,2023-11-07,774.09,,False,01088814531
+KF00025,Kelley-Rodriguez,Satkhira,Katla,2025-08-18,736.06,557.54,False,01060590268
+KF00026,Ross-Miller,Jashore,Katla,2025-02-11,2929.7,701.61,False,01337362609
+KF00027,"Pierce, Jones and Mitchell",Jashore,Pakhi,2023-07-31,130.92,1182.58,False,01535798999
+KF00028,"Spencer, Elliott and Evans",Chuadanga,Gurda,2024-09-13,3987.08,1329.57,False,01391765160
+KF00029,Warner-Schwartz,Chuadanga,Gurda,2025-03-09,3861.55,656.49,False,01262850408
+KF00030,Mosley-Martinez,Bagerhat,Pakhi,2025-10-12,3739.21,1214.36,False,01872746328
+KF00031,Cruz Ltd,Khulna,Pakhi,2025-10-09,2050.26,1409.45,False,01909356312
+KF00032,"Boyer, Green and Smith",Satkhira,Tilapia,2024-10-11,3444.59,1285.86,False,01702294743
+KF00033,Chaney LLC,Satkhira,Tilapia,2024-03-10,4285.48,532.22,False,01425787724
+KF00034,Jones-Webster,Narail,Tilapia,2023-05-19,3432.44,1144.37,False,01044794172
+KF00035,Miller PLC,Jashore,Gurda,2025-12-29,483.29,237.64,False,01821792242
+KF00036,Watson Group,Khulna,Pakhi,2025-03-22,4157.05,882.3,False,01419193256
+KF00037,Logan-Davis,Satkhira,Gurda,2023-01-21,2723.77,610.55,False,01002804975
+KF00038,Nunez Group,Jashore,Katla,2025-01-06,644.22,750.31,False,01218622706
+KF00039,Robinson Inc,Khulna,Katla,2025-06-15,4804.26,745.54,False,01330071518
+KF00040,"Hayden, Daniels and Williams",Chuadanga,Gurda,2024-09-06,1130.96,932.63,False,01081766906
+KF00041,Martinez and Sons,Satkhira,Pakhi,2025-11-02,1846.62,419.64,False,01424682515
+KF00042,"Hamilton, Olson and Knight",Narail,Gurda,2025-07-21,1555.77,1002.94,True,01703126820
+KF00043,Frey-Johnson,Narail,Pakhi,2023-02-25,660.01,1338.21,True,01896213121
+KF00044,Hudson-Kelly,Khulna,Gurda,2025-05-07,3189.01,508.95,False,01746253009
+KF00045,Maxwell and Sons,Khulna,Pakhi,2023-06-27,2441.34,1293.02,False,01152869260
+KF00046,Navarro-Hoffman,Khulna,Pakhi,2024-03-02,2680.98,1201.92,False,01393480296
+KF00047,Griffin-Shaw,Khulna,Mrigel,2024-01-12,3876.68,1288.75,False,01443118353
+KF00048,"George, Taylor and Reid",Narail,Rui,2024-01-15,2158.7,643.15,False,01133264543
+KF00049,"Mahoney, Jackson and White",Khulna,Tilapia,2025-12-16,1633.68,1056.11,False,01217708478
+KF00050,Torres-Wagner,Khulna,Pakhi,2023-02-11,4843.86,1339.52,False,01338391016
+KF00051,Russell Group,Jashore,Gurda,2025-05-13,722.69,1173.96,False,01828202567
+KF00052,Hernandez-Velez,Narail,Tilapia,2023-10-04,3299.37,1412.92,False,01334795340
+KF00053,"Castillo, Stewart and Madden",Khulna,Pakhi,2024-10-29,381.7,850.95,False,01093410847
+KF00054,Lopez-Oneal,Jashore,Mrigel,2024-07-09,4996.44,829.53,False,01513530929
+KF00055,"Stone, Salazar and Ford",Satkhira,Pakhi,2023-06-28,3456.56,365.0,False,01784635079
+KF00056,Lopez Inc,Chuadanga,Gurda,2025-05-26,4231.69,,False,01933974883
+KF00057,"Watkins, Weiss and Hickman",Bagerhat,Katla,2025-02-02,4817.84,506.69,True,01572856746
+KF00058,"Thompson, Barnett and Williams",Chuadanga,Pakhi,2023-07-01,2171.85,1364.4,False,01363308397
+KF00059,Bates-Murphy,Narail,Mrigel,2023-05-10,2513.46,694.85,True,01305234288
+KF00060,Price Inc,Narail,Gurda,2025-10-29,1881.79,383.58,False,01394081490
+KF00061,Greene LLC,Jashore,Tilapia,2023-12-28,1821.28,1072.61,False,01783231246
+KF00062,Gardner-Lowe,Jashore,Pakhi,2025-08-15,2511.53,1259.85,False,01188476428
+KF00063,Mcneil Inc,Satkhira,Rui,2023-11-22,1671.43,376.51,False,01570155037
+KF00064,"Adams, Meyers and Woods",Khulna,Tilapia,2023-10-25,1407.53,733.42,False,01957177117
+KF00065,"Crawford, Mcdaniel and Evans",Bagerhat,Katla,2023-03-07,2694.61,1226.12,True,01742554655
+KF00066,Guerrero and Sons,Bagerhat,Pakhi,2023-11-20,2806.18,987.75,False,01206385499
+KF00067,"Adams, Davis and Robinson",Khulna,Gurda,2024-02-04,297.86,1009.29,False,01819542717
+KF00068,Gallegos-Roberts,Khulna,Gurda,2023-03-04,2689.92,1474.73,False,01001040377
+KF00069,Hart-Sutton,Satkhira,Gurda,2024-04-08,4016.34,549.63,False,01211062663
+KF00070,"Contreras, Martinez and Smith",Narail,Katla,2023-03-22,953.89,306.97,True,01659295006
+KF00071,"Morgan, Garcia and Ortiz",Khulna,Katla,2024-11-14,1184.68,825.8,False,01909927404
+KF00072,"Gonzales, Hall and Mooney",Narail,Pakhi,2024-09-23,1317.06,1291.16,False,01465136103
+KF00073,Olson Inc,Bagerhat,Tilapia,2025-03-06,1397.53,1187.05,False,01056096520
+KF00074,Hernandez-Dunlap,Jashore,Gurda,2025-11-29,4057.68,1254.04,False,01155677896
+KF00075,Ortega Ltd,Narail,Pakhi,2023-01-15,4301.37,669.36,True,01030734151
+KF00076,Lee PLC,Jashore,Rui,2023-08-14,3822.0,822.39,False,01784400185
+KF00077,Hill and Sons,Bagerhat,Tilapia,2025-01-12,4219.37,1122.67,False,01075561548
+KF00078,"Mcdaniel, Cameron and Moyer",Satkhira,Pakhi,2023-05-24,229.99,1315.13,False,01510189173
+KF00079,Ayala LLC,Satkhira,Mrigel,2023-12-06,4164.33,1291.17,False,01638342526
+KF00080,Rodriguez LLC,Chuadanga,Rui,2025-03-26,4492.21,1200.76,False,01919286338
+KF00081,Barnes-Pennington,Narail,Tilapia,2023-02-28,2598.28,1461.14,False,01109216991
+KF00082,Logan PLC,Jashore,Pakhi,2024-08-02,975.69,1148.11,True,01671451440
+KF00083,"Brady, Chapman and Mcknight",Satkhira,Katla,2024-06-29,1436.56,1237.97,False,01448873820
+KF00084,Nguyen PLC,Chuadanga,Tilapia,2025-02-10,1160.83,661.07,False,01289152702
+KF00085,Hill PLC,Narail,Tilapia,2025-03-13,3399.82,,False,01392355207
+KF00086,Ballard-Bradley,Satkhira,Pakhi,2023-01-14,2987.91,772.2,False,01794876156
+KF00087,Rodriguez-Owens,Khulna,Tilapia,2025-11-12,3986.03,1403.65,False,01833228148
+KF00088,Jones-Green,Narail,Pakhi,2025-12-25,1259.77,1414.83,False,01453899960
+KF00089,"Ray, Brown and Owens",Chuadanga,Tilapia,2023-06-29,3465.27,487.68,False,01804791494
+KF00090,Hansen-Mack,Chuadanga,Gurda,2024-11-24,4438.84,233.37,False,01233691190
+KF00091,Caldwell-Lewis,Narail,Tilapia,2023-02-08,2263.26,1379.57,False,01930392425
+KF00092,Griffin and Sons,Khulna,Katla,2025-09-21,3661.94,327.65,False,01615085572
+KF00093,Andrews-Sullivan,Satkhira,Gurda,2025-04-26,4418.07,1098.19,False,01254879400
+KF00094,Tran and Sons,Satkhira,Katla,2024-02-18,4630.28,1032.57,False,01962370623
+KF00095,"Ponce, Richardson and Howe",Satkhira,Gurda,2025-07-12,2819.88,1373.06,True,01061798958
+KF00096,Gross-Parker,Satkhira,Pakhi,2024-01-27,2937.41,1415.98,False,01237615949
+KF00097,Jackson-Barrera,Chuadanga,Tilapia,2024-01-14,3871.0,1290.58,False,01432353838
+KF00098,Powell-Patel,Narail,Gurda,2025-02-20,3381.89,1059.62,True,01624505809
+KF00099,Lowe Group,Satkhira,Gurda,2023-10-04,731.1,1457.67,False,01721483941
+KF00100,"Hill, Brown and Hall",Jashore,Tilapia,2024-05-24,1978.62,823.59,True,01177371278
+KF00101,"Conner, Cox and Carpenter",Khulna,Tilapia,2024-08-18,2347.94,1420.93,False,01363343581
+KF00102,Monroe PLC,Narail,Pakhi,2025-03-24,3852.38,667.74,False,01382270913
+KF00103,"Alexander, Gomez and Williams",Khulna,Rui,2023-08-31,3306.72,573.64,False,01351604232
+KF00104,Jacobs-Carson,Jashore,Gurda,2023-05-09,2669.99,1436.57,False,01309415195
+KF00105,Butler-Cook,Bagerhat,Gurda,2025-11-14,3890.36,1140.1,False,01851146620
+KF00106,"Fowler, Morse and Armstrong",Satkhira,Tilapia,2024-06-28,2574.54,424.37,True,01965593406
+KF00107,Bowers PLC,Bagerhat,Tilapia,2024-02-02,4585.57,565.32,False,01937567794
+KF00108,Smith and Sons,Narail,Pakhi,2024-01-29,200.11,578.63,False,01388249527
+KF00109,Brown Inc,Narail,Mrigel,2024-12-16,2566.21,1102.87,False,01850263381
+KF00110,Thompson-Sutton,Satkhira,Gurda,2023-06-02,787.04,420.05,False,01470398612
+KF00111,"Flores, Anderson and Mcmahon",Satkhira,Katla,2024-06-27,523.98,873.33,False,01750399949
+KF00112,Liu-Sellers,Bagerhat,Tilapia,2025-03-27,212.55,1358.91,True,01239014043
+KF00113,"Wilson, Knight and Gomez",Chuadanga,Pakhi,2025-06-10,3418.1,241.46,False,01819203737
+KF00114,Diaz Group,Khulna,Tilapia,2025-06-26,2759.33,1049.15,False,01845304143
+KF00115,"Pena, Warren and Sloan",Khulna,Pakhi,2024-04-19,1486.74,1068.6,False,01112263353
+KF00116,"Burnett, Acevedo and Dennis",Narail,Pakhi,2024-08-02,332.48,303.12,False,01559430512
+KF00117,Sharp-Swanson,Khulna,Gurda,2023-02-17,1032.54,1389.02,False,01263354745
+KF00118,Martinez and Sons,Bagerhat,Katla,2023-05-15,2208.88,566.32,True,01158465029
+KF00119,"Morris, Macdonald and Klein",Narail,Katla,2025-07-30,3918.18,429.58,False,01042432510
+KF00120,"White, Williams and Ramirez",Narail,Tilapia,2025-01-12,262.14,806.84,False,01159758246
+KF00121,Thomas-Espinoza,Chuadanga,Tilapia,2023-08-24,,547.14,False,01337338039
+KF00122,Daniels-Thomas,Khulna,Gurda,2023-12-02,4150.74,1476.15,False,01668463242
+KF00123,"Smith, King and Tran",Khulna,Pakhi,2025-07-07,4181.95,1436.79,False,01344016577
+KF00124,Foster-Williams,Chuadanga,Gurda,2024-11-20,1582.59,1313.01,False,01039957065
+KF00125,"Anderson, Scott and Malone",Narail,Tilapia,2023-02-17,3395.73,445.4,False,01902551206
+KF00126,"Anderson, Johnson and Campbell",Satkhira,Gurda,2023-04-02,423.37,,True,01944237001
+KF00127,"Robbins, Price and Miller",Narail,Pakhi,2024-10-07,4032.77,,False,01066664596
+KF00128,Fuller-Lam,Narail,Tilapia,2024-04-22,4910.75,1234.11,False,01229090845
+KF00129,Wong-Ramirez,Bagerhat,Pakhi,2023-06-13,2004.18,906.4,False,01296535845
+KF00130,Bryan-Burnett,Satkhira,Gurda,2023-07-30,1221.41,478.9,False,01953459303
+KF00131,"Turner, Pace and Smith",Chuadanga,Katla,2025-08-21,2936.92,487.52,False,01673132318
+KF00132,Harper Group,Narail,Pakhi,2023-06-26,2187.6,1158.27,False,01411947172
+KF00133,Green LLC,Chuadanga,Mrigel,2024-05-01,3548.68,1338.34,False,01730853462
+KF00134,Taylor-Chambers,Narail,Pakhi,2023-09-15,3278.08,1003.69,False,01352905607
+KF00135,Hill PLC,Khulna,Gurda,2025-03-20,3261.67,1491.78,False,01656277576
+KF00136,Martinez and Sons,Satkhira,Gurda,2025-04-23,3691.86,996.75,False,01653560264
+KF00137,Gibson Group,Jashore,Gurda,2024-11-07,2467.57,1039.32,False,01055982370
+KF00138,"Rios, Ingram and Wallace",Jashore,Gurda,2023-05-04,2678.38,1205.7,False,01443440806
+KF00139,Mahoney Group,Khulna,Tilapia,2025-02-10,2865.97,381.17,False,01762345745
+KF00140,Cooke Group,Satkhira,Pakhi,2024-09-01,2230.85,913.42,False,01562600984
+KF00141,Woods-Mason,Khulna,Tilapia,2023-04-22,2564.55,925.45,True,01350386720
+KF00142,Mills Group,Narail,Rui,2024-10-12,196.13,430.55,False,01704687396
+KF00143,Anthony-Morris,Khulna,Gurda,2025-02-12,3249.0,1305.77,False,01462292805
+KF00144,Jones-House,Khulna,Katla,2024-09-05,2765.84,628.56,False,01122662044
+KF00145,"Cross, Welch and Schwartz",Narail,Tilapia,2025-03-06,3970.8,650.5,True,01122457118
+KF00146,Leonard and Sons,Satkhira,Rui,2024-09-24,1462.38,1314.14,True,01811045041
+KF00147,Evans LLC,Satkhira,Gurda,2025-05-26,258.45,669.32,True,01220221044
+KF00148,Reed-Crawford,Bagerhat,Gurda,2023-12-03,3650.7,221.14,True,01977717523
+KF00149,"Mccarthy, Smith and Ray",Satkhira,Pakhi,2023-12-08,957.16,,False,01501755331
+KF00150,"Weiss, Anderson and Sullivan",Narail,Rui,2025-08-25,4156.64,370.21,False,01342302621

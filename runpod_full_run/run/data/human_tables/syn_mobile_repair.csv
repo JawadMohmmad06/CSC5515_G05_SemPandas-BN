@@ -1,0 +1,181 @@
+job_no,receive_date,brand,problem,parts_cost,service_charge,technician,ready_days,warranty
+MR00001,2025-08-10,Samsung,Software,1373,1475.0,Jewel,5,False
+MR00002,2025-05-15,Walton,Display vanga,1037,1405.0,Jewel,7,False
+MR00003,2025-03-14,Samsung,Battery,3367,591.0,Sohag,1,False
+MR00004,2025-03-10,Samsung,Charging problem,7585,737.0,Mithun,2,False
+MR00005,2025-10-29,Oppo,,3441,721.0,Mithun,6,False
+MR00006,2025-06-12,Vivo,Pani dhukse,7397,1363.0,Mithun,3,False
+MR00007,2025-07-05,Oppo,Software,2019,422.0,Sohag,5,False
+MR00008,2025-06-13,Walton,Charging problem,5265,1475.0,Sohag,7,False
+MR00009,2025-03-23,Realme,,7985,789.0,Mithun,0,False
+MR00010,2025-07-20,Walton,Pani dhukse,847,519.0,Mithun,6,True
+MR00011,2025-04-25,Vivo,Pani dhukse,4299,732.0,Mithun,7,True
+MR00012,2025-05-17,Samsung,Speaker,2108,900.0,Jewel,0,False
+MR00013,2025-05-27,Oppo,Software,4388,1253.0,Mithun,5,True
+MR00014,2025-01-17,Samsung,Pani dhukse,85,810.0,Sohag,3,False
+MR00015,2025-10-08,Vivo,Pani dhukse,3307,664.0,Jewel,2,False
+MR00016,2025-02-15,Oppo,Pani dhukse,3007,432.0,Jewel,6,False
+MR00017,2025-07-17,Samsung,Charging problem,4006,660.0,Jewel,5,False
+MR00018,2025-03-24,Samsung,Battery,1665,,Jewel,0,False
+MR00019,2025-01-15,Walton,Charging problem,4408,449.0,Sohag,4,True
+MR00020,2025-07-30,Samsung,Charging problem,4998,213.0,Mithun,5,True
+MR00021,2025-06-13,Samsung,Speaker,6850,1238.0,Jewel,6,False
+MR00022,2025-02-27,Oppo,Battery,8791,1217.0,Mithun,4,False
+MR00023,2025-09-24,Oppo,Software,5369,1015.0,Jewel,3,True
+MR00024,2025-01-30,Vivo,Charging problem,6393,365.0,Sohag,7,False
+MR00025,2025-03-24,Realme,Speaker,4443,1277.0,Sohag,4,False
+MR00026,2025-04-14,Vivo,Pani dhukse,368,445.0,Jewel,1,False
+MR00027,2025-04-17,Samsung,Charging problem,5879,664.0,Jewel,0,True
+MR00028,2025-05-17,Walton,Charging problem,6192,1322.0,Mithun,7,False
+MR00029,2025-10-14,Walton,Charging problem,6796,403.0,Mithun,2,False
+MR00030,2025-03-05,Samsung,Pani dhukse,6852,539.0,Sohag,2,False
+MR00031,2025-06-13,Samsung,Pani dhukse,5033,1321.0,Rasel,5,False
+MR00032,2025-03-28,Samsung,Charging problem,7128,558.0,Jewel,2,True
+MR00033,2025-06-09,Realme,Software,7062,210.0,Jewel,6,False
+MR00034,2025-07-25,Xiaomi,Charging problem,2957,668.0,Sohag,6,False
+MR00035,2025-03-24,Walton,Charging problem,7547,538.0,Sohag,5,False
+MR00036,2025-08-21,Vivo,Software,298,1157.0,Jewel,6,False
+MR00037,2025-08-01,Vivo,Software,186,1033.0,Sohag,4,True
+MR00038,2025-01-27,Samsung,Charging problem,5722,175.0,Mithun,6,False
+MR00039,2025-04-24,Samsung,Charging problem,4155,1176.0,Sohag,6,True
+MR00040,2025-10-04,Samsung,Speaker,2458,1359.0,Sohag,5,False
+MR00041,2025-07-20,Oppo,Pani dhukse,1857,363.0,Rasel,1,False
+MR00042,2025-05-04,Samsung,Charging problem,7015,703.0,Mithun,3,False
+MR00043,2025-05-24,Symphony,Pani dhukse,8396,871.0,Jewel,5,False
+MR00044,2025-07-29,Samsung,Pani dhukse,2391,823.0,Sohag,1,True
+MR00045,2025-02-17,Samsung,Charging problem,2030,519.0,Sohag,7,False
+MR00046,2025-07-12,Walton,Pani dhukse,6220,549.0,Sohag,7,False
+MR00047,2025-07-06,iPhone,Speaker,3803,1483.0,Mithun,5,False
+MR00048,2025-07-24,Vivo,Display vanga,4764,755.0,Sohag,7,False
+MR00049,2025-06-27,Samsung,Display vanga,4055,1201.0,Mithun,6,False
+MR00050,2025-04-23,Vivo,Software,8743,484.0,Jewel,4,False
+MR00051,2025-07-18,Oppo,Speaker,6627,1229.0,Sohag,1,True
+MR00052,2025-02-06,Oppo,Charging problem,549,1102.0,Sohag,5,False
+MR00053,2025-03-30,Realme,Pani dhukse,5415,598.0,Jewel,6,True
+MR00054,2025-02-12,Oppo,Software,8499,1165.0,Mithun,0,False
+MR00055,2025-07-14,Oppo,Speaker,5880,768.0,Sohag,4,False
+MR00056,2025-03-14,Samsung,Software,3397,1491.0,Jewel,7,False
+MR00057,2025-08-13,Oppo,Pani dhukse,1961,408.0,Jewel,4,False
+MR00058,2025-03-26,Symphony,Pani dhukse,8368,355.0,Jewel,1,True
+MR00059,2025-03-31,Oppo,Charging problem,8166,354.0,Jewel,1,False
+MR00060,2025-10-09,Walton,Pani dhukse,5420,282.0,Mithun,6,False
+MR00061,2025-03-20,Samsung,Software,3596,491.0,Mithun,0,False
+MR00062,2025-02-23,Xiaomi,Pani dhukse,4313,775.0,Jewel,3,False
+MR00063,2025-04-01,Samsung,Charging problem,7946,1485.0,Mithun,5,False
+MR00064,2025-10-08,Oppo,Battery,8329,668.0,Sohag,2,False
+MR00065,2025-08-26,Walton,Pani dhukse,3245,946.0,Mithun,1,False
+MR00066,2025-04-22,Samsung,Speaker,175,195.0,Mithun,4,True
+MR00067,2025-08-08,Walton,Software,8188,391.0,Jewel,7,True
+MR00068,2025-10-15,Vivo,Pani dhukse,2716,1047.0,Mithun,0,False
+MR00069,2025-01-22,Oppo,Software,954,348.0,Sohag,5,True
+MR00070,2025-05-02,iPhone,Pani dhukse,1616,758.0,Mithun,6,False
+MR00071,2025-09-15,Samsung,Charging problem,7829,230.0,Sohag,7,False
+MR00072,2025-08-18,Vivo,Pani dhukse,8050,276.0,Jewel,7,False
+MR00073,2025-08-20,Oppo,Charging problem,1314,1359.0,Sohag,2,False
+MR00074,2025-01-18,Samsung,Pani dhukse,5337,743.0,Jewel,4,True
+MR00075,2025-06-19,Oppo,Speaker,4107,455.0,Jewel,6,False
+MR00076,2025-08-06,Samsung,Software,6787,743.0,Sohag,6,False
+MR00077,2025-10-07,Vivo,Pani dhukse,4043,1312.0,Sohag,2,False
+MR00078,2025-10-16,Xiaomi,Pani dhukse,2605,299.0,Mithun,7,False
+MR00079,2025-05-09,Oppo,Speaker,1478,1368.0,Jewel,5,False
+MR00080,2025-08-01,Oppo,Display vanga,369,1195.0,Mithun,6,False
+MR00081,2025-06-11,Samsung,Pani dhukse,561,1065.0,Sohag,5,True
+MR00082,2025-10-02,Oppo,Pani dhukse,6867,1270.0,Mithun,1,False
+MR00083,2025-05-12,Samsung,Pani dhukse,4166,369.0,Sohag,3,True
+MR00084,2025-03-14,Vivo,Display vanga,6782,342.0,Sohag,4,False
+MR00085,2025-03-07,Symphony,Speaker,1967,185.0,Sohag,3,False
+MR00086,2025-10-05,Walton,Pani dhukse,8530,1193.0,Jewel,0,True
+MR00087,2025-10-08,Oppo,Software,2913,1058.0,Rasel,3,True
+MR00088,2025-05-13,Samsung,Pani dhukse,4354,564.0,Jewel,6,False
+MR00089,2025-03-26,Samsung,Software,5567,287.0,Jewel,2,True
+MR00090,2025-09-05,Realme,Software,4911,208.0,Mithun,7,False
+MR00091,2025-10-08,Samsung,Display vanga,1541,541.0,Sohag,5,False
+MR00092,2025-06-07,Walton,Pani dhukse,3605,199.0,Sohag,2,False
+MR00093,2025-02-16,Oppo,Pani dhukse,3636,511.0,Sohag,3,False
+MR00094,2025-04-26,Oppo,Pani dhukse,8882,873.0,Jewel,5,True
+MR00095,2025-02-06,Xiaomi,Software,6589,974.0,Jewel,7,True
+MR00096,2025-10-08,Walton,Pani dhukse,2346,1419.0,Jewel,6,False
+MR00097,2025-05-24,Realme,Display vanga,1219,546.0,Sohag,3,True
+MR00098,2025-01-05,Oppo,Pani dhukse,4229,643.0,Sohag,2,True
+MR00099,2025-07-30,Symphony,Software,6484,762.0,Jewel,3,True
+MR00100,2025-03-31,Oppo,Pani dhukse,7145,1370.0,Jewel,1,False
+MR00101,2025-06-07,Samsung,Pani dhukse,5579,1250.0,Sohag,4,False
+MR00102,2025-04-01,iPhone,Display vanga,1968,1303.0,Mithun,3,False
+MR00103,2025-02-08,Xiaomi,Pani dhukse,3286,1262.0,Jewel,1,False
+MR00104,2025-08-21,Oppo,Software,1608,513.0,Sohag,3,False
+MR00105,2025-09-23,Samsung,Charging problem,220,1195.0,Mithun,6,True
+MR00106,2025-06-27,Oppo,Pani dhukse,2459,902.0,Sohag,6,False
+MR00107,2025-05-30,Vivo,Charging problem,629,161.0,Sohag,4,True
+MR00108,2025-10-09,Xiaomi,,6888,332.0,Jewel,0,False
+MR00109,2025-05-22,Vivo,Speaker,5670,717.0,Sohag,2,False
+MR00110,2025-09-05,iPhone,Software,1265,1140.0,Jewel,5,False
+MR00111,2025-10-05,Realme,Pani dhukse,2988,1220.0,Sohag,3,True
+MR00112,2025-08-26,Samsung,Pani dhukse,6102,507.0,Jewel,1,False
+MR00113,2025-05-27,Realme,Pani dhukse,2492,634.0,Mithun,7,False
+MR00114,2025-10-10,Oppo,,114,626.0,Mithun,2,False
+MR00115,2025-06-11,Oppo,Pani dhukse,4202,1289.0,Mithun,0,False
+MR00116,2025-01-17,Samsung,Pani dhukse,1712,1069.0,Mithun,1,False
+MR00117,2025-07-24,Vivo,Software,451,847.0,Jewel,6,False
+MR00118,2025-10-13,Oppo,Pani dhukse,7140,1493.0,Jewel,0,False
+MR00119,2025-06-16,Xiaomi,Software,4359,705.0,Mithun,1,False
+MR00120,2025-01-01,Samsung,Pani dhukse,8761,903.0,Mithun,6,False
+MR00121,2025-03-15,Symphony,Pani dhukse,6713,1366.0,Jewel,0,False
+MR00122,2025-07-06,Samsung,Pani dhukse,6883,1172.0,Mithun,6,False
+MR00123,2025-09-13,Walton,Charging problem,3049,846.0,Mithun,2,False
+MR00124,2025-10-02,Samsung,Pani dhukse,3916,954.0,Jewel,6,False
+MR00125,2025-03-19,Samsung,Pani dhukse,7152,239.0,Mithun,3,False
+MR00126,2025-07-31,Oppo,Battery,2500,811.0,Jewel,4,False
+MR00127,2025-07-12,Symphony,Software,7267,418.0,Sohag,6,False
+MR00128,2025-03-04,Vivo,Pani dhukse,886,585.0,Mithun,4,False
+MR00129,2025-03-16,Realme,Charging problem,3117,1010.0,Mithun,0,False
+MR00130,2025-08-19,Xiaomi,Display vanga,6172,1140.0,Jewel,6,True
+MR00131,2025-04-14,Oppo,Software,2177,1384.0,Mithun,7,False
+MR00132,2025-01-21,Samsung,Pani dhukse,7601,988.0,Mithun,1,False
+MR00133,2025-01-26,Oppo,Display vanga,3693,1352.0,Mithun,1,False
+MR00134,2025-07-22,Vivo,,5663,782.0,Mithun,6,True
+MR00135,2025-03-15,Samsung,Software,8107,1310.0,Mithun,4,False
+MR00136,2025-03-22,Symphony,Software,7414,902.0,Mithun,2,True
+MR00137,2025-04-05,Xiaomi,Pani dhukse,6461,1112.0,Jewel,3,False
+MR00138,2025-05-07,Realme,,4156,1022.0,Sohag,3,False
+MR00139,2025-10-26,iPhone,Speaker,8944,498.0,Sohag,6,False
+MR00140,2025-09-01,Walton,Software,7820,598.0,Sohag,7,True
+MR00141,2025-04-14,Realme,Pani dhukse,1225,250.0,Mithun,6,False
+MR00142,2025-07-31,Vivo,Software,7765,1393.0,Mithun,6,False
+MR00143,2025-07-05,Vivo,Software,2931,907.0,Sohag,1,True
+MR00144,2025-03-15,Vivo,Software,7185,299.0,Jewel,0,False
+MR00145,2025-06-07,Realme,Software,221,745.0,Sohag,4,False
+MR00146,2025-08-21,Samsung,,291,988.0,Mithun,7,False
+MR00147,2025-05-27,Samsung,Pani dhukse,1864,653.0,Sohag,3,True
+MR00148,2025-02-15,Samsung,Software,1230,644.0,Mithun,1,True
+MR00149,2025-08-31,Samsung,Pani dhukse,2329,696.0,Rasel,6,True
+MR00150,2025-04-23,Symphony,Charging problem,2115,876.0,Mithun,1,True
+MR00151,2025-01-02,Vivo,,3467,906.0,Jewel,0,False
+MR00152,2025-06-10,Samsung,Pani dhukse,5857,1244.0,Mithun,4,False
+MR00153,2025-02-01,Oppo,Display vanga,4788,825.0,Jewel,1,False
+MR00154,2025-03-17,Vivo,Software,2166,1406.0,Jewel,7,False
+MR00155,2025-07-15,Realme,Battery,6084,833.0,Jewel,2,True
+MR00156,2025-07-18,Symphony,,3762,1058.0,Mithun,4,True
+MR00157,2025-09-03,Vivo,Pani dhukse,3613,1257.0,Sohag,3,False
+MR00158,2025-02-18,Realme,Software,7926,880.0,Sohag,5,False
+MR00159,2025-07-27,Samsung,Pani dhukse,6651,655.0,Mithun,4,False
+MR00160,2025-05-13,Realme,Software,1381,752.0,Sohag,5,False
+MR00161,2025-03-24,Samsung,Display vanga,2882,651.0,Sohag,4,False
+MR00162,2025-02-21,Oppo,Speaker,7087,775.0,Mithun,3,False
+MR00163,2025-02-05,Samsung,Software,3075,1367.0,Jewel,7,False
+MR00164,2025-04-21,Walton,Software,5054,194.0,Mithun,3,False
+MR00165,2025-10-22,Oppo,Pani dhukse,2834,781.0,Sohag,6,False
+MR00166,2025-01-20,Samsung,Pani dhukse,4731,348.0,Jewel,1,True
+MR00167,2025-07-29,Realme,Pani dhukse,3458,489.0,Mithun,3,False
+MR00168,2025-09-24,Oppo,Speaker,1929,1279.0,Sohag,2,True
+MR00169,2025-05-23,Samsung,Charging problem,628,902.0,Sohag,5,False
+MR00170,2025-10-24,Samsung,Software,7030,1041.0,Mithun,5,False
+MR00171,2025-01-25,Samsung,Charging problem,6492,1435.0,Sohag,2,False
+MR00172,2025-07-24,Symphony,Speaker,1429,1088.0,Sohag,6,False
+MR00173,2025-09-25,Samsung,Software,3697,784.0,Jewel,0,False
+MR00174,2025-06-13,Oppo,Pani dhukse,1340,546.0,Mithun,1,True
+MR00175,2025-05-04,Oppo,Software,7749,245.0,Jewel,7,False
+MR00176,2025-07-01,Samsung,Pani dhukse,8907,374.0,Sohag,3,False
+MR00177,2025-05-23,Oppo,Pani dhukse,2145,736.0,Rasel,0,False
+MR00178,2025-07-02,Samsung,Pani dhukse,6063,1487.0,Sohag,0,False
+MR00179,2025-01-21,Vivo,Pani dhukse,6670,1042.0,Mithun,2,False
+MR00180,2025-07-27,Xiaomi,Pani dhukse,6773,863.0,Jewel,4,True

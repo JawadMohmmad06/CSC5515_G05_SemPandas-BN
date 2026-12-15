@@ -1,0 +1,151 @@
+record_id,জেলা,crop_type,harvest_year,yield_per_acre,land_size_acres,is_organic,farmer_name,mot_taka
+AGRI00001,Rangpur,Aman Rice,2024-12-06,3.06,43.0,False,আয়ুশি বোস,468308
+AGRI00002,Chattogram,Boro Rice,2021-06-11,1.93,38.0,False,মাধুরী মৃধা,41429
+AGRI00003,Rangpur,Aman Jute,2021-08-29,0.87,5.0,False,অর্না হোসাইন,390513
+AGRI00004,Barishal,Aman Jute,2021-02-23,3.06,30.0,False,সৌমিক সরকার,453771
+AGRI00005,Chattogram,Aman Jute,2023-08-23,3.12,28.0,True,অহনা হোসাইন,255599
+AGRI00006,Mymensingh,Aman Jute,2024-01-12,3.83,45.0,False,মুনতাসির আলম,20530
+AGRI00007,Chattogram,Aman Jute,2021-11-10,3.83,7.0,False,মোস্তাফিজ রহমান,389283
+AGRI00008,Khulna,Boro Rice,2021-07-22,3.54,46.0,False,প্রীতি হুরাইরা,379389
+AGRI00009,Rajshahi,Boro Rice,2024-11-10,2.09,37.0,False,তুষার বোস,384039
+AGRI00010,Barishal,Boro Rice,2024-09-19,2.27,17.0,False,আকাশ মৃধা,132507
+AGRI00011,Rajshahi,Aman Jute,2023-04-30,0.54,34.0,True,নাদিম ইসলাম,422867
+AGRI00012,Mymensingh,Boro Rice,2024-02-17,0.94,37.0,False,মিষ্টি সাহা,168120
+AGRI00013,Khulna,Boro Rice,2021-09-22,3.56,24.0,False,নাদিম কাদের,375723
+AGRI00014,Rajshahi,Aman Jute,2021-10-10,0.69,16.0,False,ইজাজ মৃধা,277991
+AGRI00015,Mymensingh,Aman Jute,2024-03-16,0.62,9.0,False,চঞ্চল হোসাইন,252006
+AGRI00016,Mymensingh,Boro Jute,2022-02-06,1.41,40.0,False,জনা পাণ্ডে,88934
+AGRI00017,Khulna,Boro Jute,2021-10-19,2.24,10.0,False,এনামুল হক,337543
+AGRI00018,Khulna,Aman Rice,2022-11-15,3.83,48.0,False,সৌমিক যাদব,237025
+AGRI00019,Barishal,Aman Jute,2022-03-25,2.75,34.0,False,অক্ষয় মন্ডল,248070
+AGRI00020,Rajshahi,Aman Jute,2024-03-29,2.87,20.0,False,শহিদুল মোড়ল,313858
+AGRI00021,Rajshahi,Aman Rice,2023-07-15,2.17,19.0,False,আশুতোষ চৌধুরী,311062
+AGRI00022,Khulna,Aman Jute,2024-10-15,1.96,42.0,False,শুভ দেব,115102
+AGRI00023,Mymensingh,Boro Rice,2021-02-19,1.65,45.0,False,ইউসুফ আলি,459864
+AGRI00024,Khulna,Jute,2024-08-21,3.11,43.0,False,আলিয়া রায়,172103
+AGRI00025,Khulna,Boro Rice,2023-10-28,1.59,46.0,False,প্রদ্যুম্ন পোদ্দার,436867
+AGRI00026,Mymensingh,Aman Jute,2023-07-27,3.87,14.0,True,ইমন ইসলাম,427017
+AGRI00027,Chattogram,Aman Jute,2024-05-12,1.29,29.0,False,শুভ মজুমদার,179693
+AGRI00028,Rangpur,Aman Rice,2020-05-21,2.11,46.0,True,নয়ন হোসাইন,480330
+AGRI00029,Mymensingh,Aman Jute,2021-06-28,4.09,8.0,True,মুশফিক সুলতানা,58341
+AGRI00030,Barishal,Aman Jute,2022-10-23,3.01,20.0,False,একরামুল জাহান,222139
+AGRI00031,Rangpur,Aman Jute,2022-09-04,1.51,38.0,True,রাশেদুল সরকার,331289
+AGRI00032,Rangpur,Aman Jute,2020-11-25,0.91,47.0,False,রাহুল মন্ডল,126807
+AGRI00033,Rajshahi,Aman Jute,2021-09-25,1.04,36.0,True,মাধুরী মৃধা,444781
+AGRI00034,Mymensingh,Boro Rice,2024-07-15,1.82,14.0,False,আরিয়ান মৃধা,199046
+AGRI00035,,Boro Rice,2024-03-12,3.26,3.0,True,রাজ আওয়াল,372743
+AGRI00036,Rajshahi,Aman Jute,2022-02-21,2.9,47.0,False,অলোকা চৌধুরী,440774
+AGRI00037,Mymensingh,Aman Jute,2023-04-06,2.24,21.0,False,ইমন হোসাইন,402224
+AGRI00038,Barishal,Boro Jute,2023-07-17,1.11,16.0,False,মুনতাকিম প্রামানিক,176266
+AGRI00039,,Aman Jute,2022-09-04,4.11,30.0,False,রাজু বর্মন,296155
+AGRI00040,Rajshahi,Boro Rice,2022-03-21,3.92,30.0,False,বাকের কাদের,414456
+AGRI00041,Rajshahi,Boro Jute,2022-02-21,3.16,49.0,False,প্রদীপ বিশ্বাস,369801
+AGRI00042,Rajshahi,Boro Rice,2020-01-02,4.02,23.0,False,অনন্যা চৌধুরী,154251
+AGRI00043,Rajshahi,Jute,2024-01-06,2.61,24.0,True,বিদ্যা মজুমদার,32438
+AGRI00044,Mymensingh,Jute,2021-12-19,4.13,25.0,False,অর্ণব সিং,143491
+AGRI00045,Mymensingh,Aman Jute,2021-07-20,1.7,37.0,True,হৈমন্তী সাহা,376931
+AGRI00046,Rangpur,Aman Jute,2024-08-12,3.48,50.0,False,অলোকা চ্যাটার্জি,224977
+AGRI00047,Barishal,Aman Jute,2023-05-30,1.59,32.0,False,মিষ্টি দাস,386232
+AGRI00048,Rajshahi,Boro Jute,2021-11-02,1.04,9.0,True,করিম আলম,457510
+AGRI00049,Barishal,Aman Jute,2021-06-18,1.15,49.0,False,আদি মিত্র,282553
+AGRI00050,Barishal,Boro Rice,2020-05-04,2.9,6.0,False,অঞ্জনা হোসাইন,194371
+AGRI00051,Mymensingh,Boro Jute,2024-10-19,2.23,10.0,False,অন্তরা শুক্লা,201395
+AGRI00052,Mymensingh,Jute,2023-02-24,1.33,8.0,False,মিলা যাদব,123809
+AGRI00053,Khulna,Aman Jute,2021-03-25,3.05,2.0,False,অমল দে,93000
+AGRI00054,Rajshahi,Aman Jute,2023-02-10,4.15,3.0,False,রাজু জামান,222789
+AGRI00055,Rajshahi,Boro Rice,2023-10-27,2.36,21.0,True,একরামুল বিশ্বাস,39728
+AGRI00056,Barishal,Jute,2021-12-26,1.42,40.0,False,ঈশানি রাও,142426
+AGRI00057,Rajshahi,Aman Jute,2023-04-27,2.7,49.0,False,সাবের মজুমদার,397943
+AGRI00058,Barishal,Aman Jute,2021-06-15,3.04,47.0,False,মুনতাসির হক,416130
+AGRI00059,Rajshahi,Aman Jute,2021-06-15,0.8,50.0,False,অভিষেক রায়,262762
+AGRI00060,Rajshahi,Aman Jute,2020-04-06,1.55,49.0,False,মিলন মন্ডল,462965
+AGRI00061,Rajshahi,Boro Rice,2023-12-12,0.95,48.0,True,রাহুল আবদুল্লাহ,344163
+AGRI00062,Mymensingh,Boro Rice,2020-01-28,1.08,14.0,False,অর্ণব তালুকদার,71133
+AGRI00063,Mymensingh,Aman Jute,2023-01-29,2.41,22.0,True,আশ্বিনী বোস,214945
+AGRI00064,Mymensingh,Aman Jute,2022-07-14,2.98,47.0,False,আনন্দ গঙ্গোপাধ্যায়,305118
+AGRI00065,Mymensingh,Jute,2020-01-22,0.75,13.0,False,অনন্যা জামান,177027
+AGRI00066,Rajshahi,Aman Jute,2023-09-15,0.95,19.0,False,প্রশান্ত মন্ডল,215665
+AGRI00067,Rajshahi,Aman Jute,2024-06-15,2.65,,False,আয়ুষ চৌধুরী,474346
+AGRI00068,Barishal,Aman Rice,2024-04-13,2.17,30.0,True,দূর্গা মজুমদার,147518
+AGRI00069,Rajshahi,Aman Jute,2022-07-11,2.33,28.0,False,অদৃতা মোড়ল,436824
+AGRI00070,Rajshahi,Aman Jute,2020-09-26,2.71,5.0,False,মিষ্টি সেন,157341
+AGRI00071,Rajshahi,Aman Rice,2021-03-17,0.52,,True,মিথিলা তালুকদার,466537
+AGRI00072,Khulna,Aman Jute,2024-02-24,0.93,45.0,False,মোস্তাফিজ তালুকদার,348265
+AGRI00073,Rajshahi,Aman Rice,2021-05-27,0.5,32.0,False,প্রিতম দত্ত,244735
+AGRI00074,Mymensingh,Boro Rice,2020-06-21,1.36,17.0,True,রিনা ঠাকুর,385202
+AGRI00075,Khulna,Aman Jute,2021-09-13,2.22,1.0,False,রায়হান সিনহা,94197
+AGRI00076,Rajshahi,Aman Jute,2024-05-15,1.66,42.0,False,আরাধ্যা মোড়ল,24809
+AGRI00077,Mymensingh,Boro Jute,2022-12-05,1.02,35.0,False,ইমতিয়াজ জাহান,478691
+AGRI00078,Mymensingh,Aman Jute,2021-03-14,3.52,36.0,True,শাহজাহান বিশ্বাস,456391
+AGRI00079,Rangpur,Boro Jute,2020-03-12,2.01,8.0,False,অনিন্দিতা সিনহা,404718
+AGRI00080,Chattogram,Aman Rice,2020-10-23,2.14,46.0,False,একরামুল মজুমদার,202025
+AGRI00081,Khulna,Boro Rice,2022-04-11,2.09,17.0,False,অর্না ইসলাম,231259
+AGRI00082,Rangpur,Boro Jute,2021-09-06,1.11,5.0,False,বিনা যাদব,345381
+AGRI00083,Rangpur,Aman Jute,2022-09-23,2.5,22.0,False,একরামুল সরকার,219088
+AGRI00084,Rajshahi,Boro Rice,2021-08-25,2.0,31.0,False,মুনতাকিম মোড়ল,388730
+AGRI00085,Rajshahi,Aman Jute,2024-12-14,3.68,6.0,True,অহনা উদ্দিন,320465
+AGRI00086,Barishal,Boro Jute,2024-06-01,3.67,7.0,False,তুষার তালুকদার,267279
+AGRI00087,Dhaka,Aman Jute,2022-02-01,0.98,42.0,False,প্রিয়তি সিনহা,322403
+AGRI00088,Barishal,Aman Jute,2020-04-23,2.73,46.0,False,বিপাশা মুখার্জি,91327
+AGRI00089,Rajshahi,Aman Jute,2021-06-03,3.47,44.0,False,কাজল হুরাইরা,149242
+AGRI00090,Rajshahi,Aman Rice,2021-01-05,2.07,37.0,False,শুভ প্রামানিক,298024
+AGRI00091,Barishal,Boro Jute,2022-07-17,2.65,26.0,False,আশালতা রায়,163177
+AGRI00092,Chattogram,Boro Jute,2021-09-09,2.68,1.0,False,মিলা মোড়ল,435267
+AGRI00093,Rajshahi,Aman Jute,2022-06-11,2.9,18.0,False,খুশি চট্টোপাধ্যায়,240645
+AGRI00094,Barishal,Aman Jute,2020-07-09,1.11,9.0,False,রায়হান তাবাসসুম,239900
+AGRI00095,Rajshahi,Boro Rice,2022-05-13,2.9,28.0,False,এনামুল আলি,120543
+AGRI00096,Rajshahi,Aman Jute,2021-10-18,1.42,31.0,False,মিম ঠাকুর,233258
+AGRI00097,Rajshahi,Aman Jute,2022-06-23,3.99,9.0,False,কুনাল তালুকদার,247669
+AGRI00098,Khulna,Jute,2023-12-25,1.34,2.0,False,ঋষিতা মজুমদার,247867
+AGRI00099,Chattogram,Aman Rice,2020-04-26,2.94,7.0,False,অমল চৌধুরী,229891
+AGRI00100,Khulna,Boro Rice,2020-06-08,3.62,30.0,False,মুশফিক মৃধা,416546
+AGRI00101,Rajshahi,Aman Rice,2021-12-01,2.53,5.0,False,প্রিতম হাকিম,91264
+AGRI00102,Rajshahi,Aman Jute,2022-07-18,0.69,1.0,True,মনোজ মুখার্জি,183078
+AGRI00103,Rajshahi,Boro Rice,2021-08-02,1.66,3.0,False,আসাদ সরকার,315768
+AGRI00104,Mymensingh,Boro Rice,2021-02-22,0.63,31.0,False,কুনাল যাদব,262565
+AGRI00105,Chattogram,Jute,2022-07-28,2.06,30.0,False,শেখর সরকার,430349
+AGRI00106,Rajshahi,Aman Rice,2020-12-14,0.88,37.0,False,মৃনাল গাঙ্গুলি,69303
+AGRI00107,Khulna,Aman Jute,2023-02-24,3.92,23.0,False,আয়ুশি প্রামানিক,17145
+AGRI00108,Khulna,Jute,2024-10-07,3.67,21.0,False,বাসির হোসাইন,23536
+AGRI00109,Chattogram,Aman Jute,2022-07-23,3.39,2.0,False,প্রিয় হাকিম,454029
+AGRI00110,Rajshahi,Aman Jute,2021-01-04,3.44,37.0,True,বাঁধন আবদুল্লাহ,171389
+AGRI00111,Khulna,Aman Jute,2021-08-14,3.53,42.0,False,জয়ন্ত বিশ্বাস,254585
+AGRI00112,Chattogram,Jute,2023-09-30,4.04,12.0,False,বাঁধন হক,409524
+AGRI00113,Rajshahi,Aman Jute,2023-04-26,2.6,26.0,False,ইজাজ হাকিম,471678
+AGRI00114,Rajshahi,Aman Jute,2022-05-26,1.94,27.0,False,রাজু হক,47677
+AGRI00115,Rajshahi,Aman Rice,2020-06-30,0.6,,False,প্রিয়াঙ্কা কাদের,204774
+AGRI00116,Mymensingh,Aman Jute,2020-12-24,3.59,27.0,False,লতা আবদুল্লাহ,335234
+AGRI00117,Mymensingh,Aman Jute,2023-08-01,1.52,20.0,False,শাহাবাজ কাদের,271800
+AGRI00118,Khulna,Jute,2022-08-04,2.33,1.0,False,মনোজ তালুকদার,323536
+AGRI00119,Rangpur,Aman Jute,2023-08-01,0.86,3.0,False,লিটন প্রামানিক,418887
+AGRI00120,Barishal,Aman Rice,2022-01-16,1.07,38.0,False,রহিম মৃধা,445529
+AGRI00121,Rajshahi,Aman Jute,2022-08-01,0.89,42.0,False,মৃনাল মোড়ল,208165
+AGRI00122,Khulna,Aman Rice,2022-05-06,3.8,14.0,False,প্রিয়াঙ্কা উদ্দিন,439590
+AGRI00123,,Boro Jute,2024-05-14,2.28,21.0,True,নাইম জামান,231095
+AGRI00124,Barishal,Aman Rice,2020-07-07,3.9,14.0,False,আদি আক্তার,293722
+AGRI00125,Rajshahi,Aman Jute,2022-02-18,2.73,29.0,False,অজিত প্রধান,479010
+AGRI00126,Barishal,Boro Rice,2021-04-10,3.39,41.0,False,অর্পিতা বিশ্বাস,495708
+AGRI00127,Rajshahi,Aman Jute,2020-10-11,2.86,5.0,False,তুষার বিশ্বাস,431552
+AGRI00128,Mymensingh,Aman Jute,2020-02-18,1.16,40.0,False,মাধু সরকার,227511
+AGRI00129,Rajshahi,Aman Jute,2022-02-08,3.12,39.0,True,আসাদ তালুকদার,48281
+AGRI00130,Rajshahi,Boro Jute,2021-12-30,1.6,46.0,False,বিরাট মন্ডল,184897
+AGRI00131,Sylhet,Aman Jute,2020-11-11,2.01,3.0,False,নাইম তালুকদার,474905
+AGRI00132,Sylhet,Boro Rice,2024-04-19,1.06,50.0,False,আব্বাস আলম,317518
+AGRI00133,Mymensingh,Aman Jute,2020-08-29,1.02,,False,মিলা শুক্লা,314210
+AGRI00134,Mymensingh,Boro Rice,2024-02-02,1.44,20.0,False,শাহাবাজ বিশ্বাস,481927
+AGRI00135,Chattogram,Boro Rice,2020-09-20,3.14,27.0,False,দূর্গা দেব,309798
+AGRI00136,Rajshahi,Jute,2022-05-09,2.55,20.0,False,আরাধ্যা মিত্র,98353
+AGRI00137,Rajshahi,Aman Jute,2020-02-21,2.31,27.0,False,নয়ন মৃধা,11743
+AGRI00138,Rajshahi,Aman Rice,2021-01-21,3.4,29.0,False,আসাদ খাতুন,434757
+AGRI00139,Khulna,Aman Jute,2021-06-15,1.53,24.0,False,প্রিয়তি প্রামানিক,359817
+AGRI00140,Mymensingh,Boro Rice,2023-09-26,1.98,32.0,False,শ্রাবন্তী কুমার,114247
+AGRI00141,Rajshahi,Aman Jute,2020-04-20,2.99,28.0,False,শহিদুল মৃধা,111347
+AGRI00142,Khulna,Jute,2020-10-04,1.36,8.0,False,মিথিলা মন্ডল,365441
+AGRI00143,Rajshahi,Aman Jute,2023-12-24,1.73,28.0,False,সজীব আলি,45461
+AGRI00144,Khulna,Aman Jute,2020-11-10,2.67,12.0,False,কাজল রহমান,53398
+AGRI00145,,Aman Jute,2022-11-12,4.1,19.0,False,ইমতিয়াজ হোসাইন,233253
+AGRI00146,Rajshahi,Aman Rice,2024-09-10,1.63,12.0,False,হৈমন্তী মোড়ল,103789
+AGRI00147,Barishal,Boro Rice,2022-04-22,2.89,10.0,False,মিলন রাও,361720
+AGRI00148,Rajshahi,Aman Jute,2020-05-28,2.16,7.0,False,মিষ্টি হাকিম,195872
+AGRI00149,Rajshahi,Aman Jute,2024-07-20,3.58,31.0,False,আজম রহমান,145909
+AGRI00150,Mymensingh,Jute,2024-03-10,1.32,45.0,False,শুভশ্রী বিশ্বাস,436758

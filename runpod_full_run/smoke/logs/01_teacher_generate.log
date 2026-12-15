@@ -1,0 +1,14 @@
+2026-12-15 07:20:04 [01_teacher_generate] INFO loading teacher Qwen/Qwen3.8-27B @ 1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0
+2026-12-15 07:21:01 [01_teacher_generate] INFO teacher loaded in 56.6s
+2026-12-15 07:21:01 [01_teacher_generate] INFO STAGE 1a: designing 14 table schemas over 30 domains
+2026-12-15 07:21:24 [01_teacher_generate] INFO   generated 14 responses, 6640 tokens in 23.3s (285 tok/s)
+2026-12-15 07:21:24 [01_teacher_generate] INFO schemas ok: 14 / 14
+2026-12-15 07:21:24 [01_teacher_generate] INFO STAGE 1b: wrote 14 CSV tables to /workspace/smoke/data/tables
+2026-12-15 07:21:24 [01_teacher_generate] INFO STAGE 1c: teacher writes 8 (question, code) pairs per table
+2026-12-15 07:22:03 [01_teacher_generate] INFO   generated 14 responses, 11902 tokens in 38.7s (307 tok/s)
+2026-12-15 07:22:03 [01_teacher_generate] INFO raw generations: 111 items
+2026-12-15 07:22:03 [01_teacher_generate] INFO STAGE 1d: independent second code generation for agreement check
+2026-12-15 07:22:24 [01_teacher_generate] INFO   generated 111 responses, 5397 tokens in 20.5s (263 tok/s)
+2026-12-15 07:22:24 [01_teacher_generate] INFO STAGE 1e: executing 111 x 2 snippets in the sandbox
+2026-12-15 07:22:30 [01_teacher_generate] INFO filter results: {"tables": 14, "raw_items": 111, "kept": 92, "discard_rate": 0.171, "reasons": {"kept": 92, "two_generations_disagree": 16, "gold_code_error": 1, "second_generation_failed": 2}, "kept_by_form": {"banglish": 40, "bangla": 33, "mixed": 19}, "kept_by_category": {"filter": 26, "groupby": 14, "pivot": 8, "date": 12, "string": 11, "multi-step": 13, "join": 8}, "minutes": 2.4}
+2026-12-15 07:22:30 [01_teacher_generate] INFO DONE step 1 in 2.4 min

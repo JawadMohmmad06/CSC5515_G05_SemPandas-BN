@@ -1,0 +1,37 @@
+2026-12-15 07:36:27 [vote_analyze] INFO members: ['ft3b', 'base3b', 'qwen3_4b'] | splits: {'dev': 12, 'test_unseen': 12, 'test_seen': 12, 'human': 12}
+2026-12-15 07:36:27 [vote_analyze] INFO dev weights: {'ft3b': 0.5, 'base3b': 0.667, 'qwen3_4b': 0.667}
+2026-12-15 07:36:27 [vote_analyze] INFO abstention threshold (from dev): 0.50
+2026-12-15 07:36:28 [vote_analyze] INFO wrote /workspace/smoke/results/vote/VOTE_RESULTS.md
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_unseen single:ft3b      75.0%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_unseen single:base3b    75.0%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_unseen single:qwen3_4b  75.0%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_unseen sc6:ft3b         75.0%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_unseen sc6:base3b       75.0%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_unseen sc6:qwen3_4b     75.0%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_unseen cross6           75.0%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_unseen cross6_w         75.0%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_unseen cross5_no_ft     75.0%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_unseen all36_w          75.0%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_unseen oracle6          75.0%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_seen single:ft3b      75.0%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_seen single:base3b    83.3%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_seen single:qwen3_4b  91.7%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_seen sc6:ft3b         75.0%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_seen sc6:base3b       83.3%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_seen sc6:qwen3_4b     91.7%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_seen cross6           83.3%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_seen cross6_w         83.3%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_seen cross5_no_ft     83.3%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_seen all36_w          75.0%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT test_seen oracle6          91.7%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT human single:ft3b      41.7%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT human single:base3b    66.7%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT human single:qwen3_4b  66.7%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT human sc6:ft3b         41.7%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT human sc6:base3b       66.7%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT human sc6:qwen3_4b     66.7%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT human cross6           66.7%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT human cross6_w         66.7%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT human cross5_no_ft     66.7%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT human all36_w          75.0%
+2026-12-15 07:36:28 [vote_analyze] INFO RESULT human oracle6          83.3%

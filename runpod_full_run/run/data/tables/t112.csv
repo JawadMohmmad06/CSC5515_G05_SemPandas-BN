@@ -1,0 +1,151 @@
+shipment_id,shipment_date,buyer_country,garment_category,quantity_units,unit_price_usd,exporter_jela,vessel_name,customs_cleared
+BD-EXP00001,2024-04-25,France,Polo Shirts,32822,44.58,Narayanganj,"Roberson, Calhoun and Franklin",True
+BD-EXP00002,2024-05-19,France,T-Shirts,3264,41.45,Narayanganj,Garrison-Watson,True
+BD-EXP00003,2024-07-25,USA,T-Shirts,47476,13.62,Dhaka,"Maldonado, Obrien and Hernandez",False
+BD-EXP00004,2024-11-09,USA,,34311,15.26,Gazipur,Reynolds-Ortiz,True
+BD-EXP00005,2024-03-13,UK,T-Shirts,41223,21.42,Dhaka,Blanchard Inc,True
+BD-EXP00006,2024-07-30,Canada,Jeans,43183,20.36,Chattogram,Winters LLC,True
+BD-EXP00007,2024-11-12,France,Dresses,47752,42.14,Narayanganj,White-Garza,True
+BD-EXP00008,2024-11-12,UK,T-Shirts,27691,10.59,Narayanganj,"Bates, Palmer and Ochoa",False
+BD-EXP00009,2024-11-07,Canada,Jeans,20604,37.77,Dhaka,Ellison Inc,True
+BD-EXP00010,2024-03-20,UK,Dresses,19315,27.16,Dhaka,Parker LLC,True
+BD-EXP00011,2024-02-22,France,Hoodies,48906,32.58,Cumilla,"Campbell, Lang and Lynn",True
+BD-EXP00012,2024-02-15,Canada,Dresses,49443,43.88,Narayanganj,Cross LLC,True
+BD-EXP00013,2024-06-21,UK,T-Shirts,5999,3.72,Cumilla,Jackson-Olson,True
+BD-EXP00014,2024-10-15,France,Dresses,25883,10.61,Dhaka,Velasquez-Blackwell,True
+BD-EXP00015,2024-04-01,USA,Jeans,18310,7.88,Narayanganj,Smith and Sons,False
+BD-EXP00016,2024-12-10,Canada,Hoodies,33317,2.96,Chattogram,Patrick and Sons,True
+BD-EXP00017,2024-10-20,USA,T-Shirts,45468,10.02,Narayanganj,"Sandoval, Villegas and Stokes",True
+BD-EXP00018,2024-02-02,Germany,Dresses,8903,9.08,Chattogram,Rose-Meyer,True
+BD-EXP00019,2024-03-11,Canada,Dresses,11378,17.33,Cumilla,Norman-Berry,True
+BD-EXP00020,2024-06-05,Germany,Polo Shirts,29380,43.31,Narayanganj,Brennan Inc,True
+BD-EXP00021,2024-08-19,Germany,Hoodies,18843,21.96,Chattogram,Dunn LLC,True
+BD-EXP00022,2024-08-26,UK,Dresses,3398,33.99,Narayanganj,"Moore, Hernandez and Phillips",True
+BD-EXP00023,2024-10-18,USA,Polo Shirts,30531,39.79,Chattogram,Merritt-Fowler,False
+BD-EXP00024,2024-03-07,USA,Jeans,19426,7.13,Narayanganj,"Terry, Patterson and Mcintyre",True
+BD-EXP00025,2024-12-30,France,Polo Shirts,15107,27.5,Narayanganj,Flynn PLC,False
+BD-EXP00026,2024-08-05,Canada,Sweaters,31887,9.87,Cumilla,Taylor and Sons,False
+BD-EXP00027,2024-09-20,Italy,Dresses,19387,28.35,Narayanganj,Rodriguez Inc,False
+BD-EXP00028,2024-08-22,Canada,T-Shirts,20074,7.03,Cumilla,Baker-Hill,True
+BD-EXP00029,2024-05-23,USA,Polo Shirts,31151,28.62,Chattogram,Torres-Austin,True
+BD-EXP00030,2024-02-03,France,T-Shirts,3431,40.63,Cumilla,"Zamora, Vasquez and Hickman",True
+BD-EXP00031,2024-09-09,USA,Hoodies,17020,34.57,Dhaka,Bowman-Rodriguez,True
+BD-EXP00032,2024-10-15,Germany,Dresses,31565,16.09,Narayanganj,Blair Ltd,True
+BD-EXP00033,2024-06-01,France,Polo Shirts,14224,7.2,Cumilla,Nguyen and Sons,True
+BD-EXP00034,2024-12-20,Germany,Hoodies,40167,29.1,Cumilla,Harris PLC,True
+BD-EXP00035,2024-03-14,Canada,Polo Shirts,48431,23.11,Gazipur,"Cannon, Moody and Pham",True
+BD-EXP00036,2024-11-22,France,Dresses,19561,6.69,Cumilla,Green-Stout,True
+BD-EXP00037,2024-10-26,USA,T-Shirts,27480,31.74,Cumilla,Khan-Peterson,True
+BD-EXP00038,2024-05-05,Canada,Jeans,14897,40.19,Dhaka,Lewis-Palmer,False
+BD-EXP00039,2024-06-02,USA,T-Shirts,38851,40.72,Cumilla,"Crawford, Moore and Spence",True
+BD-EXP00040,2024-11-08,UK,Jeans,41059,33.38,Cumilla,"Wilson, Parks and Vance",True
+BD-EXP00041,2024-08-25,UK,T-Shirts,7672,28.52,Narayanganj,Lopez LLC,True
+BD-EXP00042,2024-08-18,Canada,Sweaters,36557,32.5,Dhaka,"Gonzalez, Young and Smith",True
+BD-EXP00043,2024-09-23,Japan,T-Shirts,13380,41.3,Cumilla,Sims-Hill,False
+BD-EXP00044,2024-05-25,France,T-Shirts,3145,20.21,Cumilla,"Mathews, Lindsey and Chavez",True
+BD-EXP00045,2024-04-08,UK,T-Shirts,31771,4.73,Dhaka,"Munoz, Torres and Dunn",True
+BD-EXP00046,2024-04-29,Canada,Hoodies,19317,16.9,Cumilla,Shaw Inc,True
+BD-EXP00047,2024-04-21,Canada,T-Shirts,43209,39.64,Cumilla,Thomas-Smith,True
+BD-EXP00048,2024-03-07,Germany,Sweaters,9118,39.57,Narayanganj,"Ellis, Montgomery and Chavez",False
+BD-EXP00049,2024-09-08,Canada,T-Shirts,42063,33.67,Cumilla,Young-Allison,True
+BD-EXP00050,2024-10-24,France,Polo Shirts,7179,27.38,Dhaka,Garcia-Richardson,True
+BD-EXP00051,2024-06-01,Canada,Polo Shirts,9791,10.56,Dhaka,"Shea, Wallace and Davis",True
+BD-EXP00052,2024-04-16,Italy,T-Shirts,10081,24.01,Narayanganj,Robbins and Sons,True
+BD-EXP00053,2024-02-17,USA,Polo Shirts,22546,18.94,Narayanganj,Gilmore-Moore,True
+BD-EXP00054,2024-10-27,USA,Polo Shirts,42596,27.99,Gazipur,"Khan, Price and Melendez",False
+BD-EXP00055,2024-09-10,USA,Dresses,46275,28.42,Narayanganj,Turner-Hardy,True
+BD-EXP00056,2024-07-14,USA,Hoodies,19820,36.78,Narayanganj,Braun-Alexander,True
+BD-EXP00057,2024-05-09,Canada,T-Shirts,26883,32.42,Dhaka,"Villa, Cooper and Gonzales",False
+BD-EXP00058,2024-08-20,USA,Sweaters,40581,19.4,Dhaka,Boyd Inc,True
+BD-EXP00059,2024-07-19,France,Dresses,20171,41.85,Narayanganj,Pearson-Perry,True
+BD-EXP00060,2024-02-17,Italy,Polo Shirts,41307,3.5,Narayanganj,Ross-Bowman,True
+BD-EXP00061,2024-05-10,Italy,Dresses,8769,22.46,Dhaka,"Martinez, Price and Rivas",True
+BD-EXP00062,2024-11-11,Canada,Polo Shirts,20926,,Dhaka,"Perez, Torres and Chambers",True
+BD-EXP00063,2024-01-30,Canada,Dresses,24258,6.43,Narayanganj,Cameron Ltd,True
+BD-EXP00064,2024-06-17,Germany,Hoodies,23211,22.19,Cumilla,"Baker, Martin and Moreno",False
+BD-EXP00065,2024-11-20,Canada,T-Shirts,14895,20.84,Dhaka,Hamilton-Johnson,True
+BD-EXP00066,2024-03-30,UK,Polo Shirts,29318,5.52,Cumilla,Cabrera LLC,True
+BD-EXP00067,2024-04-26,France,T-Shirts,14534,40.5,Cumilla,"Nelson, Rodgers and Davenport",False
+BD-EXP00068,2024-06-07,Canada,T-Shirts,17110,26.45,Gazipur,"Joseph, Miller and Brown",True
+BD-EXP00069,2024-03-09,Canada,Sweaters,46040,10.95,Cumilla,Nguyen and Sons,True
+BD-EXP00070,2024-03-16,France,T-Shirts,48322,9.13,Cumilla,Nunez-Howard,True
+BD-EXP00071,2024-02-05,Canada,T-Shirts,37443,12.67,Narayanganj,"Palmer, Mack and Rivera",False
+BD-EXP00072,2024-03-18,UK,Sweaters,40767,16.9,Cumilla,"Smith, Mckay and Carrillo",True
+BD-EXP00073,2024-04-11,Canada,T-Shirts,14432,18.48,Narayanganj,"Graham, Rivera and Smith",True
+BD-EXP00074,2024-10-31,Canada,Sweaters,33962,22.59,Dhaka,"Francis, Savage and Pierce",True
+BD-EXP00075,2024-07-30,Canada,Dresses,24286,33.03,Chattogram,"Cole, Macdonald and Rogers",True
+BD-EXP00076,2024-05-19,Canada,Sweaters,49008,12.23,Narayanganj,Anderson-Smith,True
+BD-EXP00077,2024-09-17,USA,Jeans,42009,13.13,Narayanganj,Wilson-Roberts,True
+BD-EXP00078,2024-08-31,UK,Sweaters,40763,36.87,Cumilla,Martinez-Thompson,True
+BD-EXP00079,2024-05-23,Canada,Dresses,47427,6.14,Dhaka,"Dean, Jennings and Hughes",True
+BD-EXP00080,2024-10-28,France,T-Shirts,15045,28.29,Dhaka,"Hill, Wright and Johnson",True
+BD-EXP00081,2024-05-17,France,Dresses,20446,25.95,Dhaka,"Case, Steele and Forbes",True
+BD-EXP00082,2024-03-16,USA,Dresses,14169,23.25,Cumilla,Green-Long,True
+BD-EXP00083,2024-09-21,Germany,Polo Shirts,2429,42.43,Cumilla,Bennett and Sons,False
+BD-EXP00084,2024-01-05,France,T-Shirts,3447,20.5,Gazipur,Martin-Black,True
+BD-EXP00085,2024-04-04,France,Sweaters,8797,23.79,Dhaka,Martinez-Sanders,True
+BD-EXP00086,2024-01-29,Germany,Dresses,25293,30.81,Narayanganj,May-Palmer,True
+BD-EXP00087,2024-11-05,UK,Polo Shirts,36696,7.77,Narayanganj,Wiley Ltd,True
+BD-EXP00088,2024-10-05,France,Dresses,24642,31.86,Cumilla,Snow-Garner,True
+BD-EXP00089,2024-12-21,Italy,Dresses,48017,16.8,Dhaka,Jordan-Carter,True
+BD-EXP00090,2024-08-25,Germany,T-Shirts,34966,29.65,Narayanganj,Hardin-Knight,True
+BD-EXP00091,2024-07-02,Canada,T-Shirts,12866,10.59,Dhaka,Sutton-Price,True
+BD-EXP00092,2024-04-16,Italy,Dresses,34434,14.74,Dhaka,Tran-Anderson,True
+BD-EXP00093,2024-12-11,Italy,Polo Shirts,8140,40.64,Dhaka,"Fisher, Day and Carroll",True
+BD-EXP00094,2024-10-10,USA,T-Shirts,5257,19.38,Narayanganj,Rivera-Hill,True
+BD-EXP00095,2024-11-17,Italy,Polo Shirts,41431,9.7,Cumilla,Kelly-Schwartz,True
+BD-EXP00096,2024-01-15,France,Sweaters,7901,8.77,Cumilla,"Brown, Osborn and Jones",True
+BD-EXP00097,2024-05-18,USA,Hoodies,16775,30.71,Cumilla,Lowery and Sons,False
+BD-EXP00098,2024-02-04,Germany,Dresses,45077,43.94,Narayanganj,Douglas Inc,True
+BD-EXP00099,2024-04-18,UK,T-Shirts,14395,7.88,Chattogram,Foster and Sons,True
+BD-EXP00100,2024-10-11,USA,Sweaters,43572,29.47,Narayanganj,Robinson-Beasley,True
+BD-EXP00101,2024-08-18,Canada,T-Shirts,11561,13.2,Cumilla,Caldwell-Stanley,True
+BD-EXP00102,2024-01-21,USA,Polo Shirts,11599,42.41,Chattogram,Fischer-Hernandez,False
+BD-EXP00103,2024-12-10,France,T-Shirts,38001,5.33,Narayanganj,Rivera-Hansen,True
+BD-EXP00104,2024-06-22,Canada,T-Shirts,19766,15.08,Chattogram,Stephens Inc,True
+BD-EXP00105,2024-12-20,Germany,Sweaters,36574,12.99,Narayanganj,Jones-Rodriguez,True
+BD-EXP00106,2024-01-21,Canada,Dresses,35256,10.26,Chattogram,"Proctor, Jarvis and Mueller",True
+BD-EXP00107,2024-08-21,Germany,T-Shirts,22173,16.6,Chattogram,Miles-Jackson,True
+BD-EXP00108,2024-10-04,Canada,Hoodies,3328,31.88,Dhaka,Jennings and Sons,True
+BD-EXP00109,2024-07-31,France,Polo Shirts,48008,3.75,Narayanganj,"Crawford, Martin and Hudson",True
+BD-EXP00110,2024-10-12,Germany,T-Shirts,42907,41.56,Narayanganj,"Hampton, Burns and Ortega",True
+BD-EXP00111,2024-02-16,USA,T-Shirts,5823,37.45,Narayanganj,Hardy Inc,True
+BD-EXP00112,2024-11-07,France,,29170,24.05,Cumilla,Kemp-Gordon,True
+BD-EXP00113,2024-03-23,Italy,Sweaters,48586,29.65,Chattogram,Harris Group,True
+BD-EXP00114,2024-03-07,France,T-Shirts,42356,5.85,Chattogram,Parker LLC,False
+BD-EXP00115,2024-05-29,USA,Hoodies,36716,32.63,Dhaka,"Holland, Lopez and Frazier",True
+BD-EXP00116,2024-12-07,France,Dresses,18788,18.47,Narayanganj,Brooks PLC,True
+BD-EXP00117,2024-09-29,Germany,T-Shirts,47166,20.86,Cumilla,"Cole, Martinez and Salazar",True
+BD-EXP00118,2024-04-21,UK,Dresses,5654,20.2,Narayanganj,Rose Group,True
+BD-EXP00119,2024-09-21,USA,,23142,3.24,Gazipur,"Reed, Evans and Harris",True
+BD-EXP00120,2024-03-24,USA,Dresses,24407,16.88,Cumilla,"Figueroa, Hoffman and Franco",True
+BD-EXP00121,2024-07-10,Canada,T-Shirts,40517,3.98,Dhaka,Hill LLC,True
+BD-EXP00122,2024-06-12,Canada,Dresses,28633,8.45,Dhaka,"Hernandez, Elliott and Gregory",True
+BD-EXP00123,2024-11-20,USA,Jeans,18087,9.33,Cumilla,Jimenez-Watson,True
+BD-EXP00124,2024-10-31,UK,Jeans,1294,41.88,Chattogram,Lee and Sons,True
+BD-EXP00125,2024-10-17,USA,T-Shirts,29934,34.0,Chattogram,Velez-Conner,True
+BD-EXP00126,2024-05-30,Germany,Sweaters,19676,5.48,Narayanganj,"Munoz, Holmes and Lawrence",True
+BD-EXP00127,2024-04-17,Italy,Sweaters,5166,5.6,Dhaka,Baxter-Bennett,True
+BD-EXP00128,2024-07-19,Germany,Dresses,16853,39.84,Narayanganj,Roberson-Mccullough,True
+BD-EXP00129,2024-02-05,Canada,T-Shirts,33135,42.81,Dhaka,Whitehead Inc,True
+BD-EXP00130,2024-06-07,USA,Hoodies,20501,5.41,Narayanganj,Ray LLC,True
+BD-EXP00131,2024-10-17,USA,Hoodies,28742,,Gazipur,Olson Ltd,True
+BD-EXP00132,2024-10-28,Canada,T-Shirts,14543,41.04,Narayanganj,Anthony Inc,True
+BD-EXP00133,2024-11-22,France,Dresses,4913,18.81,Dhaka,Miller LLC,False
+BD-EXP00134,2024-07-17,Canada,Sweaters,17851,33.07,Narayanganj,Bennett-Tate,True
+BD-EXP00135,2024-01-11,USA,Sweaters,12149,9.17,Narayanganj,Mendoza-Le,True
+BD-EXP00136,2024-10-19,France,Sweaters,38938,18.34,Chattogram,"Hartman, Henderson and Rodriguez",True
+BD-EXP00137,2024-08-27,USA,Sweaters,30836,14.53,Cumilla,Vargas-Smith,True
+BD-EXP00138,2024-06-28,USA,Dresses,8730,14.29,Narayanganj,"Bush, Case and Baker",True
+BD-EXP00139,2024-02-21,Germany,Dresses,38223,43.65,Narayanganj,Andrews-Camacho,True
+BD-EXP00140,2024-04-01,France,Dresses,19593,44.35,Narayanganj,"Ayala, Meza and Harper",True
+BD-EXP00141,2024-05-14,France,Jeans,29667,4.69,Cumilla,"Patton, Hawkins and Butler",True
+BD-EXP00142,2024-03-09,Italy,T-Shirts,15004,16.44,Narayanganj,Rodgers LLC,True
+BD-EXP00143,2024-09-07,Canada,Polo Shirts,20158,31.32,Dhaka,"Thomas, Duncan and Daniels",True
+BD-EXP00144,2024-08-19,Canada,Jeans,15846,37.96,Dhaka,"Wilcox, Moore and Zamora",True
+BD-EXP00145,2024-11-21,Italy,T-Shirts,22038,16.81,Dhaka,"Welch, Thomas and Haynes",True
+BD-EXP00146,2024-07-12,USA,Dresses,21486,41.52,Narayanganj,Reynolds Ltd,True
+BD-EXP00147,2024-05-27,Canada,T-Shirts,34580,7.37,Chattogram,"Christensen, Thomas and Carroll",True
+BD-EXP00148,2024-10-23,USA,Dresses,24388,42.96,Gazipur,Phillips-Howard,True
+BD-EXP00149,2024-12-15,USA,Hoodies,44089,24.66,Narayanganj,Powers Ltd,True
+BD-EXP00150,2024-10-01,Italy,T-Shirts,35266,26.31,Dhaka,Ross-Bishop,True

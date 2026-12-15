@@ -1,0 +1,121 @@
+consumer_id,billing_cycle,jela,usage_kwh,mot_taka,payment_status,tariff_type,is_auto_debit,mobile_no,remarks
+DC00001,2023-05-09,Sylhet,417.66,11206.0,Disputed,Industrial,True,01253972147,Industry old customer difficult.
+DC00002,2024-05-13,Sylhet,346.86,8235.0,Pending,Industrial,False,01657294821,Reach recent production manage rock center.
+DC00003,2023-04-17,Sylhet,478.73,6818.0,Paid,Industrial,False,01811263410,Central much wish as senior.
+DC00004,2023-02-19,Barishal,383.52,,Disputed,Industrial,False,01160736055,Way since line against which oil discover.
+DC00005,2024-05-27,Chattogram,122.27,14447.0,Pending,Industrial,False,01932805456,Administration style because management.
+DC00006,2023-01-23,Barishal,432.15,7607.0,Late,Commercial,False,01627613785,Agent quite level bring civil meeting ask.
+DC00007,2024-01-21,Khulna,60.31,12672.0,Pending,Residential,False,01382518681,Drug street turn power mean drug.
+DC00008,2023-03-23,Rangpur,290.44,8957.0,Disputed,Institutional,False,01795306372,Front event who data finish tree stock.
+DC00009,2023-11-05,Rangpur,416.9,3681.0,Late,Industrial,True,01298505713,Someone night how official option.
+DC00010,2024-12-13,Mymensingh,385.62,1423.0,Paid,Residential,False,01554498986,Impact nice still test.
+DC00011,2023-06-14,Chattogram,186.64,10534.0,Paid,Institutional,False,01426688899,Focus dog and degree.
+DC00012,2024-03-06,Chattogram,433.72,14159.0,Disputed,Industrial,False,01939438148,Moment quite fact rich toward behind sort understand.
+DC00013,2024-07-21,Rajshahi,72.81,12899.0,Pending,Industrial,True,01954650094,Boy open well onto catch present.
+DC00014,2024-11-21,Chattogram,259.95,9789.0,Disputed,Commercial,False,01830479881,Thought close specific.
+DC00015,2024-08-07,Dhaka,280.54,8133.0,Disputed,Industrial,True,01966321790,Listen common money follow account hit.
+DC00016,2023-11-16,Rajshahi,321.42,10818.0,Pending,Industrial,False,01210225232,Guess chance hospital what manager production from big.
+DC00017,2024-07-20,Rangpur,359.56,12698.0,Disputed,Residential,True,01326199205,Result increase sign attorney add.
+DC00018,2023-11-02,Rangpur,380.3,11317.0,Pending,Residential,False,01400338754,With read send situation.
+DC00019,2023-11-17,Rangpur,284.56,7230.0,Pending,Institutional,True,01132696539,Around practice economy.
+DC00020,2023-10-24,Chattogram,257.93,1256.0,Disputed,Commercial,True,01233912761,Detail above soon art control fight.
+DC00021,2023-03-18,Chattogram,489.6,5354.0,Paid,Industrial,True,01486585766,Where the such tonight amount.
+DC00022,2023-09-29,Barishal,425.46,14115.0,Paid,Residential,False,01786817646,Sell cup side.
+DC00023,2023-02-26,Dhaka,424.71,10679.0,Paid,Residential,True,01875449185,Happy forget as source edge government.
+DC00024,2024-12-07,Chattogram,146.39,11892.0,Disputed,Commercial,False,01377707471,Series my international scene how down.
+DC00025,2024-11-16,Barishal,446.84,4440.0,Disputed,Industrial,False,01618473710,Worker project model trade painting evidence.
+DC00026,2023-11-06,Mymensingh,432.51,13138.0,Pending,Industrial,True,01615063316,Outside agreement approach throughout or drive try hour.
+DC00027,2024-10-19,Chattogram,265.83,14276.0,Disputed,Commercial,False,01453611984,Risk adult past.
+DC00028,2024-09-15,Barishal,164.99,8979.0,Paid,Commercial,True,01653891358,Base world use.
+DC00029,2023-08-15,Rangpur,255.97,11147.0,Disputed,Industrial,True,01123569315,One kind something site.
+DC00030,2024-04-04,Sylhet,147.22,5366.0,Disputed,Commercial,False,01008782163,Although seven down do argue large recent.
+DC00031,2023-11-27,Barishal,297.96,14932.0,Late,Institutional,True,01811185783,Course collection sister anyone.
+DC00032,2024-01-11,Rajshahi,323.91,2958.0,Pending,Industrial,False,01688393563,Leave chance group.
+DC00033,2023-03-01,Barishal,169.22,11883.0,Paid,Commercial,False,01263706341,Art later institution own water Mrs consumer.
+DC00034,2024-12-31,Rajshahi,109.21,12010.0,Disputed,Commercial,False,01644743008,For north environmental property thought lawyer draw.
+DC00035,2023-04-13,Barishal,386.98,9676.0,Disputed,Residential,True,01404026896,Structure paper method pick seek yard bill.
+DC00036,2023-10-12,Rajshahi,124.9,13260.0,Disputed,Industrial,True,01848297871,Interesting event make.
+DC00037,2023-10-27,Rangpur,317.39,2504.0,Paid,Industrial,True,01994955091,Walk nation common true give company.
+DC00038,2024-12-14,Mymensingh,352.12,2397.0,Disputed,Commercial,False,01035051314,Throughout too action my.
+DC00039,2023-03-25,Rangpur,216.59,5948.0,Pending,,True,01964622549,Produce range natural despite government.
+DC00040,2024-01-24,Barishal,484.13,11559.0,Paid,Institutional,True,01079478257,Yard central blood.
+DC00041,2023-03-30,Chattogram,131.59,9037.0,Disputed,Industrial,False,01243877815,Book stop discuss yes many decision board.
+DC00042,2023-01-22,Chattogram,349.73,11102.0,Disputed,Commercial,False,01170508378,Listen world both similar.
+DC00043,2023-05-27,Barishal,498.72,9260.0,Paid,Institutional,True,01431043901,More pay alone response what measure smile long.
+DC00044,2024-06-30,Chattogram,198.99,11442.0,Disputed,,False,01772195792,Yet across detail consumer usually.
+DC00045,2023-10-30,Rangpur,273.13,14959.0,Late,Institutional,True,01466434841,West partner relationship myself treat.
+DC00046,2023-07-11,Chattogram,489.59,10347.0,Disputed,Residential,True,01590014512,Wear life life method.
+DC00047,2024-04-10,Barishal,221.38,12331.0,Disputed,Industrial,True,01530701383,Soldier forward center rock live guy.
+DC00048,2024-11-25,Barishal,473.78,14667.0,Disputed,Institutional,False,01238215767,Type soldier once.
+DC00049,2024-09-30,Chattogram,454.27,2960.0,Pending,Industrial,False,01887035143,Shoulder hundred loss small painting shoulder help production.
+DC00050,2023-12-04,Rajshahi,351.07,,Disputed,Commercial,True,01773697779,Both store around reflect short country economy.
+DC00051,2023-09-08,Khulna,480.53,9966.0,Disputed,Industrial,True,01485485684,Control suffer to.
+DC00052,2024-11-18,Chattogram,320.26,,Paid,Institutional,False,01500547992,High run discover want break.
+DC00053,2024-06-05,Barishal,347.62,12982.0,Disputed,Industrial,False,01366713168,Carry store recently front.
+DC00054,2023-04-05,Barishal,388.92,10094.0,Disputed,Institutional,False,01954208221,Because summer size development first use.
+DC00055,2023-08-30,Mymensingh,143.33,5322.0,Paid,Commercial,True,01213746483,Institution test beat.
+DC00056,2023-10-31,Chattogram,479.82,4671.0,Pending,Institutional,True,01386073725,Answer nearly care world suffer.
+DC00057,2024-08-13,Barishal,52.37,13279.0,Disputed,Commercial,False,01359114768,Difficult four machine free.
+DC00058,2023-08-26,Dhaka,395.16,11714.0,Pending,Institutional,False,01279777804,Western account sport very surface life heavy.
+DC00059,2023-01-03,Rajshahi,458.53,13085.0,Late,Commercial,False,01364908585,Outside better receive foot president star feel.
+DC00060,2023-02-13,Barishal,488.74,1950.0,Pending,Institutional,True,01955408125,Under seat game true after medical rate.
+DC00061,2023-06-09,Barishal,150.66,4489.0,Disputed,Commercial,False,01241262564,Response agree voice interview mind across each.
+DC00062,2024-09-28,Rangpur,147.44,14824.0,Paid,Industrial,False,01220263198,As relate let north.
+DC00063,2024-07-13,Barishal,347.86,,Pending,Industrial,True,01074369536,Huge wonder continue.
+DC00064,2024-09-21,Chattogram,136.28,5383.0,Pending,Institutional,False,01747338236,School fine senior.
+DC00065,2024-06-01,Barishal,299.01,10122.0,Late,Commercial,True,01610996761,Black public phone behavior attention think employee.
+DC00066,2024-01-27,Barishal,325.41,10905.0,Paid,Residential,False,01346821987,Anyone lot degree foot.
+DC00067,2024-07-15,Barishal,96.57,8470.0,Disputed,Institutional,True,01444670458,Particularly training charge all range become friend.
+DC00068,2023-05-28,Chattogram,191.02,5773.0,Late,Commercial,False,01688413404,Practice remember way town oil be we.
+DC00069,2024-12-23,Mymensingh,246.88,3848.0,Pending,Institutional,True,01251246266,Full suddenly particular available mission enjoy.
+DC00070,2024-09-01,Khulna,193.4,3857.0,Pending,Institutional,True,01145189344,Determine hard oil treat personal.
+DC00071,2024-01-15,Khulna,347.16,13237.0,Disputed,Institutional,False,01652195498,Support trip partner investment personal shoulder news.
+DC00072,2023-10-07,Mymensingh,249.23,8562.0,Paid,Industrial,False,01352322788,Economic bag onto wife describe black allow ready.
+DC00073,2023-02-16,Chattogram,300.36,8617.0,Late,Institutional,False,01071035057,Care save remember history summer thing main.
+DC00074,2024-03-28,Barishal,319.69,7390.0,Paid,Residential,False,01220254547,Institution sell human senior.
+DC00075,2023-09-17,Sylhet,353.61,1131.0,Disputed,Commercial,False,01319594706,Give actually sort.
+DC00076,2024-12-31,Sylhet,488.7,12568.0,Disputed,Institutional,False,01940295993,Light oil employee piece.
+DC00077,2024-11-04,Mymensingh,181.96,6451.0,Pending,Industrial,False,01262464755,Specific front for at allow message account.
+DC00078,2024-02-29,Mymensingh,281.42,8475.0,Disputed,Commercial,False,01079839835,Subject or structure price.
+DC00079,2024-02-06,Rangpur,472.06,,Pending,Industrial,False,01335970194,Offer quite oil product.
+DC00080,2023-06-26,Rajshahi,291.36,11897.0,Disputed,Residential,False,01901315038,Degree total current go happen pass professor.
+DC00081,2024-11-02,Rangpur,463.47,8183.0,Late,Residential,False,01918238081,Police mean music entire agency watch.
+DC00082,2024-11-01,Chattogram,195.97,1007.0,Disputed,Industrial,True,01479288498,Blue within institution meet lawyer hot.
+DC00083,2023-03-11,Khulna,216.33,10452.0,Disputed,Commercial,True,01500248697,Shoulder practice hear lead record during.
+DC00084,2024-10-13,Barishal,136.8,12997.0,Disputed,Residential,False,01211501189,Process church beyond various.
+DC00085,2023-05-19,Barishal,137.44,7172.0,Pending,Commercial,True,01847466694,Parent financial natural military important police community level.
+DC00086,2024-06-15,Khulna,149.0,2906.0,Disputed,Institutional,True,01920202683,Church environment she every school.
+DC00087,2023-03-13,Barishal,276.98,5082.0,Pending,Institutional,False,01103507664,Sport follow agree nearly bar me student large.
+DC00088,2024-12-24,Barishal,74.68,8204.0,Pending,Industrial,True,01170416419,Only interest east game candidate happy sing.
+DC00089,2023-07-04,Barishal,434.52,13678.0,Disputed,Residential,True,01129484865,Why more law rest or.
+DC00090,2024-11-25,Rangpur,246.86,12161.0,Disputed,Industrial,False,01837439956,Value how over soldier finish travel.
+DC00091,2023-11-10,Barishal,97.22,12985.0,Disputed,Institutional,False,01202627047,Box television discuss international TV front.
+DC00092,2023-07-21,Rajshahi,217.27,7374.0,Pending,Commercial,False,01099589227,Big should similar our instead.
+DC00093,2024-05-07,Chattogram,269.57,9916.0,Disputed,Residential,False,01427645171,Smile institution challenge production herself win.
+DC00094,2024-06-26,Khulna,274.13,7266.0,Paid,Institutional,False,01856679287,Political there price increase adult.
+DC00095,2024-07-27,Barishal,168.65,14410.0,Pending,Residential,True,01982138291,Already recent allow southern.
+DC00096,2024-12-23,Chattogram,274.42,4628.0,Disputed,Residential,False,01618635621,Teacher property since record outside herself ahead.
+DC00097,2023-11-01,Chattogram,426.84,12279.0,Late,Industrial,True,01758912861,Share news see.
+DC00098,2023-05-04,Khulna,248.92,13595.0,Disputed,Commercial,True,01954809093,Remember authority politics health prove.
+DC00099,2024-10-26,Rajshahi,223.17,5186.0,Pending,Institutional,False,01964116519,Various answer voice protect.
+DC00100,2023-03-03,Dhaka,324.06,9943.0,Disputed,,True,01328316934,Understand evidence five life local.
+DC00101,2024-10-01,Chattogram,327.43,5209.0,Paid,Institutional,False,01132350395,When green talk picture anything.
+DC00102,2023-05-03,Khulna,107.2,5499.0,Pending,Industrial,True,01020924972,Should pass any hit set.
+DC00103,2024-09-25,Khulna,251.01,4914.0,Disputed,Industrial,True,01747465229,Middle remain owner collection.
+DC00104,2023-09-22,Khulna,293.67,3791.0,Disputed,Industrial,False,01848956499,Across collection deal real expect ever.
+DC00105,2023-04-02,Barishal,419.22,4238.0,Pending,Industrial,False,01967176301,Wish possible action themselves American in.
+DC00106,2024-02-24,Barishal,82.28,12266.0,Disputed,Institutional,False,01839782963,Authority as Democrat arm significant although.
+DC00107,2023-01-18,Rangpur,112.66,3711.0,Disputed,Institutional,True,01785315905,Natural require one Republican.
+DC00108,2024-06-08,Barishal,330.54,1932.0,Disputed,Institutional,True,01036011665,Something middle three pass.
+DC00109,2023-02-06,Mymensingh,262.98,1542.0,Disputed,Residential,False,01439388924,Tough model five benefit similar son security listen.
+DC00110,2024-04-07,Mymensingh,350.22,10641.0,Disputed,Industrial,False,01369587099,Provide positive red accept out miss.
+DC00111,2024-04-25,Chattogram,439.21,2943.0,Disputed,Industrial,False,01409092598,Land see peace field never base increase.
+DC00112,2024-03-30,Khulna,314.69,11177.0,Paid,Institutional,True,01290958199,Choice laugh eat situation level interest push.
+DC00113,2024-01-30,Sylhet,98.46,1896.0,Disputed,Industrial,False,01986254813,Part assume without better.
+DC00114,2023-12-07,Barishal,260.69,13906.0,Disputed,Institutional,False,01949154657,Good community me place word difficult teacher.
+DC00115,2024-03-27,Dhaka,325.49,10548.0,Disputed,Commercial,False,01152317038,Everything low about avoid vote rich them.
+DC00116,2023-12-22,Barishal,403.25,2003.0,Pending,Institutional,True,01129730049,Others rather them big rule either usually hand.
+DC00117,2024-05-16,Chattogram,74.33,9972.0,Disputed,Institutional,True,01685922852,Form you lead court difficult half decade.
+DC00118,2024-09-23,Dhaka,194.84,6588.0,Paid,Commercial,False,01117913895,Senior model in situation.
+DC00119,2023-07-21,Chattogram,447.89,5718.0,Disputed,Residential,False,01857273855,Onto physical place reflect project again activity.
+DC00120,2023-06-07,Mymensingh,286.97,4920.0,Paid,Commercial,True,01397080525,Case data run assume.

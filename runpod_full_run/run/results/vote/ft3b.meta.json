@@ -1,0 +1,17 @@
+{
+ "member": "ft3b",
+ "model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+ "rev": "488639f1ff808d1d3d0ba301aef8c11461451ec5",
+ "lora": true,
+ "fewshot": false,
+ "about": "our QLoRA fine-tuned Qwen2.5-Coder-3B (seed-1 adapter), zero-shot",
+ "samples": 6,
+ "splits": {
+  "dev": 287,
+  "test_unseen": 248,
+  "test_seen": 81,
+  "human": 307
+ },
+ "minutes": 4.6,
+ "finished_utc": "2026-12-15T09:17:22+00:00"
+}

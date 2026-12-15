@@ -1,0 +1,47 @@
+2026-12-15 09:07:57 [07_ds1000] INFO DS-1000 revision main: 291 pandas problems
+2026-12-15 09:08:34 [07_ds1000] INFO harness self-check: 244 / 291 reference solutions pass (83.8%)
+2026-12-15 09:08:34 [07_ds1000] WARNING   reference fails: problem 33: , in _reduce
+    raise TypeError(f"Cannot perform reduction '{name}' with string dtype")
+TypeError: Cannot perform reduction 'mean' with string dtype
+
+2026-12-15 09:08:34 [07_ds1000] WARNING   reference fails: problem 39: [non_nans.argsort(kind=kind)]
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'str' and 'int'
+
+2026-12-15 09:08:34 [07_ds1000] WARNING   reference fails: problem 40: [non_nans.argsort(kind=kind)]
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'str' and 'int'
+
+2026-12-15 09:08:34 [07_ds1000] WARNING   reference fails: problem 47: eturn object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'append'
+
+2026-12-15 09:08:34 [07_ds1000] WARNING   reference fails: problem 48: eturn object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'append'
+
+2026-12-15 09:08:34 [07_ds1000] WARNING   reference fails: problem 49: eturn object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'append'
+
+2026-12-15 09:08:34 [07_ds1000] WARNING   reference fails: problem 61: lidate_setitem_value
+    raise TypeError(
+TypeError: Invalid value '1' for dtype 'str'. Value should be a string or missing value, got 'int' instead.
+
+2026-12-15 09:08:34 [07_ds1000] WARNING   reference fails: problem 63: lidate_setitem_value
+    raise TypeError(
+TypeError: Invalid value '1' for dtype 'str'. Value should be a string or missing value, got 'int' instead.
+
+2026-12-15 09:08:34 [07_ds1000] WARNING   reference fails: problem 64: lidate_setitem_value
+    raise TypeError(
+TypeError: Invalid value '1' for dtype 'str'. Value should be a string or missing value, got 'int' instead.
+
+2026-12-15 09:08:34 [07_ds1000] WARNING   reference fails: problem 82: generate_ans
+    df["A"].replace(to_replace=0, method="ffill", inplace=True)
+TypeError: NDFrame.replace() got an unexpected keyword argument 'method'
+
+2026-12-15 09:10:17 [07_ds1000] INFO RESULT DS-1000 pandas base: pass@1 23.8% (n=244)
+2026-12-15 09:11:05 [07_ds1000] INFO RESULT DS-1000 pandas ft_seed1: pass@1 20.9% (n=244)
+2026-12-15 09:11:54 [07_ds1000] INFO RESULT DS-1000 pandas ft_seed2: pass@1 20.9% (n=244)
+2026-12-15 09:12:43 [07_ds1000] INFO RESULT DS-1000 pandas ft_seed3: pass@1 22.1% (n=244)
+2026-12-15 09:12:43 [07_ds1000] INFO DONE DS-1000 check in 4.8 min

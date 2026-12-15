@@ -1,0 +1,121 @@
+shipment_id,buyer_company,product_category,destination_country,export_date,total_units,invoice_amount_usd,exporter_jela,is_inspected
+EXP00001,Mcfarland LLC,T-Shirts,Canada,2024-07-06,,213585.49,ঢাকা,False
+EXP00002,"Lopez, Morton and Hill",Knitted Sweaters,UK,2024-05-24,11052.0,53030.42,ঢাকা,True
+EXP00003,Good Group,Linen Suits,France,2025-08-26,31097.0,198747.63,ঢাকা,True
+EXP00004,Schneider-Irwin,Linen Suits,France,2024-06-22,7949.0,36779.86,চট্টগ্রাম,True
+EXP00005,"Cook, Rodriguez and Osborne",Jeans,Canada,2025-12-30,21188.0,193028.69,ঢাকা,True
+EXP00006,Simpson and Sons,Linen Suits,Germany,2025-06-09,30005.0,225622.31,নারায়ণগঞ্জ,True
+EXP00007,Wolf-Garrett,Linen Suits,UK,2025-09-29,3576.0,78157.88,নারায়ণগঞ্জ,True
+EXP00008,Smith-Peterson,Activewear,France,2024-05-23,39429.0,5621.1,ঢাকা,True
+EXP00009,Rose PLC,Activewear,UK,2025-11-08,11791.0,152550.26,মোহাম্মদপুর,False
+EXP00010,King LLC,Linen Suits,USA,2024-04-14,18855.0,246328.64,মোহাম্মদপুর,True
+EXP00011,Herrera PLC,Activewear,Canada,2025-05-05,11399.0,165627.92,ঢাকা,False
+EXP00012,Cox LLC,Woven Shirts,France,2023-08-01,12130.0,7441.58,চট্টগ্রাম,True
+EXP00013,Gregory-Oconnor,T-Shirts,USA,2023-05-31,44368.0,76809.67,ঢাকা,False
+EXP00014,Shields Inc,T-Shirts,Germany,2025-08-14,49051.0,95624.04,মোহাম্মদপুর,False
+EXP00015,Watson-Coleman,Linen Suits,UK,2024-04-15,2881.0,84495.68,ঢাকা,True
+EXP00016,"Warren, Rogers and Clark",T-Shirts,France,2024-07-18,40462.0,132169.24,ঢাকা,False
+EXP00017,Williams LLC,Activewear,Germany,2024-03-28,39320.0,247025.23,গাজীপুর,False
+EXP00018,Ellis-Perez,Activewear,Italy,2023-10-07,43682.0,15618.63,নারায়ণগঞ্জ,True
+EXP00019,"Nicholson, Berry and Hawkins",Knitted Sweaters,Germany,2025-06-16,23103.0,41293.43,ঢাকা,True
+EXP00020,Anthony-Richardson,Linen Suits,France,2023-07-31,49134.0,215441.33,মোহাম্মদপুর,True
+EXP00021,Knapp-Montgomery,Activewear,Canada,2023-01-02,6470.0,10829.55,ঢাকা,False
+EXP00022,Johnson LLC,Jeans,USA,2023-08-05,21035.0,211783.21,ঢাকা,True
+EXP00023,Bond PLC,Linen Suits,Germany,2025-11-23,8218.0,124583.49,মোহাম্মদপুর,False
+EXP00024,Thomas-Ibarra,Linen Suits,USA,2023-08-13,37048.0,243647.08,মোহাম্মদপুর,False
+EXP00025,Dominguez Group,Linen Suits,USA,2025-11-17,33793.0,90498.45,নারায়ণগঞ্জ,True
+EXP00026,Banks-Mckay,Linen Suits,USA,2025-09-04,46849.0,219904.18,গাজীপুর,True
+EXP00027,Salinas-Quinn,Linen Suits,UK,2024-05-15,323.0,150702.96,মোহাম্মদপুর,False
+EXP00028,Osborne-Thornton,Linen Suits,France,2025-07-25,45412.0,123480.68,নারায়ণগঞ্জ,True
+EXP00029,"Rodriguez, Adams and Fleming",Linen Suits,USA,2024-07-10,46422.0,6640.27,ঢাকা,True
+EXP00030,"Taylor, Jackson and Thompson",Activewear,Germany,2025-04-06,41680.0,112351.77,নারায়ণগঞ্জ,True
+EXP00031,Jones LLC,Jeans,France,2023-11-30,46199.0,242676.84,ঢাকা,True
+EXP00032,Guzman-Haynes,Linen Suits,Canada,2025-04-01,20337.0,136934.37,ঢাকা,True
+EXP00033,Robinson Inc,Woven Shirts,Germany,2025-07-10,27751.0,23293.16,নারায়ণগঞ্জ,True
+EXP00034,Elliott-Olsen,Linen Suits,France,2024-02-12,32756.0,48483.06,মোহাম্মদপুর,True
+EXP00035,Santos-Chavez,T-Shirts,UK,2024-11-17,18252.0,99552.33,চট্টগ্রাম,True
+EXP00036,"Carr, Johnson and Lambert",Jeans,Canada,2025-03-01,3340.0,56922.82,ঢাকা,True
+EXP00037,Baker-Thompson,T-Shirts,USA,2025-04-11,34728.0,185856.85,ঢাকা,False
+EXP00038,Parker and Sons,Knitted Sweaters,Canada,2023-05-03,40048.0,90684.76,গাজীপুর,False
+EXP00039,Guzman-Robertson,Jeans,Canada,2023-05-26,,159746.37,গাজীপুর,True
+EXP00040,"Lamb, Esparza and Randolph",Linen Suits,UK,2025-10-14,22213.0,59754.62,নারায়ণগঞ্জ,True
+EXP00041,"Fuentes, Brooks and Johnson",Activewear,USA,2025-08-29,,169164.83,ঢাকা,True
+EXP00042,"Ramos, Martinez and Morris",Woven Shirts,USA,2024-01-04,5856.0,236113.5,মোহাম্মদপুর,True
+EXP00043,"Lee, Hutchinson and Cruz",T-Shirts,France,2023-01-05,905.0,123574.27,ঢাকা,True
+EXP00044,"Shah, Rodriguez and Martin",Woven Shirts,USA,2024-05-25,13739.0,22527.04,গাজীপুর,True
+EXP00045,"Brown, Roth and Martin",Woven Shirts,Canada,2023-12-15,48767.0,109592.29,মোহাম্মদপুর,True
+EXP00046,Boyd-Gibson,Jeans,France,2023-03-12,37796.0,55597.14,ঢাকা,True
+EXP00047,Walton-Conley,Linen Suits,UK,2025-01-22,2823.0,121181.0,মোহাম্মদপুর,True
+EXP00048,"Robinson, Anderson and Padilla",T-Shirts,Germany,2025-09-12,20829.0,200300.1,মোহাম্মদপুর,True
+EXP00049,Serrano-Lindsey,Activewear,Canada,2025-11-29,26421.0,72938.07,মোহাম্মদপুর,True
+EXP00050,"Howell, Cook and Wood",T-Shirts,USA,2024-06-22,3610.0,115608.49,মোহাম্মদপুর,True
+EXP00051,"Mcguire, Morris and Bates",T-Shirts,France,2024-04-02,20879.0,230846.03,ঢাকা,True
+EXP00052,Williams-Mullins,Activewear,France,2025-05-10,37053.0,164823.96,ঢাকা,False
+EXP00053,Tyler Inc,Linen Suits,Italy,2023-05-02,26085.0,51042.71,মোহাম্মদপুর,True
+EXP00054,"Greene, Lopez and Moore",Linen Suits,USA,2025-07-31,43508.0,166794.48,মোহাম্মদপুর,True
+EXP00055,"Smith, Sandoval and Bolton",Jeans,USA,2024-09-28,,33070.66,মোহাম্মদপুর,False
+EXP00056,Carroll-Turner,Linen Suits,Canada,2025-02-07,36588.0,220551.44,চট্টগ্রাম,True
+EXP00057,Lopez-Jordan,Jeans,Germany,2025-12-05,31251.0,213239.93,নারায়ণগঞ্জ,True
+EXP00058,Allison LLC,Linen Suits,UK,2024-11-11,31337.0,104517.01,ঢাকা,True
+EXP00059,Barr Inc,Linen Suits,Canada,2023-03-25,24354.0,72735.53,নারায়ণগঞ্জ,True
+EXP00060,Barnes LLC,Woven Shirts,UK,2025-09-29,16260.0,210028.99,মোহাম্মদপুর,True
+EXP00061,Jacobson-Hall,Linen Suits,USA,2025-05-23,,89097.93,মোহাম্মদপুর,True
+EXP00062,Pierce-Ellis,Knitted Sweaters,USA,2025-02-20,6569.0,210726.88,ঢাকা,True
+EXP00063,Salas-Russell,Linen Suits,UK,2024-12-16,36732.0,137892.6,মোহাম্মদপুর,True
+EXP00064,"Taylor, Anderson and Chandler",Activewear,Canada,2023-07-15,14155.0,148567.67,ঢাকা,True
+EXP00065,Russo PLC,Activewear,Italy,2025-12-12,11724.0,19814.31,মোহাম্মদপুর,True
+EXP00066,"Campbell, Moore and Moody",Jeans,USA,2025-05-01,34650.0,187635.58,চট্টগ্রাম,True
+EXP00067,Hunt-Robinson,T-Shirts,Canada,2023-02-09,46919.0,37540.02,মোহাম্মদপুর,True
+EXP00068,Edwards-Flores,Linen Suits,Canada,2025-03-02,6818.0,146039.18,নারায়ণগঞ্জ,True
+EXP00069,Boyd Ltd,Knitted Sweaters,France,2023-02-10,39612.0,131333.29,চট্টগ্রাম,True
+EXP00070,Byrd-Cruz,Knitted Sweaters,UK,2023-12-07,2429.0,192279.68,গাজীপুর,True
+EXP00071,"Clarke, Rodriguez and Cox",T-Shirts,USA,2023-01-04,32211.0,41663.58,ঢাকা,True
+EXP00072,Johnson Ltd,Woven Shirts,USA,2024-02-11,6860.0,186924.27,ঢাকা,True
+EXP00073,Berger-Mendez,Linen Suits,UK,2023-04-28,10141.0,118146.03,মোহাম্মদপুর,True
+EXP00074,"Howard, Chang and Day",Jeans,Italy,2025-11-02,38870.0,98645.75,নারায়ণগঞ্জ,True
+EXP00075,Barnes-Tucker,Knitted Sweaters,UK,2024-09-30,15662.0,249444.9,ঢাকা,True
+EXP00076,Ryan-Pineda,Jeans,France,2023-10-19,19341.0,94631.63,নারায়ণগঞ্জ,True
+EXP00077,Ochoa-Lynn,T-Shirts,UK,2023-03-17,21507.0,17571.36,চট্টগ্রাম,True
+EXP00078,"Lane, Dudley and Fowler",Jeans,USA,2023-12-18,13409.0,229547.53,মোহাম্মদপুর,True
+EXP00079,"Adams, Mendoza and Wong",Knitted Sweaters,USA,2024-05-15,7357.0,168358.62,ঢাকা,False
+EXP00080,Gallagher-Shelton,Woven Shirts,France,2024-06-20,28190.0,13198.85,মোহাম্মদপুর,True
+EXP00081,Kim PLC,Activewear,France,2024-10-06,9130.0,121242.4,মোহাম্মদপুর,True
+EXP00082,"West, Garcia and Butler",Linen Suits,UK,2024-07-03,12475.0,72788.16,গাজীপুর,False
+EXP00083,"Schmidt, Harris and Andersen",Linen Suits,Canada,2023-11-10,43936.0,139749.58,মোহাম্মদপুর,True
+EXP00084,Walters Ltd,Linen Suits,France,2023-12-07,41398.0,167219.2,নারায়ণগঞ্জ,True
+EXP00085,"Webster, Miller and Fisher",Activewear,UK,2024-10-18,19615.0,21671.3,মোহাম্মদপুর,True
+EXP00086,Murphy-Klein,Activewear,UK,2025-04-08,32580.0,188284.45,মোহাম্মদপুর,False
+EXP00087,Adams-Evans,Woven Shirts,Germany,2024-09-29,2794.0,145469.67,মোহাম্মদপুর,True
+EXP00088,Underwood Ltd,Linen Suits,Italy,2023-11-02,6332.0,105989.61,ঢাকা,True
+EXP00089,Robinson Inc,Jeans,Italy,2023-04-06,28975.0,62223.37,গাজীপুর,True
+EXP00090,Stewart-Walls,Linen Suits,France,2025-06-28,34276.0,152715.01,চট্টগ্রাম,True
+EXP00091,Estes Inc,Jeans,France,2023-04-19,17209.0,157415.9,মোহাম্মদপুর,True
+EXP00092,Boyd LLC,Linen Suits,France,2023-12-16,30514.0,93882.18,গাজীপুর,True
+EXP00093,"Pitts, Larson and Bradley",T-Shirts,Canada,2024-05-18,34261.0,15080.75,চট্টগ্রাম,True
+EXP00094,Sandoval-Pacheco,Activewear,Germany,2023-01-12,24649.0,84656.61,মোহাম্মদপুর,True
+EXP00095,Carroll-Richardson,Jeans,France,2025-07-20,41123.0,186111.06,গাজীপুর,False
+EXP00096,Mathis LLC,Linen Suits,France,2023-07-05,11113.0,171411.03,মোহাম্মদপুর,True
+EXP00097,Woods-Nguyen,Jeans,USA,2024-05-16,9966.0,150193.5,ঢাকা,True
+EXP00098,"Atkinson, Lopez and Christensen",Linen Suits,UK,2025-07-14,23992.0,88240.1,মোহাম্মদপুর,True
+EXP00099,"Goodman, Vaughn and Mills",Activewear,USA,2023-02-16,39946.0,25796.27,চট্টগ্রাম,True
+EXP00100,Sharp-Neal,Linen Suits,USA,2023-11-22,32652.0,191748.71,মোহাম্মদপুর,True
+EXP00101,Ramsey-Peters,Linen Suits,USA,2025-06-16,14176.0,138728.35,মোহাম্মদপুর,False
+EXP00102,Smith-Bradford,Knitted Sweaters,Canada,2023-01-03,38753.0,77186.38,ঢাকা,True
+EXP00103,Keith-Walker,Linen Suits,Germany,2024-07-10,30765.0,170695.23,ঢাকা,False
+EXP00104,Rogers-Thomas,Linen Suits,Canada,2024-02-01,34806.0,135484.82,নারায়ণগঞ্জ,True
+EXP00105,"Ruiz, Stone and Rivera",Activewear,UK,2023-11-11,503.0,169095.44,নারায়ণগঞ্জ,True
+EXP00106,Snyder-Herring,Linen Suits,Italy,2024-08-14,45307.0,197149.63,মোহাম্মদপুর,True
+EXP00107,"Cohen, Bryant and Caldwell",Jeans,France,2023-12-15,40253.0,104192.98,চট্টগ্রাম,True
+EXP00108,"Ramirez, Smith and Watson",Woven Shirts,France,2024-11-11,30665.0,135252.71,ঢাকা,True
+EXP00109,Williams-Smith,Jeans,France,2024-12-18,17076.0,248781.61,ঢাকা,True
+EXP00110,Rice PLC,T-Shirts,Italy,2023-08-25,12315.0,97052.38,মোহাম্মদপুর,False
+EXP00111,Martin-Miller,Linen Suits,Italy,2024-01-25,4296.0,223169.16,নারায়ণগঞ্জ,True
+EXP00112,"Conrad, Roberson and Benson",Jeans,USA,2023-05-22,26706.0,124067.34,মোহাম্মদপুর,True
+EXP00113,Phillips Inc,T-Shirts,USA,2023-09-22,3871.0,196634.14,ঢাকা,True
+EXP00114,Robinson-Hawkins,Linen Suits,France,2024-10-11,10294.0,85349.15,মোহাম্মদপুর,True
+EXP00115,"Baker, Gillespie and Li",Linen Suits,Canada,2025-11-24,36862.0,24247.08,ঢাকা,True
+EXP00116,Bennett-Diaz,Activewear,USA,2024-01-20,18671.0,37849.39,গাজীপুর,True
+EXP00117,"Frazier, Alvarado and Mcdonald",Woven Shirts,UK,2025-07-17,37301.0,180606.97,মোহাম্মদপুর,True
+EXP00118,Koch Inc,Linen Suits,UK,2023-03-25,15469.0,93888.04,ঢাকা,True
+EXP00119,Franklin PLC,Linen Suits,UK,2024-03-12,23946.0,46194.18,মোহাম্মদপুর,True
+EXP00120,Olson LLC,Linen Suits,Canada,2024-07-08,41052.0,195455.6,নারায়ণগঞ্জ,True

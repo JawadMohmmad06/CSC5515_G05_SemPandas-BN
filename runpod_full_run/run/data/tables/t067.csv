@@ -1,0 +1,121 @@
+budget_id,jela_name,union_name,budget_category,mot_taka_allocated,spent_percentage,approval_date,is_finalized
+UPB00001,Sylhet,Mary Rios MD,Education,1161767,0.05,2023-08-16,True
+UPB00002,Barishal,Deborah Robertson,Waste Management,1143629,0.82,2025-03-26,True
+UPB00003,Sylhet,Justin Osborn,Agriculture,156053,0.09,2025-11-08,True
+UPB00004,Mymensingh,Dustin Baker,Agriculture,2495848,0.52,2024-04-02,True
+UPB00005,Chattogram,Jonathan Knight Jr.,Agriculture,1881118,0.03,2023-03-01,True
+UPB00006,Chattogram,Amber Martinez,Water Supply,2068632,0.78,2024-10-28,True
+UPB00007,Chattogram,Rachel Anderson,Water Supply,3155084,0.73,2023-12-28,True
+UPB00008,Mymensingh,Jim Pearson,Agriculture,2855735,0.17,2025-08-15,True
+UPB00009,Chattogram,Andrew Bailey,Agriculture,284438,0.03,2024-07-19,True
+UPB00010,Rajshahi,Alicia Smith,Lighting,3724251,0.09,2023-06-20,False
+UPB00011,Dhaka,Rebecca Hodges,Agriculture,3523285,0.71,2024-10-14,True
+UPB00012,Rangpur,Michael Woodard,Water Supply,1547993,0.2,2025-08-23,True
+UPB00013,Barishal,Mr. Edward Smith,Office Maintenance,4481674,0.01,2025-03-17,True
+UPB00014,Dhaka,Danielle Sherman,Waste Management,1555794,0.24,2024-08-23,True
+UPB00015,Barishal,Patricia Greene,Education,4966348,0.33,2025-06-15,True
+UPB00016,Chattogram,Jessica Cantrell,Lighting,4350082,0.13,2023-05-22,True
+UPB00017,Chattogram,Sherri Reyes,Education,181138,0.68,2025-12-16,True
+UPB00018,Barishal,Laura Bowen MD,Education,4032773,0.26,2024-08-20,True
+UPB00019,Rangpur,Matthew Wheeler,Agriculture,4044517,0.83,2025-04-13,True
+UPB00020,Dhaka,Michael Reid,Agriculture,243917,0.19,2025-12-02,True
+UPB00021,Dhaka,Angela Saunders,Agriculture,3320497,0.27,2024-11-28,True
+UPB00022,Dhaka,Claudia Ponce,Lighting,1375255,0.73,2025-02-13,False
+UPB00023,Barishal,Janice Clark,Health Center,521632,0.72,2024-11-17,True
+UPB00024,Dhaka,Lisa Wilson,Agriculture,3193306,0.58,2023-08-07,True
+UPB00025,Barishal,Stephanie Ortega,Agriculture,1158736,0.22,2025-08-17,True
+UPB00026,Barishal,Patrick Anderson,Agriculture,1198784,0.06,2025-07-03,True
+UPB00027,Sylhet,Sarah Blankenship,Agriculture,1223590,0.23,2025-05-08,False
+UPB00028,Barishal,Ashley Wright,Road Construction,2121116,0.96,2025-04-15,True
+UPB00029,Chattogram,Justin Reyes,Waste Management,2485028,0.58,2025-04-01,True
+UPB00030,Chattogram,Jonathan Smith,Agriculture,4747270,0.69,2024-04-25,True
+UPB00031,,David Raymond,Water Supply,1621142,0.85,2023-10-25,False
+UPB00032,Barishal,Linda Stewart,Agriculture,2872594,0.98,2024-09-19,True
+UPB00033,Chattogram,Katherine Smith,Water Supply,4273280,0.46,2023-12-15,True
+UPB00034,Chattogram,Jessica Guzman,Agriculture,999796,0.04,2023-01-19,True
+UPB00035,Barishal,Curtis Harris,Education,1818312,0.58,2024-10-02,True
+UPB00036,Rangpur,Mr. Ricky Mason,Agriculture,4671893,0.01,2025-10-03,True
+UPB00037,Barishal,Donna Williams,Water Supply,2323932,0.74,2024-09-02,True
+UPB00038,Chattogram,Alexis Johnson,Health Center,3155579,0.99,2024-01-31,True
+UPB00039,Chattogram,Kimberly Rios,Lighting,3872760,0.52,2024-12-22,False
+UPB00040,Dhaka,Dr. Jose Anderson,Road Construction,2701088,0.89,2025-11-26,True
+UPB00041,,Olivia Benjamin,Education,4419602,0.36,2025-08-31,True
+UPB00042,Barishal,Austin Flores,Agriculture,3175949,0.6,2024-11-23,True
+UPB00043,Chattogram,Megan Jones,Health Center,1772247,0.91,2025-03-26,True
+UPB00044,Rangpur,Jason Perez,Education,3799977,0.03,2025-02-15,True
+UPB00045,Sylhet,Jessica Garcia,Agriculture,1364393,0.6,2025-07-17,True
+UPB00046,,Ashley Hubbard,Agriculture,4981836,0.65,2023-12-22,True
+UPB00047,Sylhet,Michael Anderson,Agriculture,1250295,0.91,2025-06-13,True
+UPB00048,Sylhet,David Arias,Agriculture,4172964,0.12,2025-02-28,True
+UPB00049,Dhaka,Jennifer Ballard,Agriculture,3779201,0.61,2025-03-04,True
+UPB00050,Dhaka,Edgar Fernandez,Office Maintenance,808505,0.15,2024-01-10,True
+UPB00051,Barishal,John Lopez,Education,2358579,0.13,2023-01-10,True
+UPB00052,,Wanda Haley,Water Supply,830799,0.93,2023-06-15,True
+UPB00053,Dhaka,Olivia Mcgee,Agriculture,1770623,0.75,2024-05-21,True
+UPB00054,Barishal,Susan Richards,Agriculture,1496821,0.31,2025-05-28,True
+UPB00055,Dhaka,Chris Paul,Health Center,1430261,0.54,2023-03-16,False
+UPB00056,Chattogram,Kerri Peterson,Education,2774311,0.69,2024-08-14,True
+UPB00057,Barishal,Rachel Miller,Road Construction,1482314,0.78,2025-11-07,True
+UPB00058,Chattogram,Brett Warren,Waste Management,4569271,0.5,2024-05-21,True
+UPB00059,Chattogram,David Henderson,Lighting,4938898,0.19,2024-07-22,True
+UPB00060,Dhaka,Patricia Maxwell,Health Center,2757222,0.37,2024-12-25,True
+UPB00061,Barishal,Anthony Barrett,Health Center,3900544,0.66,2024-04-04,True
+UPB00062,,Christopher Carroll,Water Supply,1154996,0.09,2023-07-09,True
+UPB00063,Rangpur,Jamie Coleman,Education,4637228,0.59,2025-05-09,True
+UPB00064,Rangpur,Jill Simpson,Agriculture,776535,0.85,2023-12-07,True
+UPB00065,Dhaka,Makayla Woods,Health Center,2015580,0.74,2024-10-19,True
+UPB00066,Dhaka,Chad Ball,Waste Management,1889105,0.96,2024-11-18,True
+UPB00067,Barishal,Corey Jenkins,Education,145754,0.55,2024-01-25,True
+UPB00068,Dhaka,Kari Stephenson,Agriculture,1871623,0.49,2023-10-22,True
+UPB00069,Dhaka,Devin Jones,Water Supply,3464759,0.68,2023-07-20,False
+UPB00070,Dhaka,Tammy Hudson,Waste Management,4091016,0.32,2023-12-06,True
+UPB00071,Rangpur,Angela Ward,Education,3516514,0.39,2025-09-10,True
+UPB00072,Chattogram,Anthony Potts,Health Center,1453805,0.22,2024-04-26,True
+UPB00073,Chattogram,Jacqueline Wood,Agriculture,1330632,0.85,2023-01-18,True
+UPB00074,Barishal,Christopher Beck,Agriculture,2536776,0.44,2024-03-15,True
+UPB00075,Rangpur,Stephen Donovan,Health Center,1383016,0.94,2024-10-20,True
+UPB00076,Barishal,Jose Garcia,Water Supply,3546481,0.48,2025-04-07,True
+UPB00077,Barishal,Melinda Flores,Agriculture,2281556,0.69,2023-05-29,True
+UPB00078,Dhaka,Jennifer Young,Agriculture,1283817,0.56,2023-04-26,True
+UPB00079,Chattogram,George Coleman,Agriculture,1279130,0.78,2023-07-18,True
+UPB00080,Dhaka,Emily Brown,Lighting,1868588,0.64,2025-12-21,True
+UPB00081,Chattogram,Amanda Hawkins,Education,373112,0.1,2024-06-21,True
+UPB00082,Dhaka,Bobby Johnson,Agriculture,302559,0.99,2023-08-16,True
+UPB00083,Chattogram,Kevin Turner,Waste Management,3272419,0.47,2023-03-31,True
+UPB00084,,Gregory Powell,Agriculture,4160610,0.58,2025-10-15,True
+UPB00085,Dhaka,Sandra Brown,Education,3538161,0.54,2025-11-25,True
+UPB00086,Barishal,Brent Baldwin,Agriculture,2749041,0.24,2024-05-23,True
+UPB00087,Dhaka,Matthew Robertson,Agriculture,2146959,0.05,2023-02-20,True
+UPB00088,Chattogram,Brian Robbins,Water Supply,3266039,0.04,2023-06-16,True
+UPB00089,Sylhet,Richard Smith,Education,1307722,0.15,2024-04-27,True
+UPB00090,Barishal,Richard Cruz,Agriculture,1068149,0.18,2023-05-21,True
+UPB00091,Dhaka,Maurice Choi,Water Supply,1528641,0.97,2024-08-21,False
+UPB00092,Rangpur,Tracy Bennett,Waste Management,837499,0.21,2025-07-14,False
+UPB00093,Barishal,Bryan Patrick,Water Supply,270351,0.94,2025-07-16,True
+UPB00094,Dhaka,Samuel Perez,Agriculture,4270414,0.89,2025-12-19,True
+UPB00095,Dhaka,William Cohen,Agriculture,4455350,0.95,2023-05-21,False
+UPB00096,Rangpur,Vanessa Meyer,Agriculture,4195894,0.76,2024-01-22,True
+UPB00097,Dhaka,Jennifer Velazquez,Agriculture,4980130,0.36,2024-10-17,True
+UPB00098,Barishal,Stacy Brock,Agriculture,2065924,0.5,2023-05-16,True
+UPB00099,Sylhet,Danielle Hampton,Agriculture,3483592,0.5,2025-06-15,True
+UPB00100,Barishal,Frederick Valencia,Agriculture,2890263,0.28,2024-11-26,True
+UPB00101,Sylhet,Dean Davis,Waste Management,1914048,0.88,2025-09-17,False
+UPB00102,Sylhet,Mallory Parsons,Agriculture,2287501,0.14,2023-10-25,True
+UPB00103,Dhaka,Patrick Finley,Agriculture,1474652,0.56,2023-10-20,True
+UPB00104,Rajshahi,Sue Smith,Road Construction,2075621,0.07,2024-07-12,True
+UPB00105,Barishal,Kelly Wagner,Office Maintenance,3939437,0.77,2024-12-01,False
+UPB00106,Barishal,Sarah Willis,Waste Management,2101532,0.53,2025-09-11,True
+UPB00107,Barishal,Cassandra Miller,Road Construction,2641558,0.13,2025-10-02,True
+UPB00108,Chattogram,Natalie Smith,Agriculture,704583,0.15,2024-08-05,True
+UPB00109,Sylhet,Gary Richards,Agriculture,3996619,0.24,2024-03-17,True
+UPB00110,Barishal,Michelle Wheeler,Water Supply,3190481,0.32,2024-06-24,True
+UPB00111,Chattogram,Katherine Benson,Lighting,4178664,0.97,2025-02-28,True
+UPB00112,Rangpur,Sharon Williams,Education,1535740,0.06,2025-04-16,True
+UPB00113,Sylhet,Mrs. Courtney Parsons,Agriculture,682400,0.95,2025-06-02,False
+UPB00114,,Ryan Alvarez,Education,2615489,0.65,2023-04-02,True
+UPB00115,Rajshahi,Angel Hurley,Education,3572185,0.36,2025-11-17,False
+UPB00116,Rangpur,Jeremy Moody,Agriculture,3570655,0.33,2025-09-18,True
+UPB00117,Chattogram,Jessica Sanchez,Agriculture,2648771,1.0,2025-04-02,True
+UPB00118,Barishal,Susan Trujillo,Agriculture,898828,0.21,2024-05-22,True
+UPB00119,Mymensingh,Brian Morton,Office Maintenance,867275,0.64,2024-01-22,True
+UPB00120,,Carolyn Vaughn,Agriculture,4865447,0.3,2025-03-24,True

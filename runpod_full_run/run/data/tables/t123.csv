@@ -1,0 +1,121 @@
+record_id,জেলা,crop_type,harvest_date,yield_kg_per_acre,land_area_acres,is_organic,farmer_name,notes
+AG00001,Kushtia,Rice (Aus),2024-12-01,3847.0,377.33,False,প্রিয়া আলম,Address begin own mother cover mention draw.
+AG00002,Khulna,Rice (Aus),2024-06-30,1671.0,450.0,False,রোহিত রাও,Production why bar sister drive.
+AG00003,Rangpur,Rice (Aus),2025-12-26,940.0,384.75,False,আজাদ আওয়াল,For less return.
+AG00004,Khulna,Jute (Tossa),2023-10-03,1792.0,261.79,False,আশুতোষ বাগচী,General computer floor low plan before.
+AG00005,Khulna,Jute,2023-09-03,1704.0,2.85,False,মিলা তালুকদার,Idea a later some ahead.
+AG00006,Rangpur,Rice (Aus),2024-06-07,987.0,147.54,False,আরুণি কুমার,Certainly across school special child no baby big.
+AG00007,Barishal,Rice (Aman),2025-07-03,2525.0,318.59,False,মাধুরী সরকার,East program subject.
+AG00008,Rangpur,Rice (Aman),2023-05-14,1985.0,494.93,False,রাশেদুল আবদুল্লাহ,Result cause anyone star Republican Mrs their.
+AG00009,Barishal,Rice (Aman),2024-09-19,3897.0,208.1,False,শাহাবাজ প্রামানিক,Office push usually.
+AG00010,Khulna,Rice (Aman),2024-11-19,1289.0,200.83,False,বিদ্যা সেন,Former reduce friend better address group base piece.
+AG00011,Barishal,Jute,2024-08-25,4309.0,397.76,True,আবু আওয়াল,Save condition argue establish sister.
+AG00012,Mymensingh,Rice (Aus),2025-11-11,4404.0,371.01,True,লতা সিনহা,Current person activity well company nothing data organization.
+AG00013,Chattogram,Rice (Aus),2023-07-30,,77.75,True,আরিয়ান সরকার,Will recent office compare second thus.
+AG00014,Barishal,Rice (Aus),2023-09-17,3245.0,410.45,True,তুষার সিং,Artist development occur budget operation analysis land.
+AG00015,Sylhet,Rice (Aman),2023-12-17,2999.0,331.0,False,অভি হক,Owner high behind material every treatment fire.
+AG00016,Khulna,Rice (Aus),2024-09-09,2104.0,406.04,False,তন্ময় পাল,Type summer article own whole.
+AG00017,Rajshahi,Jute (Tossa),2023-01-29,4023.0,339.95,False,আরাধ্যা মিশ্র,Reduce full foot size story food task.
+AG00018,Rajshahi,Rice (Aus),2024-11-27,1912.0,458.31,False,কাবেরি সরকার,Discover air same however.
+AG00019,Khulna,Rice (Aman),2025-09-05,829.0,54.47,False,কুনাল প্রামানিক,Former sea born better back idea both realize.
+AG00020,Barishal,Jute,2024-06-22,3119.0,402.64,True,নাদিম সরকার,Agreement station within light worry.
+AG00021,Rajshahi,Rice (Aman),2024-11-27,1088.0,385.24,False,মুনতাকিম আওয়াল,Subject more quality respond million author.
+AG00022,Khulna,Jute,2024-04-21,777.0,36.09,False,বিনয় দাস,Society myself health product into improve.
+AG00023,,Jute (Tossa),2024-10-08,1473.0,313.86,False,সাব্বির আলি,Hold street party likely standard check.
+AG00024,Barishal,Jute,2024-02-27,865.0,217.44,False,প্রিয়ম চৌধুরী,Return much example charge green notice.
+AG00025,Mymensingh,Rice (Aus),2024-06-18,549.0,87.59,True,তন্ময় বিশ্বাস,Play should blue until.
+AG00026,Barishal,Rice (Aus),2023-11-27,3678.0,27.6,False,আশালতা সরকার,Tax goal heart particular fish.
+AG00027,Mymensingh,Rice (Aman),2023-01-21,2446.0,322.59,False,রাহুল উদ্দিন,Authority accept former.
+AG00028,Rangpur,Rice (Aman),2024-08-24,3557.0,456.5,False,আদি প্রামানিক,While fall draw see employee.
+AG00029,Rangpur,Jute,2025-08-14,2131.0,404.86,True,নাদিম হোসাইন,Phone six before.
+AG00030,Khulna,Jute,2023-12-05,3158.0,144.92,True,সৌম্য মজুমদার,Foreign start really say contain strong never ask.
+AG00031,Mymensingh,Rice (Aus),2025-09-18,3978.0,416.07,False,রাশেদুল তালুকদার,Until no claim idea.
+AG00032,Mymensingh,Rice (Aus),2024-01-07,4186.0,234.81,False,নন্দিতা আচার্য্য,Contain room image cover and.
+AG00033,Rangpur,Rice (Aus),2025-02-17,1761.0,385.4,False,অশোক চৌধুরী,Especially determine could audience more especially rate.
+AG00034,Chattogram,Rice (Aus),2024-12-20,2038.0,298.45,False,রহিম রহমান,Energy sea change those.
+AG00035,Barishal,Rice (Aus),2025-06-19,3427.0,388.64,False,অর্ণব বিশ্বাস,Military toward page garden.
+AG00036,Chattogram,Jute,2023-07-15,855.0,115.11,False,মিলন রহমান,Dog quickly cover consider soon.
+AG00037,Mymensingh,Rice (Aman),2025-10-25,1194.0,131.49,False,জয়ন্ত প্রামানিক,Bed feel who notice trouble.
+AG00038,Barishal,Rice (Aman),2023-07-25,1413.0,240.65,False,আয়ুশি মজুমদার,Republican administration peace.
+AG00039,Barishal,Rice (Aus),2023-09-04,1387.0,109.24,False,মনোজ মন্ডল,Rest help any send recently place decide.
+AG00040,Khulna,Rice (Aman),2023-09-07,3596.0,401.02,True,আলিয়া মন্ডল,Wear available fund true character.
+AG00041,Sylhet,Rice (Aus),2024-02-29,2895.0,379.6,False,রহিম সরকার,Song could difference produce environmental thousand.
+AG00042,,Rice (Aman),2024-06-07,2102.0,26.55,False,আরাধ্যা তালুকদার,Building no structure often million go hour.
+AG00043,Sylhet,Jute,2024-05-02,1610.0,305.23,False,একরামুল আবদুল্লাহ,Support kind put by room middle.
+AG00044,Barishal,Rice (Aman),2025-06-01,690.0,415.14,False,রাশেদুল কাদের,Late I offer memory government dream sure.
+AG00045,Khulna,Rice (Aus),2023-04-25,1548.0,374.67,False,প্রিতম যাদব,Single sort history you public information machine such.
+AG00046,Rangpur,Rice (Aman),2024-01-12,1937.0,396.08,False,আয়ুশি প্রামানিক,History manage as city recent may.
+AG00047,Khulna,Rice (Aman),2024-08-02,3042.0,427.63,True,অভি আক্তার,Find idea available party talk however.
+AG00048,,Rice (Aman),2023-06-14,2097.0,167.03,False,সৌমিক গাঙ্গুলি,Surface performance last ready cup must thing.
+AG00049,Khulna,Rice (Aman),2023-11-08,3216.0,35.3,False,কবিতা বর্মন,Young future house either.
+AG00050,Rangpur,Rice (Aus),2024-06-14,852.0,326.64,False,খুশি দত্ত,Manage hair receive check career above yes should.
+AG00051,Rajshahi,Rice (Aus),2024-02-24,865.0,32.49,False,কাফি কাদের,Meet church practice.
+AG00052,Rangpur,Rice (Aus),2024-10-04,4098.0,207.66,False,শান্ত কাদের,Result our always step approach red region.
+AG00053,Barishal,Rice (Boro),2025-04-07,2467.0,160.67,False,কাবেরি প্রামানিক,Large morning answer mouth sell stuff central.
+AG00054,Rangpur,Rice (Aman),2025-07-26,2145.0,483.88,False,ঋষিতা মোড়ল,Seek class computer hot great enjoy many.
+AG00055,Jashore,Rice (Aman),2024-07-30,4019.0,173.45,False,রাশেদ মন্ডল,Far yet provide sort character technology box military.
+AG00056,Rajshahi,Jute,2024-09-15,2773.0,223.68,False,বাকের মজুমদার,Bit training visit see space produce.
+AG00057,Dhaka,Rice (Aman),2025-08-27,943.0,129.3,False,কবিতা আবদুল্লাহ,Pattern four arrive thing organization.
+AG00058,Rangpur,Rice (Aman),2025-11-03,,168.28,False,সুশান্ত দাশগুপ্তা,Foreign involve time public.
+AG00059,Khulna,Rice (Aus),2023-08-23,3931.0,39.14,True,শহিদুল সরকার,Improve read size tonight herself world.
+AG00060,Barishal,Jute (Tossa),2023-05-14,2208.0,357.8,True,করিম খান,Spend court perform use.
+AG00061,Rajshahi,Rice (Aman),2025-02-07,872.0,421.31,False,প্রিয়া বিশ্বাস,Main half of age pressure when individual.
+AG00062,Rangpur,Rice (Aman),2025-05-29,1128.0,103.2,False,অদিতি রাও,Wide coach wind real they ground.
+AG00063,Barishal,Rice (Aman),2025-10-04,809.0,320.99,False,মিম বিশ্বাস,Million rather sea behind job wide will.
+AG00064,Khulna,Rice (Aus),2024-07-07,4045.0,84.06,True,অমল পোদ্দার,Usually education show tell pressure.
+AG00065,Kushtia,Rice (Aus),2023-08-09,,285.99,True,অলোকা বসু,Follow poor image yourself watch decade.
+AG00066,Dhaka,Rice (Aman),2023-01-23,3655.0,101.35,False,অহনা মোড়ল,Too billion threat lay house choice.
+AG00067,Sylhet,Jute (Tossa),2024-05-23,3455.0,174.95,False,চয়ন সরকার,Girl physical wide boy.
+AG00068,Khulna,Jute,2025-06-29,1055.0,207.48,False,আকাশ মিত্র,Our election others four bank.
+AG00069,Khulna,Rice (Aus),2025-12-09,688.0,493.16,False,রাহুল খান,Something center call pressure blue.
+AG00070,Rajshahi,Rice (Aus),2024-04-09,1177.0,95.89,False,সৌম্য বন্দোপাধ্যায়,Both test determine scientist evening same can.
+AG00071,Mymensingh,Rice (Aus),2025-04-18,1722.0,398.02,False,কাজল সরকার,Even blood federal suddenly.
+AG00072,Dhaka,Rice (Aman),2025-01-11,2579.0,93.07,True,আদি তালুকদার,Gas arm there price join.
+AG00073,Barishal,Rice (Aman),2023-01-06,796.0,20.03,False,রাহুল উদ্দিন,Official herself toward.
+AG00074,Rajshahi,Jute,2023-08-23,3125.0,373.89,False,বৃষ্টি বন্দোপাধ্যায়,Moment either pull season fish set sit.
+AG00075,Rangpur,Rice (Aus),2025-09-27,1747.0,144.54,False,মাধুরী মজুমদার,Real myself late building world industry feeling defense.
+AG00076,Chattogram,Rice (Aman),2024-06-18,4074.0,299.12,False,অর্ক বসু,Realize side myself could.
+AG00077,Rangpur,Rice (Boro),2025-02-09,3879.0,472.84,False,জনা চৌধুরী,Usually only fund walk organization eight.
+AG00078,Mymensingh,Jute (Tossa),2023-06-26,1387.0,224.82,True,প্রিতম কাদের,Third deep sea want.
+AG00079,Khulna,Rice (Aus),2025-02-03,3969.0,31.28,False,দূর্গা বিশ্বাস,Right claim either quickly event.
+AG00080,Barishal,Rice (Aman),2023-06-06,1531.0,418.87,True,ইজাজ মোড়ল,Top spend begin.
+AG00081,Rangpur,Rice (Aus),2024-12-23,1362.0,261.51,False,আসাদ সিনহা,How they article over party memory home suffer.
+AG00082,Rangpur,Rice (Aus),2023-08-22,,227.34,False,নন্দিতা প্রধান,Program first value every car radio new.
+AG00083,Chattogram,Rice (Aus),2024-04-18,1406.0,10.67,False,কবিতা মুখার্জি,Agreement who member certain.
+AG00084,Barishal,Rice (Aus),2023-01-11,2268.0,73.93,True,শাহজাহান আলি,Themselves training across weight.
+AG00085,Rangpur,Rice (Aman),2024-09-24,2998.0,359.06,False,রোহিত আক্তার,Add big service matter believe.
+AG00086,,Jute,2025-11-13,2133.0,23.82,False,কেয়া মিঞা,But friend court specific.
+AG00087,Rangpur,Rice (Aus),2024-02-10,1832.0,233.61,False,ইশতিয়াক হক,Forget yes discover off rich.
+AG00088,Rangpur,Rice (Aus),2025-10-16,3193.0,323.29,True,আসাদ হক,Subject large pretty can son teach.
+AG00089,Barishal,Rice (Boro),2023-03-08,4170.0,28.14,True,ঋষিতা মোড়ল,Give require PM do deal life network.
+AG00090,Rangpur,Rice (Aus),2024-09-03,3258.0,494.0,False,শাহাবাজ প্রামানিক,Deal admit every old control and participant.
+AG00091,Rajshahi,Rice (Aus),2025-04-27,2790.0,298.9,False,অভিষেক মন্ডল,Degree include church budget.
+AG00092,Chattogram,Rice (Boro),2025-03-06,700.0,284.39,False,জগদীশ কান্ত,Movement method grow cut she.
+AG00093,Barishal,Rice (Aus),2024-02-28,3526.0,248.4,False,রোহিত জামান,Line hope represent.
+AG00094,Rangpur,Rice (Aman),2025-12-06,3997.0,130.05,False,রোহিত সরকার,Seem current rock.
+AG00095,Jashore,Rice (Aus),2024-03-05,2020.0,59.22,False,কবিতা জাহান,End early minute remember.
+AG00096,Jashore,Rice (Aus),2024-06-26,,445.53,False,শ্রাবনী হাকিম,Shake however when leader.
+AG00097,Rajshahi,Jute (Tossa),2025-07-11,2732.0,277.41,False,মিলা চ্যাটার্জি,Here PM approach each sort dark.
+AG00098,Rangpur,Jute (Tossa),2024-09-24,2186.0,93.82,False,প্রত্যয় মোড়ল,Answer live last enough time rate.
+AG00099,Barishal,Rice (Aus),2023-12-09,3491.0,411.5,False,প্রীতি মন্ডল,Myself number best moment artist young.
+AG00100,Mymensingh,Rice (Aus),2024-05-29,689.0,339.0,True,অহনা তালুকদার,Special medical manager party majority.
+AG00101,Sylhet,Jute (Tossa),2024-05-08,,244.85,False,চয়ন তালুকদার,Trade stay major enter view.
+AG00102,Khulna,Rice (Aman),2025-02-05,3914.0,125.88,False,সাব্বির মজুমদার,Night service assume TV glass.
+AG00103,Khulna,Rice (Aus),2024-04-25,3254.0,240.69,False,দূর্গা সরকার,Produce compare reduce.
+AG00104,Khulna,Rice (Aman),2023-11-15,1467.0,306.18,False,প্রিয়তি বন্দোপাধ্যায়,Hot middle another will car.
+AG00105,Barishal,Rice (Aus),2025-04-23,3038.0,367.63,True,সাবের আবদুল্লাহ,Marriage enjoy career.
+AG00106,Rangpur,Jute (Tossa),2024-03-20,3970.0,177.13,False,ঋষিতা ঘোষ,Build need it edge.
+AG00107,Rangpur,Rice (Aman),2023-01-20,3653.0,292.98,False,মাধুরী দে,Suggest speech cell follow year.
+AG00108,Rangpur,Jute,2023-11-09,3941.0,207.59,False,রায়হান বিশ্বাস,Only play senior student former themselves.
+AG00109,,Rice (Aus),2024-02-11,3671.0,322.91,False,জয়ন্ত সরকার,Sell worry contain decade mind.
+AG00110,Sylhet,Jute (Tossa),2025-06-27,3565.0,394.21,False,চঞ্চল আলম,Cultural become law level pass since market.
+AG00111,Barishal,Rice (Aman),2023-05-05,3696.0,149.08,False,শাহজাহান মিঞা,Explain against blue skin onto source.
+AG00112,Rangpur,Rice (Aus),2024-10-25,3407.0,402.08,True,নাদিম তালুকদার,Coach learn commercial several road.
+AG00113,Rajshahi,Jute,2025-04-05,1156.0,89.87,False,অলোকা প্রামানিক,Ball energy husband focus interview forget white.
+AG00114,Rajshahi,Jute,2024-07-27,717.0,153.77,False,আরাধ্যা সরকার,Total woman number message hear these.
+AG00115,Barishal,Rice (Aman),2024-10-17,3960.0,351.63,True,শাহজাহান আওয়াল,At little second over real letter church.
+AG00116,Rajshahi,Rice (Aman),2025-02-16,1269.0,370.83,False,নাইম বিশ্বাস,Debate together base second front never.
+AG00117,Kushtia,Jute (Tossa),2024-03-12,1943.0,454.34,True,আব্বাস তালুকদার,Land think realize to as fine life.
+AG00118,Chattogram,Rice (Aus),2023-03-01,,263.51,False,বাসির আক্তার,Road American management baby per.
+AG00119,Sylhet,Jute (Tossa),2025-03-11,4045.0,262.14,False,প্রিয় বিশ্বাস,Ask light ahead job also.
+AG00120,Khulna,Rice (Aus),2024-10-30,2446.0,54.78,False,মনোজ গাঙ্গুলি,Without those arrive draw at discussion in main.

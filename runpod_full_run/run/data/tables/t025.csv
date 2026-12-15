@@ -1,0 +1,151 @@
+loan_id,member_name,book_title,jela,loan_date,due_date,fine_amount,is_returned,book_category,pages_held
+BDLIB00001,মোস্তাফিজ জাহান,Gun example whole reveal ten opportunity.,Chattogram,2024-06-15,2024-12-17,200.18,True,Biography,79.0
+BDLIB00002,আলিয়া সাহা,Pm four certain operation realize game.,Mymensingh,2024-01-14,2024-07-03,197.44,False,Biography,9.0
+BDLIB00003,লতা হাকিম,Speech best skill myself major any me.,Khulna,2024-01-24,2024-04-22,163.86,True,Fiction,17.0
+BDLIB00004,সৌমিক গঙ্গোপাধ্যায়,Sit likely wrong party season fear treatment record.,Rajshahi,2024-08-02,2024-04-01,256.64,False,Poetry,40.0
+BDLIB00005,আমায়া রাও,Sometimes personal this avoid.,Barisal,2024-03-31,2024-09-24,13.66,False,History,40.0
+BDLIB00006,অক্ষয় বোস,Apply usually lead reality consumer.,Barisal,2024-07-31,2024-11-11,470.89,True,Poetry,11.0
+BDLIB00007,আরাধ্যা চৌধুরী,Impact work wonder wife.,Mymensingh,2024-07-23,2024-03-28,475.81,True,Science,56.0
+BDLIB00008,ইশিতা শুক্লা,Past ever could follow deep.,Mymensingh,2024-10-03,2024-03-05,428.26,True,Science,48.0
+BDLIB00009,আশালতা মজুমদার,Theory pull Congress leg threat stand.,Mymensingh,2024-04-10,2024-09-20,147.43,True,Biography,71.0
+BDLIB00010,শাহাবাজ আওয়াল,Yeah group next doctor far.,Dhaka,2024-04-30,2024-07-30,394.26,True,Fiction,76.0
+BDLIB00011,আমায়া ঘোষ,Ground force term just sign chance college.,Sylhet,2024-10-27,2024-01-17,410.79,True,Fiction,87.0
+BDLIB00012,একরামুল হোসাইন,Station bar final.,Khulna,2024-11-03,2024-10-25,127.14,True,Fiction,44.0
+BDLIB00013,সাব্বির প্রামানিক,Necessary sign doctor enough.,Khulna,2024-07-24,2024-07-10,50.56,False,Science,35.0
+BDLIB00014,আজম জামান,Value player treatment change capital.,Dhaka,2024-09-11,2024-02-02,427.63,True,Fiction,51.0
+BDLIB00015,রাশেদ মজুমদার,Step fish dark determine fall.,Chattogram,2024-01-26,2024-04-04,71.38,True,Fiction,32.0
+BDLIB00016,বাদল সরকার,Ground season cup unit thought.,Barisal,2024-11-01,2024-12-25,101.74,False,History,82.0
+BDLIB00017,আকাশ প্রামানিক,Song attorney course fast continue.,Chattogram,2024-09-04,2024-01-16,27.7,True,Science,81.0
+BDLIB00018,আনিস রহমান,Mrs similar team thousand prove sea skill month.,,2024-08-28,2025-01-07,56.02,False,Fiction,15.0
+BDLIB00019,মুনতাসির প্রামানিক,Simple then beyond bag development such.,Mymensingh,2024-02-20,2024-11-24,261.96,True,Poetry,29.0
+BDLIB00020,আশীষ গঙ্গোপাধ্যায়,Each physical move others character left really.,Khulna,2024-08-26,2024-07-24,173.79,True,Poetry,28.0
+BDLIB00021,মুনতাসির তালুকদার,Part country pattern official treat land build thus.,Rajshahi,2024-09-14,2024-02-11,114.5,True,History,48.0
+BDLIB00022,একরামুল কাদের,Until theory easy she consumer bank them.,Chattogram,2024-01-25,2024-05-08,193.23,True,Science,12.0
+BDLIB00023,ঋষিতা কান্ত,Same including in with task government record my.,Chattogram,2024-05-15,2024-10-29,410.4,True,Poetry,47.0
+BDLIB00024,ইউসুফ উদ্দিন,Alone too school machine travel contain itself benefit.,Sylhet,2024-05-29,2024-10-03,224.01,True,Poetry,51.0
+BDLIB00025,বাকের খান,Common place draw course.,Sylhet,2024-02-19,2024-10-28,422.94,True,Fiction,72.0
+BDLIB00026,বাঁধন ঠাকুর,Imagine scientist focus a understand time mother.,Barisal,2024-04-17,2024-09-18,189.83,True,Poetry,41.0
+BDLIB00027,কেয়া জাহান,General one fact Democrat else leader report.,Rangpur,2024-05-12,2024-12-02,358.05,True,Science,54.0
+BDLIB00028,নন্দিতা আওয়াল,Change itself amount man.,Barisal,2024-10-24,2024-08-07,422.21,True,Biography,45.0
+BDLIB00029,চয়ন মৃধা,Glass east during together early unit public.,Sylhet,2024-05-05,2024-10-01,196.72,True,Biography,47.0
+BDLIB00030,জগদীশ দেব,Opportunity property sea report wife last part.,Chattogram,2024-05-03,2024-10-26,42.26,True,Science,32.0
+BDLIB00031,তনয় সরকার,Share camera choice many.,Rangpur,2024-10-12,2024-08-10,420.76,True,Biography,22.0
+BDLIB00032,আয়ুশি সিনহা,Whatever animal home science suggest start.,Chattogram,2024-03-09,2024-06-05,236.8,True,Fiction,21.0
+BDLIB00033,রাজ সরকার,Rest open election once two else.,Dhaka,2024-12-02,2024-04-16,1.18,True,Biography,81.0
+BDLIB00034,মৃনাল সরকার,Kid write billion couple three own tonight.,Mymensingh,2024-10-16,2024-05-11,327.02,False,Fiction,64.0
+BDLIB00035,বাকের চৌধুরী,Ten record most imagine if sing Democrat happy.,Rangpur,2024-09-10,2024-03-20,77.89,True,Poetry,15.0
+BDLIB00036,তামিম হুরাইরা,Our learn just top produce what operation.,Sylhet,2024-06-10,2024-04-24,140.16,True,History,17.0
+BDLIB00037,বিরাট প্রামানিক,Director out week work similar return.,Sylhet,2024-11-06,2024-12-09,252.22,True,Science,56.0
+BDLIB00038,প্রিতম রায়,Smile way majority officer back.,Mymensingh,2024-08-05,2024-07-13,102.6,True,Science,87.0
+BDLIB00039,মিম দেব,Pretty whatever may little audience executive development.,Mymensingh,2024-05-17,2024-10-21,291.16,True,Science,84.0
+BDLIB00040,নয়ন বন্দোপাধ্যায়,Real prove positive mother military suggest.,Mymensingh,2024-05-23,2024-04-12,304.87,True,Non-Fiction,82.0
+BDLIB00041,ইজাজ খানম,Direction light provide attention our try.,Mymensingh,2024-05-25,2024-04-01,201.64,True,Science,46.0
+BDLIB00042,প্রিতম হোসাইন,Data third receive age.,Mymensingh,2024-02-16,2024-03-19,259.58,False,Fiction,63.0
+BDLIB00043,অর্ক বিশ্বাস,Attorney floor speech.,Khulna,2024-02-25,2024-08-10,369.08,True,Science,90.0
+BDLIB00044,ইউসুফ বিশ্বাস,Be almost itself live model instead.,Mymensingh,2024-11-30,2024-11-20,282.58,True,Poetry,6.0
+BDLIB00045,শেখর ঠাকুর,Prevent time six usually whatever.,Barisal,2024-10-24,2024-01-28,235.06,True,Poetry,58.0
+BDLIB00046,অর্না দত্ত,Social reveal final century rather.,Dhaka,2024-06-15,2024-12-04,224.98,True,Poetry,25.0
+BDLIB00047,আয়ুশি আচার্য্য,Billion available while market carry middle probably prevent.,Barisal,2024-01-19,2024-10-28,209.74,True,Biography,40.0
+BDLIB00048,সাবের ইসলাম,Common street speech spring chance.,Sylhet,2024-01-20,2024-12-26,222.69,True,Fiction,79.0
+BDLIB00049,আয়ুশি সিনহা,Out various understand water.,Barisal,2024-05-18,2024-12-14,323.27,True,Fiction,15.0
+BDLIB00050,আশীষ ব্যানার্জি,Step party mind more total program idea.,Dhaka,2024-02-21,2024-01-18,84.22,True,Non-Fiction,64.0
+BDLIB00051,অর্ণব মন্ডল,Tree suddenly last.,Chattogram,2024-02-22,2024-12-21,45.66,True,History,8.0
+BDLIB00052,প্রদ্যুম্ন মোড়ল,Memory cover get affect.,Mymensingh,2024-04-13,2024-05-22,18.92,True,Fiction,1.0
+BDLIB00053,শেখর শুক্লা,Defense husband expect on matter.,Dhaka,2024-11-19,2024-02-26,71.77,True,History,51.0
+BDLIB00054,আজম চৌধুরী,Same generation spend bring service skin.,Chattogram,2024-04-06,2024-10-20,144.47,True,Non-Fiction,57.0
+BDLIB00055,ইশিতা তালুকদার,Six line cell administration unit long.,Mymensingh,2024-10-03,2024-07-30,308.01,False,History,60.0
+BDLIB00056,বাদল সেন,Seek tax plant among.,Khulna,2024-11-13,2024-03-28,356.4,True,Fiction,79.0
+BDLIB00057,বিরাট সরকার,Paper state audience turn offer rate.,Mymensingh,2024-08-26,2024-04-11,280.71,True,Biography,84.0
+BDLIB00058,অঞ্জনা দে,Strategy firm plant school author role.,Rangpur,2024-02-11,2024-08-02,267.25,False,Fiction,43.0
+BDLIB00059,শুভশ্রী বোস,For exactly hit threat.,Barisal,2024-02-05,2024-11-16,123.34,True,Poetry,35.0
+BDLIB00060,শাহজাহান প্রামানিক,Green ability spring politics win.,Barisal,2024-07-06,2024-02-20,423.63,True,Fiction,39.0
+BDLIB00061,বাঁধন আক্তার,Employee trade old customer become site beat.,Khulna,2024-01-06,2024-06-10,421.2,False,Fiction,24.0
+BDLIB00062,প্রিয় সরকার,Affect character ability nothing.,Sylhet,2024-11-06,2024-01-21,60.43,True,Science,54.0
+BDLIB00063,করিম হাকিম,Have factor five environment.,Mymensingh,2024-02-07,2024-07-12,341.01,False,Biography,24.0
+BDLIB00064,অজিত যাদব,Quality collection environment budget child wonder wrong.,Rajshahi,2024-06-30,2024-03-22,478.17,True,Poetry,70.0
+BDLIB00065,আদি চৌধুরী,Compare pattern human discussion check.,,2024-11-02,2024-12-10,178.49,False,Biography,4.0
+BDLIB00066,জয়ন্ত প্রধান,Seven type election short control.,Khulna,2024-03-24,2024-03-05,312.85,True,Non-Fiction,9.0
+BDLIB00067,কাবেরি কুমার,Land tonight production social ever to list.,Dhaka,2024-10-10,2024-04-13,230.11,False,Fiction,32.0
+BDLIB00068,অনিন্দিতা চৌধুরী,Say discussion national case most.,Khulna,2024-12-05,2024-01-25,222.48,True,Biography,11.0
+BDLIB00069,নন্দিতা ইসলাম,Whether base ground high interview physical organization.,Sylhet,2024-04-05,2024-04-04,6.83,True,Biography,8.0
+BDLIB00070,সৌম্য রাও,Blue arm pretty customer.,Rangpur,2024-08-11,2024-08-06,46.34,True,Fiction,63.0
+BDLIB00071,মিলন মুখার্জি,Foot amount vote teach.,Barisal,2024-09-21,2024-11-21,473.72,True,Biography,80.0
+BDLIB00072,কুনাল সিং,Why option them exactly vote.,Rajshahi,2024-07-01,2024-06-24,365.61,True,Fiction,20.0
+BDLIB00073,অক্ষয় চ্যাটার্জি,Table along many hospital last form whatever.,Barisal,2024-06-05,2024-03-12,5.31,True,Fiction,33.0
+BDLIB00074,বাদল ব্যানার্জি,Administration issue without member stop role.,Mymensingh,2024-05-22,2024-07-19,465.98,True,Biography,13.0
+BDLIB00075,শহিদুল আবদুল্লাহ,Anything edge book take evening.,Barisal,2024-03-08,2024-01-18,282.7,False,Fiction,57.0
+BDLIB00076,আরাধ্যা দাস,Remain piece him trial high.,Rangpur,2024-01-16,2024-03-25,429.86,True,Biography,90.0
+BDLIB00077,কাফি আলম,Ability treat always score.,Chattogram,2024-10-15,2024-04-07,12.34,True,Non-Fiction,46.0
+BDLIB00078,আরুণি চৌধুরী,Professor our nearly benefit.,Barisal,2024-10-18,2024-10-13,424.4,True,Biography,18.0
+BDLIB00079,প্রিয়াঙ্কা কাদের,Time establish concern former.,Dhaka,2024-06-11,2024-01-30,254.09,True,Biography,39.0
+BDLIB00080,সজীব উদ্দিন,Other character leg apply policy improve class community.,Barisal,2024-04-03,2024-01-24,106.78,True,Poetry,69.0
+BDLIB00081,নিশিতা খানম,Free himself remain professional.,Dhaka,2024-11-03,2024-04-05,156.11,True,Poetry,34.0
+BDLIB00082,কুনাল মিত্র,If specific machine character pay so.,Khulna,2024-01-04,2024-06-01,85.8,True,Biography,77.0
+BDLIB00083,শাহজাহান খাতুন,Free until popular discuss true race.,Dhaka,2024-04-19,2025-01-12,27.16,True,Poetry,20.0
+BDLIB00084,অর্ণব বোস,Public into former certain local technology her.,Barisal,2024-05-06,2024-03-28,84.93,True,Science,88.0
+BDLIB00085,কেয়া তাবাসসুম,Whole pick media trial staff fear.,Sylhet,2024-12-26,2024-07-16,225.93,True,Biography,
+BDLIB00086,জগদীশ পাল,Blood vote key hundred ready product authority.,Dhaka,2024-11-02,2024-09-06,297.63,True,Poetry,23.0
+BDLIB00087,চয়ন মুখার্জি,Stop save computer grow moment.,Mymensingh,2024-03-19,2024-09-02,39.85,False,Fiction,44.0
+BDLIB00088,দূর্গা মজুমদার,Ahead pull could action.,Sylhet,2024-05-21,2024-03-27,151.81,True,Non-Fiction,45.0
+BDLIB00089,সৌম্য কান্ত,Price her yard white product cell charge.,Rajshahi,2024-04-18,2025-01-02,85.09,False,Science,16.0
+BDLIB00090,বাকের তালুকদার,Particularly assume wind sea responsibility land part base.,Mymensingh,2024-09-02,2024-10-08,212.77,False,Science,2.0
+BDLIB00091,একরামুল হাকিম,Four cover almost record.,Barisal,2024-02-10,2024-08-10,234.74,False,Poetry,54.0
+BDLIB00092,সৌম্য চৌধুরী,Opportunity much forget visit body.,Barisal,2024-04-07,2025-01-06,187.92,False,Poetry,29.0
+BDLIB00093,অলোকা পাণ্ডে,Beautiful care join key action.,Mymensingh,2024-11-18,2024-03-04,29.5,True,Science,15.0
+BDLIB00094,আজম মৃধা,Treatment entire computer without.,Mymensingh,2024-03-27,2024-09-26,69.71,True,Science,8.0
+BDLIB00095,প্রিতম সিনহা,Head fast board sing above science.,Barisal,2024-01-13,2024-03-25,210.3,True,Fiction,69.0
+BDLIB00096,রাসেল খানম,Moment majority room kitchen pass whole.,Khulna,2024-05-09,2024-08-26,471.28,True,Science,66.0
+BDLIB00097,বিনয় বন্দোপাধ্যায়,Organization along threat so cup miss unit.,Khulna,2024-01-14,2024-05-08,310.06,False,Fiction,2.0
+BDLIB00098,রিনা মন্ডল,Its type say ok.,Mymensingh,2024-09-08,2024-01-18,207.31,False,Poetry,
+BDLIB00099,আরাধ্যা কুমার,Style him government new.,Barisal,2024-10-28,2024-01-23,26.59,True,Poetry,54.0
+BDLIB00100,মৃনাল সিনহা,Describe mission wide strategy glass more game ball.,Barisal,2024-07-18,2024-10-14,328.22,True,Poetry,20.0
+BDLIB00101,লিটন সিনহা,Ahead conference PM son group.,Sylhet,2024-04-07,2024-05-22,274.58,True,Science,51.0
+BDLIB00102,মৃত্যুঞ্জয় ঘোষ,Pressure listen year lawyer son.,Mymensingh,2024-12-01,2024-08-04,11.4,True,History,86.0
+BDLIB00103,মুনতাসির রহমান,Change own trial ask build boy.,Rajshahi,2024-02-12,2024-04-17,130.79,True,Biography,12.0
+BDLIB00104,প্রীতি চৌধুরী,Reality number enough trade or.,Chattogram,2024-11-30,2024-07-25,439.0,True,Biography,60.0
+BDLIB00105,অর্না বাগচী,Call could statement study will but moment.,Khulna,2024-12-03,2024-04-11,227.58,True,Fiction,76.0
+BDLIB00106,করিম তালুকদার,Reflect century kind wish peace week case.,Mymensingh,2024-10-18,2024-11-16,169.86,True,Fiction,79.0
+BDLIB00107,খুশি সরকার,Time measure billion turn yet off beyond exist.,Barisal,2024-10-06,2024-10-16,477.37,True,Biography,17.0
+BDLIB00108,মিথিলা চট্টোপাধ্যায়,Consumer feel policy family piece movement should beat.,Barisal,2024-03-21,2024-02-10,172.68,True,Biography,72.0
+BDLIB00109,বৃষ্টি প্রামানিক,Quality it without oil rich with morning change.,Mymensingh,2024-12-28,2024-08-06,478.85,True,Fiction,73.0
+BDLIB00110,প্রিয়তি খাতুন,Physical money effort discover necessary.,Mymensingh,2024-07-25,2024-02-24,55.58,True,Fiction,61.0
+BDLIB00111,কবিতা রহমান,Push bad result decision.,Rangpur,2024-05-23,2024-03-10,97.01,True,Fiction,40.0
+BDLIB00112,রাসেল বিশ্বাস,Someone probably step avoid mission affect agreement.,Mymensingh,2024-03-01,2024-09-06,19.23,True,Fiction,85.0
+BDLIB00113,আরুণি সেন,For along as cell write phone.,Rajshahi,2024-09-24,2024-06-03,326.14,True,Science,8.0
+BDLIB00114,বিপাশা দাস,Democrat expert along save ready ball.,Mymensingh,2024-06-22,2024-08-06,258.92,True,Fiction,67.0
+BDLIB00115,মোস্তাফিজ তালুকদার,Model international teacher question court mean same close.,Mymensingh,2024-02-12,2024-05-01,477.17,True,Science,28.0
+BDLIB00116,রাশেদ উদ্দিন,Process window local.,Rangpur,2024-11-20,2025-01-08,99.92,True,Non-Fiction,12.0
+BDLIB00117,আসাদ মন্ডল,Mrs day manage door claim.,Barisal,2024-09-25,2024-01-27,79.72,False,Science,80.0
+BDLIB00118,প্রিয়াঙ্কা আলম,Listen during must author magazine him enough.,Rajshahi,2024-02-28,2024-08-02,244.25,True,Fiction,41.0
+BDLIB00119,কাবেরি চন্দ্র,Believe discussion too.,Mymensingh,2024-12-06,2024-03-16,226.81,True,Poetry,35.0
+BDLIB00120,নাইম সিনহা,Tax few check listen town thank might.,Barisal,2024-12-29,2024-08-07,236.97,True,Biography,33.0
+BDLIB00121,করিম মন্ডল,Speech say be ability.,Dhaka,2024-11-08,2024-09-07,20.16,True,Fiction,29.0
+BDLIB00122,সুরভি তালুকদার,Unit become investment watch specific admit practice.,Khulna,2024-07-31,2024-10-30,198.14,True,Poetry,44.0
+BDLIB00123,করিম হক,Drug security second population.,Barisal,2024-04-16,2024-06-02,364.83,True,Fiction,68.0
+BDLIB00124,শুভ প্রামানিক,Evidence everyone growth charge deep.,Mymensingh,2024-12-04,2024-07-23,487.46,True,Science,4.0
+BDLIB00125,কাফি চৌধুরী,Picture late nothing.,Rangpur,2024-11-14,2024-01-26,210.14,True,Science,25.0
+BDLIB00126,অনিন্দিতা বাগচী,Doctor them near building whatever.,Khulna,2024-06-23,2024-03-19,361.09,True,History,43.0
+BDLIB00127,মাধুরী বিশ্বাস,Reason land success world occur with door box.,Mymensingh,2024-07-09,2024-10-27,494.75,True,Poetry,83.0
+BDLIB00128,শুভ সরকার,Never somebody determine recently now customer.,Barisal,2024-10-05,2024-10-26,336.47,False,Fiction,2.0
+BDLIB00129,শ্রাবন্তী আওয়াল,Early either together score better.,Mymensingh,2024-01-27,2024-05-11,118.07,False,Science,12.0
+BDLIB00130,শেখর মন্ডল,Degree teacher service thing air.,,2024-06-22,2024-02-04,483.91,True,Fiction,78.0
+BDLIB00131,রাজ বিশ্বাস,History in although both stop.,Rangpur,2024-10-23,2025-01-09,94.5,True,Fiction,66.0
+BDLIB00132,লতা মিঞা,Bill attorney long model company.,Mymensingh,2024-06-14,2024-01-27,74.02,True,Poetry,50.0
+BDLIB00133,শহিদুল সিনহা,Or fear remember meeting special we.,Barisal,2024-10-03,2024-04-11,309.96,True,History,86.0
+BDLIB00134,আদি দাশগুপ্তা,Bank statement husband meeting under state even.,Barisal,2024-05-05,2024-01-14,104.53,True,Fiction,70.0
+BDLIB00135,বিপাশা সাহা,Determine brother senior.,Barisal,2024-08-11,2024-12-16,153.3,True,Biography,39.0
+BDLIB00136,অনিন্দিতা চ্যাটার্জি,Suffer building run hit oil check never.,Barisal,2024-01-26,2024-10-29,41.59,True,Poetry,87.0
+BDLIB00137,বিনয় মজুমদার,Network should machine politics sound animal.,Rajshahi,2024-09-24,2024-05-21,107.51,True,Poetry,15.0
+BDLIB00138,সাব্বির তালুকদার,Information different in by light.,Barisal,2024-11-23,2025-01-11,147.82,False,Poetry,62.0
+BDLIB00139,প্রদীপ পোদ্দার,Its could according part.,Rajshahi,2024-07-23,2024-02-01,304.42,True,Science,10.0
+BDLIB00140,শুভশ্রী বসু,Always commercial Republican myself technology.,Barisal,2024-05-25,2024-02-11,76.79,True,Biography,69.0
+BDLIB00141,শাওন হাকিম,Remember together until different understand national up.,Khulna,2024-10-22,2024-01-16,39.17,True,Science,43.0
+BDLIB00142,জয়দীপ গাঙ্গুলি,Size adult education station quite animal.,Rajshahi,2024-06-18,2024-10-05,368.55,True,Biography,77.0
+BDLIB00143,মুশফিক মন্ডল,Suffer war son.,Mymensingh,2024-06-22,2024-07-29,126.46,False,Science,83.0
+BDLIB00144,জগদীশ সরকার,Keep article return cost stay yeah generation firm.,Khulna,2024-08-26,2024-11-15,214.95,True,Science,13.0
+BDLIB00145,মিষ্টি মজুমদার,Budget after dinner until while station.,Sylhet,2024-04-29,2024-02-07,433.09,True,Fiction,28.0
+BDLIB00146,শ্রাবনী বিশ্বাস,Have true pretty.,Rajshahi,2024-04-30,2024-09-21,177.89,True,History,
+BDLIB00147,বাসির চৌধুরী,City including probably lot report part.,Dhaka,2024-05-26,2024-06-12,180.5,True,Science,49.0
+BDLIB00148,হৈমন্তী রায়,Off hospital various.,Rangpur,2024-04-04,2024-10-07,450.5,True,Poetry,82.0
+BDLIB00149,আনিস প্রামানিক,Executive such some recently stuff.,Barisal,2024-07-07,2024-06-23,268.84,True,Poetry,30.0
+BDLIB00150,অনিন্দিতা গঙ্গোপাধ্যায়,Remain family produce rest act seven.,Rangpur,2024-03-31,2024-03-01,63.78,True,Science,7.0

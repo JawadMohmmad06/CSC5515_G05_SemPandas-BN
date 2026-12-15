@@ -1,0 +1,161 @@
+rashid_no,tarikh,protishthan,dan_er_dhoron,amount,payment,prabashi
+DN00001,2024-12-28,Jame Masjid,সদকা,32287.0,Bank,False
+DN00002,2025-06-27,Jame Masjid,নির্মাণ ফান্ড,88563.0,Nagad,False
+DN00003,2025-01-16,Darul Ulum Madrasa,সদকা,38748.0,Bank,True
+DN00004,2024-08-30,Noorani Hafizia Madrasa,যাকাত,3995.0,Nagad,True
+DN00005,2025-02-09,Jame Masjid,সাধারণ দান,23800.0,Cash,False
+DN00006,2024-08-03,Darul Ulum Madrasa,নির্মাণ ফান্ড,,bKash,True
+DN00007,2025-03-09,Noorani Hafizia Madrasa,সদকা,6283.0,Cash,False
+DN00008,2025-02-06,Jame Masjid,যাকাত,95645.0,Nagad,False
+DN00009,2024-11-25,Noorani Hafizia Madrasa,নির্মাণ ফান্ড,,Cash,True
+DN00010,2024-06-04,Noorani Hafizia Madrasa,যাকাত,44176.0,Nagad,False
+DN00011,2025-03-01,Baitul Aman Masjid,নির্মাণ ফান্ড,18155.0,Nagad,False
+DN00012,2025-05-26,Noorani Hafizia Madrasa,সাধারণ দান,44627.0,bKash,False
+DN00013,2025-05-11,Noorani Hafizia Madrasa,সাধারণ দান,46901.0,bKash,True
+DN00014,2024-11-12,Noorani Hafizia Madrasa,সদকা,10989.0,Cash,False
+DN00015,2025-02-05,Jame Masjid,নির্মাণ ফান্ড,48259.0,bKash,False
+DN00016,2025-04-28,Jame Masjid,নির্মাণ ফান্ড,45525.0,Nagad,False
+DN00017,2024-09-04,Jame Masjid,সাধারণ দান,44922.0,Cash,False
+DN00018,2024-11-08,Jame Masjid,সদকা,15523.0,Bank,True
+DN00019,2024-06-26,Jame Masjid,যাকাত,24996.0,Cash,False
+DN00020,2024-08-18,Noorani Hafizia Madrasa,সদকা,59705.0,Nagad,True
+DN00021,2024-09-18,Noorani Hafizia Madrasa,সদকা,73445.0,Nagad,False
+DN00022,2024-10-20,Baitul Aman Masjid,নির্মাণ ফান্ড,47880.0,Cash,False
+DN00023,2024-07-25,Baitul Aman Masjid,সদকা,94275.0,Bank,False
+DN00024,2025-02-15,Noorani Hafizia Madrasa,সদকা,67762.0,Bank,False
+DN00025,2025-03-28,Baitul Aman Masjid,ফিতরা,94284.0,Cash,False
+DN00026,2025-02-23,Baitul Aman Masjid,সদকা,,Cash,False
+DN00027,2025-06-21,Jame Masjid,যাকাত,26823.0,Nagad,False
+DN00028,2025-01-17,Noorani Hafizia Madrasa,যাকাত,71765.0,Nagad,False
+DN00029,2025-02-23,Baitul Aman Masjid,নির্মাণ ফান্ড,80852.0,Bank,True
+DN00030,2024-09-14,Baitul Aman Masjid,যাকাত,50924.0,bKash,False
+DN00031,2025-01-03,,সদকা,43523.0,Bank,False
+DN00032,2024-09-25,Baitul Aman Masjid,যাকাত,24678.0,Nagad,False
+DN00033,2024-09-23,Baitul Aman Masjid,সাধারণ দান,96443.0,bKash,False
+DN00034,2024-12-30,Darul Ulum Madrasa,নির্মাণ ফান্ড,61838.0,Nagad,False
+DN00035,2025-01-15,Noorani Hafizia Madrasa,নির্মাণ ফান্ড,,bKash,False
+DN00036,2025-04-19,Jame Masjid,সাধারণ দান,62889.0,Bank,False
+DN00037,2024-06-07,Baitul Aman Masjid,যাকাত,47504.0,bKash,False
+DN00038,2025-02-06,Noorani Hafizia Madrasa,নির্মাণ ফান্ড,4619.0,bKash,False
+DN00039,2025-04-15,Baitul Aman Masjid,সাধারণ দান,73504.0,bKash,True
+DN00040,2025-03-02,Noorani Hafizia Madrasa,যাকাত,28186.0,Nagad,False
+DN00041,2025-04-30,Noorani Hafizia Madrasa,নির্মাণ ফান্ড,64288.0,Nagad,False
+DN00042,2024-10-23,Jame Masjid,যাকাত,21433.0,Cash,False
+DN00043,2024-11-02,Baitul Aman Masjid,নির্মাণ ফান্ড,29450.0,Cash,False
+DN00044,2025-06-07,Darul Ulum Madrasa,সদকা,95173.0,Bank,False
+DN00045,2025-01-25,Noorani Hafizia Madrasa,সদকা,27332.0,bKash,True
+DN00046,2024-06-02,Noorani Hafizia Madrasa,যাকাত,,Cash,False
+DN00047,2024-07-16,Baitul Aman Masjid,যাকাত,17365.0,bKash,True
+DN00048,2024-07-26,Baitul Aman Masjid,সাধারণ দান,40408.0,Nagad,False
+DN00049,2025-03-10,Baitul Aman Masjid,নির্মাণ ফান্ড,34932.0,Cash,False
+DN00050,2024-10-28,Noorani Hafizia Madrasa,সদকা,16031.0,Cash,True
+DN00051,2024-07-08,Jame Masjid,সদকা,70100.0,Nagad,False
+DN00052,2025-06-24,Jame Masjid,নির্মাণ ফান্ড,74042.0,Cash,False
+DN00053,2024-06-09,Noorani Hafizia Madrasa,সাধারণ দান,22319.0,Cash,False
+DN00054,2025-04-23,Baitul Aman Masjid,যাকাত,18100.0,Cash,False
+DN00055,2025-02-03,Jame Masjid,যাকাত,45680.0,Bank,False
+DN00056,2025-05-02,Jame Masjid,যাকাত,28901.0,Cash,True
+DN00057,2025-01-02,Noorani Hafizia Madrasa,নির্মাণ ফান্ড,14158.0,bKash,False
+DN00058,2024-12-18,Jame Masjid,নির্মাণ ফান্ড,84056.0,bKash,False
+DN00059,2025-04-09,Jame Masjid,যাকাত,98884.0,Nagad,True
+DN00060,2024-11-10,Noorani Hafizia Madrasa,সদকা,36331.0,Nagad,False
+DN00061,2024-07-15,Noorani Hafizia Madrasa,যাকাত,25928.0,Cash,False
+DN00062,2024-09-06,Noorani Hafizia Madrasa,নির্মাণ ফান্ড,62581.0,Nagad,True
+DN00063,2025-01-11,Jame Masjid,সাধারণ দান,24728.0,bKash,False
+DN00064,2025-02-12,Noorani Hafizia Madrasa,যাকাত,96312.0,Nagad,False
+DN00065,2025-03-17,Baitul Aman Masjid,সাধারণ দান,69825.0,Cash,False
+DN00066,2025-05-30,Baitul Aman Masjid,সাধারণ দান,58276.0,Nagad,False
+DN00067,2025-05-26,Jame Masjid,সদকা,65304.0,Nagad,False
+DN00068,2025-01-20,Noorani Hafizia Madrasa,ফিতরা,26657.0,Cash,False
+DN00069,2024-09-02,Darul Ulum Madrasa,নির্মাণ ফান্ড,83535.0,Cash,False
+DN00070,2025-03-03,Baitul Aman Masjid,নির্মাণ ফান্ড,63834.0,Nagad,False
+DN00071,2024-08-06,Jame Masjid,সাধারণ দান,25143.0,Cash,False
+DN00072,2025-03-07,Noorani Hafizia Madrasa,যাকাত,90430.0,Cash,False
+DN00073,2024-07-28,Baitul Aman Masjid,সাধারণ দান,71485.0,Nagad,False
+DN00074,2025-05-29,Noorani Hafizia Madrasa,যাকাত,69439.0,bKash,False
+DN00075,2024-11-16,Baitul Aman Masjid,যাকাত,8871.0,Nagad,False
+DN00076,2025-02-04,Baitul Aman Masjid,সদকা,71991.0,Cash,False
+DN00077,2025-01-11,Noorani Hafizia Madrasa,যাকাত,95588.0,bKash,False
+DN00078,2024-06-13,Baitul Aman Masjid,যাকাত,54521.0,bKash,False
+DN00079,2024-12-12,Darul Ulum Madrasa,নির্মাণ ফান্ড,97557.0,Nagad,False
+DN00080,2024-06-01,Noorani Hafizia Madrasa,যাকাত,42955.0,Cash,False
+DN00081,2024-12-08,Darul Ulum Madrasa,নির্মাণ ফান্ড,7272.0,bKash,False
+DN00082,2025-05-18,Noorani Hafizia Madrasa,সদকা,83218.0,Cash,False
+DN00083,2025-05-18,Darul Ulum Madrasa,যাকাত,27345.0,Nagad,False
+DN00084,2025-05-31,Jame Masjid,যাকাত,48471.0,Nagad,False
+DN00085,2025-06-27,Noorani Hafizia Madrasa,সাধারণ দান,78322.0,Bank,False
+DN00086,2025-05-17,Baitul Aman Masjid,সাধারণ দান,27137.0,Nagad,False
+DN00087,2024-10-02,Jame Masjid,নির্মাণ ফান্ড,11320.0,Nagad,False
+DN00088,2024-11-12,Baitul Aman Masjid,সাধারণ দান,85834.0,Nagad,True
+DN00089,2025-05-07,Baitul Aman Masjid,যাকাত,84453.0,Cash,True
+DN00090,2024-10-10,Baitul Aman Masjid,যাকাত,97036.0,Cash,True
+DN00091,2024-06-01,Jame Masjid,নির্মাণ ফান্ড,71396.0,Cash,False
+DN00092,2024-10-19,Darul Ulum Madrasa,নির্মাণ ফান্ড,42102.0,Bank,False
+DN00093,2024-06-12,Noorani Hafizia Madrasa,নির্মাণ ফান্ড,86498.0,Nagad,False
+DN00094,2024-06-23,Jame Masjid,সাধারণ দান,32517.0,Nagad,True
+DN00095,2024-10-09,Noorani Hafizia Madrasa,সদকা,6685.0,Nagad,False
+DN00096,2025-01-30,Noorani Hafizia Madrasa,সাধারণ দান,33166.0,Nagad,False
+DN00097,2024-10-11,Jame Masjid,নির্মাণ ফান্ড,95203.0,Cash,False
+DN00098,2025-06-12,Baitul Aman Masjid,নির্মাণ ফান্ড,85822.0,Nagad,False
+DN00099,2024-07-01,Noorani Hafizia Madrasa,নির্মাণ ফান্ড,74419.0,Cash,False
+DN00100,2025-03-08,Baitul Aman Masjid,সদকা,72770.0,Cash,False
+DN00101,2025-03-19,Noorani Hafizia Madrasa,নির্মাণ ফান্ড,85369.0,Nagad,False
+DN00102,2025-01-06,Baitul Aman Masjid,সদকা,52677.0,Cash,False
+DN00103,2025-02-05,Noorani Hafizia Madrasa,যাকাত,46888.0,Bank,False
+DN00104,2024-06-08,Jame Masjid,সদকা,9311.0,Nagad,False
+DN00105,2025-01-13,Darul Ulum Madrasa,যাকাত,89002.0,bKash,False
+DN00106,2024-10-12,Baitul Aman Masjid,ফিতরা,,Nagad,False
+DN00107,2024-09-12,Noorani Hafizia Madrasa,যাকাত,72200.0,bKash,False
+DN00108,2024-06-25,Darul Ulum Madrasa,সাধারণ দান,56527.0,Cash,False
+DN00109,2024-06-14,Jame Masjid,যাকাত,36912.0,Cash,False
+DN00110,2025-06-23,Baitul Aman Masjid,যাকাত,33560.0,Nagad,False
+DN00111,2024-06-06,Noorani Hafizia Madrasa,সাধারণ দান,49799.0,Nagad,False
+DN00112,2025-01-02,Noorani Hafizia Madrasa,সদকা,21216.0,bKash,False
+DN00113,2024-09-01,Noorani Hafizia Madrasa,সদকা,31317.0,Cash,False
+DN00114,2024-07-07,Noorani Hafizia Madrasa,নির্মাণ ফান্ড,56244.0,bKash,False
+DN00115,2024-08-24,Noorani Hafizia Madrasa,নির্মাণ ফান্ড,98921.0,Nagad,False
+DN00116,2024-09-08,Jame Masjid,সদকা,,Nagad,False
+DN00117,2025-04-30,Noorani Hafizia Madrasa,সদকা,66570.0,bKash,True
+DN00118,2024-06-20,Baitul Aman Masjid,সাধারণ দান,68455.0,Nagad,False
+DN00119,2025-03-06,Jame Masjid,সাধারণ দান,78902.0,Cash,False
+DN00120,2025-02-15,Jame Masjid,সদকা,68961.0,Cash,False
+DN00121,2024-09-01,Noorani Hafizia Madrasa,যাকাত,98370.0,Nagad,False
+DN00122,2024-10-02,Darul Ulum Madrasa,সদকা,33055.0,bKash,False
+DN00123,2025-05-26,Noorani Hafizia Madrasa,নির্মাণ ফান্ড,81542.0,bKash,False
+DN00124,2024-06-14,Noorani Hafizia Madrasa,সদকা,17332.0,Nagad,False
+DN00125,2024-12-07,Baitul Aman Masjid,নির্মাণ ফান্ড,16067.0,Cash,True
+DN00126,2025-03-07,Noorani Hafizia Madrasa,সাধারণ দান,95600.0,bKash,False
+DN00127,2024-12-27,Baitul Aman Masjid,নির্মাণ ফান্ড,31789.0,Cash,False
+DN00128,2024-08-28,Noorani Hafizia Madrasa,সদকা,43831.0,Cash,True
+DN00129,2024-12-17,Jame Masjid,সদকা,53571.0,Bank,False
+DN00130,2025-03-25,Noorani Hafizia Madrasa,যাকাত,28648.0,Nagad,False
+DN00131,2025-02-10,Jame Masjid,যাকাত,96187.0,Bank,True
+DN00132,2024-09-05,Baitul Aman Masjid,নির্মাণ ফান্ড,73045.0,Cash,False
+DN00133,2024-12-28,Noorani Hafizia Madrasa,সদকা,39240.0,bKash,False
+DN00134,2025-01-03,Jame Masjid,যাকাত,61632.0,bKash,False
+DN00135,2024-12-07,Noorani Hafizia Madrasa,সদকা,32192.0,Nagad,False
+DN00136,2024-07-14,Noorani Hafizia Madrasa,সাধারণ দান,37782.0,Nagad,True
+DN00137,2025-03-01,Jame Masjid,যাকাত,36880.0,Nagad,False
+DN00138,2025-01-18,Noorani Hafizia Madrasa,যাকাত,27797.0,Cash,True
+DN00139,2025-05-22,Baitul Aman Masjid,নির্মাণ ফান্ড,34306.0,Cash,False
+DN00140,2024-07-27,Noorani Hafizia Madrasa,যাকাত,36769.0,Cash,False
+DN00141,2025-03-27,Baitul Aman Masjid,যাকাত,22441.0,Nagad,False
+DN00142,2024-08-29,Darul Ulum Madrasa,সাধারণ দান,27687.0,Cash,True
+DN00143,2025-04-16,Baitul Aman Masjid,সদকা,53945.0,Cash,False
+DN00144,2025-03-19,Noorani Hafizia Madrasa,যাকাত,4929.0,Nagad,False
+DN00145,2025-04-14,Jame Masjid,সাধারণ দান,78356.0,Nagad,True
+DN00146,2024-07-12,Darul Ulum Madrasa,সদকা,72854.0,bKash,False
+DN00147,2024-12-03,Darul Ulum Madrasa,যাকাত,60114.0,Cash,False
+DN00148,2024-09-20,Baitul Aman Masjid,যাকাত,60873.0,Nagad,False
+DN00149,2025-04-09,Noorani Hafizia Madrasa,ফিতরা,,Cash,False
+DN00150,2024-08-31,Darul Ulum Madrasa,যাকাত,67095.0,Cash,False
+DN00151,2025-01-19,Noorani Hafizia Madrasa,নির্মাণ ফান্ড,63739.0,Cash,True
+DN00152,2024-08-07,Noorani Hafizia Madrasa,সদকা,1197.0,Nagad,False
+DN00153,2025-04-07,Baitul Aman Masjid,যাকাত,34078.0,Cash,False
+DN00154,2024-12-11,Jame Masjid,নির্মাণ ফান্ড,47222.0,Nagad,True
+DN00155,2025-01-03,Jame Masjid,সদকা,26812.0,Cash,False
+DN00156,2025-01-19,Noorani Hafizia Madrasa,নির্মাণ ফান্ড,11492.0,bKash,False
+DN00157,2024-12-17,Noorani Hafizia Madrasa,ফিতরা,99051.0,Nagad,False
+DN00158,2025-06-18,Darul Ulum Madrasa,সাধারণ দান,67720.0,Cash,True
+DN00159,2024-11-07,Baitul Aman Masjid,সদকা,34445.0,Cash,False
+DN00160,2024-09-26,Baitul Aman Masjid,সদকা,50981.0,Nagad,False

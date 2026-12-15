@@ -1,0 +1,126 @@
+tx_id,date_received,jela_name,amount_bdt,source_country,beneficiary_name,is_verified,fee_charged
+BD00001,2024-02-09,Rangpur,281215,Oman,আজম সিনহা,True,3.23
+BD00002,2024-10-24,Dhaka,90045,Qatar,অর্ঘ্য বসু,True,1.37
+BD00003,2024-12-07,Mymensingh,275793,Qatar,আনিস মিঞা,True,5.27
+BD00004,2024-05-07,Rangpur,355520,Qatar,তন্ময় বিশ্বাস,True,1.68
+BD00005,2024-06-28,,398225,Oman,রায়হান সরকার,False,0.98
+BD00006,2024-12-22,Rangpur,462875,Qatar,তামিম মিঞা,True,5.46
+BD00007,2024-11-02,Chattogram,251379,Oman,নাদিম সরকার,False,2.67
+BD00008,2024-09-11,Rajshahi,52916,Oman,শাহজাহান খান,True,2.91
+BD00009,2024-10-12,Khulna,342821,Qatar,আরাধ্যা বন্দোপাধ্যায়,True,1.74
+BD00010,2024-08-03,Mymensingh,37419,United Kingdom,অভিষেক বসু,True,3.69
+BD00011,2024-09-17,Rangpur,203679,Qatar,মিথিলা বিশ্বাস,True,3.9
+BD00012,2024-08-22,Sylhet,36421,Oman,অজয় বর্মন,True,3.35
+BD00013,2024-02-24,Chattogram,257760,Qatar,শ্রাবনী চৌধুরী,True,4.63
+BD00014,2024-12-02,Rangpur,105480,Oman,দূর্গা চন্দ্র,True,3.59
+BD00015,2024-01-13,Dhaka,186571,Saudi Arabia,রায়হান সরকার,True,5.2
+BD00016,2024-10-12,Chattogram,254058,Qatar,ইশতিয়াক সরকার,True,5.0
+BD00017,2024-10-18,Sylhet,331917,Saudi Arabia,বিনা তালুকদার,False,1.92
+BD00018,2024-02-22,Rangpur,322325,United Kingdom,আলিয়া চন্দ্র,True,2.25
+BD00019,2024-11-22,Chattogram,240093,United Kingdom,আরুণি কুমার,True,2.22
+BD00020,2024-04-29,Barishal,197227,Oman,রাহুল গাঙ্গুলি,True,0.85
+BD00021,2024-05-17,Dhaka,305614,United Kingdom,অদিতি শুক্লা,True,0.7
+BD00022,2024-07-31,Rangpur,178433,Qatar,বিনয় মৃধা,True,3.46
+BD00023,2024-04-08,Chattogram,65140,United Arab Emirates,আশুতোষ তালুকদার,True,4.85
+BD00024,2024-05-14,Rangpur,428272,Saudi Arabia,অনন্যা বন্দোপাধ্যায়,True,2.59
+BD00025,2024-12-16,Rangpur,184624,United Arab Emirates,মৃত্যুঞ্জয় সাহা,True,1.87
+BD00026,2024-08-28,Sylhet,298693,Qatar,ঈশানি সেন,True,1.4
+BD00027,2024-01-13,Dhaka,299740,United Kingdom,কেয়া মিঞা,True,3.01
+BD00028,2024-06-10,Chattogram,172221,Oman,আরাধ্যা রায়,True,5.44
+BD00029,2024-06-05,Chattogram,487067,Malaysia,আরিয়া ব্যানার্জি,True,2.86
+BD00030,2024-07-09,,71839,United Arab Emirates,রাজ আক্তার,True,4.32
+BD00031,2024-02-10,Dhaka,422682,Oman,প্রান্ত দে,True,0.28
+BD00032,2024-11-15,Sylhet,484431,Oman,জয়ন্ত মৃধা,True,3.5
+BD00033,2024-10-17,Rangpur,281249,Qatar,নাদিম সিনহা,True,4.98
+BD00034,2024-07-28,Rangpur,109949,Qatar,আশুতোষ প্রামানিক,True,4.67
+BD00035,2024-11-26,Chattogram,107859,United Arab Emirates,শ্রাবন্তী আক্তার,True,2.36
+BD00036,2024-07-31,Rangpur,385935,Oman,প্রীতি আওয়াল,True,2.01
+BD00037,2024-06-26,Rangpur,260659,United Kingdom,সজীব সেন,True,0.55
+BD00038,2024-10-17,Rajshahi,345043,Qatar,ঋষিতা ঠাকুর,False,2.02
+BD00039,2024-08-10,Mymensingh,366315,United States,আনিস মোড়ল,True,0.7
+BD00040,2024-09-11,Rangpur,202039,Qatar,হৈমন্তী যাদব,True,4.07
+BD00041,2024-06-15,Mymensingh,157254,Qatar,অর্ক হোসাইন,True,3.79
+BD00042,2024-08-16,Sylhet,82667,,আকাশ আলম,True,1.35
+BD00043,2024-09-15,Dhaka,19503,Saudi Arabia,কাজল খান,True,3.9
+BD00044,2024-04-12,Mymensingh,380653,United Arab Emirates,রাহুল তালুকদার,True,3.74
+BD00045,2024-01-20,Sylhet,241243,Oman,রায়হান আক্তার,True,5.01
+BD00046,2024-09-09,Rangpur,405096,Saudi Arabia,তামিম মন্ডল,True,1.45
+BD00047,2024-08-13,Chattogram,147073,Qatar,ঋষিতা মিত্র,True,4.26
+BD00048,2024-07-25,Rangpur,185715,Malaysia,আয়ুশি সিনহা,True,0.34
+BD00049,2024-09-09,Dhaka,424479,Qatar,অন্তরা ব্যানার্জি,True,1.46
+BD00050,2024-07-30,Rangpur,15214,Oman,অমল দত্ত,True,4.64
+BD00051,2024-05-03,Khulna,147468,Qatar,প্রত্যয় বিশ্বাস,True,4.99
+BD00052,2024-08-13,Sylhet,495009,Qatar,হৈমন্তী তালুকদার,True,3.56
+BD00053,2024-09-23,Rangpur,453445,Saudi Arabia,ঈশানি মৃধা,True,3.31
+BD00054,2024-07-10,Rajshahi,20581,Qatar,ইশতিয়াক সিনহা,True,1.23
+BD00055,2024-08-06,Mymensingh,381651,United Arab Emirates,নাদিম আলম,True,2.83
+BD00056,2024-11-09,Chattogram,60129,Qatar,প্রীতি মিশ্র,True,5.06
+BD00057,2024-09-28,Mymensingh,27715,,চঞ্চল আলি,True,4.28
+BD00058,2024-02-21,Rangpur,230895,,তুষার কাদের,False,0.83
+BD00059,2024-11-30,Rangpur,379762,Qatar,আতাহার আবদুল্লাহ,True,1.8
+BD00060,2024-04-21,Dhaka,395473,United Kingdom,জয়দীপ পাণ্ডে,True,3.44
+BD00061,2024-10-23,Chattogram,392414,Saudi Arabia,ঈশানি দত্ত,True,5.29
+BD00062,2024-06-23,Rajshahi,380260,Saudi Arabia,অশোক বাগচী,True,1.35
+BD00063,2024-10-20,Chattogram,205723,Malaysia,নাইম খান,True,0.81
+BD00064,2024-05-04,Rangpur,355631,Saudi Arabia,প্রদ্যুম্ন সেন,True,2.52
+BD00065,2024-11-22,Dhaka,384600,United Arab Emirates,বাঁধন রহমান,False,1.67
+BD00066,2024-05-16,Sylhet,305139,Qatar,অঞ্জনা মন্ডল,True,5.28
+BD00067,2024-06-06,Rangpur,392696,Qatar,বিনা হোসাইন,False,1.65
+BD00068,2024-07-29,Sylhet,307208,Saudi Arabia,অর্ণব রায়,True,4.46
+BD00069,2024-01-14,Sylhet,22721,United Arab Emirates,প্রিয় আবদুল্লাহ,True,1.3
+BD00070,2024-06-30,Chattogram,478644,Qatar,ইমতিয়াজ মজুমদার,True,4.93
+BD00071,2024-08-03,,167505,United Kingdom,শ্রাবন্তী মজুমদার,True,3.84
+BD00072,2024-12-05,Dhaka,446222,Saudi Arabia,লিটন পাল,True,1.86
+BD00073,2024-09-18,Rangpur,464549,Qatar,জনা সেন,True,2.09
+BD00074,2024-10-09,Mymensingh,265000,Qatar,আনন্দ দত্ত,True,2.61
+BD00075,2024-09-02,Chattogram,200801,Oman,ইমতিয়াজ বিশ্বাস,True,0.12
+BD00076,2024-06-29,Rajshahi,154279,Qatar,জয়দীপ মৃধা,True,4.55
+BD00077,2024-10-16,Dhaka,244998,Malaysia,শুভশ্রী কুমার,True,4.66
+BD00078,2024-11-07,Sylhet,151682,United Arab Emirates,শাহজাহান আক্তার,True,0.19
+BD00079,2024-05-28,Rangpur,12788,Oman,রহিম তাবাসসুম,True,0.91
+BD00080,2024-12-27,Sylhet,159890,United Arab Emirates,অক্ষয় পাণ্ডে,True,5.05
+BD00081,2024-09-23,Chattogram,198520,Qatar,ইমন মুখার্জি,True,4.51
+BD00082,2024-02-10,Sylhet,329720,United Arab Emirates,জগদীশ চ্যাটার্জি,True,0.95
+BD00083,2024-12-20,Sylhet,64903,United Arab Emirates,শুভশ্রী ঘোষ,True,0.5
+BD00084,2024-02-11,Chattogram,302949,Saudi Arabia,আজাদ উদ্দিন,True,4.89
+BD00085,2024-03-20,,69912,United Arab Emirates,অদিতি সিং,True,0.03
+BD00086,2024-11-30,Mymensingh,318493,United Arab Emirates,মোস্তাফিজ সরকার,True,1.04
+BD00087,2024-08-31,Rajshahi,457604,United Kingdom,অর্ক হাকিম,True,1.01
+BD00088,2024-09-08,Dhaka,45938,Oman,ইশিতা যাদব,True,3.89
+BD00089,2024-06-02,Rangpur,425889,United Kingdom,আজম খানম,False,1.68
+BD00090,2024-06-03,Mymensingh,402632,Saudi Arabia,আরিয়া প্রামানিক,True,4.9
+BD00091,2024-06-14,Khulna,180459,United Arab Emirates,মুনতাকিম সিনহা,True,5.35
+BD00092,2024-08-16,,53217,Saudi Arabia,বৃষ্টি সরকার,True,0.33
+BD00093,2024-05-06,Dhaka,73925,United Arab Emirates,শাহজাহান চৌধুরী,True,1.8
+BD00094,2024-02-03,Chattogram,257253,Qatar,রহিম আলি,False,3.65
+BD00095,2024-05-05,Dhaka,434496,United Kingdom,শেখর দে,True,4.45
+BD00096,2024-07-15,Rangpur,342984,Qatar,অক্ষয় মিশ্র,True,0.74
+BD00097,2024-07-06,Chattogram,110529,Oman,অজয় দে,True,0.5
+BD00098,2024-09-23,Sylhet,391537,Qatar,আজম মজুমদার,True,3.48
+BD00099,2024-07-17,Sylhet,90710,United Arab Emirates,আয়ুশি চট্টোপাধ্যায়,True,0.42
+BD00100,2024-03-12,Chattogram,403299,United Kingdom,রহিম তাবাসসুম,True,3.29
+BD00101,2024-07-09,Dhaka,101906,Oman,অর্ণব মন্ডল,True,2.92
+BD00102,2024-01-09,Khulna,228537,Saudi Arabia,শাওন সরকার,True,4.32
+BD00103,2024-09-02,Rajshahi,499142,Qatar,বিনা মজুমদার,True,2.9
+BD00104,2024-09-16,Rangpur,213800,Qatar,হৈমন্তী ঘোষ,False,3.94
+BD00105,2024-09-01,Sylhet,315656,Qatar,রিনা জাহান,True,0.77
+BD00106,2024-06-30,Rangpur,192161,United Kingdom,শাহজাহান সিনহা,False,2.48
+BD00107,2024-09-01,Rangpur,108388,Qatar,একরামুল ইসলাম,True,1.59
+BD00108,2024-09-10,Rangpur,159926,Qatar,আশ্বিনী পাল,True,4.34
+BD00109,2024-12-27,Sylhet,189850,Qatar,আজম মৃধা,True,2.62
+BD00110,2024-03-29,Sylhet,96762,Qatar,আতাহার আবদুল্লাহ,True,0.4
+BD00111,2024-08-28,Rangpur,258009,Oman,কাবেরি তালুকদার,True,1.36
+BD00112,2024-06-17,Khulna,493519,Qatar,বিদ্যা মোড়ল,True,1.68
+BD00113,2024-10-21,Rangpur,315341,Qatar,আবু আবদুল্লাহ,True,3.44
+BD00114,2024-03-04,Khulna,211150,Qatar,মুশফিক আলম,True,2.78
+BD00115,2024-06-18,Chattogram,454635,Qatar,চয়ন হক,True,5.08
+BD00116,2024-05-05,Chattogram,33716,United Arab Emirates,কেয়া আচার্য্য,True,4.8
+BD00117,2024-11-07,Rangpur,249775,Qatar,অর্ক ইসলাম,True,4.74
+BD00118,2024-11-13,Mymensingh,164421,Qatar,অনিন্দিতা তালুকদার,True,5.33
+BD00119,2024-09-25,Rangpur,156882,Saudi Arabia,শাহজাহান মন্ডল,True,0.18
+BD00120,2024-02-02,Rangpur,117936,Malaysia,চয়ন বিশ্বাস,True,3.47
+BD00121,2024-01-31,Sylhet,189220,United Arab Emirates,ইমন হাকিম,False,0.23
+BD00122,2024-03-06,Sylhet,371890,Saudi Arabia,মুনতাকিম সিনহা,True,0.49
+BD00123,2024-07-06,Chattogram,145913,United Kingdom,রুদ্র বন্দোপাধ্যায়,True,1.28
+BD00124,2024-06-04,Rangpur,81414,United Kingdom,সজীব সিনহা,True,0.23
+BD00125,2024-11-25,Rajshahi,263699,Qatar,রহিম মিঞা,True,2.74

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SemPandas-BN · Human test set builder</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2433; --muted:#667085; --line:#e4e7ec; --accent:#0f766e; --soft:#e6f4f2;
+          --bad:#b42318; --badsoft:#fef3f2; --good:#067647; --goodsoft:#ecfdf3; --warn:#b54708; --warnsoft:#fffaeb; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans Bengali",sans-serif; }
+  header { background:var(--card); border-bottom:1px solid var(--line); padding:12px 22px; display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+  header h1 { font-size:17px; margin:0; }
+  header .sub { color:var(--muted); font-size:12.5px; }
+  .bigcount { margin-left:auto; font-size:22px; font-weight:700; font-variant-numeric:tabular-nums; }
+  .bigcount small { font-size:13px; color:var(--muted); font-weight:500; }
+  main { display:grid; grid-template-columns: 330px minmax(420px,1fr) 330px; gap:16px; padding:16px 22px; align-items:start; }
+  @media (max-width: 1200px) { main { grid-template-columns: 1fr; } }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; margin-bottom:16px; }
+  .card h2 { font-size:12.5px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin:0 0 10px; }
+  input[type=text], select, textarea { width:100%; font:inherit; border:1px solid var(--line); border-radius:8px; padding:8px 9px; background:#fff; color:var(--ink); }
+  textarea.code { font:13px/1.45 ui-monospace,Menlo,monospace; min-height:110px; background:#0f172a; color:#e2e8f0; border-color:#0f172a; }
+  textarea.q { font-size:16px; min-height:64px; }
+  label.small { display:block; font-size:12.5px; color:var(--muted); margin:12px 0 5px; }
+  button { font:inherit; border:0; border-radius:8px; padding:8px 14px; background:var(--accent); color:#fff; cursor:pointer; font-weight:600; }
+  button.ghost { background:#fff; color:var(--ink); border:1px solid var(--line); font-weight:500; }
+  button.danger { background:#fff; color:var(--bad); border:1px solid #fecdca; font-weight:500; }
+  button:disabled { opacity:.5; cursor:default; }
+  .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .seg { display:flex; gap:6px; flex-wrap:wrap; }
+  .seg button { background:#fff; color:var(--ink); border:1px solid var(--line); font-weight:500; padding:6px 11px; }
+  .seg button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .seg button .k { opacity:.55; font-size:11px; margin-left:4px; }
+  .hint { font-size:12px; color:var(--muted); }
+  .tbl-list .t { padding:8px 9px; border:1px solid var(--line); border-radius:8px; margin-bottom:6px; cursor:pointer; display:flex; justify-content:space-between; gap:8px; }
+  .tbl-list .t.on { border-color:var(--accent); background:var(--soft); }
+  .tbl-list .t b { font-weight:600; word-break:break-all; }
+  .tbl-list .t span { color:var(--muted); font-size:12px; white-space:nowrap; }
+  .chips { display:flex; flex-wrap:wrap; gap:5px; }
+  .chip { font-size:12px; border:1px solid var(--line); background:#fafbfc; border-radius:999px; padding:2px 9px; cursor:pointer; }
+  .chip:hover { border-color:var(--accent); color:var(--accent); }
+  .chip i { color:var(--muted); font-style:normal; }
+  .tablewrap { overflow:auto; max-height:260px; border:1px solid var(--line); border-radius:8px; margin-top:8px; }
+  table { border-collapse:collapse; font-size:12px; width:100%; }
+  th, td { border-bottom:1px solid var(--line); padding:4px 7px; text-align:left; white-space:nowrap; }
+  th { background:#f9fafb; position:sticky; top:0; }
+  td { cursor:pointer; } td:hover { background:var(--soft); }
+  .result { margin-top:10px; border-radius:8px; padding:10px; font-size:13px; }
+  .result.ok { background:var(--goodsoft); } .result.bad { background:var(--badsoft); color:var(--bad); } .result.warn { background:var(--warnsoft); color:var(--warn); }
+  .result pre { margin:6px 0 0; white-space:pre-wrap; font:12px/1.4 ui-monospace,Menlo,monospace; max-height:220px; overflow:auto; color:inherit; }
+  .bar { margin:7px 0; }
+  .bar .top { display:flex; justify-content:space-between; font-size:12.5px; }
+  .bar .track { height:7px; background:#eef0f3; border-radius:99px; overflow:hidden; margin-top:3px; }
+  .bar .fill { height:100%; background:var(--accent); border-radius:99px; }
+  .bar.done .fill { background:#12b76a; }
+  .items { max-height:430px; overflow:auto; }
+  .item { border-top:1px solid var(--line); padding:7px 2px; cursor:pointer; }
+  .item:hover { background:#fafbfc; }
+  .item .m { font-size:11.5px; color:var(--muted); }
+  .tag { display:inline-block; font-size:11px; border-radius:99px; padding:0 7px; background:#f2f4f7; color:var(--muted); margin-right:3px; }
+  .toast { position:fixed; bottom:18px; left:50%; transform:translateX(-50%); background:#101828; color:#fff; padding:9px 16px; border-radius:8px; font-size:13.5px; display:none; z-index:9; max-width:80vw; }
+  .editing { background:var(--warnsoft); color:var(--warn); border-radius:8px; padding:6px 10px; font-size:12.5px; margin-bottom:8px; display:none; }
+  .modal { position:fixed; inset:0; background:rgba(16,24,40,.45); display:none; z-index:8; padding:30px; overflow:auto; }
+  .modal .box { background:var(--card); border-radius:14px; max-width:1100px; margin:0 auto; padding:18px 20px; }
+  .libgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:12px; margin-top:12px; }
+  .lib { border:1px solid var(--line); border-radius:10px; padding:11px; display:flex; flex-direction:column; gap:6px; }
+  .lib.added { border-color:#a6f4c5; background:#f6fef9; }
+  .lib .ttl { font-weight:600; }
+  .badge { font-size:11px; border-radius:99px; padding:1px 8px; font-weight:600; }
+  .badge.real { background:#eff8ff; color:#175cd3; } .badge.synthetic { background:#f4f3ff; color:#5925dc; }
+  .lib .tablewrap { max-height:150px; }
+  .x { color:var(--muted); cursor:pointer; padding:0 4px; } .x:hover { color:var(--bad); }
+  .rules { font-size:12.5px; color:var(--muted); padding-left:18px; margin:6px 0 0; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>SemPandas-BN · Human test set builder</h1>
+    <div class="sub">Write your own questions and gold pandas code. No AI writes anything here. The tool only runs your code, checks it, and counts your quotas.</div>
+  </div>
+  <div class="bigcount" id="bigcount">0 <small>/ 300 questions</small></div>
+</header>
+
+<main>
+  <!-- LEFT: tables -->
+  <section>
+    <div class="card">
+      <h2>Tables (~30, from new topics)</h2>
+      <label class="small">Topic of your own table (only needed for upload)</label>
+      <input type="text" id="domain" placeholder="e.g. hospital pharmacy stock, school library, TCB beneficiaries">
+      <div class="row" style="margin-top:8px">
+        <button id="openLib">📚 Choose from table library</button>
+        <button class="ghost" id="pick">Upload my own…</button>
+        <input type="file" id="file" accept=".xlsx,.xls,.xlsm,.csv" style="display:none">
+      </div>
+      <div class="hint" style="margin-top:6px">Use topics that are <b>not</b> in training. <a href="#" id="showTrain">See the 30 training topics</a></div>
+      <div class="hint" id="trainList" style="display:none"></div>
+      <div class="tbl-list" id="tables" style="margin-top:10px"></div>
+    </div>
+    <div class="card" id="tableCard" style="display:none">
+      <h2 id="tableTitle">Table</h2>
+      <div class="hint">Click a column to insert <code>df['column']</code>. Click a cell to insert its value.</div>
+      <div class="chips" id="cols" style="margin-top:8px"></div>
+      <div id="preview"></div>
+    </div>
+  </section>
+
+  <!-- MIDDLE: editor -->
+  <section>
+    <div class="card">
+      <h2>New question</h2>
+      <div class="editing" id="editing"></div>
+      <label class="small" style="margin-top:0">Question (your own words: Bangla, Banglish, or mixed)</label>
+      <textarea class="q" id="question" placeholder="যেমন: ঢাকা জেলায় মোট কতজন উপকারভোগী?   /   Dhaka jelay mot koyjon upokarbhogi?"></textarea>
+      <div id="similar"></div>
+
+      <label class="small">Language form <span class="hint">(auto-suggested from the letters you typed; click to change)</span></label>
+      <div class="seg" id="forms"></div>
+
+      <label class="small">Category</label>
+      <div class="seg" id="cats"></div>
+
+      <label class="small">Gold pandas code <span class="hint">(the table is <code>df</code>; put the answer in <code>result</code>; dates are text <code>YYYY-MM-DD</code>)</span></label>
+      <textarea class="code" id="code" spellcheck="false" placeholder="result = df[df['জেলা'] == 'ঢাকা'].shape[0]"></textarea>
+      <div class="row" style="margin-top:8px">
+        <button class="ghost" id="run">Run ▶ <span class="hint">⌘↵</span></button>
+        <label class="hint"><input type="checkbox" id="order"> row order matters</label>
+        <span style="flex:1"></span>
+        <button class="ghost" id="clear">Clear</button>
+        <button id="save">Save <span style="opacity:.7;font-weight:400">⌘S</span></button>
+      </div>
+      <div id="result"></div>
+      <label class="small">Notes (optional)</label>
+      <input type="text" id="notes" placeholder="e.g. tricky Banglish spelling, two valid readings rewritten…">
+      <ul class="rules">
+        <li>One correct answer only. If a question could mean two things, rewrite it.</li>
+        <li>Write Banglish the way people really type it (e.g. koto / kto, jonmo / jormo). Don't standardize spelling.</li>
+        <li>Never ask an AI to write or rephrase test questions.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- RIGHT: progress -->
+  <section>
+    <div class="card">
+      <h2>Progress</h2>
+      <div id="bars"></div>
+      <div class="row" style="margin-top:10px"><button class="ghost" id="export">Export files</button></div>
+      <div class="hint" id="exportInfo" style="margin-top:6px"></div>
+    </div>
+    <div class="card">
+      <h2>Saved questions <span class="hint">(click to edit)</span></h2>
+      <div class="items" id="items"></div>
+    </div>
+  </section>
+</main>
+<div class="modal" id="libModal"><div class="box">
+  <div class="row"><h2 style="margin:0;font-size:17px">Table library <span class="hint" id="libCount"></span></h2><span style="flex:1"></span>
+    <div class="seg" id="libFilter"></div><button class="ghost" id="closeLib">Close</button></div>
+  <div class="hint" style="margin-top:6px">All tables are on topics <b>not</b> used in training, and none hold real personal data.
+    <b>Real</b> = public data (Wikipedia CC BY-SA, World Bank CC BY: cite them in your report). <b>Synthetic</b> = fake values from a hand-written design.
+    Click <b>Add</b> on the tables you want (aim for ~30, about 10 questions each).</div>
+  <div class="libgrid" id="libGrid"></div>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const FORMS = [["bangla","বাংলা","1"],["banglish","Banglish","2"],["mixed","Mixed","3"]];
+const CATS = ["filter","groupby","pivot","date","string","join","multi-step"];
+let tables = [], table = null, form = null, formManual = false, cat = null, editId = null, lastRun = null;
+
+const api = async (path, body) => {
+  const r = await fetch(path, body === undefined ? {} : {method: "POST", body: JSON.stringify(body)});
+  const j = await r.json(); if (j && j.error) throw new Error(j.error); return j;
+};
+function toast(msg, ms = 2200) { const t = $("toast"); t.textContent = msg; t.style.display = "block"; clearTimeout(t._h); t._h = setTimeout(() => t.style.display = "none", ms); }
+
+// ---------- segmented controls ----------
+function seg(el, opts, cur, onPick) {
+  el.innerHTML = opts.map(o => { const [v, label, key] = Array.isArray(o) ? o : [o, o, ""];
+    return `<button data-v="${v}" class="${v === cur ? "on" : ""}">${esc(label)}${key ? `<span class="k">${key}</span>` : ""}</button>`; }).join("");
+  [...el.children].forEach(b => b.onclick = () => onPick(b.dataset.v));
+}
+function drawSegs() {
+  seg($("forms"), FORMS, form, v => { form = v; formManual = true; drawSegs(); });
+  seg($("cats"), CATS, cat, v => { cat = v; drawSegs(); });
+}
+function guessForm(q) {
+  const bn = /[ঀ-৿]/.test(q), lat = /[A-Za-z]/.test(q.replace(/df\[.*?\]/g, ""));
+  return bn && lat ? "mixed" : bn ? "bangla" : lat ? "banglish" : null;
+}
+$("question").addEventListener("input", () => {
+  if (!formManual) { form = guessForm($("question").value); drawSegs(); }
+  clearTimeout(window._simT); window._simT = setTimeout(checkSimilar, 500);
+});
+async function checkSimilar() {
+  const q = $("question").value.trim(); if (q.length < 8) { $("similar").innerHTML = ""; return; }
+  const s = await api("/similar", {question: q, table, id: editId});
+  $("similar").innerHTML = s.length ? `<div class="result warn">Very similar to: ` + s.map(x => `<b>${x.id}</b> "${esc(x.question)}" (${Math.round(x.similarity*100)}%${x.same_table ? ", same table" : ""})`).join("; ") + `</div>` : "";
+}
+
+// ---------- tables ----------
+async function loadTables(selectId) {
+  tables = await api("/tables");
+  if (selectId) table = selectId;
+  if (!table && tables.length) table = tables[0].id;
+  drawTables();
+}
+function drawTables() {
+  const per = window._prog ? window._prog.per_table : {};
+  $("tables").innerHTML = tables.length ? tables.map(t => `<div class="t ${t.id === table ? "on" : ""}" data-id="${t.id}"><div><b>${esc(t.id)}</b><div class="hint">${esc(t.domain)} · ${t.rows} rows</div></div><span>${per[t.id] || 0} q${per[t.id] ? "" : ` <span class="x" data-rm="${t.id}" title="remove table">×</span>`}</span></div>`).join("")
+    : `<div class="hint">No tables yet. Click <b>Choose from table library</b>, or upload your own.</div>`;
+  [...$("tables").children].forEach(d => d.onclick = async ev => {
+    const rm = ev.target.dataset.rm;
+    if (rm) { ev.stopPropagation(); if (!confirm(`Remove table ${rm} from your test set?`)) return;
+      try { await api("/remove_table", {id: rm}); if (table === rm) table = null; await loadTables(); toast(`Removed ${rm}`); } catch (e) { toast(e.message, 4000); } return; }
+    table = d.dataset.id; drawTables(); });
+  const t = tables.find(x => x.id === table);
+  $("tableCard").style.display = t ? "" : "none";
+  if (!t) return;
+  $("tableTitle").textContent = `${t.id} · ${t.domain}`;
+  $("cols").innerHTML = t.columns.map(c => `<span class="chip" data-c="${esc(c.name)}">${esc(c.name)} <i>${esc(c.dtype)}</i></span>`).join("");
+  [...$("cols").children].forEach(c => c.onclick = () => insert(`df['${c.dataset.c}']`));
+  let h = "<div class='tablewrap'><table><thead><tr>" + t.preview.columns.map(c => `<th>${esc(c)}</th>`).join("") + "</tr></thead><tbody>";
+  t.preview.data.forEach(r => h += "<tr>" + r.map(v => `<td>${esc(v ?? "")}</td>`).join("") + "</tr>");
+  $("preview").innerHTML = h + "</tbody></table></div><div class='hint'>Showing first 15 rows.</div>";
+  [...$("preview").querySelectorAll("td")].forEach(td => td.onclick = () => {
+    const v = td.textContent; insert(/^-?\d+(\.\d+)?$/.test(v) ? v : `'${v.replace(/'/g, "\\'")}'`); });
+}
+function insert(text) {
+  const el = $("code"), s = el.selectionStart, e = el.selectionEnd;
+  el.value = el.value.slice(0, s) + text + el.value.slice(e); el.focus(); el.selectionStart = el.selectionEnd = s + text.length;
+}
+$("pick").onclick = () => { if (!$("domain").value.trim()) { toast("First type the topic of this table"); $("domain").focus(); return; } $("file").click(); };
+$("file").onchange = async () => {
+  const f = $("file").files[0]; if (!f) return;
+  const data = await new Promise(res => { const r = new FileReader(); r.onload = () => res(r.result.split(",")[1]); r.readAsDataURL(f); });
+  try { const j = await api("/upload", {filename: f.name, data, domain: $("domain").value});
+        toast(`Added ${j.added.length} table(s)`); $("domain").value = ""; await refresh(); await loadTables(j.added[0]); }
+  catch (e) { toast(e.message, 5000); }
+  $("file").value = "";
+};
+$("showTrain").onclick = e => { e.preventDefault(); const el = $("trainList");
+  el.innerHTML = "Training topics (avoid these): " + esc((window._prog.train_domains || []).join(" · "));
+  el.style.display = el.style.display === "none" ? "" : "none"; };
+
+// ---------- library ----------
+let lib = [], libKind = "all";
+async function openLib() { lib = await api("/library"); $("libModal").style.display = "block"; drawLib(); }
+function drawLib() {
+  seg($("libFilter"), [["all","All"],["real","Real"],["synthetic","Synthetic"],["notadded","Not added"]], libKind, v => { libKind = v; drawLib(); });
+  const show = lib.filter(c => libKind === "all" || c.kind === libKind || (libKind === "notadded" && !c.added));
+  $("libCount").textContent = `(${lib.filter(c => c.added).length} of ${lib.length} added)`;
+  $("libGrid").innerHTML = show.map(c => {
+    let h = "<div class='tablewrap'><table><thead><tr>" + c.preview.columns.map(x => `<th>${esc(x)}</th>`).join("") + "</tr></thead><tbody>";
+    c.preview.data.forEach(r => h += "<tr>" + r.map(v => `<td>${esc(v ?? "")}</td>`).join("") + "</tr>");
+    return `<div class="lib ${c.added ? "added" : ""}"><div class="row"><span class="ttl">${esc(c.title)}</span><span style="flex:1"></span><span class="badge ${c.kind}">${c.kind}</span></div>
+      <div class="hint">Topic: ${esc(c.topic)} · ${c.rows} rows · ${c.columns.length} columns<br>${esc(c.licence)}</div>
+      ${h}</tbody></table></div>
+      <div class="row"><span style="flex:1"></span>${c.added ? `<span class="hint" style="color:var(--good)">✓ Added</span>` : `<button data-add="${c.id}">Add</button>`}</div></div>`;
+  }).join("");
+  [...$("libGrid").querySelectorAll("button[data-add]")].forEach(b => b.onclick = async () => {
+    b.disabled = true;
+    try { await api("/add_library", {id: b.dataset.add}); lib.find(c => c.id === b.dataset.add).added = true; drawLib(); await loadTables(b.dataset.add); }
+    catch (e) { toast(e.message, 4000); b.disabled = false; }
+  });
+}
+$("openLib").onclick = openLib;
+$("closeLib").onclick = () => $("libModal").style.display = "none";
+$("libModal").onclick = e => { if (e.target.id === "libModal") $("libModal").style.display = "none"; };
+
+// ---------- run / save ----------
+function showRun(j) {
+  lastRun = j;
+  if (!j.ok) { $("result").innerHTML = `<div class="result bad"><b>Error</b><pre>${esc(j.error.split("\n").filter(Boolean).slice(-3).join("\n"))}</pre></div>`; return; }
+  if (j.trivial) { $("result").innerHTML = `<div class="result warn"><b>Runs, but the result is empty / trivial</b>. Not allowed as a gold answer.<pre>${esc(j.preview)}</pre></div>`; return; }
+  $("result").innerHTML = `<div class="result ok"><b>✓ Runs</b> · answer type: ${j.answer_type} · ${j.seconds}s<pre>${esc(j.preview)}</pre></div>`;
+}
+async function run() {
+  if (!table) return toast("Choose or upload a table first");
+  try { showRun(await api("/run", {table, code: $("code").value})); } catch (e) { toast(e.message, 4000); }
+}
+async function save() {
+  try {
+    const j = await api("/save", {id: editId, table, question: $("question").value, form, category: cat,
+                                  code: $("code").value, order_matters: $("order").checked, notes: $("notes").value});
+    toast(`Saved ${j.saved}` + (j.similar.length ? ` (note: similar to ${j.similar.map(s => s.id).join(", ")})` : ""), 3000);
+    resetEditor(true); await refresh();
+  } catch (e) { $("result").innerHTML = `<div class="result bad"><pre>${esc(e.message)}</pre></div>`; }
+}
+function resetEditor(keepChoices) {
+  editId = null; $("editing").style.display = "none";
+  $("question").value = ""; $("code").value = ""; $("notes").value = ""; $("order").checked = false;
+  $("result").innerHTML = ""; $("similar").innerHTML = ""; formManual = false;
+  if (!keepChoices) { form = null; cat = null; }
+  drawSegs(); $("question").focus();
+}
+$("run").onclick = run; $("save").onclick = save; $("clear").onclick = () => resetEditor(false);
+document.addEventListener("keydown", e => {
+  const mod = e.metaKey || e.ctrlKey;
+  if (mod && e.key === "Enter") { e.preventDefault(); run(); }
+  if (mod && (e.key === "s" || e.key === "S")) { e.preventDefault(); save(); }
+  if (e.altKey && ["1","2","3"].includes(e.key)) { e.preventDefault(); form = FORMS[+e.key - 1][0]; formManual = true; drawSegs(); }
+});
+
+async function edit(id) {
+  const it = await api("/item/" + id);
+  editId = id; table = it.table; drawTables();
+  $("question").value = it.question; $("code").value = it.code; $("notes").value = it.notes || "";
+  $("order").checked = !!it.order_matters; form = it.form; formManual = true; cat = it.category; drawSegs();
+  $("editing").style.display = "block";
+  $("editing").innerHTML = `Editing <b>${id}</b>. Save will update it. <a href="#" id="cancelEdit">cancel</a> · <a href="#" id="delItem" style="color:var(--bad)">delete</a>`;
+  $("cancelEdit").onclick = e => { e.preventDefault(); resetEditor(false); };
+  $("delItem").onclick = async e => { e.preventDefault(); if (confirm(`Delete ${id}?`)) { await api("/delete", {id}); toast(`Deleted ${id}`); resetEditor(false); refresh(); } };
+  run();
+}
+
+// ---------- progress ----------
+function bar(label, n, goal) {
+  const pct = Math.min(100, Math.round(100 * n / goal));
+  return `<div class="bar ${n >= goal ? "done" : ""}"><div class="top"><span>${label}</span><span>${n} / ${goal}${n >= goal ? " ✓" : ""}</span></div><div class="track"><div class="fill" style="width:${pct}%"></div></div></div>`;
+}
+async function refresh() {
+  const p = await api("/progress"); window._prog = p;
+  $("bigcount").innerHTML = `${p.total} <small>/ ${p.quota.total} questions</small>`;
+  let h = bar("<b>Total</b>", p.total, p.quota.total) + bar(`Tables (${p.n_domains} topics)`, p.n_tables, 30);
+  h += `<div class="hint" style="margin-top:8px">Language form</div>`;
+  for (const [f, label] of FORMS) h += bar(label, p.form[f], p.quota.form[f]);
+  h += `<div class="hint" style="margin-top:8px">Category (≥ ${p.quota.category} each)</div>`;
+  for (const c of CATS) h += bar(c, p.category[c], p.quota.category);
+  if (p.domain_clash.length) h += `<div class="result bad">These topics are training topics: ${esc(p.domain_clash.join(", "))}</div>`;
+  $("bars").innerHTML = h;
+  $("items").innerHTML = p.items.length ? p.items.map(it => `<div class="item" data-id="${it.id}"><div><b>${it.id}</b> ${esc(it.question)}</div><div class="m"><span class="tag">${it.form}</span><span class="tag">${it.category}</span><span class="tag">${esc(it.table)}</span><span class="tag">${it.answer_type}</span></div></div>`).join("")
+    : `<div class="hint">Nothing saved yet.</div>`;
+  [...$("items").children].forEach(d => d.dataset.id && (d.onclick = () => edit(d.dataset.id)));
+  drawTables();
+}
+$("export").onclick = async () => {
+  try { const j = await api("/export", {}); $("exportInfo").innerHTML = `Exported ${j.items} questions:<br>` + j.files.map(f => `• ${esc(f)}`).join("<br>") + `<br>Second-annotator sheet: ${j.second_annotator_items} questions (without your code).`; }
+  catch (e) { toast(e.message, 4000); }
+};
+
+(async () => {
+  drawSegs(); await refresh(); await loadTables();
+})();
+</script>
+</body>
+</html>

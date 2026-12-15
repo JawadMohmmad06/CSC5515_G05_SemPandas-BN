@@ -1,0 +1,151 @@
+order_id,factory_name,product_type,quantity,unit_price,production_date,quality_check_passed,jela
+ORD00001,Jackson-Smith,Dress,367.0,21.24,2024-09-30,True,Dhaka
+ORD00002,"Wiley, Jenkins and Alvarez",Sweater,1421.0,24.11,2024-06-22,True,
+ORD00003,Greene Group,T-shirt,5656.0,10.21,2024-12-11,False,Chattogram
+ORD00004,Lawrence-Scott,Jacket,9200.0,5.52,2025-01-19,True,Chattogram
+ORD00005,Brock-Hartman,Sweater,8296.0,21.02,2025-06-10,False,Rajshahi
+ORD00006,Johnson PLC,T-shirt,2919.0,4.03,2025-04-23,True,Dhaka
+ORD00007,Ferrell Inc,Sweater,5535.0,14.57,2024-04-03,True,Rajshahi
+ORD00008,"Schultz, Reed and Blake",Sweater,4671.0,11.01,2024-02-07,True,Sylhet
+ORD00009,"Monroe, Nelson and Bell",Pant,9952.0,19.82,2025-08-14,True,Rajshahi
+ORD00010,Ryan-Ball,Jeans,8084.0,20.63,2025-05-26,True,Rajshahi
+ORD00011,"Young, Russell and Herring",Dress,5621.0,21.9,2024-09-25,True,Dhaka
+ORD00012,"Garza, Horton and Mitchell",Sweater,1367.0,13.3,2024-11-17,True,Khulna
+ORD00013,Lucero-Blankenship,Pant,4758.0,4.44,2024-11-21,True,Khulna
+ORD00014,"Riley, Miller and Nelson",Pant,6611.0,2.92,2025-07-13,True,Sylhet
+ORD00015,"Snyder, Williams and Montoya",Jeans,6813.0,16.27,2024-10-13,True,Sylhet
+ORD00016,"Mullen, Murphy and Perez",Pant,9255.0,9.06,2024-08-30,True,Rajshahi
+ORD00017,"Ramsey, Shepherd and Parsons",T-shirt,8447.0,9.9,2023-10-17,True,Sylhet
+ORD00018,Montgomery Inc,Pant,3841.0,18.12,2023-06-05,True,Sylhet
+ORD00019,Lawson-Walker,Sweater,6130.0,2.86,2025-05-26,True,Sylhet
+ORD00020,Villanueva Inc,Jacket,6823.0,9.15,2023-12-02,False,Rajshahi
+ORD00021,"Meyer, Schneider and Bell",Jacket,7617.0,14.29,2023-12-12,True,Chattogram
+ORD00022,Casey Inc,Jeans,9761.0,20.9,2023-08-16,True,Chattogram
+ORD00023,Pennington-Richmond,Jeans,2616.0,19.25,2024-10-14,True,Sylhet
+ORD00024,Wells-Vargas,Jacket,1056.0,10.1,2024-03-25,True,Sylhet
+ORD00025,"Guerra, Chavez and Kline",Sweater,5941.0,8.77,2024-01-23,True,Chattogram
+ORD00026,Rodriguez Group,Sweater,4681.0,9.89,2025-02-06,True,Rajshahi
+ORD00027,Russo-Jackson,Sweater,5393.0,16.59,2024-02-03,False,Dhaka
+ORD00028,"Peterson, Mitchell and Parks",Jacket,2883.0,16.17,2024-02-18,True,
+ORD00029,Hoffman-Davis,Jeans,7350.0,19.51,2025-11-14,True,Rajshahi
+ORD00030,Huffman PLC,Sweater,7667.0,16.64,2023-11-09,True,Chattogram
+ORD00031,"House, Hamilton and Bentley",Dress,6696.0,7.58,2025-11-24,False,Rajshahi
+ORD00032,"Gray, Reese and Small",Jeans,4660.0,12.69,2024-05-02,False,Sylhet
+ORD00033,"Jackson, Green and Smith",Dress,9802.0,13.52,2023-10-20,True,Sylhet
+ORD00034,Rosales Inc,T-shirt,1656.0,21.39,2025-06-02,False,Sylhet
+ORD00035,Lindsey Ltd,Sweater,649.0,12.71,2023-04-11,True,Dhaka
+ORD00036,"Mccarthy, Thomas and Smith",Jeans,8624.0,20.15,2024-11-03,True,Rajshahi
+ORD00037,Russell-Chandler,Pant,2954.0,14.64,2023-09-29,True,Rajshahi
+ORD00038,Jones and Sons,Sweater,4666.0,16.47,2025-09-11,True,Dhaka
+ORD00039,"Reid, Lopez and Cruz",Pant,7607.0,11.91,2025-06-10,False,Sylhet
+ORD00040,Lee-Watts,Sweater,4478.0,14.89,2024-09-05,False,Dhaka
+ORD00041,Matthews Ltd,Jeans,6943.0,19.67,2025-11-11,True,Chattogram
+ORD00042,Black Group,Pant,1729.0,3.4,2025-03-02,True,Rajshahi
+ORD00043,Day-Reeves,T-shirt,4961.0,18.16,2023-04-14,True,Sylhet
+ORD00044,Obrien Inc,Pant,1009.0,19.4,2023-06-26,True,Sylhet
+ORD00045,Lawson Group,Jeans,3994.0,22.19,2024-05-02,True,Khulna
+ORD00046,Buckley-Howell,Jeans,8954.0,10.43,2023-12-17,True,Rajshahi
+ORD00047,Deleon-Morales,T-shirt,4366.0,7.61,2025-04-23,True,Chattogram
+ORD00048,Esparza LLC,Sweater,4947.0,9.25,2025-02-02,True,Rajshahi
+ORD00049,"Brown, Smith and Reyes",Pant,4856.0,3.19,2023-11-27,True,Sylhet
+ORD00050,Smith-Contreras,T-shirt,7973.0,6.04,2025-02-24,False,Dhaka
+ORD00051,Huffman Inc,Jeans,3390.0,4.44,2024-11-05,True,Rajshahi
+ORD00052,"Thomas, Dillon and Rice",Sweater,8291.0,5.31,2024-09-06,False,Sylhet
+ORD00053,Phillips-Ryan,Dress,5305.0,6.54,2023-10-13,False,Rajshahi
+ORD00054,Jackson-Compton,Pant,2927.0,6.45,2024-05-20,True,Sylhet
+ORD00055,Santos Group,Pant,4409.0,15.8,2023-10-10,True,Sylhet
+ORD00056,Burton Inc,Pant,4317.0,8.35,2023-05-17,True,Chattogram
+ORD00057,"Vang, Santiago and Johnson",Jeans,9537.0,10.16,2024-06-10,True,Rajshahi
+ORD00058,Fields Inc,Pant,8853.0,9.49,2023-02-05,True,Sylhet
+ORD00059,Alexander-Martinez,Pant,383.0,22.62,2025-05-16,True,Khulna
+ORD00060,Hartman PLC,Jeans,4170.0,6.22,2025-04-07,True,Rajshahi
+ORD00061,"Little, Myers and Schwartz",Sweater,7849.0,11.1,2025-01-20,True,Sylhet
+ORD00062,"Moody, Nguyen and Ramirez",Dress,1690.0,19.96,2024-08-12,False,Rajshahi
+ORD00063,Gonzalez PLC,T-shirt,7125.0,9.58,2023-11-19,True,
+ORD00064,"Allen, Hall and Hurley",Jacket,3965.0,16.79,2025-04-21,False,Chattogram
+ORD00065,Becker-Rivera,Jeans,3511.0,15.61,2023-12-05,True,Chattogram
+ORD00066,Long PLC,Sweater,526.0,20.5,2025-09-05,True,Sylhet
+ORD00067,Johnson Group,Dress,8950.0,12.01,2023-08-24,True,Sylhet
+ORD00068,Henderson Group,Pant,2184.0,15.36,2023-01-30,True,Chattogram
+ORD00069,"Pacheco, Vargas and Keith",Pant,616.0,21.12,2024-10-01,True,Rajshahi
+ORD00070,"Guerrero, Rodgers and Mcclure",Jeans,231.0,8.88,2024-10-08,True,Rajshahi
+ORD00071,Rose-Wallace,Sweater,3055.0,16.94,2024-10-12,True,Rajshahi
+ORD00072,Turner PLC,Sweater,3824.0,2.96,2024-06-27,True,Sylhet
+ORD00073,York Ltd,Sweater,673.0,24.83,2024-10-07,True,Sylhet
+ORD00074,Winters-Perez,Pant,2320.0,14.45,2024-03-07,True,Rajshahi
+ORD00075,Riley Ltd,T-shirt,3293.0,4.45,2025-10-05,True,Dhaka
+ORD00076,Riley-Smith,Jeans,2100.0,10.58,2023-02-17,False,Rajshahi
+ORD00077,"Flores, Parker and Brown",Pant,7160.0,9.32,2024-01-21,True,Dhaka
+ORD00078,"Miller, Turner and Anderson",Pant,333.0,22.46,2024-02-18,True,Rajshahi
+ORD00079,Bennett Group,Dress,2667.0,15.88,2023-12-13,False,Sylhet
+ORD00080,"Howell, Torres and Thomas",Jacket,8878.0,11.28,2025-08-02,True,Rajshahi
+ORD00081,Tran Group,Pant,3551.0,19.32,2024-08-20,True,Sylhet
+ORD00082,Gonzalez-Moore,Sweater,1306.0,12.46,2023-07-01,True,Khulna
+ORD00083,Myers-Archer,Sweater,7733.0,13.81,2024-10-27,False,Chattogram
+ORD00084,Castro-Hamilton,Jeans,9139.0,11.69,2024-11-09,True,Sylhet
+ORD00085,Fernandez-Mcdaniel,Jeans,,18.7,2024-11-26,True,Rajshahi
+ORD00086,Perez-Collins,Jeans,3955.0,17.8,2025-01-02,True,Sylhet
+ORD00087,Craig-Stafford,Jeans,7677.0,11.22,2023-08-04,True,Rajshahi
+ORD00088,Davis-Brown,Pant,9121.0,21.11,2023-03-04,True,Dhaka
+ORD00089,Harris PLC,Sweater,715.0,7.31,2023-05-06,False,Sylhet
+ORD00090,"Brooks, Sanchez and Reyes",Pant,8202.0,16.49,2025-05-28,True,Rajshahi
+ORD00091,Contreras-Pennington,Sweater,7147.0,22.13,2025-04-14,True,Chattogram
+ORD00092,Donovan PLC,Jacket,2933.0,24.06,2024-03-20,True,Rajshahi
+ORD00093,"Mathews, Vang and Krause",Jacket,8131.0,5.95,2024-07-14,True,Rajshahi
+ORD00094,"Miller, Gordon and Ferguson",T-shirt,8088.0,9.62,2023-10-09,True,Chattogram
+ORD00095,Long-Briggs,T-shirt,8291.0,17.14,2025-09-24,False,Rajshahi
+ORD00096,Cooper LLC,Jacket,8327.0,13.1,2024-12-23,True,Rajshahi
+ORD00097,"George, Lara and Glover",Sweater,2382.0,10.55,2023-05-17,False,Sylhet
+ORD00098,Williams Group,Sweater,6699.0,23.76,2024-02-25,True,Dhaka
+ORD00099,Dominguez Group,Jeans,8105.0,3.44,2023-02-07,True,Khulna
+ORD00100,Smith-Dixon,Jeans,1384.0,9.46,2023-11-05,True,Chattogram
+ORD00101,Le Group,Jeans,7160.0,18.27,2023-02-12,True,Rajshahi
+ORD00102,"Figueroa, Ferguson and Stevenson",Sweater,393.0,19.73,2024-08-23,True,Chattogram
+ORD00103,"Martin, Blair and Shaw",Sweater,9091.0,23.65,2023-01-21,False,Sylhet
+ORD00104,Sullivan Ltd,Jeans,8363.0,13.58,2023-09-01,True,Sylhet
+ORD00105,Gordon-Shaw,Jeans,9559.0,3.39,2024-04-20,True,Sylhet
+ORD00106,"Taylor, Jones and Burns",Sweater,8540.0,17.57,2024-12-16,True,Rajshahi
+ORD00107,Gibson Inc,T-shirt,,11.99,2024-11-14,True,Rajshahi
+ORD00108,"Larson, Molina and Moore",Jeans,9335.0,24.77,2024-03-04,True,Khulna
+ORD00109,Morales-Lopez,Pant,1426.0,20.29,2025-09-27,True,Sylhet
+ORD00110,Rodriguez-Bernard,Jacket,316.0,14.45,2024-06-29,True,Chattogram
+ORD00111,"Brown, Camacho and Christensen",Pant,9020.0,24.05,2025-02-21,False,Chattogram
+ORD00112,"Welch, Anderson and Clayton",Dress,9082.0,8.62,2024-07-06,True,Rajshahi
+ORD00113,Grimes-Thomas,T-shirt,7926.0,8.27,2024-05-27,True,Sylhet
+ORD00114,"Snow, Gonzalez and Moody",T-shirt,8254.0,23.54,2025-05-10,True,Dhaka
+ORD00115,Ochoa LLC,T-shirt,8213.0,23.33,2025-09-08,True,Chattogram
+ORD00116,Reed-Gould,Pant,5290.0,8.54,2025-06-21,True,Khulna
+ORD00117,Shaffer-Thompson,Jeans,9716.0,9.32,2024-08-22,True,Chattogram
+ORD00118,"Barker, Olson and Roberts",Dress,3598.0,9.41,2025-08-10,True,Sylhet
+ORD00119,"Escobar, Carr and Hernandez",Sweater,880.0,24.73,2023-10-01,False,Sylhet
+ORD00120,Allen and Sons,Pant,6196.0,12.99,2024-08-18,True,Dhaka
+ORD00121,Gonzalez and Sons,Pant,4672.0,6.49,2023-12-31,True,Rajshahi
+ORD00122,"Palmer, Anderson and Harmon",T-shirt,7401.0,5.5,2025-10-10,False,Rajshahi
+ORD00123,Garcia-Lopez,T-shirt,4978.0,13.71,2024-06-27,True,Sylhet
+ORD00124,Ross-Moore,Pant,5971.0,21.18,2025-08-09,True,Dhaka
+ORD00125,"Perez, Lin and Wiggins",T-shirt,6098.0,13.4,2024-02-12,True,Sylhet
+ORD00126,Richards LLC,Pant,6824.0,8.05,2025-04-15,True,Sylhet
+ORD00127,Gibson Ltd,Dress,3914.0,24.24,2025-09-12,True,Dhaka
+ORD00128,Sullivan-Hamilton,Jeans,9131.0,7.92,2025-10-18,True,Chattogram
+ORD00129,Johnson-Jones,Sweater,6617.0,14.5,2023-01-10,True,Chattogram
+ORD00130,Weber PLC,Pant,6764.0,4.75,2025-03-10,True,Rajshahi
+ORD00131,"Jones, Beltran and Mcintyre",Jacket,257.0,15.7,2025-01-02,True,Dhaka
+ORD00132,Jacobs PLC,Sweater,7625.0,6.11,2024-08-29,True,Rajshahi
+ORD00133,"Cooper, Mcdonald and Lee",T-shirt,2276.0,13.08,2025-04-09,True,Dhaka
+ORD00134,Evans and Sons,Jeans,3578.0,12.84,2025-09-23,True,Sylhet
+ORD00135,"Mccoy, Garcia and Wilson",Dress,2003.0,3.28,2025-08-26,True,Rajshahi
+ORD00136,Brown-Sims,Sweater,1533.0,13.04,2025-08-18,True,Rajshahi
+ORD00137,"Webb, Weaver and Molina",Jeans,156.0,16.67,2024-11-06,True,Dhaka
+ORD00138,Barrett-King,Jacket,440.0,6.06,2025-08-17,True,Sylhet
+ORD00139,"Love, Nelson and Vang",Sweater,7104.0,13.13,2025-12-01,True,Sylhet
+ORD00140,Pugh Group,Dress,3271.0,19.07,2025-04-23,True,Sylhet
+ORD00141,"Griffin, Webb and Graves",Sweater,2337.0,6.89,2025-01-13,True,Chattogram
+ORD00142,"Nguyen, Thomas and Bailey",Pant,6509.0,2.73,2025-01-27,True,
+ORD00143,"Young, Nelson and Lewis",Jeans,379.0,19.09,2025-08-07,False,Rajshahi
+ORD00144,Farley-Williams,Pant,6845.0,3.61,2023-01-20,True,Sylhet
+ORD00145,Williams-Carlson,Pant,9471.0,11.69,2024-07-29,True,Rajshahi
+ORD00146,Green-Wagner,Pant,2421.0,5.55,2025-06-16,True,Dhaka
+ORD00147,"Robinson, Campbell and Robinson",Dress,1278.0,7.92,2024-11-25,True,Rajshahi
+ORD00148,"Parker, Mosley and Russell",Pant,1318.0,8.62,2024-10-03,True,Dhaka
+ORD00149,"Phelps, Boyd and Hammond",Jacket,6406.0,11.69,2025-01-22,True,Chattogram
+ORD00150,Wilcox and Sons,Jacket,1805.0,20.7,2023-09-04,True,Chattogram

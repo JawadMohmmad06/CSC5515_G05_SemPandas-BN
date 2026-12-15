@@ -1,0 +1,23 @@
+2026-12-15 07:34:48 [vote_qwen3_4b] INFO MEMBER qwen3_4b: Qwen/Qwen3-4B @ 1cfa9a7208912126459214e8b04321603b3df60c | Qwen3-4B, thinking off, 3-shot (Apache-2.0)
+2026-12-15 07:34:49 [vote_qwen3_4b] INFO few-shot: ['t000_q01', 't001_q01', 't005_q07']
+2026-12-15 07:35:52 [vote_qwen3_4b] INFO model loaded in 1.1 min
+2026-12-15 07:36:01 [vote_qwen3_4b] INFO   dev attempt 0: 72 calls, 5 need repair
+2026-12-15 07:36:01 [vote_qwen3_4b] INFO   dev attempt 1: 5 calls, 5 need repair
+2026-12-15 07:36:02 [vote_qwen3_4b] INFO   dev attempt 2: 5 calls, 5 need repair
+2026-12-15 07:36:03 [vote_qwen3_4b] INFO   dev attempt 3: 5 calls, 0 need repair
+2026-12-15 07:36:03 [vote_qwen3_4b] INFO RESULT qwen3_4b dev: sample-0 acc 0.667 | mean acc over 6 samples 0.667 | executable 0.931
+2026-12-15 07:36:06 [vote_qwen3_4b] INFO   test_unseen attempt 0: 72 calls, 9 need repair
+2026-12-15 07:36:08 [vote_qwen3_4b] INFO   test_unseen attempt 1: 9 calls, 5 need repair
+2026-12-15 07:36:08 [vote_qwen3_4b] INFO   test_unseen attempt 2: 5 calls, 0 need repair
+2026-12-15 07:36:08 [vote_qwen3_4b] INFO RESULT qwen3_4b test_unseen: sample-0 acc 0.750 | mean acc over 6 samples 0.750 | executable 1.000
+2026-12-15 07:36:12 [vote_qwen3_4b] INFO   test_seen attempt 0: 72 calls, 4 need repair
+2026-12-15 07:36:13 [vote_qwen3_4b] INFO   test_seen attempt 1: 4 calls, 3 need repair
+2026-12-15 07:36:15 [vote_qwen3_4b] INFO   test_seen attempt 2: 3 calls, 3 need repair
+2026-12-15 07:36:16 [vote_qwen3_4b] INFO   test_seen attempt 3: 3 calls, 0 need repair
+2026-12-15 07:36:16 [vote_qwen3_4b] INFO RESULT qwen3_4b test_seen: sample-0 acc 0.917 | mean acc over 6 samples 0.903 | executable 0.958
+2026-12-15 07:36:20 [vote_qwen3_4b] INFO   human attempt 0: 72 calls, 13 need repair
+2026-12-15 07:36:21 [vote_qwen3_4b] INFO   human attempt 1: 13 calls, 13 need repair
+2026-12-15 07:36:22 [vote_qwen3_4b] INFO   human attempt 2: 13 calls, 12 need repair
+2026-12-15 07:36:23 [vote_qwen3_4b] INFO   human attempt 3: 12 calls, 0 need repair
+2026-12-15 07:36:23 [vote_qwen3_4b] INFO RESULT qwen3_4b human: sample-0 acc 0.667 | mean acc over 6 samples 0.708 | executable 0.833
+2026-12-15 07:36:23 [vote_qwen3_4b] INFO DONE qwen3_4b: 288 rows in 1.6 min
