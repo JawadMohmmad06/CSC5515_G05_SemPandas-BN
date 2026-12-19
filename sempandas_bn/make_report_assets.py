@@ -545,12 +545,14 @@ def user_filled(path):
     ws = load_workbook(path, read_only=True)["errors"]
     head = [c.value for c in next(ws.iter_rows(max_row=1))]
     k = head.index("YOUR error category")
-    return any(r[k] for r in ws.iter_rows(min_row=2, values_only=True))
+    return any(len(r) > k and r[k] for r in ws.iter_rows(min_row=2, values_only=True))
 
 
 def build_error_table():
     """Error-analysis table from the user's VERIFIED categories (YOUR column). Until filled, writes a placeholder."""
     path = OUT / "error_analysis.xlsx"
+    if not user_filled(path) and user_filled(PROJ / "error_analysis" / "error_analysis.xlsx"):
+        path = PROJ / "error_analysis" / "error_analysis.xlsx"  # the verified sheet shipped with the code package
     if not user_filled(path):
         (TAB / "t_errors.tex").write_text(
             "% Fill the YOUR error category column in error_analysis.xlsx, then rerun make_report_assets.py.\n"
@@ -565,8 +567,8 @@ def build_error_table():
     h = rows[0]
     K, C, F, I, S7, T = (h.index("YOUR error category"), h.index("category"), h.index("form"), h.index("id"),
                          h.index("QLoRA 7B correct (of 3)"), h.index("teacher correct (of 3)"))
-    data = [r for r in rows[1:] if r[K]]
-    defs = {r[0]: r[1] for r in wb["my categories"].iter_rows(min_row=2, values_only=True) if r[0]}
+    data = [r for r in rows[1:] if len(r) > K and r[K]]
+    defs = {r[0]: r[1] for r in wb["my categories"].iter_rows(min_row=2, values_only=True) if len(r) > 1 and r[0]}
     cnt = Counter(r[K] for r in data)
     out = []
     for cat, n in cnt.most_common():

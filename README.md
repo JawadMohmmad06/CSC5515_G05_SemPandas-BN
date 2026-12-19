@@ -44,6 +44,7 @@ available on request. Everything else needed to check or recompute every number 
 ```bash
 pip install pandas numpy openpyxl
 python sempandas_bn/make_report_assets.py      # -> report_assets/tables/*.tex, appendix, error sheet
+# Table 13 (error analysis) is built from the manually verified sheet error_analysis/error_analysis.xlsx
 ```
 
 `runpod_full_run/run/results/RESULTS.md` and `runpod_7b_run/run7b/results/RESULTS.md` were produced on the pod by
